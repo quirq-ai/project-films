@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="device" aria-label="Connect once: the hub's device login, a link and a code">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,160L28.6,160M40,170L34,170M40,180L34,180M40,190L34,190M40,200L34,200M40,210L28.6,210M40,220L34,220M40,230L34,230M40,240L34,240M40,250L34,250M40,260L28.6,260M40,270L34,270M40,280L34,280M40,290L34,290M40,300L34,300M40,310L28.6,310M40,320L34,320M40,330L34,330M40,340L34,340M40,350L34,350M40,360L28.6,360M40,370L34,370M40,380L34,380M40,390L34,390M40,400L34,400M40,410L28.6,410M40,420L34,420M40,430L34,430M40,440L34,440M40,450L34,450M40,460L28.6,460M40,470L34,470M40,480L34,480M40,490L34,490M40,500L34,500M40,510L28.6,510M40,520L34,520M40,530L34,530M40,540L34,540M40,550L34,550M40,560L28.6,560M40,570L34,570M40,580L34,580M40,590L34,590M40,600L34,600M40,610L28.6,610M40,620L34,620M40,630L34,630M40,640L34,640M40,650L34,650M40,660L28.6,660M40,670L34,670M40,680L34,680M40,690L34,690M40,700L34,700M40,710L28.6,710M40,720L34,720M40,730L34,730M40,740L34,740M40,750L34,750M40,760L28.6,760M40,770L34,770M40,780L34,780M40,790L34,790M40,800L34,800M40,810L28.6,810M40,820L34,820"/>
+<path d="M800,120L800,130M800,138L800,142"/>
+<path d="M800,528L800,538M800,546L800,556M800,564L800,574M800,582L800,592M800,600L800,610M800,618L800,628M800,636L800,646M800,654L800,664M800,672L800,682M800,690L800,700M800,708L800,718M800,726L800,736M800,744L800,754M800,762L800,772M800,780L800,790M800,798L800,808M800,816L800,826M800,834L800,840"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="150" width="430" height="370" rx="14"/>
+<line x1="70" y1="190" x2="500" y2="190"/>
+<rect x="600" y="150" width="400" height="370" rx="14"/>
+<rect x="1100" y="150" width="430" height="370" rx="14"/>
+<line x1="1100" y1="190" x2="1530" y2="190"/>
+<rect x="1190" y="160" width="320" height="20" rx="10"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="92" cy="170" r="5"/>
+<circle cx="110" cy="170" r="5"/>
+<circle cx="128" cy="170" r="5"/>
+<circle cx="1122" cy="170" r="5"/>
+<circle cx="1140" cy="170" r="5"/>
+<circle cx="1158" cy="170" r="5"/>
+<path d="M500,164V520"/>
+<path d="M502,164.2L502.2,164M502,171.3L509.3,164M502,178.4L512,168.4M502,185.4L512,175.4M502,192.5L512,182.5M502,199.6L512,189.6M502,206.7L512,196.7M502,213.7L512,203.7M502,220.8L512,210.8M502,227.9L512,217.9M502,234.9L512,224.9M502,242L512,232M502,249.1L512,239.1M502,256.2L512,246.2M502,263.2L512,253.2M502,270.3L512,260.3M502,277.4L512,267.4M502,284.4L512,274.4M502,291.5L512,281.5M502,298.6L512,288.6M502,305.6L512,295.6M502,312.7L512,302.7M502,319.8L512,309.8M502,326.9L512,316.9M502,333.9L512,323.9M502,341L512,331M502,348.1L512,338.1M502,355.1L512,345.1M502,362.2L512,352.2M502,369.3L512,359.3M502,376.4L512,366.4M502,383.4L512,373.4M502,390.5L512,380.5M502,397.6L512,387.6M502,404.6L512,394.6M502,411.7L512,401.7M502,418.8L512,408.8M502,425.9L512,415.9M502,432.9L512,422.9M502,440L512,430M502,447.1L512,437.1M502,454.1L512,444.1M502,461.2L512,451.2M502,468.3L512,458.3M502,475.4L512,465.4M502,482.4L512,472.4M502,489.5L512,479.5M502,496.6L512,486.6M502,503.6L512,493.6M502,510.7L512,500.7M502,517.8L512,507.8M502,524.9L512,514.9M505.9,528L512,521.9"/>
+<path d="M1000,164V520"/>
+<path d="M1002,164.2L1002.2,164M1002,171.3L1009.3,164M1002,178.4L1012,168.4M1002,185.4L1012,175.4M1002,192.5L1012,182.5M1002,199.6L1012,189.6M1002,206.7L1012,196.7M1002,213.7L1012,203.7M1002,220.8L1012,210.8M1002,227.9L1012,217.9M1002,234.9L1012,224.9M1002,242L1012,232M1002,249.1L1012,239.1M1002,256.2L1012,246.2M1002,263.2L1012,253.2M1002,270.3L1012,260.3M1002,277.4L1012,267.4M1002,284.4L1012,274.4M1002,291.5L1012,281.5M1002,298.6L1012,288.6M1002,305.6L1012,295.6M1002,312.7L1012,302.7M1002,319.8L1012,309.8M1002,326.9L1012,316.9M1002,333.9L1012,323.9M1002,341L1012,331M1002,348.1L1012,338.1M1002,355.1L1012,345.1M1002,362.2L1012,352.2M1002,369.3L1012,359.3M1002,376.4L1012,366.4M1002,383.4L1012,373.4M1002,390.5L1012,380.5M1002,397.6L1012,387.6M1002,404.6L1012,394.6M1002,411.7L1012,401.7M1002,418.8L1012,408.8M1002,425.9L1012,415.9M1002,432.9L1012,422.9M1002,440L1012,430M1002,447.1L1012,437.1M1002,454.1L1012,444.1M1002,461.2L1012,451.2M1002,468.3L1012,458.3M1002,475.4L1012,465.4M1002,482.4L1012,472.4M1002,489.5L1012,479.5M1002,496.6L1012,486.6M1002,503.6L1012,493.6M1002,510.7L1012,500.7M1002,517.8L1012,507.8M1002,524.9L1012,514.9M1005.9,528L1012,521.9"/>
+<path d="M1530,164V520"/>
+<path d="M1532,164.2L1532.2,164M1532,171.3L1539.3,164M1532,178.4L1542,168.4M1532,185.4L1542,175.4M1532,192.5L1542,182.5M1532,199.6L1542,189.6M1532,206.7L1542,196.7M1532,213.7L1542,203.7M1532,220.8L1542,210.8M1532,227.9L1542,217.9M1532,234.9L1542,224.9M1532,242L1542,232M1532,249.1L1542,239.1M1532,256.2L1542,246.2M1532,263.2L1542,253.2M1532,270.3L1542,260.3M1532,277.4L1542,267.4M1532,284.4L1542,274.4M1532,291.5L1542,281.5M1532,298.6L1542,288.6M1532,305.6L1542,295.6M1532,312.7L1542,302.7M1532,319.8L1542,309.8M1532,326.9L1542,316.9M1532,333.9L1542,323.9M1532,341L1542,331M1532,348.1L1542,338.1M1532,355.1L1542,345.1M1532,362.2L1542,352.2M1532,369.3L1542,359.3M1532,376.4L1542,366.4M1532,383.4L1542,373.4M1532,390.5L1542,380.5M1532,397.6L1542,387.6M1532,404.6L1542,394.6M1532,411.7L1542,401.7M1532,418.8L1542,408.8M1532,425.9L1542,415.9M1532,432.9L1542,422.9M1532,440L1542,430M1532,447.1L1542,437.1M1532,454.1L1542,444.1M1532,461.2L1542,451.2M1532,468.3L1542,458.3M1532,475.4L1542,465.4M1532,482.4L1542,472.4M1532,489.5L1542,479.5M1532,496.6L1542,486.6M1532,503.6L1542,493.6M1532,510.7L1542,500.7M1532,517.8L1542,507.8M1532,524.9L1542,514.9M1535.9,528L1542,521.9"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="156" y="177" text-anchor="start" font-size="18" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLAUDE CODE</text>
+<text x="90" y="224" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">your computer, a cloud workspace or SSH</text>
+<text x="622" y="196" text-anchor="start" font-size="26" letter-spacing="5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR HUB</text>
+<text x="1208" y="175" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&lt;link&gt;</text>
+<text x="1122" y="232" text-anchor="start" font-size="24" letter-spacing="5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANY BROWSER</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="104" cy="260" r="15"/>
+<text x="104" y="266" text-anchor="middle" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="132" y="267" text-anchor="start" font-size="20" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">find your hub</text>
+<text x="132" y="295" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">list_apps: template agents-hub</text>
+<text x="132" y="321" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">or the address you give</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="104" cy="350" r="15"/>
+<text x="104" y="356" text-anchor="middle" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="132" y="357" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">connect-hub.mjs start &lt;hub&gt;</text>
+<text x="132" y="385" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Open &lt;link&gt; and approve</text>
+<text x="132" y="409" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the code &lt;code&gt;.</text>
+<text x="132" y="433" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Then run: … wait</text>
+<text x="484" y="409" text-anchor="end" font-size="13" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXAMPLE</text>
+<path d="M508,340H592M581.7,343.8L592,340L581.7,336.2"/>
+<path d="M592,376H508M518.3,372.2L508,376L518.3,379.8"/>
+<text x="550" y="330" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">start</text>
+<text x="554" y="398" text-anchor="middle" font-size="13" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">link, code</text>
+<text x="622" y="266" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST /api/connect/device</text>
+<text x="622" y="294" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a PKCE challenge in: the login is bound</text>
+<text x="622" y="318" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">to the script, so only it gets the token</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M300,528L300,544"/>
+<path d="M300,554L300,570"/>
+<path d="M300,580L300,596"/>
+<path d="M300,606L300,622"/>
+<path d="M300,632L300,648"/>
+<path d="M300,658L300,674"/>
+<path d="M300,684L300,700"/>
+<path d="M300,710L300,726"/>
+<path d="M300,736L300,752"/>
+<path d="M300,760L316,760"/>
+<path d="M326,760L342,760"/>
+<path d="M352,760L368,760"/>
+<path d="M378,760L394,760"/>
+<path d="M404,760L420,760"/>
+<path d="M430,760L446,760"/>
+<path d="M456,760L472,760"/>
+<path d="M482,760L498,760"/>
+<path d="M508,760L524,760"/>
+<path d="M534,760L550,760"/>
+<path d="M560,760L576,760"/>
+<path d="M586,760L602,760"/>
+<path d="M612,760L628,760"/>
+<path d="M638,760L654,760"/>
+<path d="M664,760L680,760"/>
+<path d="M690,760L706,760"/>
+<path d="M716,760L732,760"/>
+<path d="M742,760L758,760"/>
+<circle cx="800" cy="722" r="18"/>
+<path d="M770,776Q770,746 800,746Q830,746 830,776"/>
+<path d="M840,760L856,760"/>
+<path d="M866,760L882,760"/>
+<path d="M892,760L908,760"/>
+<path d="M918,760L934,760"/>
+<path d="M944,760L960,760"/>
+<path d="M970,760L986,760"/>
+<path d="M996,760L1012,760"/>
+<path d="M1022,760L1038,760"/>
+<path d="M1048,760L1064,760"/>
+<path d="M1074,760L1090,760"/>
+<path d="M1100,760L1116,760"/>
+<path d="M1126,760L1142,760"/>
+<path d="M1152,760L1168,760"/>
+<path d="M1178,760L1194,760"/>
+<path d="M1204,760L1220,760"/>
+<path d="M1230,760L1246,760"/>
+<path d="M1256,760L1272,760"/>
+<path d="M1282,760L1298,760"/>
+<path d="M1300,760L1300,744"/>
+<path d="M1300,734L1300,718"/>
+<path d="M1300,708L1300,692"/>
+<path d="M1300,682L1300,666"/>
+<path d="M1300,656L1300,640"/>
+<path d="M1300,630L1300,614"/>
+<path d="M1300,604L1300,588"/>
+<path d="M1300,578L1300,562"/>
+<path d="M1300,552L1300,536"/>
+<circle cx="1134" cy="280" r="15"/>
+<text x="1134" y="286" text-anchor="middle" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<path d="M1092,400H1008M1018.3,396.2L1008,400L1018.3,403.8"/>
+<text x="800" y="810" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">you</text>
+<text x="540" y="746" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the link and the code</text>
+<text x="1040" y="746" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">you open the link</text>
+<text x="1162" y="287" text-anchor="start" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">open the link</text>
+<text x="1162" y="319" text-anchor="start" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sign in to your hub</text>
+<text x="1162" y="351" text-anchor="start" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">check the same code</text>
+<text x="1162" y="383" text-anchor="start" font-size="19" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">approve</text>
+<text x="1122" y="450" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"xo Claude Code plugin"</text>
+<text x="1122" y="476" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">named on the approval page, as unverified</text>
+<text x="1050" y="390" text-anchor="middle" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">approve</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="104" cy="468" r="15"/>
+<text x="104" y="474" text-anchor="middle" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="132" y="475" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">connect-hub.mjs wait</text>
+<text x="132" y="505" text-anchor="start" font-size="20" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Connected.</text>
+<path d="M508,448H592M581.7,451.8L592,448L581.7,444.2"/>
+<path d="M592,484H508M518.3,480.2L508,484L518.3,487.8"/>
+<text x="550" y="438" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">wait</text>
+<text x="550" y="506" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">token</text>
+<text x="622" y="454" text-anchor="start" font-size="16" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST /api/connect/device/token</text>
+<text x="622" y="482" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every 5 s, until you approve</text>
+</g>
+<g class="K K-5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M510,590L526,590"/>
+<path d="M536,590L552,590"/>
+<path d="M562,590L578,590"/>
+<path d="M588,590L604,590"/>
+<path d="M614,590L630,590"/>
+<path d="M640,590L656,590"/>
+<path d="M666,590L682,590"/>
+<path d="M692,590L708,590"/>
+<path d="M718,590L734,590"/>
+<path d="M744,590L760,590"/>
+<path d="M770,590L786,590"/>
+<path d="M796,590L812,590"/>
+<path d="M822,590L838,590"/>
+<path d="M848,590L864,590"/>
+<path d="M874,590L890,590"/>
+<path d="M900,590L916,590"/>
+<path d="M926,590L942,590"/>
+<path d="M952,590L968,590"/>
+<path d="M978,590L994,590"/>
+<path d="M1004,590L1020,590"/>
+<path d="M1030,590L1046,590"/>
+<path d="M1056,590L1072,590"/>
+<path d="M1082,590L1090,590"/>
+<path d="M786,576L814,604M814,576L786,604"/>
+<text x="800" y="646" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">they never need to reach each other, only the hub</text>
+</g>
+</svg>

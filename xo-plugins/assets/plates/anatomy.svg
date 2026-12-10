@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="anatomy" aria-label="Inside a plugin: plugins/xo/ and its three parts">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M560,410L570,410M578,410L588,410M596,410L606,410M614,410L624,410M632,410L640,410"/>
+<path d="M560,560L570,560M578,560L588,560M596,560L606,560M614,560L624,560M632,560L640,560"/>
+<path d="M560,712L570,712M578,712L588,712M596,712L606,712M614,712L624,712M632,712L640,712"/>
+<path d="M60,150L73.3,150M60,160L67,160M60,170L67,170M60,180L67,180M60,190L67,190M60,200L73.3,200M60,210L67,210M60,220L67,220M60,230L67,230M60,240L67,240M60,250L73.3,250M60,260L67,260M60,270L67,270M60,280L67,280M60,290L67,290M60,300L73.3,300M60,310L67,310M60,320L67,320M60,330L67,330M60,340L67,340M60,350L73.3,350M60,360L67,360M60,370L67,370M60,380L67,380M60,390L67,390M60,400L73.3,400M60,410L67,410M60,420L67,420M60,430L67,430M60,440L67,440M60,450L73.3,450M60,460L67,460M60,470L67,470M60,480L67,480M60,490L67,490M60,500L73.3,500M60,510L67,510M60,520L67,520M60,530L67,530M60,540L67,540M60,550L73.3,550M60,560L67,560M60,570L67,570M60,580L67,580M60,590L67,590M60,600L73.3,600M60,610L67,610M60,620L67,620M60,630L67,630M60,640L67,640M60,650L73.3,650M60,660L67,660M60,670L67,670M60,680L67,680M60,690L67,690M60,700L73.3,700M60,710L67,710M60,720L67,720M60,730L67,730M60,740L67,740M60,750L73.3,750M60,760L67,760M60,770L67,770M60,780L67,780M60,790L67,790M60,800L73.3,800"/>
+<line x1="700" y1="300" x2="1520" y2="300"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M84,156.5L84,204L156,204L156,156.5L113.5,156.5L107,150L92,150Q84,150 84,158Z"/>
+<path d="M116,208V712"/>
+<path d="M116,262H156"/>
+<path d="M116,410H156"/>
+<path d="M116,560H156"/>
+<path d="M116,712H156"/>
+<path d="M166,236L194.1,236L204,245.9L204,286L166,286ZM194.1,236L194.1,245.9L204,245.9"/>
+<path d="M166,384L194.1,384L204,393.9L204,434L166,434ZM194.1,384L194.1,393.9L204,393.9"/>
+<path d="M166,534L194.1,534L204,543.9L204,584L166,584ZM194.1,534L194.1,543.9L204,543.9"/>
+<path d="M166,686L194.1,686L204,695.9L204,736L166,736ZM194.1,686L194.1,695.9L204,695.9"/>
+<path d="M182,696L210.1,696L220,705.9L220,746L182,746ZM210.1,696L210.1,705.9L220,705.9"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M174,258L190.7,258M174,266L191.7,266M174,274L183,274"/>
+<path d="M174,406L193.4,406M174,414L192.3,414M174,422L181.2,422"/>
+<path d="M174,556L193.3,556M174,564L190.5,564M174,572L181.1,572"/>
+<path d="M84,197.7L87.7,194M84.8,204L94.8,194M91.9,204L101.9,194M99,204L109,194M106,204L116,194M113.1,204L123.1,194M120.2,204L130.2,194M127.2,204L137.2,194M134.3,204L144.3,194M141.4,204L151.4,194M148.5,204L156,196.5M155.5,204L156,203.5"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="172" y="190" text-anchor="start" font-size="30" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">plugins/xo/</text>
+<text x="230" y="256" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.claude-plugin/</text>
+<text x="230" y="284" text-anchor="start" font-size="23" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">plugin.json</text>
+<text x="230" y="318" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the manifest: name xo, version 0.1.0</text>
+<text x="230" y="418" text-anchor="start" font-size="23" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.mcp.json</text>
+<text x="230" y="554" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">skills/launchpad/</text>
+<text x="230" y="582" text-anchor="start" font-size="23" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SKILL.md</text>
+<text x="246" y="706" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">skills/agents-hub/</text>
+<text x="246" y="734" text-anchor="start" font-size="23" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SKILL.md</text>
+<text x="246" y="762" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">connect-hub.mjs</text>
+<text x="700" y="282" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHAT CLAUDE CODE GETS</text>
+<text x="84" y="840" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">xo-dev holds the same three parts; its server is at dev.xo.builders/mcp</text>
+</g>
+<g class="K K-0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M470,376Q500,376 500,410V546Q500,566 524,566Q500,566 500,586V742Q500,774 470,774"/>
+<text x="534" y="612" text-anchor="start" font-size="22" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 PARTS</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M644,410H692M681.7,413.8L692,410L681.7,406.2"/>
+<rect x="700" y="336" width="820" height="148" rx="12"/>
+<path d="M1520,348V484"/>
+<path d="M1522,351.6L1525.6,348M1522,358.7L1532,348.7M1522,365.8L1532,355.8M1522,372.8L1532,362.8M1522,379.9L1532,369.9M1522,387L1532,377M1522,394.1L1532,384.1M1522,401.1L1532,391.1M1522,408.2L1532,398.2M1522,415.3L1532,405.3M1522,422.3L1532,412.3M1522,429.4L1532,419.4M1522,436.5L1532,426.5M1522,443.6L1532,433.6M1522,450.6L1532,440.6M1522,457.7L1532,447.7M1522,464.8L1532,454.8M1522,471.8L1532,461.8M1522,478.9L1532,468.9M1522,486L1532,476M1525,490L1532,483"/>
+<rect x="726" y="356" width="70" height="30" rx="5"/>
+<circle cx="742" cy="371" r="4"/>
+<rect x="726" y="394" width="70" height="30" rx="5"/>
+<circle cx="742" cy="409" r="4"/>
+<rect x="726" y="432" width="70" height="30" rx="5"/>
+<circle cx="742" cy="447" r="4"/>
+<text x="824" y="380" text-anchor="start" font-size="26" letter-spacing="5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO MCP SERVER</text>
+<text x="824" y="420" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"type": "http"</text>
+<text x="824" y="452" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"url": "https://app.xo.builders/mcp"</text>
+</g>
+<g class="K K-2" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1306,360H1494V468H1306Z"/>
+<text x="1400" y="392" text-anchor="middle" font-size="20" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOOLS</text>
+<text x="1400" y="424" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">for your apps</text>
+<text x="1400" y="452" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">list_apps, …</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M644,560H692M681.7,563.8L692,560L681.7,556.2"/>
+<rect x="700" y="502" width="820" height="116" rx="12"/>
+<path d="M1520,514V618"/>
+<path d="M1522,517.1L1525.1,514M1522,524.2L1532,514.2M1522,531.3L1532,521.3M1522,538.3L1532,528.3M1522,545.4L1532,535.4M1522,552.5L1532,542.5M1522,559.5L1532,549.5M1522,566.6L1532,556.6M1522,573.7L1532,563.7M1522,580.8L1532,570.8M1522,587.8L1532,577.8M1522,594.9L1532,584.9M1522,602L1532,592M1522,609L1532,599M1522,616.1L1532,606.1M1522,623.2L1532,613.2M1528.2,624L1532,620.2"/>
+<path d="M728,522L766.5,522L780,535.5L780,594L728,594ZM766.5,522L766.5,535.5L780,535.5"/>
+<path d="M738,552L764.1,552M738,562L764.8,562M738,572L765.4,572M738,582L749.5,582"/>
+<text x="812" y="548" text-anchor="start" font-size="20" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SKILL</text>
+<text x="900" y="548" text-anchor="start" font-size="24" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/xo:launchpad</text>
+<text x="812" y="590" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">rules for changing apps: look up, ask, confirm, check</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M644,712H692M681.7,715.8L692,712L681.7,708.2"/>
+<rect x="700" y="654" width="820" height="116" rx="12"/>
+<path d="M1520,666V770"/>
+<path d="M1522,669.1L1525.1,666M1522,676.2L1532,666.2M1522,683.3L1532,673.3M1522,690.3L1532,680.3M1522,697.4L1532,687.4M1522,704.5L1532,694.5M1522,711.5L1532,701.5M1522,718.6L1532,708.6M1522,725.7L1532,715.7M1522,732.8L1532,722.8M1522,739.8L1532,729.8M1522,746.9L1532,736.9M1522,754L1532,744M1522,761L1532,751M1522,768.1L1532,758.1M1522,775.2L1532,765.2M1528.2,776L1532,772.2"/>
+<path d="M728,674L766.5,674L780,687.5L780,746L728,746ZM766.5,674L766.5,687.5L780,687.5"/>
+<path d="M738,704L764,704M738,714L765.5,714M738,724L768,724M738,734L750.4,734"/>
+<text x="812" y="700" text-anchor="start" font-size="20" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SKILL</text>
+<text x="900" y="700" text-anchor="start" font-size="24" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/xo:agents-hub</text>
+<text x="812" y="742" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">hand coding tasks to your own Agents Hub</text>
+</g>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="handoff" aria-label="Hand a task off: start it on your hub, read the result later">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M578,290L588,290M596,290L606,290M614,290L624,290M632,290L642,290M650,290L660,290M668,290L678,290M686,290L692,290"/>
+<line x1="700" y1="610" x2="1530" y2="610"/>
+<path d="M40,160L28.6,160M40,170L34,170M40,180L34,180M40,190L34,190M40,200L34,200M40,210L28.6,210M40,220L34,220M40,230L34,230M40,240L34,240M40,250L34,250M40,260L28.6,260M40,270L34,270M40,280L34,280M40,290L34,290M40,300L34,300M40,310L28.6,310M40,320L34,320M40,330L34,330M40,340L34,340M40,350L34,350M40,360L28.6,360M40,370L34,370M40,380L34,380M40,390L34,390M40,400L34,400M40,410L28.6,410M40,420L34,420M40,430L34,430M40,440L34,440M40,450L34,450M40,460L28.6,460M40,470L34,470M40,480L34,480M40,490L34,490M40,500L34,500M40,510L28.6,510M40,520L34,520M40,530L34,530M40,540L34,540M40,550L34,550M40,560L28.6,560M40,570L34,570M40,580L34,580M40,590L34,590M40,600L34,600M40,610L28.6,610M40,620L34,620M40,630L34,630M40,640L34,640M40,650L34,650M40,660L28.6,660M40,670L34,670M40,680L34,680M40,690L34,690M40,700L34,700M40,710L28.6,710M40,720L34,720M40,730L34,730M40,740L34,740M40,750L34,750M40,760L28.6,760M40,770L34,770M40,780L34,780M40,790L34,790M40,800L34,800M40,810L28.6,810M40,820L34,820"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1100,658H1144"/>
+<path d="M1120,826H1144"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="700" y="598" text-anchor="start" font-size="19" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE SKILL'S SEVEN CALLS</text>
+<text x="1072" y="598" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">each one Bash command, with the saved token</text>
+<text x="700" y="664" text-anchor="start" font-size="19" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">start</text>
+<text x="832" y="664" text-anchor="start" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST</text>
+<text x="922" y="664" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$HUB/api/tasks</text>
+<text x="700" y="692" text-anchor="start" font-size="19" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">list</text>
+<text x="832" y="692" text-anchor="start" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET</text>
+<text x="922" y="692" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$HUB/api/tasks</text>
+<text x="700" y="720" text-anchor="start" font-size="19" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">read</text>
+<text x="832" y="720" text-anchor="start" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET</text>
+<text x="922" y="720" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$HUB/api/tasks/ID</text>
+<text x="700" y="748" text-anchor="start" font-size="19" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">follow up</text>
+<text x="832" y="748" text-anchor="start" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST</text>
+<text x="922" y="748" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$HUB/api/tasks/ID/messages</text>
+<text x="700" y="776" text-anchor="start" font-size="19" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">stop</text>
+<text x="832" y="776" text-anchor="start" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST</text>
+<text x="922" y="776" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$HUB/api/tasks/ID/stop</text>
+<text x="700" y="804" text-anchor="start" font-size="19" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">events</text>
+<text x="832" y="804" text-anchor="start" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET</text>
+<text x="922" y="804" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$HUB/api/tasks/ID/events?after=0</text>
+<text x="700" y="832" text-anchor="start" font-size="19" letter-spacing="0.2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tear down</text>
+<text x="832" y="832" text-anchor="start" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DELETE</text>
+<text x="922" y="832" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$HUB/api/tasks/ID</text>
+<text x="1156" y="664" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a retry can't start it twice</text>
+<text x="1156" y="832" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">deletes its sandbox and history</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="150" width="500" height="300" rx="14"/>
+<line x1="70" y1="190" x2="570" y2="190"/>
+<circle cx="92" cy="170" r="5"/>
+<circle cx="110" cy="170" r="5"/>
+<circle cx="128" cy="170" r="5"/>
+<path d="M570,164V450"/>
+<path d="M572,164.6L572.6,164M572,171.6L579.6,164M572,178.7L582,168.7M572,185.8L582,175.8M572,192.8L582,182.8M572,199.9L582,189.9M572,207L582,197M572,214.1L582,204.1M572,221.1L582,211.1M572,228.2L582,218.2M572,235.3L582,225.3M572,242.3L582,232.3M572,249.4L582,239.4M572,256.5L582,246.5M572,263.6L582,253.6M572,270.6L582,260.6M572,277.7L582,267.7M572,284.8L582,274.8M572,291.8L582,281.8M572,298.9L582,288.9M572,306L582,296M572,313.1L582,303.1M572,320.1L582,310.1M572,327.2L582,317.2M572,334.3L582,324.3M572,341.3L582,331.3M572,348.4L582,338.4M572,355.5L582,345.5M572,362.5L582,352.5M572,369.6L582,359.6M572,376.7L582,366.7M572,383.8L582,373.8M572,390.8L582,380.8M572,397.9L582,387.9M572,405L582,395M572,412L582,402M572,419.1L582,409.1M572,426.2L582,416.2M572,433.3L582,423.3M572,440.3L582,430.3M572,447.4L582,437.4M572,454.5L582,444.5M575.5,458L582,451.5"/>
+<text x="158" y="177" text-anchor="start" font-size="18" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLAUDE CODE</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M578,290H690M678.7,294.1L690,290L678.7,285.9"/>
+<text x="96" y="234" text-anchor="start" font-size="21" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST $HUB/api/tasks</text>
+<text x="96" y="264" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Idempotency-Key: …</text>
+<text x="96" y="306" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{"title": "Fix issue 12",</text>
+<text x="110" y="334" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"text": "Fix issue 12 in owner/repo</text>
+<text x="110" y="362" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">  and open a pull request.",</text>
+<text x="110" y="390" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"repo": "owner/repo"}</text>
+<text x="552" y="177" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXAMPLE</text>
+<text x="636" y="276" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">start</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="700" y="150" width="830" height="400" rx="14"/>
+<path d="M1530,164V550"/>
+<path d="M1532,165.1L1533.1,164M1532,172.2L1540.2,164M1532,179.2L1542,169.2M1532,186.3L1542,176.3M1532,193.4L1542,183.4M1532,200.4L1542,190.4M1532,207.5L1542,197.5M1532,214.6L1542,204.6M1532,221.7L1542,211.7M1532,228.7L1542,218.7M1532,235.8L1542,225.8M1532,242.9L1542,232.9M1532,249.9L1542,239.9M1532,257L1542,247M1532,264.1L1542,254.1M1532,271.2L1542,261.2M1532,278.2L1542,268.2M1532,285.3L1542,275.3M1532,292.4L1542,282.4M1532,299.4L1542,289.4M1532,306.5L1542,296.5M1532,313.6L1542,303.6M1532,320.7L1542,310.7M1532,327.7L1542,317.7M1532,334.8L1542,324.8M1532,341.9L1542,331.9M1532,348.9L1542,338.9M1532,356L1542,346M1532,363.1L1542,353.1M1532,370.2L1542,360.2M1532,377.2L1542,367.2M1532,384.3L1542,374.3M1532,391.4L1542,381.4M1532,398.4L1542,388.4M1532,405.5L1542,395.5M1532,412.6L1542,402.6M1532,419.7L1542,409.7M1532,426.7L1542,416.7M1532,433.8L1542,423.8M1532,440.9L1542,430.9M1532,447.9L1542,437.9M1532,455L1542,445M1532,462.1L1542,452.1M1532,469.1L1542,459.1M1532,476.2L1542,466.2M1532,483.3L1542,473.3M1532,490.4L1542,480.4M1532,497.4L1542,487.4M1532,504.5L1542,494.5M1532,511.6L1542,501.6M1532,518.6L1542,508.6M1532,525.7L1542,515.7M1532,532.8L1542,522.8M1532,539.9L1542,529.9M1532,546.9L1542,536.9M1532,554L1542,544M1535.1,558L1542,551.1"/>
+<text x="730" y="198" text-anchor="start" font-size="27" letter-spacing="5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR AGENTS HUB</text>
+<text x="730" y="234" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every task is a chat, with its own sandbox</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="730" y="262" width="360" height="262" rx="12"/>
+<line x1="730" y1="300" x2="1090" y2="300"/>
+<path d="M752,322H1000A10 10 0 0 1 1010,332V368A10 10 0 0 1 1000,378H752A10 10 0 0 1 742,368V332A10 10 0 0 1 752,322Z"/>
+<path d="M820,394H1068A10 10 0 0 1 1078,404V430A10 10 0 0 1 1068,440H820A10 10 0 0 1 810,430V404A10 10 0 0 1 820,394Z"/>
+<path d="M762,342L975.1,342M762,360L874.6,360"/>
+<path d="M832,412L1050.9,412M832,426L922.4,426"/>
+<rect x="752" y="466" width="136" height="36" rx="18"/>
+<text x="748" y="290" text-anchor="start" font-size="18" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TASK · Fix issue 12</text>
+<text x="820" y="490" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">running</text>
+</g>
+<g class="K K-5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1098,393H1132M1122.6,396.4L1132,393L1122.6,389.6"/>
+<rect x="1140" y="262" width="360" height="262" rx="12"/>
+<path d="M1140,268.2L1146.2,262M1140,278.1L1156.1,262M1142,286L1166,262M1151.9,286L1175.9,262M1161.8,286L1185.8,262M1171.7,286L1195.7,262M1181.6,286L1205.6,262M1191.5,286L1215.5,262M1201.4,286L1225.4,262M1211.3,286L1235.3,262M1221.2,286L1245.2,262M1231.1,286L1255.1,262M1241,286L1265,262M1250.9,286L1274.9,262M1260.8,286L1284.8,262M1270.7,286L1294.7,262M1280.6,286L1304.6,262M1290.5,286L1314.5,262M1300.4,286L1324.4,262M1310.3,286L1334.3,262M1320.2,286L1344.2,262M1330.1,286L1354.1,262M1340,286L1364,262M1349.9,286L1373.9,262M1359.8,286L1383.8,262M1369.7,286L1393.7,262M1379.6,286L1403.6,262M1389.5,286L1413.5,262M1399.4,286L1423.4,262M1409.3,286L1433.3,262M1419.2,286L1443.2,262M1429.1,286L1453.1,262M1439,286L1463,262M1448.9,286L1472.9,262M1458.8,286L1482.8,262M1468.7,286L1492.7,262M1478.6,286L1500,264.6M1488.5,286L1500,274.5M1498.4,286L1500,284.4"/>
+<line x1="1140" y1="286" x2="1500" y2="286"/>
+<circle cx="1182" cy="386" r="8"/>
+<circle cx="1182" cy="470" r="8"/>
+<circle cx="1252" cy="432" r="8"/>
+<path d="M1182,394V462M1182,410Q1182,432 1244,432"/>
+<text x="1162" y="326" text-anchor="start" font-size="20" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ITS OWN SANDBOX</text>
+<text x="1162" y="358" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">can work on GitHub as you</text>
+<text x="1280" y="438" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">owner/repo</text>
+<text x="1280" y="474" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a pull request</text>
+</g>
+<g class="K K-6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M692,480L652.1,481.2"/>
+<path d="M632.5,482.8L599.5,487.6"/>
+<path d="M583.5,491.2L557.4,499.7"/>
+<path d="M545.1,505.2L525.8,517.3"/>
+<path d="M517.3,524.8L504.8,540.5M508.6,529.1L504.8,540.5L515.1,534.2"/>
+<rect x="70" y="560" width="500" height="250" rx="14"/>
+<path d="M570,574V810"/>
+<path d="M572,577.8L575.8,574M572,584.9L582,574.9M572,592L582,582M572,599L582,589M572,606.1L582,596.1M572,613.2L582,603.2M572,620.2L582,610.2M572,627.3L582,617.3M572,634.4L582,624.4M572,641.5L582,631.5M572,648.5L582,638.5M572,655.6L582,645.6M572,662.7L582,652.7M572,669.7L582,659.7M572,676.8L582,666.8M572,683.9L582,673.9M572,691L582,681M572,698L582,688M572,705.1L582,695.1M572,712.2L582,702.2M572,719.2L582,709.2M572,726.3L582,716.3M572,733.4L582,723.4M572,740.5L582,730.5M572,747.5L582,737.5M572,754.6L582,744.6M572,761.7L582,751.7M572,768.7L582,758.7M572,775.8L582,765.8M572,782.9L582,772.9M572,790L582,780M572,797L582,787M572,804.1L582,794.1M572,811.2L582,801.2M572.2,818L582,808.2M579.3,818L582,815.3"/>
+<text x="96" y="606" text-anchor="start" font-size="21" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET $HUB/api/tasks/ID</text>
+<text x="290" y="526" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">later, when you ask</text>
+</g>
+<g class="K K-7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<line x1="96" y1="626" x2="544" y2="626"/>
+<text x="96" y="664" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{"task": {"status": "done", …},</text>
+<text x="110" y="694" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"result": {"summary": …,</text>
+<text x="226" y="724" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"links": […]}}</text>
+<text x="96" y="774" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">done: its summary and links · failed: its error</text>
+</g>
+</svg>
