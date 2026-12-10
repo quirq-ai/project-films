@@ -1082,8 +1082,9 @@
       ],
       "readme": "A cinematic, data-driven Next.js site for the unit of verified agent work.",
       "target": 75,
-      "note": "Not on the portfolio: the README and the code are the sources. Its README: tokens meter what agents consume; quirqs meter what they deliver. The repo's homepage field says quirq.ai, but on 11 Dec 2026 quirq.ai served a different site titled 'quirq \u00b7 work at light speed' (the website film, project-films/website, covers that one): check which repo quirq.ai serves before saying anything about it on screen. Film this repo as a LOCAL RUN of the clone, or from the orbit screenshots and clip.",
-      "portfolio": null
+      "note": "Not on the portfolio: the README and the code are the sources. Its README: tokens meter what agents consume; quirqs meter what they deliver. quirq.ai serves this repository: on 11 Dec 2026 it answered 308 to www.quirq.ai, whose home title is the repo's app/layout.tsx default and whose /what-is-quirq, /demo and /journey match its routes; GitHub main was 13c26af and the repo's homepage field says quirq.ai. (quirq.dev is a different site, quirq-ai/website, filmed in project-films/website.) Film this repo as a LOCAL RUN of the clone, or from the orbit screenshots and clip.",
+      "portfolio": null,
+      "live": "https://quirq.ai"
     },
     {
       "id": "launchpad",
