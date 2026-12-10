@@ -1,0 +1,852 @@
+{
+  "10": {
+    "text": "One chat, one container, one unprivileged user. Executor: the sandbox an AI coding agent works in.",
+    "said": "One chat, one container, one unprivileged user. Executor: the sandbox an AI coding agent works in.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.802,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "chat,",
+        "start": 0.4,
+        "end": 1.04
+      },
+      {
+        "text": "one",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "container,",
+        "start": 1.36,
+        "end": 2.16
+      },
+      {
+        "text": "one",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "unprivileged",
+        "start": 2.4,
+        "end": 3.44
+      },
+      {
+        "text": "user.",
+        "start": 3.44,
+        "end": 4.32
+      },
+      {
+        "text": "Executor:",
+        "start": 4.32,
+        "end": 5.6
+      },
+      {
+        "text": "the",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "sandbox",
+        "start": 5.76,
+        "end": 6.56
+      },
+      {
+        "text": "an",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "AI",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "coding",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "agent",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "works",
+        "start": 8.08,
+        "end": 8.4
+      },
+      {
+        "text": "in.",
+        "start": 8.4,
+        "end": 8.64
+      }
+    ],
+    "heard": "One chat, one container, one unprivileged user. Executor, the sandbox an AI coding agent works in."
+  },
+  "01": {
+    "text": "An AI coding agent works by asking for shell commands. Each one has to run somewhere.",
+    "said": "An AI coding agent works by asking for shell commands. Each one has to run somewhere.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.238,
+    "words": [
+      {
+        "text": "An",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "AI",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "coding",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "text": "agent",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "works",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "by",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "asking",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "for",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "shell",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "commands.",
+        "start": 3.44,
+        "end": 4.4
+      },
+      {
+        "text": "Each",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "one",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "has",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "to",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "run",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "somewhere.",
+        "start": 5.52,
+        "end": 6.08
+      }
+    ],
+    "heard": "An AI coding agent works by asking for shell commands. Each one has to run somewhere."
+  },
+  "02": {
+    "text": "This is Executor: the sandbox an AI coding agent works in. One runs for each chat.",
+    "said": "This is Executor: the sandbox an AI coding agent works in. One runs for each chat.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.735,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "Executor:",
+        "start": 0.4,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "sandbox",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "an",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "AI",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "coding",
+        "start": 3.04,
+        "end": 3.52
+      },
+      {
+        "text": "agent",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "works",
+        "start": 4,
+        "end": 4.4
+      },
+      {
+        "text": "in.",
+        "start": 4.4,
+        "end": 4.96
+      },
+      {
+        "text": "One",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "runs",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "for",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "each",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "chat.",
+        "start": 6.16,
+        "end": 6.64
+      }
+    ],
+    "heard": "This is Executor, the sandbox an AI coding agent works in. One runs for each chat."
+  },
+  "04": {
+    "text": "When a chat starts, the Agents Hub opens an OpenAI Agents API session, and Launchpad starts an executor that dials out to it, until the chat ends.",
+    "said": "When a chat starts, the Agents Hub opens an OpenAI Agents API session, and Launchpad starts an executor that dials out to it, until the chat ends.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 11.986,
+    "words": [
+      {
+        "text": "When",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "chat",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "starts,",
+        "start": 0.64,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "Agents",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "Hub",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "opens",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "an",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "OpenAI",
+        "start": 3.12,
+        "end": 4.32
+      },
+      {
+        "text": "Agents",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "API",
+        "start": 5.04,
+        "end": 5.84
+      },
+      {
+        "text": "session,",
+        "start": 6,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "Launchpad",
+        "start": 6.88,
+        "end": 7.52
+      },
+      {
+        "text": "starts",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "an",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "executor",
+        "start": 8.24,
+        "end": 8.8
+      },
+      {
+        "text": "that",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "dials",
+        "start": 9.04,
+        "end": 9.44
+      },
+      {
+        "text": "out",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "text": "to",
+        "start": 9.84,
+        "end": 10.08
+      },
+      {
+        "text": "it,",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "until",
+        "start": 10.4,
+        "end": 10.88
+      },
+      {
+        "text": "the",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "chat",
+        "start": 11.04,
+        "end": 11.36
+      },
+      {
+        "text": "ends.",
+        "start": 11.36,
+        "end": 11.84
+      }
+    ],
+    "heard": "When a chat starts, the agents hub opens an open AI agents API session, and Launchpad starts an executor that dials out to it until the chat ends."
+  },
+  "05": {
+    "text": "The image brings Node, git, ripgrep, jq, Python and a compiler, and no keys. The agent can only use what is installed.",
+    "said": "The image brings Node, git, rip grep, jq, Python and a compiler, and no keys. The agent can only use what is installed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 9.723,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "image",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "brings",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "Node,",
+        "start": 0.96,
+        "end": 1.52
+      },
+      {
+        "text": "git,",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "ripgrep,",
+        "start": 2.16,
+        "end": 3.28
+      },
+      {
+        "text": "jq,",
+        "start": 3.28,
+        "end": 4.08
+      },
+      {
+        "text": "Python",
+        "start": 4.08,
+        "end": 4.64
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "a",
+        "start": 4.88,
+        "end": 4.96
+      },
+      {
+        "text": "compiler,",
+        "start": 4.96,
+        "end": 5.52
+      },
+      {
+        "text": "and",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "no",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "keys.",
+        "start": 6.08,
+        "end": 6.96
+      },
+      {
+        "text": "The",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "agent",
+        "start": 7.2,
+        "end": 7.76
+      },
+      {
+        "text": "can",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "only",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "use",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "text": "what",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "is",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "installed.",
+        "start": 8.8,
+        "end": 9.52
+      }
+    ],
+    "heard": "The image brings Node, Git, RipGrep, JQ, Python and a compiler and no keys. The agent can only use what is installed."
+  },
+  "07": {
+    "text": "Inside, a small supervisor runs as root only to hand the workspace over, then starts exec-server as the node user.",
+    "said": "Inside, a small supervisor runs as root only to hand the workspace over, then starts exec-server as the node user.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 8.171,
+    "words": [
+      {
+        "text": "Inside,",
+        "start": 0,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "small",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "supervisor",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "runs",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "as",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "root",
+        "start": 2.8,
+        "end": 3.36
+      },
+      {
+        "text": "only",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "to",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "hand",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "the",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "workspace",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "over,",
+        "start": 4.88,
+        "end": 5.44
+      },
+      {
+        "text": "then",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "starts",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "exec-server",
+        "start": 6.16,
+        "end": 7.2
+      },
+      {
+        "text": "as",
+        "start": 7.2,
+        "end": 7.28
+      },
+      {
+        "text": "the",
+        "start": 7.28,
+        "end": 7.36
+      },
+      {
+        "text": "node",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "user.",
+        "start": 7.76,
+        "end": 8.16
+      }
+    ],
+    "heard": "Inside, a small supervisor runs as root only to hand the workspace over, then starts Exec Server as the node user."
+  },
+  "08": {
+    "text": "Before anything starts, the session values and the folder are checked. A bad one stops it, with exit code one.",
+    "said": "Before anything starts, the session values and the folder are checked. A bad one stops it, with exit code one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.219,
+    "words": [
+      {
+        "text": "Before",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "anything",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "starts,",
+        "start": 0.96,
+        "end": 1.6
+      },
+      {
+        "text": "the",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "session",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "values",
+        "start": 2.32,
+        "end": 2.88
+      },
+      {
+        "text": "and",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "the",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "folder",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "are",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "checked.",
+        "start": 3.92,
+        "end": 4.88
+      },
+      {
+        "text": "A",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "bad",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "one",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "stops",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "it,",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "with",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "exit",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "text": "code",
+        "start": 7.28,
+        "end": 7.6
+      },
+      {
+        "text": "one.",
+        "start": 7.6,
+        "end": 8
+      }
+    ],
+    "heard": "Before anything starts, the session values and the folder are checked. A bad one stops it with exit code one."
+  },
+  "09": {
+    "text": "If exec-server dies, it is started again after three seconds, then six, twelve, twenty-four, then every thirty.",
+    "said": "If exec-server dies, it is started again after three seconds, then six, twelve, twenty-four, then every thirty.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.936,
+    "words": [
+      {
+        "text": "If",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "exec-server",
+        "start": 0.16,
+        "end": 1.2
+      },
+      {
+        "text": "dies,",
+        "start": 1.2,
+        "end": 1.76
+      },
+      {
+        "text": "it",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "is",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "started",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "again",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "after",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "three",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "seconds,",
+        "start": 3.52,
+        "end": 4.4
+      },
+      {
+        "text": "then",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "six,",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "twelve,",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "twenty-four,",
+        "start": 5.92,
+        "end": 6.72
+      },
+      {
+        "text": "then",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "every",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "thirty.",
+        "start": 7.28,
+        "end": 7.84
+      }
+    ],
+    "heard": "If Exec Server dies, it is started again after three seconds, then six, twelve, twenty four, then every thirty."
+  }
+}

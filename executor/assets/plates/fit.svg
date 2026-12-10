@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="fit" aria-label="One per chat: the Agents Hub, the session, Launchpad and the executor that dials out">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60,452L86,452M92,452L96,452M102,452L128,452M134,452L138,452M144,452L170,452M176,452L180,452M186,452L212,452M218,452L222,452M228,452L254,452M260,452L264,452M270,452L296,452M302,452L306,452M312,452L338,452M344,452L348,452M354,452L380,452M386,452L390,452M396,452L422,452M428,452L432,452M438,452L464,452M470,452L474,452M480,452L506,452M512,452L516,452M522,452L548,452M554,452L558,452M564,452L590,452M596,452L600,452M606,452L632,452M638,452L642,452M648,452L674,452M680,452L684,452M690,452L716,452M722,452L726,452M732,452L758,452M764,452L768,452M774,452L800,452M806,452L810,452M816,452L842,452M848,452L852,452M858,452L884,452M890,452L894,452M900,452L926,452M932,452L936,452M942,452L968,452M974,452L978,452M984,452L1010,452M1016,452L1020,452M1026,452L1052,452M1058,452L1062,452M1068,452L1094,452M1100,452L1104,452M1110,452L1136,452M1142,452L1146,452M1152,452L1178,452M1184,452L1188,452M1194,452L1220,452M1226,452L1230,452M1236,452L1262,452M1268,452L1272,452M1278,452L1304,452M1310,452L1314,452M1320,452L1346,452M1352,452L1356,452M1362,452L1388,452M1394,452L1398,452M1404,452L1430,452M1436,452L1440,452M1446,452L1472,452M1478,452L1482,452M1488,452L1514,452M1520,452L1524,452M1530,452L1540,452"/>
+<path d="M870,360L870,386M870,392L870,396M870,402L870,428M870,434L870,438M870,444L870,446"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="190" width="280" height="220" rx="14"/>
+<rect x="1250" y="190" width="280" height="220" rx="14"/>
+<rect x="560" y="470" width="620" height="380" rx="16"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70" y1="222" x2="350" y2="222"/>
+<circle cx="92" cy="206" r="4"/>
+<circle cx="106" cy="206" r="4"/>
+<circle cx="120" cy="206" r="4"/>
+<path d="M280,199.8L283.8,196M280,208.2L292.2,196M280.7,216L300.7,196M289.2,216L309.2,196M297.7,216L317.7,196M306.2,216L326.2,196M314.7,216L334.7,196M323.2,216L340,199.2M331.6,216L340,207.6"/>
+<rect x="1272" y="220" width="236" height="48" rx="8"/>
+<path d="M1288,236L1300,244L1288,252"/>
+<path d="M1312,244L1401.6,244"/>
+<rect x="1272" y="282" width="236" height="48" rx="8"/>
+<path d="M1288,298L1300,306L1288,314"/>
+<path d="M1312,306L1371.5,306"/>
+<rect x="1272" y="344" width="236" height="48" rx="8"/>
+<path d="M1288,360L1300,368L1288,376"/>
+<path d="M1312,368L1401.2,368"/>
+<line x1="560" y1="522" x2="1180" y2="522"/>
+<path d="M568,532L570,530M568,541.9L579.9,530M568,551.8L582,537.8M568,561.7L582,547.7M568,571.6L582,557.6M568,581.5L582,567.5M568,591.4L582,577.4M568,601.3L582,587.3M568,611.2L582,597.2M568,621.1L582,607.1M568,631L582,617M568,640.9L582,626.9M568,650.8L582,636.8M568,660.7L582,646.7M568,670.6L582,656.6M568,680.5L582,666.5M568,690.4L582,676.4M568,700.3L582,686.3M568,710.2L582,696.2M568,720.1L582,706.1M568,730L582,716M568,739.9L582,725.9M568,749.8L582,735.8M568,759.7L582,745.7M568,769.6L582,755.6M568,779.5L582,765.5M568,789.4L582,775.4M568,799.3L582,785.3M568,809.2L582,795.2M568,819.1L582,805.1M568,829L582,815M568,838.9L582,824.9M576.8,840L582,834.8"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="210" y="170" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AGENTS HUB</text>
+<text x="1390" y="118" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPENAI AGENTS API</text>
+<text x="1390" y="146" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SESSION</text>
+<text x="1390" y="176" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the agent's turns</text>
+<text x="586" y="505" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LAUNCHPAD</text>
+<text x="1158" y="506" text-anchor="end" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">runs apps on Kubernetes</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M356,300L1242,300M1229.8,304.5L1242,300L1229.8,295.5"/>
+<text x="800" y="282" text-anchor="middle" font-size="19" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 · OPENS A SESSION</text>
+<text x="800" y="336" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and gets an environment id and address</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M210,416L210,610L554,610M541.8,614.5L554,610L541.8,605.5"/>
+<text x="228" y="596" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 · CREATES AN APP</text>
+<text x="228" y="640" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">from the agents-executor template</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="620" y="556" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 · STARTS THE IMAGE</text>
+<rect x="620" y="572" width="500" height="186" rx="12"/>
+<text x="642" y="604" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LAUNCHPAD APP · THIS IMAGE</text>
+<text x="1100" y="605" text-anchor="end" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one per chat</text>
+<rect x="646" y="624" width="200" height="108" rx="10"/>
+<text x="746" y="668" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SUPERVISOR</text>
+<text x="746" y="700" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">executor.mjs</text>
+<rect x="894" y="624" width="200" height="108" rx="10"/>
+<text x="994" y="668" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CODEX</text>
+<text x="994" y="700" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">exec-server</text>
+<path d="M850,678L888,678M878.6,681.4L888,678L878.6,674.6"/>
+<path d="M870,846L870,766M873.8,776.3L870,766L866.2,776.3"/>
+<text x="888" y="806" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET /healthz</text>
+<text x="888" y="833" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the health probe, the only call in</text>
+</g>
+<g class="K K-4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M130,416L130,428M130,436L130,448M130,456L130,468M130,476L130,488M130,496L130,508M130,516L130,528M130,536L130,548M130,556L130,568M130,576L130,588M130,596L130,608M130,616L130,628M130,636L130,648M130,656L130,668M130,676L130,688M130,696L130,708M130,716L130,728"/>
+<path d="M130,730L142,730M150,730L162,730M170,730L182,730M190,730L202,730M210,730L222,730M230,730L242,730M250,730L262,730M270,730L282,730M290,730L302,730M310,730L322,730M330,730L342,730M350,730L362,730M370,730L382,730M390,730L402,730M410,730L422,730M430,730L442,730M450,730L462,730M470,730L482,730M490,730L502,730M510,730L522,730M530,730L538,730"/>
+<path d="M534,718L558,742M534,742L558,718"/>
+<text x="148" y="716" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4 · DELETES THE APP</text>
+<text x="148" y="762" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">when the chat ends</text>
+</g>
+<g class="K K-chat" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="88" y="238" width="170" height="50" rx="12"/>
+<path d="M106,260L206,260M106,273L161.1,273"/>
+<rect x="162" y="300" width="170" height="50" rx="12"/>
+<path d="M180,322L281.8,322M180,335L226,335"/>
+<rect x="88" y="366" width="244" height="28" rx="9"/>
+<line x1="102" y1="380" x2="114" y2="380"/>
+</g>
+<g class="K K-dial" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1126,665L1390,665L1390,418M1394.8,431.2L1390,418L1385.2,431.2"/>
+<text x="1408" y="560" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DIALS OUT</text>
+<text x="1408" y="592" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">outbound only</text>
+</g>
+</svg>

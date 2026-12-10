@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="turns" aria-label="Somewhere to run: the agent's turns, each a shell command, and the box they must run in">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1090,232L1090,258M1090,264L1090,268M1090,274L1090,300M1090,306L1090,310M1090,316L1090,342M1090,348L1090,352M1090,358L1090,384M1090,390L1090,394M1090,400L1090,426M1090,432L1090,436M1090,442L1090,468M1090,474L1090,478M1090,484L1090,510M1090,516L1090,520M1090,526L1090,552M1090,558L1090,562M1090,568L1090,594M1090,600L1090,604M1090,610L1090,636M1090,642L1090,646M1090,652L1090,678M1090,684L1090,688M1090,694L1090,720M1090,726L1090,730M1090,736L1090,762M1090,768L1090,772M1090,778L1090,800"/>
+<path d="M660,500L686,500M692,500L696,500M702,500L728,500M734,500L738,500M744,500L770,500M776,500L780,500M786,500L812,500M818,500L822,500M828,500L854,500M860,500L864,500M870,500L896,500M902,500L906,500M912,500L938,500"/>
+<path d="M660,845L660,833.6M680,845L680,839M700,845L700,839M720,845L720,839M740,845L740,839M760,845L760,833.6M780,845L780,839M800,845L800,839M820,845L820,839M840,845L840,839M860,845L860,833.6M880,845L880,839M900,845L900,839M920,845L920,839M940,845L940,839"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="130" y="240" width="500" height="150" rx="14"/>
+<path d="M630,298L664,315L630,332"/>
+<rect x="130" y="430" width="500" height="150" rx="14"/>
+<path d="M630,488L664,505L630,522"/>
+<rect x="130" y="620" width="500" height="150" rx="14"/>
+<path d="M630,678L664,695L630,712"/>
+<path d="M960,230L976,230M986,230L1002,230M1012,230L1028,230M1038,230L1054,230M1064,230L1080,230M1090,230L1106,230M1116,230L1132,230M1142,230L1158,230M1168,230L1184,230M1194,230L1210,230M1220,230L1236,230M1246,230L1262,230M1272,230L1288,230M1298,230L1314,230M1324,230L1340,230M1350,230L1366,230M1376,230L1392,230M1402,230L1418,230M1428,230L1444,230M1454,230L1470,230"/>
+<path d="M1480,230L1480,246M1480,256L1480,272M1480,282L1480,298M1480,308L1480,324M1480,334L1480,350M1480,360L1480,376M1480,386L1480,402M1480,412L1480,428M1480,438L1480,454M1480,464L1480,480M1480,490L1480,506M1480,516L1480,532M1480,542L1480,558M1480,568L1480,584M1480,594L1480,610M1480,620L1480,636M1480,646L1480,662M1480,672L1480,688M1480,698L1480,714M1480,724L1480,740M1480,750L1480,766"/>
+<path d="M1480,770L1464,770M1454,770L1438,770M1428,770L1412,770M1402,770L1386,770M1376,770L1360,770M1350,770L1334,770M1324,770L1308,770M1298,770L1282,770M1272,770L1256,770M1246,770L1230,770M1220,770L1204,770M1194,770L1178,770M1168,770L1152,770M1142,770L1126,770M1116,770L1100,770M1090,770L1074,770M1064,770L1048,770M1038,770L1022,770M1012,770L996,770M986,770L970,770"/>
+<path d="M960,770L960,754M960,744L960,728M960,718L960,702M960,692L960,676M960,666L960,650M960,640L960,624M960,614L960,598M960,588L960,572M960,562L960,546M960,536L960,520M960,510L960,494M960,484L960,468M960,458L960,442M960,432L960,416M960,406L960,390M960,380L960,364M960,354L960,338M960,328L960,312M960,302L960,286M960,276L960,260M960,250L960,234"/>
+<rect x="1040" y="285" width="100" height="74" rx="9"/>
+<path d="M1040,449.4L1040,518L1140,518L1140,449.4L1081.4,449.4L1072,440L1048,440Q1040,440 1040,448Z"/>
+<circle cx="1090" cy="618" r="22"/>
+<path d="M1046,690Q1090,628 1134,690"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M130,250.2L130.2,250M130,260.1L140.1,250M130,270L146,254M130,279.9L146,263.9M130,289.8L146,273.8M130,299.7L146,283.7M130,309.6L146,293.6M130,319.5L146,303.5M130,329.4L146,313.4M130,339.3L146,323.3M130,349.2L146,333.2M130,359.1L146,343.1M130,369L146,353M130,378.9L146,362.9M138.8,380L146,372.8"/>
+<line x1="160" y1="290" x2="600" y2="290"/>
+<path d="M166,348L416,348M166,365L303.8,365"/>
+<path d="M130,440.2L130.2,440M130,450.1L140.1,440M130,460L146,444M130,469.9L146,453.9M130,479.8L146,463.8M130,489.7L146,473.7M130,499.6L146,483.6M130,509.5L146,493.5M130,519.4L146,503.4M130,529.3L146,513.3M130,539.2L146,523.2M130,549.1L146,533.1M130,559L146,543M130,568.9L146,552.9M138.8,570L146,562.8"/>
+<line x1="160" y1="480" x2="600" y2="480"/>
+<path d="M166,538L434.7,538M166,555L297.7,555"/>
+<path d="M130,630.2L130.2,630M130,640.1L140.1,630M130,650L146,634M130,659.9L146,643.9M130,669.8L146,653.8M130,679.7L146,663.7M130,689.6L146,673.6M130,699.5L146,683.5M130,709.4L146,693.4M130,719.3L146,703.3M130,729.2L146,713.2M130,739.1L146,723.1M130,749L146,733M130,758.9L146,742.9M138.8,760L146,752.8"/>
+<line x1="160" y1="670" x2="600" y2="670"/>
+<path d="M166,728L456.6,728M166,745L319.5,745"/>
+<path d="M950,256L950,220L986,220"/>
+<path d="M1490,256L1490,220L1454,220"/>
+<path d="M950,744L950,780L986,780"/>
+<path d="M1490,744L1490,780L1454,780"/>
+<path d="M1058,308L1076,322L1058,336"/>
+<line x1="1086" y1="338" x2="1114" y2="338"/>
+<path d="M1046,472.2L1056.2,462M1046,484.9L1068.9,462M1046,497.6L1081.6,462M1046,510.3L1094.3,462M1057.1,512L1107.1,462M1069.8,512L1119.8,462M1082.5,512L1132.5,462M1095.3,512L1134,473.3M1108,512L1134,486M1120.7,512L1134,498.7M1133.4,512L1134,511.4"/>
+<line x1="1020" y1="400" x2="1440" y2="400"/>
+<line x1="1020" y1="565" x2="1440" y2="565"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M672,315Q820,315 948,420M935.7,415.7L948,420L941.4,408.8"/>
+<path d="M672,505Q810,505 948,500M936,504.9L948,500L935.6,496"/>
+<path d="M672,695Q820,695 948,580M941.9,591.5L948,580L935.9,584.8"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="166" y="278" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TURN 1</text>
+<text x="166" y="330" text-anchor="start" font-size="30" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$ git status</text>
+<text x="166" y="468" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TURN 2</text>
+<text x="166" y="520" text-anchor="start" font-size="30" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$ npm test</text>
+<text x="166" y="658" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TURN 3</text>
+<text x="166" y="710" text-anchor="start" font-size="30" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$ rg TODO</text>
+<text x="130" y="205" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE AGENT'S TURNS</text>
+<text x="630" y="205" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXAMPLE COMMANDS</text>
+<text x="1170" y="318" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A SHELL</text>
+<text x="1170" y="350" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">for the commands</text>
+<text x="1170" y="475" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A FOLDER</text>
+<text x="1170" y="507" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">to work in</text>
+<text x="1170" y="632" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A USER</text>
+<text x="1170" y="664" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">to run them as</text>
+</g>
+<g class="K K-q" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="1220" y="205" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SOMEWHERE TO RUN</text>
+</g>
+<g class="K K-chat" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M130,800L130,815L630,815L630,800"/>
+<text x="380" y="846" text-anchor="middle" font-size="22" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE CHAT</text>
+</g>
+<g class="K K-box" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="960" y="230" width="520" height="540" rx="4"/>
+<text x="1220" y="205" text-anchor="middle" font-size="24" letter-spacing="6" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXECUTOR</text>
+<text x="1220" y="846" text-anchor="middle" font-size="22" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE CONTAINER</text>
+</g>
+<g class="K K-user" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1090" cy="652" r="62"/>
+<text x="1170" y="708" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">UNPRIVILEGED · UID 1000</text>
+</g>
+</svg>
