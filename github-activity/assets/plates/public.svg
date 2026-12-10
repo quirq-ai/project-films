@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="public" aria-label="Public only: two filters, events from public repos, and not found for the rest">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80,460L106,460M112,460L116,460M122,460L148,460M154,460L158,460M164,460L190,460M196,460L200,460M206,460L232,460M238,460L242,460M248,460L274,460M280,460L284,460M290,460L316,460M322,460L326,460M332,460L358,460M364,460L368,460M374,460L400,460M406,460L410,460M416,460L442,460M448,460L452,460M458,460L484,460M490,460L494,460M500,460L526,460M532,460L536,460M542,460L568,460M574,460L578,460M584,460L610,460M616,460L620,460M626,460L652,460M658,460L662,460M668,460L694,460M700,460L704,460M710,460L736,460M742,460L746,460M752,460L778,460M784,460L788,460M794,460L820,460M826,460L830,460M836,460L862,460M868,460L872,460M878,460L904,460M910,460L914,460M920,460L946,460M952,460L956,460M962,460L988,460M994,460L998,460M1004,460L1030,460M1036,460L1040,460M1046,460L1072,460M1078,460L1080,460"/>
+<path d="M480,250L480,276M480,282L480,286M480,292L480,318M480,324L480,328M480,334L480,360M480,366L480,370M480,376L480,402M480,408L480,412M480,418L480,444M480,450L480,454M480,460L480,486M480,492L480,496M480,502L480,528M480,534L480,538M480,544L480,570M480,576L480,580M480,586L480,612M480,618L480,622M480,628L480,654M480,660L480,664M480,670L480,696M480,702L480,706M480,712L480,738M480,744L480,748M480,754L480,780M480,786L480,790M480,796L480,822M480,828L480,830"/>
+<path d="M760,250L760,276M760,282L760,286M760,292L760,318M760,324L760,328M760,334L760,360M760,366L760,370M760,376L760,402M760,408L760,412M760,418L760,444M760,450L760,454M760,460L760,486M760,492L760,496M760,502L760,528M760,534L760,538M760,544L760,570M760,576L760,580M760,586L760,612M760,618L760,622M760,628L760,654M760,660L760,664M760,670L760,696M760,702L760,706M760,712L760,738M760,744L760,748M760,754L760,780M760,786L760,790M760,796L760,822M760,828L760,830"/>
+<line x1="80" y1="850" x2="1080" y2="850"/>
+<path d="M80,850L80,859.5M100,850L100,855M120,850L120,855M140,850L140,855M160,850L160,855M180,850L180,859.5M200,850L200,855M220,850L220,855M240,850L240,855M260,850L260,855M280,850L280,859.5M300,850L300,855M320,850L320,855M340,850L340,855M360,850L360,855M380,850L380,859.5M400,850L400,855M420,850L420,855M440,850L440,855M460,850L460,855M480,850L480,859.5M500,850L500,855M520,850L520,855M540,850L540,855M560,850L560,855M580,850L580,859.5M600,850L600,855M620,850L620,855M640,850L640,855M660,850L660,855M680,850L680,859.5M700,850L700,855M720,850L720,855M740,850L740,855M760,850L760,855M780,850L780,859.5M800,850L800,855M820,850L820,855M840,850L840,855M860,850L860,855M880,850L880,859.5M900,850L900,855M920,850L920,855M940,850L940,855M960,850L960,855M980,850L980,859.5M1000,850L1000,855M1020,850L1020,855M1040,850L1040,855M1060,850L1060,855M1080,850L1080,859.5"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="80" y="250" width="260" height="420" rx="14"/>
+<rect x="106" y="276" width="38" height="38" rx="5"/>
+<rect x="162" y="276" width="38" height="38" rx="5"/>
+<rect x="218" y="276" width="38" height="38" rx="5"/>
+<rect x="274" y="276" width="38" height="38" rx="5"/>
+<rect x="106" y="340" width="38" height="38" rx="5"/>
+<rect x="162" y="340" width="38" height="38" rx="5"/>
+<rect x="218" y="340" width="38" height="38" rx="5"/>
+<rect x="274" y="340" width="38" height="38" rx="5"/>
+<rect x="106" y="404" width="38" height="38" rx="5"/>
+<rect x="162" y="404" width="38" height="38" rx="5"/>
+<rect x="218" y="404" width="38" height="38" rx="5"/>
+<rect x="274" y="404" width="38" height="38" rx="5"/>
+<rect x="106" y="468" width="38" height="38" rx="5"/>
+<rect x="162" y="468" width="38" height="38" rx="5"/>
+<rect x="218" y="468" width="38" height="38" rx="5"/>
+<rect x="274" y="468" width="38" height="38" rx="5"/>
+<rect x="106" y="532" width="38" height="38" rx="5"/>
+<rect x="162" y="532" width="38" height="38" rx="5"/>
+<rect x="218" y="532" width="38" height="38" rx="5"/>
+<rect x="274" y="532" width="38" height="38" rx="5"/>
+<rect x="106" y="596" width="38" height="38" rx="5"/>
+<rect x="162" y="596" width="38" height="38" rx="5"/>
+<rect x="218" y="596" width="38" height="38" rx="5"/>
+<rect x="274" y="596" width="38" height="38" rx="5"/>
+<path d="M346,460L456,460M444.7,464.1L456,460L444.7,455.9"/>
+<path d="M504,460L736,460M724.7,464.1L736,460L724.7,455.9"/>
+<path d="M784,460L884,460M872.7,464.1L884,460L872.7,455.9"/>
+<rect x="890" y="250" width="130" height="420" rx="12"/>
+<rect x="910" y="276" width="38" height="38" rx="5"/>
+<rect x="910" y="340" width="38" height="38" rx="5"/>
+<rect x="910" y="404" width="38" height="38" rx="5"/>
+<rect x="910" y="468" width="38" height="38" rx="5"/>
+<rect x="910" y="532" width="38" height="38" rx="5"/>
+<rect x="910" y="596" width="38" height="38" rx="5"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M219,285.5L227.5,277M219,294L236,277M219,302.5L244.5,277M219,310.9L252.9,277M225.4,313L255,283.4M233.9,313L255,291.9M242.4,313L255,300.4M250.9,313L255,308.9"/>
+<path d="M107,349.5L115.5,341M107,358L124,341M107,366.5L132.5,341M107,374.9L140.9,341M113.4,377L143,347.4M121.9,377L143,355.9M130.4,377L143,364.4M138.9,377L143,372.9"/>
+<path d="M275,413.5L283.5,405M275,422L292,405M275,430.5L300.5,405M275,438.9L308.9,405M281.4,441L311,411.4M289.9,441L311,419.9M298.4,441L311,428.4M306.9,441L311,436.9"/>
+<path d="M163,477.5L171.5,469M163,486L180,469M163,494.5L188.5,469M163,502.9L196.9,469M169.4,505L199,475.4M177.9,505L199,483.9M186.4,505L199,492.4M194.9,505L199,500.9"/>
+<path d="M219,605.5L227.5,597M219,614L236,597M219,622.5L244.5,597M219,630.9L252.9,597M225.4,633L255,603.4M233.9,633L255,611.9M242.4,633L255,620.4M250.9,633L255,628.9"/>
+<line x1="960" y1="289" x2="1002" y2="289"/>
+<line x1="960" y1="353" x2="1002" y2="353"/>
+<line x1="960" y1="417" x2="1002" y2="417"/>
+<line x1="960" y1="481" x2="1002" y2="481"/>
+<line x1="960" y1="545" x2="1002" y2="545"/>
+<line x1="960" y1="609" x2="1002" y2="609"/>
+<line x1="960" y1="301" x2="988" y2="301"/>
+<line x1="960" y1="365" x2="988" y2="365"/>
+<line x1="960" y1="429" x2="988" y2="429"/>
+<line x1="960" y1="493" x2="988" y2="493"/>
+<line x1="960" y1="557" x2="988" y2="557"/>
+<line x1="960" y1="621" x2="988" y2="621"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="210" y="232" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REPOSITORIES</text>
+<text x="210" y="700" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">hatched: private</text>
+<text x="955" y="232" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE PAGE</text>
+<text x="955" y="700" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">65 public, 10 Dec</text>
+</g>
+<g class="K K-1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M480,300L480,620"/>
+<rect x="462" y="300" width="36" height="320" rx="8"/>
+<path d="M462,380L498,380M462,540L498,540"/>
+<rect x="388" y="360" width="30" height="30" rx="4"/>
+<path d="M389,369.5L397.5,361M389,378L406,361M389,386.5L414.5,361M394.9,389L417,366.9M403.4,389L417,375.4M411.9,389L417,383.9"/>
+<path d="M426,364L438,386M438,364L426,386"/>
+<rect x="388" y="530" width="30" height="30" rx="4"/>
+<path d="M389,539.5L397.5,531M389,548L406,531M389,556.5L414.5,531M394.9,559L417,536.9M403.4,559L417,545.4M411.9,559L417,553.9"/>
+<path d="M426,534L438,556M438,534L426,556"/>
+<text x="480" y="284" text-anchor="middle" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">privacy: PUBLIC</text>
+<text x="480" y="656" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">asked for in the query</text>
+<text x="480" y="682" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">github.ts:144</text>
+</g>
+<g class="K K-2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M760,300L760,620"/>
+<rect x="742" y="300" width="36" height="320" rx="8"/>
+<path d="M742,380L778,380M742,540L778,540"/>
+<text x="760" y="284" text-anchor="middle" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">!isPrivate &amp;&amp; owner</text>
+<text x="760" y="656" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">checked again on the server</text>
+<text x="760" y="682" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">github.ts:196</text>
+</g>
+<g class="K K-3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="110" cy="770" r="8"/>
+<circle cx="150" cy="770" r="8"/>
+<circle cx="190" cy="770" r="8"/>
+<circle cx="230" cy="770" r="8"/>
+<circle cx="270" cy="770" r="8"/>
+<circle cx="310" cy="770" r="8"/>
+<path d="M346,770L730,770M719.7,773.8L730,770L719.7,766.2"/>
+<rect x="742" y="740" width="36" height="60" rx="8"/>
+<path d="M784,770L858,770L858,640L882,640M871.7,643.8L882,640L871.7,636.2"/>
+<text x="540" y="756" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EVENTS</text>
+<text x="760" y="830" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">kept only if their repo is public</text>
+<text x="964" y="800" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">github.ts:387</text>
+</g>
+<g class="K K-4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1026,460L1110,460M1098.7,464.1L1110,460L1098.7,455.9"/>
+<text x="1405" y="350" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANY OTHER /owner/repo</text>
+<text x="1405" y="652" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">notFound() · [owner]/[repo]/page.tsx:32</text>
+</g>
+</svg>

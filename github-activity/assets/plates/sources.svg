@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="sources" aria-label="On the server: what the page asks GitHub for, and where the token stays">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M245,170L245,196M245,202L245,206M245,212L245,238M245,244L245,248M245,254L245,280M245,286L245,290M245,296L245,322M245,328L245,332M245,338L245,364M245,370L245,374M245,380L245,406M245,412L245,416M245,422L245,448M245,454L245,458M245,464L245,490M245,496L245,500M245,506L245,532M245,538L245,542M245,548L245,574M245,580L245,584M245,590L245,616M245,622L245,626M245,632L245,658M245,664L245,668M245,674L245,700M245,706L245,710M245,716L245,742M245,748L245,752M245,758L245,784M245,790L245,794"/>
+<path d="M1125,170L1125,196M1125,202L1125,206M1125,212L1125,238M1125,244L1125,248M1125,254L1125,280M1125,286L1125,290M1125,296L1125,322M1125,328L1125,332M1125,338L1125,364M1125,370L1125,374M1125,380L1125,406M1125,412L1125,416M1125,422L1125,448M1125,454L1125,458M1125,464L1125,490M1125,496L1125,500M1125,506L1125,532M1125,538L1125,542M1125,548L1125,574M1125,580L1125,584M1125,590L1125,616M1125,622L1125,626M1125,632L1125,658M1125,664L1125,668M1125,674L1125,700M1125,706L1125,710M1125,716L1125,742M1125,748L1125,752M1125,758L1125,784M1125,790L1125,794"/>
+<path d="M1445,170L1445,196M1445,202L1445,206M1445,212L1445,238M1445,244L1445,248M1445,254L1445,280M1445,286L1445,290M1445,296L1445,322M1445,328L1445,332M1445,338L1445,364M1445,370L1445,374M1445,380L1445,406M1445,412L1445,416M1445,422L1445,448M1445,454L1445,458M1445,464L1445,490M1445,496L1445,500M1445,506L1445,532M1445,538L1445,542M1445,548L1445,574M1445,580L1445,584M1445,590L1445,616M1445,622L1445,626M1445,632L1445,658M1445,664L1445,668M1445,674L1445,700M1445,706L1445,710M1445,716L1445,742M1445,748L1445,752M1445,758L1445,784M1445,790L1445,794"/>
+<line x1="90" y1="812" x2="1550" y2="812"/>
+<path d="M90,812L90,821.5M110,812L110,817M130,812L130,817M150,812L150,817M170,812L170,817M190,812L190,821.5M210,812L210,817M230,812L230,817M250,812L250,817M270,812L270,817M290,812L290,821.5M310,812L310,817M330,812L330,817M350,812L350,817M370,812L370,817M390,812L390,821.5M410,812L410,817M430,812L430,817M450,812L450,817M470,812L470,817M490,812L490,821.5M510,812L510,817M530,812L530,817M550,812L550,817M570,812L570,817M590,812L590,821.5M610,812L610,817M630,812L630,817M650,812L650,817M670,812L670,817M690,812L690,821.5M710,812L710,817M730,812L730,817M750,812L750,817M770,812L770,817M790,812L790,821.5M810,812L810,817M830,812L830,817M850,812L850,817M870,812L870,817M890,812L890,821.5M910,812L910,817M930,812L930,817M950,812L950,817M970,812L970,817M990,812L990,821.5M1010,812L1010,817M1030,812L1030,817M1050,812L1050,817M1070,812L1070,817M1090,812L1090,821.5M1110,812L1110,817M1130,812L1130,817M1150,812L1150,817M1170,812L1170,817M1190,812L1190,821.5M1210,812L1210,817M1230,812L1230,817M1250,812L1250,817M1270,812L1270,817M1290,812L1290,821.5M1310,812L1310,817M1330,812L1330,817M1350,812L1350,817M1370,812L1370,817M1390,812L1390,821.5M1410,812L1410,817M1430,812L1430,817M1450,812L1450,817M1470,812L1470,817M1490,812L1490,821.5M1510,812L1510,817M1530,812L1530,817M1550,812L1550,817"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="90" y="215" width="310" height="560" rx="16"/>
+<rect x="115" y="250" width="260" height="360" rx="10"/>
+<rect x="115" y="640" width="260" height="110" rx="10"/>
+<rect x="1000" y="250" width="250" height="500" rx="14"/>
+<rect x="1340" y="330" width="210" height="300" rx="10"/>
+<line x1="1340" y1="354" x2="1550" y2="354"/>
+<path d="M1254,480L1334,480M1323.7,483.8L1334,480L1323.7,476.2"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M92,226.6L101.6,217M92,239.3L113,218.3M92,252.1L113,231.1M92,264.8L113,243.8M92,277.5L113,256.5M92,290.3L113,269.3M92,303L113,282M92,315.7L113,294.7M92,328.4L113,307.4M92,341.2L113,320.2M92,353.9L113,332.9M92,366.6L113,345.6M92,379.4L113,358.4M92,392.1L113,371.1M92,404.8L113,383.8M92,417.5L113,396.5M92,430.3L113,409.3M92,443L113,422M92,455.7L113,434.7M92,468.5L113,447.5M92,481.2L113,460.2M92,493.9L113,472.9M92,506.6L113,485.6M92,519.4L113,498.4M92,532.1L113,511.1M92,544.8L113,523.8M92,557.5L113,536.5M92,570.3L113,549.3M92,583L113,562M92,595.7L113,574.7M92,608.5L113,587.5M92,621.2L113,600.2M92,633.9L113,612.9M92,646.6L113,625.6M92,659.4L113,638.4M92,672.1L113,651.1M92,684.8L113,663.8M92,697.6L113,676.6M92,710.3L113,689.3M92,723L113,702M92,735.7L113,714.7M92,748.5L113,727.5M92,761.2L113,740.2M92.9,773L113,752.9M105.6,773L113,765.6"/>
+<path d="M377,226.6L386.6,217M377,239.3L398,218.3M377,252.1L398,231.1M377,264.8L398,243.8M377,277.5L398,256.5M377,290.3L398,269.3M377,303L398,282M377,315.7L398,294.7M377,328.4L398,307.4M377,341.2L398,320.2M377,353.9L398,332.9M377,366.6L398,345.6M377,379.4L398,358.4M377,392.1L398,371.1M377,404.8L398,383.8M377,417.5L398,396.5M377,430.3L398,409.3M377,443L398,422M377,455.7L398,434.7M377,468.5L398,447.5M377,481.2L398,460.2M377,493.9L398,472.9M377,506.6L398,485.6M377,519.4L398,498.4M377,532.1L398,511.1M377,544.8L398,523.8M377,557.5L398,536.5M377,570.3L398,549.3M377,583L398,562M377,595.7L398,574.7M377,608.5L398,587.5M377,621.2L398,600.2M377,633.9L398,612.9M377,646.6L398,625.6M377,659.4L398,638.4M377,672.1L398,651.1M377,684.8L398,663.8M377,697.6L398,676.6M377,710.3L398,689.3M377,723L398,702M377,735.7L398,714.7M377,748.5L398,727.5M377,761.2L398,740.2M377.9,773L398,752.9M390.6,773L398,765.6"/>
+<path d="M140,500L318.1,500M140,520L316.4,520M140,540L264.5,540"/>
+<path d="M1030,300L1188.3,300M1030,324L1198.3,324M1030,348L1197.3,348M1030,372L1218,372M1030,396L1204.2,396M1030,420L1205.3,420M1030,444L1205.2,444M1030,468L1129.3,468"/>
+<circle cx="1354" cy="342" r="3.6"/>
+<circle cx="1366" cy="342" r="3.6"/>
+<circle cx="1378" cy="342" r="3.6"/>
+<rect x="1354" y="368" width="32" height="24" rx="3"/>
+<rect x="1392" y="368" width="32" height="24" rx="3"/>
+<rect x="1430" y="368" width="32" height="24" rx="3"/>
+<rect x="1468" y="368" width="32" height="24" rx="3"/>
+<rect x="1506" y="368" width="32" height="24" rx="3"/>
+<line x1="1358" y1="470" x2="1358" y2="459"/>
+<line x1="1367" y1="470" x2="1367" y2="461.2"/>
+<line x1="1376" y1="470" x2="1376" y2="404"/>
+<line x1="1385" y1="470" x2="1385" y2="450.2"/>
+<line x1="1394" y1="470" x2="1394" y2="432.6"/>
+<line x1="1403" y1="470" x2="1403" y2="434.8"/>
+<line x1="1412" y1="470" x2="1412" y2="441.4"/>
+<line x1="1421" y1="470" x2="1421" y2="459"/>
+<line x1="1430" y1="470" x2="1430" y2="461.2"/>
+<line x1="1439" y1="470" x2="1439" y2="463.4"/>
+<line x1="1448" y1="470" x2="1448" y2="461.2"/>
+<line x1="1457" y1="470" x2="1457" y2="443.6"/>
+<path d="M1470,412L1533.9,412M1470,427L1530.5,427M1470,442L1524.5,442M1470,457L1495.2,457"/>
+<rect x="1354" y="490" width="56" height="52" rx="4"/>
+<rect x="1418" y="490" width="56" height="52" rx="4"/>
+<rect x="1482" y="490" width="56" height="52" rx="4"/>
+<rect x="1354" y="552" width="56" height="52" rx="4"/>
+<rect x="1418" y="552" width="56" height="52" rx="4"/>
+<rect x="1482" y="552" width="56" height="52" rx="4"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="245" y="196" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GITHUB</text>
+<text x="245" y="432" text-anchor="middle" font-size="44" class="display" font-family="Instrument Serif, serif" fill="currentColor">GraphQL</text>
+<text x="245" y="462" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">api.github.com/graphql</text>
+<text x="245" y="700" text-anchor="middle" font-size="40" class="display" font-family="Instrument Serif, serif" fill="currentColor">REST</text>
+<text x="245" y="728" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">api.github.com</text>
+<text x="1125" y="232" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE SERVER</text>
+<text x="1445" y="312" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE PAGE</text>
+<text x="1294" y="466" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HTML</text>
+<text x="1445" y="672" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no token here</text>
+<text x="1125" y="790" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/lib/github.ts · server-only</text>
+</g>
+<g class="K K-srv" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="986" y="236" width="278" height="528" rx="22"/>
+</g>
+<g class="K K-key" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1076" cy="640" r="22"/>
+<circle cx="1076" cy="640" r="8"/>
+<path d="M1098,640L1186,640M1160,640L1160,658M1176,640L1176,652"/>
+<text x="1125" y="700" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">READ-ONLY TOKEN</text>
+<text x="1125" y="730" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">it never leaves the server</text>
+</g>
+<g class="K K-a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="990" cy="300" r="6"/>
+<path d="M982,300L386,300M398.2,295.5L386,300L398.2,304.5"/>
+<text x="690" y="286" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REPOSITORIES</text>
+<text x="962" y="286" text-anchor="end" font-size="19" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×2</text>
+<text x="690" y="330" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the first 100 public repos of each owner</text>
+</g>
+<g class="K K-b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="990" cy="385" r="6"/>
+<path d="M982,385L386,385M398.2,380.5L386,385L398.2,389.5"/>
+<text x="690" y="371" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COMMITS PER WEEK</text>
+<text x="962" y="371" text-anchor="end" font-size="19" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×9</text>
+<text x="690" y="415" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">12 weekly counts, 8 repos a query</text>
+</g>
+<g class="K K-c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="990" cy="470" r="6"/>
+<path d="M982,470L386,470M398.2,465.5L386,470L398.2,474.5"/>
+<text x="690" y="456" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PRS AND ISSUES, 7 DAYS</text>
+<text x="962" y="456" text-anchor="end" font-size="19" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×1</text>
+<text x="690" y="500" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">three search counts</text>
+</g>
+<g class="K K-d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="990" cy="555" r="6"/>
+<path d="M982,555L386,555M398.2,550.5L386,555L398.2,559.5"/>
+<text x="690" y="541" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COMMIT AND PR TITLES</text>
+<text x="962" y="541" text-anchor="end" font-size="19" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×1</text>
+<text x="690" y="585" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one lookup for the feed</text>
+</g>
+<g class="K K-e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="990" cy="695" r="6"/>
+<path d="M982,695L386,695M398.2,690.5L386,695L398.2,699.5"/>
+<text x="690" y="681" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EVENTS</text>
+<text x="962" y="681" text-anchor="end" font-size="19" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×9</text>
+<text x="690" y="725" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">3 pages of 100 per org, 1 call per user repo</text>
+</g>
+</svg>

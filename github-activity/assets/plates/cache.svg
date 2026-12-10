@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="cache" aria-label="Five minutes: one refresh, cached, refreshed behind the next visit">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1150,200L1150,226M1150,232L1150,236M1150,242L1150,268M1150,274L1150,278M1150,284L1150,310M1150,316L1150,320M1150,326L1150,352M1150,358L1150,362M1150,368L1150,394M1150,400L1150,404M1150,410L1150,436M1150,442L1150,446M1150,452L1150,478M1150,484L1150,488M1150,494L1150,520M1150,526L1150,530M1150,536L1150,562M1150,568L1150,572M1150,578L1150,604M1150,610L1150,614M1150,620L1150,646M1150,652L1150,656M1150,662L1150,688"/>
+<path d="M910,440L936,440M942,440L946,440M952,440L978,440M984,440L988,440M994,440L1020,440M1026,440L1030,440M1036,440L1062,440M1068,440L1072,440M1078,440L1104,440M1110,440L1114,440M1120,440L1146,440M1152,440L1156,440M1162,440L1188,440M1194,440L1198,440M1204,440L1230,440M1236,440L1240,440M1246,440L1272,440M1278,440L1282,440M1288,440L1314,440M1320,440L1324,440M1330,440L1356,440M1362,440L1366,440M1372,440L1390,440"/>
+<circle cx="1150" cy="440" r="230"/>
+<path d="M100,340L126,340M132,340L136,340M142,340L168,340M174,340L178,340M184,340L210,340M216,340L220,340M226,340L252,340M258,340L262,340M268,340L294,340M300,340L304,340M310,340L336,340M342,340L346,340M352,340L378,340M384,340L388,340M394,340L420,340M426,340L430,340M436,340L462,340M468,340L472,340M478,340L504,340M510,340L514,340M520,340L546,340M552,340L556,340M562,340L588,340M594,340L598,340M604,340L630,340M636,340L640,340M646,340L672,340M678,340L682,340M688,340L714,340M720,340L724,340M730,340L756,340"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1150" cy="440" r="190"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1150" cy="440" r="156"/>
+<line x1="1150" y1="250" x2="1150" y2="276"/>
+<line x1="1197.3" y1="256" x2="1194" y2="268.6"/>
+<line x1="1241.5" y1="273.5" x2="1235.3" y2="284.9"/>
+<line x1="1280.1" y1="301.5" x2="1271.2" y2="311"/>
+<line x1="1310.4" y1="338.2" x2="1299.4" y2="345.2"/>
+<line x1="1330.7" y1="381.3" x2="1306" y2="389.3"/>
+<line x1="1339.6" y1="428.1" x2="1326.7" y2="428.9"/>
+<line x1="1336.6" y1="475.6" x2="1323.9" y2="473.2"/>
+<line x1="1321.9" y1="520.9" x2="1310.2" y2="515.4"/>
+<line x1="1296.4" y1="561.1" x2="1286.4" y2="552.8"/>
+<line x1="1261.7" y1="593.7" x2="1246.4" y2="572.7"/>
+<line x1="1219.9" y1="616.7" x2="1215.2" y2="604.6"/>
+<line x1="1173.8" y1="628.5" x2="1172.2" y2="615.6"/>
+<line x1="1126.2" y1="628.5" x2="1127.8" y2="615.6"/>
+<line x1="1080.1" y1="616.7" x2="1084.8" y2="604.6"/>
+<line x1="1038.3" y1="593.7" x2="1053.6" y2="572.7"/>
+<line x1="1003.6" y1="561.1" x2="1013.6" y2="552.8"/>
+<line x1="978.1" y1="520.9" x2="989.8" y2="515.4"/>
+<line x1="963.4" y1="475.6" x2="976.1" y2="473.2"/>
+<line x1="960.4" y1="428.1" x2="973.3" y2="428.9"/>
+<line x1="969.3" y1="381.3" x2="994" y2="389.3"/>
+<line x1="989.6" y1="338.2" x2="1000.6" y2="345.2"/>
+<line x1="1019.9" y1="301.5" x2="1028.8" y2="311"/>
+<line x1="1058.5" y1="273.5" x2="1064.7" y2="284.9"/>
+<line x1="1102.7" y1="256" x2="1106" y2="268.6"/>
+<path d="M1150,267A173 173 0 0 1 1314.5,386.5"/>
+<line x1="1267.6" y1="278.2" x2="1298.1" y2="236.1"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="1281.2" y="403.4" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="1231.1" y="557.6" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="1068.9" y="557.6" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text x="1018.8" y="403.4" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="1150" y="310" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1308.1" y="230.1" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STALE · 60 S</text>
+<text x="1308.1" y="258.1" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">browsers may reuse their copy</text>
+<text x="1150" y="700" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXPIRE · 3600 S</text>
+<text x="1150" y="730" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no visit for an hour: the next one waits for fresh data</text>
+<text x="800" y="808" text-anchor="middle" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cacheLife({ stale: 60, revalidate: 300, expire: 3600 })</text>
+<text x="800" y="836" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/lib/github.ts:360</text>
+</g>
+<g class="K K-5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1150,250A190 190 0 0 1 1150,630A190 190 0 0 1 1149.8,250"/>
+<text x="1150" y="460" text-anchor="middle" font-size="76" class="display" font-family="Instrument Serif, serif" fill="currentColor">5 min</text>
+<text x="1150" y="502" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REVALIDATE · 300 S</text>
+</g>
+<g class="K K-22" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="96" y="250" width="330" height="250" rx="12"/>
+<rect x="118" y="300" width="16" height="30" rx="3"/>
+<rect x="141" y="300" width="16" height="30" rx="3"/>
+<rect x="164" y="300" width="16" height="30" rx="3"/>
+<rect x="187" y="300" width="16" height="30" rx="3"/>
+<rect x="210" y="300" width="16" height="30" rx="3"/>
+<rect x="233" y="300" width="16" height="30" rx="3"/>
+<rect x="256" y="300" width="16" height="30" rx="3"/>
+<rect x="279" y="300" width="16" height="30" rx="3"/>
+<rect x="302" y="300" width="16" height="30" rx="3"/>
+<rect x="325" y="300" width="16" height="30" rx="3"/>
+<rect x="348" y="300" width="16" height="30" rx="3"/>
+<rect x="371" y="300" width="16" height="30" rx="3"/>
+<rect x="394" y="300" width="16" height="30" rx="3"/>
+<rect x="118" y="372" width="16" height="30" rx="3"/>
+<rect x="141" y="372" width="16" height="30" rx="3"/>
+<rect x="164" y="372" width="16" height="30" rx="3"/>
+<rect x="187" y="372" width="16" height="30" rx="3"/>
+<rect x="210" y="372" width="16" height="30" rx="3"/>
+<rect x="233" y="372" width="16" height="30" rx="3"/>
+<rect x="256" y="372" width="16" height="30" rx="3"/>
+<rect x="279" y="372" width="16" height="30" rx="3"/>
+<rect x="302" y="372" width="16" height="30" rx="3"/>
+<text x="118" y="292" text-anchor="start" font-size="14" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GRAPHQL 13</text>
+<text x="118" y="364" text-anchor="start" font-size="14" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REST 9</text>
+<text x="261" y="476" text-anchor="middle" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">22 requests</text>
+<text x="261" y="232" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE REFRESH · 10 DEC 2026</text>
+</g>
+<g class="K K-cache" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M436,375L528,375M516.7,379.1L528,375L516.7,370.9"/>
+<ellipse cx="640" cy="290" rx="100" ry="26"/>
+<path d="M540,290L540,430M740,290L740,430"/>
+<path d="M540,430A100 26 0 0 0 740,430"/>
+<path d="M540,338A100 26 0 0 0 740,338"/>
+<text x="640" y="500" text-anchor="middle" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CACHED</text>
+<text x="640" y="528" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"use cache"</text>
+<path d="M744,375L946,375M934.7,379.1L946,375L934.7,370.9"/>
+</g>
+<g class="K K-bg" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1045.7,253.2Q860,120 664,258M671.4,247.3L664,258L676.6,254.6"/>
+<text x="820" y="112" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">refreshed in the background,</text>
+<text x="820" y="140" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">behind the next visit</text>
+</g>
+</svg>

@@ -1,0 +1,1067 @@
+{
+  "10": {
+    "text": "Twenty-two requests in all. The answer is cached, and after five minutes the next visit refreshes it in the background.",
+    "said": "Twenty-two requests in all. The answer is cached, and after five minutes the next visit refreshes it in the background.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.893,
+    "words": [
+      {
+        "text": "Twenty-two",
+        "start": 0.16,
+        "end": 0.8
+      },
+      {
+        "text": "requests",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "text": "in",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "all.",
+        "start": 1.68,
+        "end": 2.24
+      },
+      {
+        "text": "The",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "answer",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "is",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "cached,",
+        "start": 3.2,
+        "end": 4
+      },
+      {
+        "text": "and",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "after",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "five",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "minutes",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "next",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "visit",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "refreshes",
+        "start": 6.08,
+        "end": 6.72
+      },
+      {
+        "text": "it",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "in",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "the",
+        "start": 7.04,
+        "end": 7.12
+      },
+      {
+        "text": "background.",
+        "start": 7.12,
+        "end": 7.76
+      }
+    ],
+    "heard": "Twenty-two requests in all. The answer is cached, and after five minutes the next visit refreshes it in the background."
+  },
+  "11": {
+    "text": "Only public repositories get in. Private ones are filtered out twice, and their pages answer: not found.",
+    "said": "Only public repositories get in. Private ones are filtered out twice, and their pages answer: not found.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.868,
+    "words": [
+      {
+        "text": "Only",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "public",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "repositories",
+        "start": 0.8,
+        "end": 1.6
+      },
+      {
+        "text": "get",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "in.",
+        "start": 2.16,
+        "end": 2.72
+      },
+      {
+        "text": "Private",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "ones",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "are",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "filtered",
+        "start": 3.6,
+        "end": 4.24
+      },
+      {
+        "text": "out",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "twice,",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "their",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "pages",
+        "start": 5.44,
+        "end": 6.08
+      },
+      {
+        "text": "answer:",
+        "start": 6.08,
+        "end": 6.88
+      },
+      {
+        "text": "not",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "found.",
+        "start": 7.2,
+        "end": 7.76
+      }
+    ],
+    "heard": "Only public repositories get in. Private ones are filtered out twice, and their pages answer, not found."
+  },
+  "12": {
+    "text": "With no token at all, the page still loads: zeros everywhere, and one plain line saying what is missing.",
+    "said": "With no token at all, the page still loads: zeros everywhere, and one plain line saying what is missing.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 7.488,
+    "words": [
+      {
+        "text": "With",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "no",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "token",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "at",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "all,",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "page",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "still",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "loads:",
+        "start": 2.48,
+        "end": 3.44
+      },
+      {
+        "text": "zeros",
+        "start": 3.44,
+        "end": 4.16
+      },
+      {
+        "text": "everywhere,",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "one",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "plain",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "line",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "saying",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "what",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "is",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "missing.",
+        "start": 6.88,
+        "end": 7.36
+      }
+    ],
+    "heard": "With no token at all, the page still loads. Zeros everywhere, and one plain line saying what is missing."
+  },
+  "13": {
+    "text": "Twelve weeks, sixty-five repositories, one page. GitHub activity: a public dashboard for quirq-ai's public repos.",
+    "said": "Twelve weeks, sixty-five repositories, one page. GitHub activity: a public dashboard for kwirk A I's public repos.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 9.417,
+    "words": [
+      {
+        "text": "Twelve",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "weeks,",
+        "start": 0.48,
+        "end": 1.12
+      },
+      {
+        "text": "sixty-five",
+        "start": 1.12,
+        "end": 1.76
+      },
+      {
+        "text": "repositories,",
+        "start": 1.92,
+        "end": 3.04
+      },
+      {
+        "text": "one",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "page.",
+        "start": 3.44,
+        "end": 4.24
+      },
+      {
+        "text": "GitHub",
+        "start": 4.24,
+        "end": 5.04
+      },
+      {
+        "text": "activity:",
+        "start": 5.04,
+        "end": 5.92
+      },
+      {
+        "text": "a",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "public",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "dashboard",
+        "start": 6.4,
+        "end": 6.96
+      },
+      {
+        "text": "for",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "quirq-ai's",
+        "start": 7.12,
+        "end": 8.4
+      },
+      {
+        "text": "public",
+        "start": 8.4,
+        "end": 8.48
+      },
+      {
+        "text": "repos.",
+        "start": 8.64,
+        "end": 9.2
+      }
+    ],
+    "heard": "Twelve weeks, 65 repositories, one page. GitHub Activity, a public dashboard for Quirk AI's public repos."
+  },
+  "01": {
+    "text": "A hundred and ninety commits in seven days, across sixty-five public repositories, on one page.",
+    "said": "A hundred and ninety commits in seven days, across sixty-five public repositories, on one page.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.197,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.08,
+        "end": 0.24
+      },
+      {
+        "text": "hundred",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "and",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "ninety",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "commits",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "in",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "seven",
+        "start": 1.76,
+        "end": 2.24
+      },
+      {
+        "text": "days,",
+        "start": 2.24,
+        "end": 2.88
+      },
+      {
+        "text": "across",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "sixty-five",
+        "start": 3.44,
+        "end": 4.32
+      },
+      {
+        "text": "public",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "repositories,",
+        "start": 4.64,
+        "end": 5.68
+      },
+      {
+        "text": "on",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "one",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "page.",
+        "start": 6.56,
+        "end": 7.04
+      }
+    ],
+    "heard": "A hundred and ninety commits in seven days, across sixty five public repositories on one page."
+  },
+  "02": {
+    "text": "This is GitHub activity: a small public dashboard of the work in quirq's public repositories.",
+    "said": "This is GitHub activity: a small public dashboard of the work in kwirk's public repositories.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.811,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "GitHub",
+        "start": 0.4,
+        "end": 1.28
+      },
+      {
+        "text": "activity:",
+        "start": 1.44,
+        "end": 2.4
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "small",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "public",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "dashboard",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "of",
+        "start": 4,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "work",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "in",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "quirq's",
+        "start": 4.64,
+        "end": 5.36
+      },
+      {
+        "text": "public",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "repositories.",
+        "start": 5.68,
+        "end": 6.56
+      }
+    ],
+    "heard": "This is GitHub Activity, a small public dashboard of the work in Quirk's public repositories."
+  },
+  "04": {
+    "text": "First, twelve weeks of commits across every default branch, with the last seven days in the darkest bar.",
+    "said": "First, twelve weeks of commits across every default branch, with the last seven days in the darkest bar.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 6.976,
+    "words": [
+      {
+        "text": "First,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "twelve",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "text": "weeks",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "of",
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "text": "commits",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "text": "across",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "every",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "default",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "text": "branch,",
+        "start": 3.28,
+        "end": 4
+      },
+      {
+        "text": "with",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "last",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "seven",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "days",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "in",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "the",
+        "start": 5.76,
+        "end": 5.84
+      },
+      {
+        "text": "darkest",
+        "start": 5.84,
+        "end": 6.48
+      },
+      {
+        "text": "bar.",
+        "start": 6.48,
+        "end": 6.88
+      }
+    ],
+    "heard": "First, twelve weeks of commits across every default branch, with the last seven days in the darkest bar."
+  },
+  "05": {
+    "text": "Beside it, a live feed of the latest sixty events: who did what, in which repository, and when.",
+    "said": "Beside it, a live feed of the latest sixty events: who did what, in which repository, and when.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.146,
+    "words": [
+      {
+        "text": "Beside",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "it,",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "live",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "feed",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "of",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "the",
+        "start": 1.84,
+        "end": 1.92
+      },
+      {
+        "text": "latest",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "sixty",
+        "start": 2.4,
+        "end": 2.96
+      },
+      {
+        "text": "events:",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "who",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "did",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "what,",
+        "start": 4.32,
+        "end": 4.88
+      },
+      {
+        "text": "in",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "which",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "repository,",
+        "start": 5.52,
+        "end": 6.32
+      },
+      {
+        "text": "and",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "when.",
+        "start": 6.64,
+        "end": 7.04
+      }
+    ],
+    "heard": "Beside it a live feed of the latest sixty events who did what, in which repository and when."
+  },
+  "06": {
+    "text": "Below, a card per repository: language, CI status, open pull requests and issues, latest release, and a twelve-week sparkline.",
+    "said": "Below, a card per repository: language, CI status, open pull requests and issues, latest release, and a twelve-week sparkline.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 10.301,
+    "words": [
+      {
+        "text": "Below,",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "a",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "card",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "per",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "repository:",
+        "start": 1.36,
+        "end": 2.72
+      },
+      {
+        "text": "language,",
+        "start": 2.72,
+        "end": 3.76
+      },
+      {
+        "text": "CI",
+        "start": 3.76,
+        "end": 4.4
+      },
+      {
+        "text": "status,",
+        "start": 4.4,
+        "end": 5.2
+      },
+      {
+        "text": "open",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "pull",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "requests",
+        "start": 6.08,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "issues,",
+        "start": 6.8,
+        "end": 7.36
+      },
+      {
+        "text": "latest",
+        "start": 7.6,
+        "end": 8.08
+      },
+      {
+        "text": "release,",
+        "start": 8.08,
+        "end": 8.48
+      },
+      {
+        "text": "and",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "a",
+        "start": 8.72,
+        "end": 8.8
+      },
+      {
+        "text": "twelve-week",
+        "start": 8.8,
+        "end": 9.44
+      },
+      {
+        "text": "sparkline.",
+        "start": 9.44,
+        "end": 10.24
+      }
+    ],
+    "heard": "Below a card per repository, language, CI status, open pull requests and issues, latest release and a twelve week sparkline."
+  },
+  "07": {
+    "text": "Open a card, and the repository gets its own page: latest commits and open pull requests.",
+    "said": "Open a card, and the repository gets its own page: latest commits and open pull requests.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.057,
+    "words": [
+      {
+        "text": "Open",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "a",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "card,",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "text": "and",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "repository",
+        "start": 1.6,
+        "end": 2.48
+      },
+      {
+        "text": "gets",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "its",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "own",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "page:",
+        "start": 3.36,
+        "end": 4.16
+      },
+      {
+        "text": "latest",
+        "start": 4.16,
+        "end": 4.8
+      },
+      {
+        "text": "commits",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "and",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "open",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "pull",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "requests.",
+        "start": 6.32,
+        "end": 6.96
+      }
+    ],
+    "heard": "Open a card, and the repository gets its own page. Latest commits and open pull requests."
+  },
+  "09": {
+    "text": "All of it is gathered on the server, with a read-only token: repositories, weekly commits, events, and their titles.",
+    "said": "All of it is gathered on the server, with a read-only token: repositories, weekly commits, events, and their titles.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.357,
+    "words": [
+      {
+        "text": "All",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "of",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "it",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "is",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "gathered",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "on",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "server,",
+        "start": 1.44,
+        "end": 2.08
+      },
+      {
+        "text": "with",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.4
+      },
+      {
+        "text": "read-only",
+        "start": 2.4,
+        "end": 3.12
+      },
+      {
+        "text": "token:",
+        "start": 3.28,
+        "end": 4.24
+      },
+      {
+        "text": "repositories,",
+        "start": 4.24,
+        "end": 5.6
+      },
+      {
+        "text": "weekly",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "commits,",
+        "start": 6.08,
+        "end": 6.72
+      },
+      {
+        "text": "events,",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "and",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "their",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "titles.",
+        "start": 7.6,
+        "end": 8.08
+      }
+    ],
+    "heard": "All of it is gathered on the server, with a read only token. Repositories, weekly commits, events, and their titles."
+  }
+}
