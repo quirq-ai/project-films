@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="dialout" aria-label="Both ends connect out to a shared queue; neither calls the other">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="110" y1="790" x2="1490" y2="790"/>
+<path d="M110,790L110,799.5M134.6,790L134.6,795M159.3,790L159.3,795M183.9,790L183.9,795M208.6,790L208.6,799.5M233.2,790L233.2,795M257.9,790L257.9,795M282.5,790L282.5,795M307.1,790L307.1,799.5M331.8,790L331.8,795M356.4,790L356.4,795M381.1,790L381.1,795M405.7,790L405.7,799.5M430.4,790L430.4,795M455,790L455,795M479.6,790L479.6,795M504.3,790L504.3,799.5M528.9,790L528.9,795M553.6,790L553.6,795M578.2,790L578.2,795M602.9,790L602.9,799.5M627.5,790L627.5,795M652.1,790L652.1,795M676.8,790L676.8,795M701.4,790L701.4,799.5M726.1,790L726.1,795M750.7,790L750.7,795M775.4,790L775.4,795M800,790L800,799.5M824.6,790L824.6,795M849.3,790L849.3,795M873.9,790L873.9,795M898.6,790L898.6,799.5M923.2,790L923.2,795M947.9,790L947.9,795M972.5,790L972.5,795M997.1,790L997.1,799.5M1021.8,790L1021.8,795M1046.4,790L1046.4,795M1071.1,790L1071.1,795M1095.7,790L1095.7,799.5M1120.4,790L1120.4,795M1145,790L1145,795M1169.6,790L1169.6,795M1194.3,790L1194.3,799.5M1218.9,790L1218.9,795M1243.6,790L1243.6,795M1268.2,790L1268.2,795M1292.9,790L1292.9,799.5M1317.5,790L1317.5,795M1342.1,790L1342.1,795M1366.8,790L1366.8,795M1391.4,790L1391.4,799.5M1416.1,790L1416.1,795M1440.7,790L1440.7,795M1465.4,790L1465.4,795M1490,790L1490,799.5"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="610" y="120" width="380" height="200" rx="14"/>
+<rect x="170" y="500" width="230" height="140" rx="10"/>
+<path d="M144,646L426,646L444,668L126,668Z"/>
+<rect x="1190" y="470" width="230" height="190" rx="14"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="610" y1="164" x2="990" y2="164"/>
+<path d="M650,190L678.1,190L688,199.9L688,240L650,240ZM678.1,190L678.1,199.9L688,199.9"/>
+<path d="M700,190L728.1,190L738,199.9L738,240L700,240ZM728.1,190L728.1,199.9L738,199.9"/>
+<path d="M750,190L778.1,190L788,199.9L788,240L750,240ZM778.1,190L778.1,199.9L788,199.9"/>
+<path d="M846,190L874.1,190L884,199.9L884,240L846,240ZM874.1,190L874.1,199.9L884,199.9"/>
+<path d="M896,190L924.1,190L934,199.9L934,240L896,240ZM924.1,190L924.1,199.9L934,199.9"/>
+<path d="M650,270L702.1,270"/>
+<path d="M846,270L885.7,270"/>
+<path d="M196,534L212,548L196,562"/>
+<path d="M226,548L343.5,548M226,572L363.6,572M226,596L297.7,596"/>
+<line x1="1190" y1="510" x2="1420" y2="510"/>
+<circle cx="1394" cy="490" r="6"/>
+<rect x="1214" y="530" width="120" height="26" rx="4"/>
+<rect x="1214" y="568" width="120" height="26" rx="4"/>
+<rect x="1214" y="614" width="36" height="26" rx="4"/>
+<path d="M1216,624L1224,616M1216,632.5L1232.5,616M1219,638L1241,616M1227.5,638L1248,617.5M1236,638L1248,626M1244.5,638L1248,634.5"/>
+<rect x="1262" y="614" width="36" height="26" rx="4"/>
+<path d="M1264,624L1272,616M1264,632.5L1280.5,616M1267,638L1289,616M1275.5,638L1296,617.5M1284,638L1296,626M1292.5,638L1296,634.5"/>
+<rect x="1310" y="614" width="36" height="26" rx="4"/>
+<path d="M1312,624L1320,616M1312,632.5L1328.5,616M1315,638L1337,616M1323.5,638L1344,617.5M1332,638L1344,626M1340.5,638L1344,634.5"/>
+<rect x="1358" y="614" width="36" height="26" rx="4"/>
+<path d="M1360,624L1368,616M1360,632.5L1376.5,616M1363,638L1385,616M1371.5,638L1392,617.5M1380,638L1392,626M1388.5,638L1392,634.5"/>
+<path d="M1150,430L1164,430M1175,430L1189,430M1200,430L1214,430M1225,430L1239,430M1250,430L1264,430M1275,430L1289,430M1300,430L1314,430M1325,430L1339,430M1350,430L1364,430M1375,430L1389,430M1400,430L1414,430M1425,430L1439,430M1450,430L1460,430"/>
+<path d="M1460,430L1460,444M1460,455L1460,469M1460,480L1460,494M1460,505L1460,519M1460,530L1460,544M1460,555L1460,569M1460,580L1460,594M1460,605L1460,619M1460,630L1460,644M1460,655L1460,669M1460,680L1460,694"/>
+<path d="M1460,700L1446,700M1435,700L1421,700M1410,700L1396,700M1385,700L1371,700M1360,700L1346,700M1335,700L1321,700M1310,700L1296,700M1285,700L1271,700M1260,700L1246,700M1235,700L1221,700M1210,700L1196,700M1185,700L1171,700M1160,700L1150,700"/>
+<path d="M1150,700L1150,686M1150,675L1150,661M1150,650L1150,636M1150,625L1150,611M1150,600L1150,586M1150,575L1150,561M1150,550L1150,536M1150,525L1150,511M1150,500L1150,486M1150,475L1150,461M1150,450L1150,436"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M295,478Q295,280 596,280M581.9,285.1L596,280L581.9,274.9"/>
+<path d="M1295,416Q1295,280 1004,280M1018.1,274.9L1004,280L1018.1,285.1"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="800" y="150" text-anchor="middle" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SHARED QUEUE</text>
+<text x="650" y="302" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">JOBS</text>
+<text x="846" y="302" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RESULTS</text>
+<text x="285" y="712" text-anchor="middle" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONTROLLER</text>
+<text x="285" y="746" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">alice, signs the jobs</text>
+<text x="1305" y="742" text-anchor="middle" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONTROLLED NODE</text>
+<text x="1305" y="776" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">box, no port open</text>
+</g>
+<g class="K K-no" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M470,590L484,590M495,590L509,590M520,590L534,590M545,590L559,590M570,590L584,590M595,590L609,590M620,590L634,590M645,590L659,590M670,590L684,590M695,590L709,590M720,590L734,590M745,590L759,590M770,590L784,590M795,590L809,590M820,590L834,590M845,590L859,590M870,590L884,590M895,590L909,590M920,590L934,590M945,590L959,590M970,590L984,590M995,590L1009,590M1020,590L1034,590M1045,590L1059,590M1070,590L1084,590M1095,590L1109,590M1120,590L1128,590"/>
+<path d="M1115.8,594.5L1128,590L1115.8,585.5M482.2,585.5L470,590L482.2,594.5"/>
+<path d="M779,570L819,610M819,570L779,610"/>
+<text x="799" y="642" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NEITHER CALLS THE OTHER</text>
+</g>
+<g class="K K-git" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="250" cy="142" r="11"/>
+<circle cx="320" cy="142" r="11"/>
+<circle cx="390" cy="142" r="11"/>
+<line x1="261" y1="142" x2="309" y2="142"/>
+<line x1="331" y1="142" x2="379" y2="142"/>
+<path d="M320,153Q320,194 370,194"/>
+<circle cx="381" cy="194" r="11"/>
+<text x="320" y="246" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A GIT REPOSITORY</text>
+<text x="320" y="274" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">any host, kept private</text>
+</g>
+<g class="K K-dir" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1250,138.6L1250,202L1350,202L1350,138.6L1290.6,138.6L1282,130L1258,130Q1250,130 1250,138Z"/>
+<path d="M1268,168L1323.8,168M1268,184L1298.4,184"/>
+<text x="1300" y="246" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OR A FOLDER</text>
+<text x="1300" y="274" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">disk, shared mount, synced</text>
+</g>
+<g class="K K-poll" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1520" cy="322" r="34"/>
+<path d="M1547,322L1554,322M1543.4,335.5L1549.4,339M1533.5,345.4L1537,351.4M1520,349L1520,356M1506.5,345.4L1503,351.4M1496.6,335.5L1490.6,339M1493,322L1486,322M1496.6,308.5L1490.6,305M1506.5,298.6L1503,292.6M1520,295L1520,288M1533.5,298.6L1537,292.6M1543.4,308.5L1549.4,305"/>
+<path d="M1520,322L1520,298M1520,322L1536,331"/>
+<path d="M1472,304A48,48 0 0 1 1524,274M1514.4,277L1524,274L1514.8,270.1"/>
+<text x="1520" y="396" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EVERY 15 S</text>
+</g>
+<g class="K K-outlbl" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="380" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONNECTS OUT</text>
+<text x="1220" y="380" text-anchor="end" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONNECTS OUT</text>
+<text x="380" y="412" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">pull, then push</text>
+<text x="1220" y="412" text-anchor="end" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">pull, then push</text>
+</g>
+<g class="K K-foot" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="842" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">The queue only moves files. It never decides what runs.</text>
+</g>
+</svg>

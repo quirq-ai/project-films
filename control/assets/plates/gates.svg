@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="gates" aria-label="The node's five questions before anything runs">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M90,380L116,380M122,380L126,380M132,380L158,380M164,380L168,380M174,380L200,380M206,380L210,380M216,380L242,380M248,380L252,380M258,380L284,380M290,380L294,380M300,380L326,380M332,380L336,380M342,380L368,380M374,380L378,380M384,380L410,380M416,380L420,380M426,380L452,380M458,380L462,380M468,380L494,380M500,380L504,380M510,380L536,380M542,380L546,380M552,380L578,380M584,380L588,380M594,380L620,380M626,380L630,380M636,380L662,380M668,380L672,380M678,380L704,380M710,380L714,380M720,380L746,380M752,380L756,380M762,380L788,380M794,380L798,380M804,380L830,380M836,380L840,380M846,380L872,380M878,380L882,380M888,380L914,380M920,380L924,380M930,380L956,380M962,380L966,380M972,380L998,380M1004,380L1008,380M1014,380L1040,380M1046,380L1050,380M1056,380L1082,380M1088,380L1092,380M1098,380L1124,380M1130,380L1134,380M1140,380L1166,380M1172,380L1176,380M1182,380L1208,380M1214,380L1218,380M1224,380L1250,380M1256,380L1260,380M1266,380L1292,380M1298,380L1302,380M1308,380L1334,380M1340,380L1344,380M1350,380L1376,380M1382,380L1386,380M1392,380L1418,380M1424,380L1428,380M1434,380L1460,380M1466,380L1470,380M1476,380L1502,380M1508,380L1510,380"/>
+<line x1="110" y1="732" x2="1490" y2="732"/>
+<path d="M110,732L110,741.5M134.6,732L134.6,737M159.3,732L159.3,737M183.9,732L183.9,737M208.6,732L208.6,741.5M233.2,732L233.2,737M257.9,732L257.9,737M282.5,732L282.5,737M307.1,732L307.1,741.5M331.8,732L331.8,737M356.4,732L356.4,737M381.1,732L381.1,737M405.7,732L405.7,741.5M430.4,732L430.4,737M455,732L455,737M479.6,732L479.6,737M504.3,732L504.3,741.5M528.9,732L528.9,737M553.6,732L553.6,737M578.2,732L578.2,737M602.9,732L602.9,741.5M627.5,732L627.5,737M652.1,732L652.1,737M676.8,732L676.8,737M701.4,732L701.4,741.5M726.1,732L726.1,737M750.7,732L750.7,737M775.4,732L775.4,737M800,732L800,741.5M824.6,732L824.6,737M849.3,732L849.3,737M873.9,732L873.9,737M898.6,732L898.6,741.5M923.2,732L923.2,737M947.9,732L947.9,737M972.5,732L972.5,737M997.1,732L997.1,741.5M1021.8,732L1021.8,737M1046.4,732L1046.4,737M1071.1,732L1071.1,737M1095.7,732L1095.7,741.5M1120.4,732L1120.4,737M1145,732L1145,737M1169.6,732L1169.6,737M1194.3,732L1194.3,741.5M1218.9,732L1218.9,737M1243.6,732L1243.6,737M1268.2,732L1268.2,737M1292.9,732L1292.9,741.5M1317.5,732L1317.5,737M1342.1,732L1342.1,737M1366.8,732L1366.8,737M1391.4,732L1391.4,741.5M1416.1,732L1416.1,737M1440.7,732L1440.7,737M1465.4,732L1465.4,737M1490,732L1490,741.5"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100,324L162.2,324L184,345.8L184,432L100,432ZM162.2,324L162.2,345.8L184,345.8"/>
+<line x1="200" y1="380" x2="284" y2="380"/>
+<line x1="376" y1="380" x2="509" y2="380"/>
+<line x1="601" y1="380" x2="734" y2="380"/>
+<line x1="826" y1="380" x2="959" y2="380"/>
+<line x1="1051" y1="380" x2="1184" y2="380"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M116,362L159.3,362M116,378L162,378M116,394L139.4,394"/>
+<circle cx="170" cy="416" r="12"/>
+<path d="M164,416L168,421L176,411"/>
+<path d="M434.5,370L446.5,380L434.5,390"/>
+<path d="M659.5,370L671.5,380L659.5,390"/>
+<path d="M884.5,370L896.5,380L884.5,390"/>
+<path d="M1109.5,370L1121.5,380L1109.5,390"/>
+<path d="M250,370L262,380L250,390"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1276,380L1408,380M1395.8,384.5L1408,380L1395.8,375.5"/>
+<circle cx="1452" cy="380" r="34"/>
+<path d="M1443,365L1467,380L1443,395Z"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="142" y="480" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A SIGNED JOB</text>
+</g>
+<g class="K K-1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="290" y1="300" x2="290" y2="460"/>
+<line x1="370" y1="300" x2="370" y2="460"/>
+<line x1="278" y1="300" x2="382" y2="300"/>
+<circle cx="330" cy="128" r="19"/>
+<text x="330" y="135" text-anchor="middle" font-size="19" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<path d="M330,464L330,640M326.2,629.7L330,640L333.8,629.7"/>
+<text x="330" y="678" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SKIPPED</text>
+<text x="330" y="186" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RUN BEFORE?</text>
+<text x="330" y="220" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">at most once</text>
+</g>
+<g class="K K-2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="515" y1="300" x2="515" y2="460"/>
+<line x1="595" y1="300" x2="595" y2="460"/>
+<line x1="503" y1="300" x2="607" y2="300"/>
+<circle cx="555" cy="128" r="19"/>
+<text x="555" y="135" text-anchor="middle" font-size="19" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<path d="M555,464L555,640M551.2,629.7L555,640L558.8,629.7"/>
+<text x="555" y="678" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REJECTED</text>
+<text x="555" y="186" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SIGNED BY A</text>
+<text x="555" y="212" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TRUSTED KEY?</text>
+<text x="555" y="246" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and meant</text>
+<text x="555" y="269" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">for this node</text>
+</g>
+<g class="K K-3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="740" y1="300" x2="740" y2="460"/>
+<line x1="820" y1="300" x2="820" y2="460"/>
+<line x1="728" y1="300" x2="832" y2="300"/>
+<circle cx="780" cy="128" r="19"/>
+<text x="780" y="135" text-anchor="middle" font-size="19" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<path d="M780,464L780,640M776.2,629.7L780,640L783.8,629.7"/>
+<text x="780" y="678" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REJECTED</text>
+<text x="780" y="186" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STILL FRESH?</text>
+<text x="780" y="220" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">not expired,</text>
+<text x="780" y="243" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">not future-dated</text>
+</g>
+<g class="K K-4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="965" y1="300" x2="965" y2="460"/>
+<line x1="1045" y1="300" x2="1045" y2="460"/>
+<line x1="953" y1="300" x2="1057" y2="300"/>
+<circle cx="1005" cy="128" r="19"/>
+<text x="1005" y="135" text-anchor="middle" font-size="19" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<path d="M1005,464L1005,640M1001.2,629.7L1005,640L1008.8,629.7"/>
+<text x="1005" y="678" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CANCELLED</text>
+<text x="1005" y="186" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CANCELLED?</text>
+<text x="1005" y="220" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">by a signed</text>
+<text x="1005" y="243" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">cancel</text>
+</g>
+<g class="K K-5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1190" y1="300" x2="1190" y2="460"/>
+<line x1="1270" y1="300" x2="1270" y2="460"/>
+<line x1="1178" y1="300" x2="1282" y2="300"/>
+<circle cx="1230" cy="128" r="19"/>
+<text x="1230" y="135" text-anchor="middle" font-size="19" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5</text>
+<path d="M1230,464L1230,640M1226.2,629.7L1230,640L1233.8,629.7"/>
+<text x="1230" y="678" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REJECTED</text>
+<text x="1230" y="186" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ALLOWED BY</text>
+<text x="1230" y="212" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ITS POLICY?</text>
+<text x="1230" y="246" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a rule must</text>
+<text x="1230" y="269" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">name it</text>
+</g>
+<g class="K K-stop" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="780" y="772" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STOPPED HERE, NOTHING RUNS</text>
+<text x="780" y="808" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and a rejected job still gets a signed result, with the reason</text>
+</g>
+<g class="K K-run" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="1452" y="454" text-anchor="middle" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RUN</text>
+</g>
+</svg>

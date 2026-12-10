@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="back" aria-label="The answer comes back through the queue, signed by the node, and the controller checks it">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="110" y1="560" x2="1490" y2="560"/>
+<path d="M110,560L110,569.5M134.6,560L134.6,565M159.3,560L159.3,565M183.9,560L183.9,565M208.6,560L208.6,569.5M233.2,560L233.2,565M257.9,560L257.9,565M282.5,560L282.5,565M307.1,560L307.1,569.5M331.8,560L331.8,565M356.4,560L356.4,565M381.1,560L381.1,565M405.7,560L405.7,569.5M430.4,560L430.4,565M455,560L455,565M479.6,560L479.6,565M504.3,560L504.3,569.5M528.9,560L528.9,565M553.6,560L553.6,565M578.2,560L578.2,565M602.9,560L602.9,569.5M627.5,560L627.5,565M652.1,560L652.1,565M676.8,560L676.8,565M701.4,560L701.4,569.5M726.1,560L726.1,565M750.7,560L750.7,565M775.4,560L775.4,565M800,560L800,569.5M824.6,560L824.6,565M849.3,560L849.3,565M873.9,560L873.9,565M898.6,560L898.6,569.5M923.2,560L923.2,565M947.9,560L947.9,565M972.5,560L972.5,565M997.1,560L997.1,569.5M1021.8,560L1021.8,565M1046.4,560L1046.4,565M1071.1,560L1071.1,565M1095.7,560L1095.7,569.5M1120.4,560L1120.4,565M1145,560L1145,565M1169.6,560L1169.6,565M1194.3,560L1194.3,569.5M1218.9,560L1218.9,565M1243.6,560L1243.6,565M1268.2,560L1268.2,565M1292.9,560L1292.9,569.5M1317.5,560L1317.5,565M1342.1,560L1342.1,565M1366.8,560L1366.8,565M1391.4,560L1391.4,569.5M1416.1,560L1416.1,565M1440.7,560L1440.7,565M1465.4,560L1465.4,565M1490,560L1490,569.5"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="610" y="110" width="380" height="190" rx="14"/>
+<rect x="160" y="384" width="220" height="128" rx="10"/>
+<path d="M136,518L404,518L420,538L120,538Z"/>
+<rect x="1230" y="364" width="220" height="170" rx="14"/>
+<path d="M1234,176L1296.2,176L1318,197.8L1318,286L1234,286ZM1296.2,176L1296.2,197.8L1318,197.8"/>
+<path d="M1362,176L1424.2,176L1446,197.8L1446,286L1362,286ZM1424.2,176L1424.2,197.8L1446,197.8"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="610" y1="154" x2="990" y2="154"/>
+<path d="M650,178L678.1,178L688,187.9L688,228L650,228ZM678.1,178L678.1,187.9L688,187.9"/>
+<path d="M700,178L728.1,178L738,187.9L738,228L700,228ZM728.1,178L728.1,187.9L738,187.9"/>
+<path d="M750,178L778.1,178L788,187.9L788,228L750,228ZM778.1,178L778.1,187.9L788,187.9"/>
+<path d="M846,178L874.1,178L884,187.9L884,228L846,228ZM874.1,178L874.1,187.9L884,187.9"/>
+<path d="M896,178L924.1,178L934,187.9L934,228L896,228ZM924.1,178L924.1,187.9L934,187.9"/>
+<path d="M184,416L200,430L184,444"/>
+<path d="M214,430L323.1,430M214,452L341.8,452M214,474L280.6,474"/>
+<line x1="1230" y1="404" x2="1450" y2="404"/>
+<circle cx="1424" cy="384" r="6"/>
+<rect x="1254" y="424" width="120" height="26" rx="4"/>
+<rect x="1254" y="462" width="120" height="26" rx="4"/>
+<rect x="1254" y="500" width="36" height="22" rx="4"/>
+<path d="M1256,509.5L1263.5,502M1256,518L1272,502M1262.5,520L1280.5,502M1271,520L1288,503M1279.5,520L1288,511.5M1288,520L1288,520"/>
+<rect x="1302" y="500" width="36" height="22" rx="4"/>
+<path d="M1304,509.5L1311.5,502M1304,518L1320,502M1310.5,520L1328.5,502M1319,520L1336,503M1327.5,520L1336,511.5M1336,520L1336,520"/>
+<rect x="1350" y="500" width="36" height="22" rx="4"/>
+<path d="M1352,509.5L1359.5,502M1352,518L1368,502M1358.5,520L1376.5,502M1367,520L1384,503M1375.5,520L1384,511.5M1384,520L1384,520"/>
+<rect x="1398" y="500" width="36" height="22" rx="4"/>
+<path d="M1400,509.5L1407.5,502M1400,518L1416,502M1406.5,520L1424.5,502M1415,520L1432,503M1423.5,520L1432,511.5M1432,520L1432,520"/>
+<path d="M1248,216L1298.4,216M1248,232L1295.7,232M1248,248L1266.7,248"/>
+<path d="M1376,216L1427.7,216M1376,230L1420.5,230M1376,244L1420.8,244M1376,258L1394.5,258"/>
+<path d="M1340,358L1340,304M1343.4,313.4L1340,304L1336.6,313.4"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1312" cy="276" r="22"/>
+<path d="M1302,277L1309,284L1323,268"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="800" y="140" text-anchor="middle" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SHARED QUEUE</text>
+<text x="650" y="268" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">JOBS</text>
+<text x="846" y="268" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RESULTS</text>
+<text x="270" y="606" text-anchor="middle" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONTROLLER</text>
+<text x="270" y="640" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">alice</text>
+<text x="1340" y="606" text-anchor="middle" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONTROLLED NODE</text>
+<text x="1340" y="640" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">box</text>
+<text x="1276" y="160" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RESULT</text>
+<text x="1404" y="160" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LOG</text>
+<text x="1216" y="260" text-anchor="end" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SIGNED BY</text>
+<text x="1216" y="282" text-anchor="end" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE NODE</text>
+</g>
+<g class="K K-back" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1220,216L1006,216M1019.2,211.2L1006,216L1019.2,220.8"/>
+<path d="M594,216Q270,216 270,364M265.2,350.8L270,364L274.8,350.8"/>
+<text x="480" y="198" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE ANSWER</text>
+</g>
+<g class="K K-checks" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="444" y="374" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE CONTROLLER CHECKS</text>
+<rect x="444" y="389" width="20" height="20" rx="4"/>
+<path d="M448,399L453,405L461,393"/>
+<text x="478" y="406" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SIGNED BY THE NODE'S KEY</text>
+<rect x="444" y="427" width="20" height="20" rx="4"/>
+<path d="M448,437L453,443L461,431"/>
+<text x="478" y="444" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NODE AND ID MATCH</text>
+<rect x="444" y="465" width="20" height="20" rx="4"/>
+<path d="M448,475L453,481L461,469"/>
+<text x="478" y="482" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LOG MATCHES ITS DIGEST</text>
+<rect x="444" y="503" width="20" height="20" rx="4"/>
+<path d="M448,513L453,519L461,507"/>
+<text x="478" y="520" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANSWERS THE JOB IT SENT</text>
+</g>
+<g class="K K-x" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M438,459L470,491M470,459L438,491"/>
+<path d="M474,475L746.4,475"/>
+</g>
+</svg>
