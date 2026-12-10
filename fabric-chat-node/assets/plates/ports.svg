@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="ports" aria-label="The node's ports: closed as it comes, three open with node.address">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M946,200L394,200Q380,200 380,214L380,746Q380,760 394,760L946,760"/>
+<path d="M946,200Q960,200 960,214"/>
+<path d="M960,746Q960,760 946,760"/>
+<path d="M960,214L960,349M960,383L960,459M960,493L960,569M960,603L960,746"/>
+<rect x="404" y="324" width="292" height="40" rx="6"/>
+<rect x="404" y="378" width="292" height="40" rx="6"/>
+<rect x="404" y="432" width="292" height="40" rx="6"/>
+<rect x="404" y="486" width="292" height="40" rx="6"/>
+<rect x="404" y="540" width="292" height="40" rx="6"/>
+<rect x="736" y="336" width="160" height="60" rx="8"/>
+<rect x="736" y="446" width="160" height="170" rx="8"/>
+<rect x="1330" y="334" width="190" height="64" rx="9"/>
+<rect x="1330" y="444" width="190" height="64" rx="9"/>
+<rect x="1330" y="554" width="190" height="64" rx="9"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M948,349L972,349M948,383L972,383"/>
+<path d="M948,459L972,459M948,493L972,493"/>
+<path d="M948,569L972,569M948,603L972,603"/>
+<line x1="404" y1="262" x2="936" y2="262"/>
+<path d="M664,338.5L672.5,330M664,347L681,330M664,355.4L689.4,330M669.9,358L690,337.9M678.4,358L690,346.4M686.9,358L690,354.9"/>
+<path d="M664,392.5L672.5,384M664,401L681,384M664,409.4L689.4,384M669.9,412L690,391.9M678.4,412L690,400.4M686.9,412L690,408.9"/>
+<path d="M664,446.5L672.5,438M664,455L681,438M664,463.4L689.4,438M669.9,466L690,445.9M678.4,466L690,454.4M686.9,466L690,462.9"/>
+<path d="M664,500.5L672.5,492M664,509L681,492M664,517.4L689.4,492M669.9,520L690,499.9M678.4,520L690,508.4M686.9,520L690,516.9"/>
+<path d="M664,554.5L672.5,546M664,563L681,546M664,571.4L689.4,546M669.9,574L690,553.9M678.4,574L690,562.4M686.9,574L690,570.9"/>
+<line x1="896" y1="366" x2="946" y2="366"/>
+<line x1="896" y1="476" x2="946" y2="476"/>
+<line x1="896" y1="586" x2="946" y2="586"/>
+<path d="M1350,358L1352,358M1350,376L1352,376M1372,358L1490,358M1372,376L1460,376"/>
+<path d="M1350,468L1352,468M1350,486L1352,486M1372,468L1490,468M1372,486L1460,486"/>
+<path d="M1350,578L1352,578M1350,596L1352,596M1372,578L1490,578M1372,596L1460,596"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="404" y="244" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ASTER LABS' SERVER</text>
+<text x="404" y="306" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NEVER OPENED</text>
+<text x="418" y="350" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7054 · CA</text>
+<text x="418" y="404" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5984 · COUCHDB</text>
+<text x="418" y="458" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7053 · ORDERER ADMIN</text>
+<text x="418" y="512" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">9443 · ORDERER STATUS</text>
+<text x="418" y="566" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">8080 · THE APP</text>
+<text x="404" y="638" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">./chat never opens these</text>
+<text x="736" y="306" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE NODE</text>
+<text x="816" y="372" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PEER</text>
+<text x="816" y="537" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ORDERER</text>
+<text x="1425" y="292" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OTHER COMPANIES' SERVERS</text>
+</g>
+<g class="K K-wall" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M986,219.1L991.1,214M986,230.4L1002.4,214M986,241.7L1013.7,214M986,253.1L1014,225.1M986,264.4L1014,236.4M986,275.7L1014,247.7M986,287L1014,259M986,298.3L1014,270.3M986,309.6L1014,281.6M986,320.9L1014,292.9M986,332.3L1014,304.3M986,343.6L1014,315.6M986,354.9L1014,326.9M986,366.2L1014,338.2M986,377.5L1014,349.5M986,388.8L1014,360.8M986,400.1L1014,372.1M986,411.5L1014,383.5M986,422.8L1014,394.8M986,434.1L1014,406.1M986,445.4L1014,417.4M986,456.7L1014,428.7M986,468L1014,440M986,479.3L1014,451.3M986,490.7L1014,462.7M986,502L1014,474M986,513.3L1014,485.3M986,524.6L1014,496.6M986,535.9L1014,507.9M986,547.2L1014,519.2M986,558.5L1014,530.5M986,569.8L1014,541.8M986,581.2L1014,553.2M986,592.5L1014,564.5M986,603.8L1014,575.8M986,615.1L1014,587.1M986,626.4L1014,598.4M986,637.7L1014,609.7M986,649L1014,621M986,660.4L1014,632.4M986,671.7L1014,643.7M986,683L1014,655M986,694.3L1014,666.3M986,705.6L1014,677.6M986,716.9L1014,688.9M986,728.2L1014,700.2M986,739.6L1014,711.6M990.9,746L1014,722.9M1002.2,746L1014,734.2M1013.5,746L1014,745.5"/>
+<path d="M986,214L986,746M1014,214L1014,746"/>
+<text x="1000" y="778" text-anchor="middle" font-size="15" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLOSED</text>
+</g>
+<g class="K K-names" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="64" y="362" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THREE NAMES</text>
+<text x="64" y="404" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">chat.aster.example</text>
+<text x="64" y="444" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">peer.aster.example</text>
+<text x="64" y="484" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">orderer.aster.example</text>
+<path d="M318,386L326,386L326,492L318,492"/>
+<path d="M332,439L374,439M364.6,442.4L374,439L364.6,435.6"/>
+<text x="64" y="530" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">all three lead</text>
+<text x="64" y="556" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">to the same server</text>
+</g>
+<g class="K K-set" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="1086" y="690" text-anchor="start" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">company.json</text>
+<rect x="1080" y="704" width="452" height="50" rx="8"/>
+<text x="1100" y="736" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"node": { "address": "0.0.0.0" }</text>
+</g>
+<g class="K K-open" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1322,366L968,366M979.3,361.9L968,366L979.3,370.1"/>
+<path d="M1322,476L968,476M979.3,471.9L968,476L979.3,480.1"/>
+<path d="M1322,586L968,586M979.3,581.9L968,586L979.3,590.1"/>
+<text x="1030" y="352" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7051 · THE PEER</text>
+<text x="1030" y="462" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7050 · THE ORDERER</text>
+<text x="1030" y="572" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7055 · ORDERER TO ORDERER</text>
+</g>
+</svg>

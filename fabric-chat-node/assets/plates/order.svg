@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="order" aria-label="./chat up: two more files, then each part in order">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M640,130L640,156M640,162L640,166M640,172L640,198M640,204L640,208M640,214L640,240M640,246L640,250M640,256L640,282M640,288L640,292M640,298L640,324M640,330L640,334M640,340L640,366M640,372L640,376M640,382L640,408M640,414L640,418M640,424L640,450M640,456L640,460M640,466L640,492M640,498L640,502M640,508L640,534M640,540L640,544M640,550L640,576M640,582L640,586M640,592L640,618M640,624L640,628M640,634L640,660M640,666L640,670M640,676L640,702M640,708L640,712M640,718L640,744M640,750L640,754M640,760L640,786"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80,226.4L80,640L480,640L480,226.4L264.4,226.4L208,170L88,170Q80,170 80,178Z"/>
+<path d="M112,250L134.2,250L142,257.8L142,288L112,288ZM134.2,250L134.2,257.8L142,257.8"/>
+<path d="M112,312L134.2,312L142,319.8L142,350L112,350ZM134.2,312L134.2,319.8L142,319.8"/>
+<path d="M112,374L134.2,374L142,381.8L142,412L112,412ZM134.2,374L134.2,381.8L142,381.8"/>
+<circle cx="640" cy="165" r="12"/>
+<rect x="680" y="146" width="115" height="38" rx="7"/>
+<circle cx="640" cy="265" r="12"/>
+<rect x="680" y="246" width="54" height="38" rx="7"/>
+<rect x="746" y="246" width="115" height="38" rx="7"/>
+<circle cx="640" cy="365" r="12"/>
+<rect x="680" y="346" width="79" height="38" rx="7"/>
+<circle cx="640" cy="465" r="12"/>
+<rect x="680" y="446" width="79" height="38" rx="7"/>
+<rect x="771" y="446" width="115" height="38" rx="7"/>
+<rect x="898" y="446" width="140" height="38" rx="7"/>
+<circle cx="640" cy="565" r="12"/>
+<rect x="680" y="546" width="91" height="38" rx="7"/>
+<circle cx="640" cy="665" r="12"/>
+<rect x="680" y="646" width="91" height="38" rx="7"/>
+<rect x="783" y="646" width="67" height="38" rx="7"/>
+<circle cx="640" cy="765" r="12"/>
+<rect x="680" y="746" width="91" height="38" rx="7"/>
+<circle cx="100" cy="714" r="11"/>
+<circle cx="100" cy="754" r="11"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M486,236Q560,168 620,166M609.8,170.1L620,166L609.5,162.6"/>
+<path d="M628.3,262.3L637.3,253.3M628.2,267.4L642.4,253.2M629.7,271.1L646.1,254.7M631.9,273.9L648.9,256.9M635,275.9L650.9,260M639.1,277L652,264.1M645.4,275.7L650.7,270.4"/>
+<path d="M628.3,462.3L637.3,453.3M628.2,467.4L642.4,453.2M629.7,471.1L646.1,454.7M631.9,473.9L648.9,456.9M635,475.9L650.9,460M639.1,477L652,464.1M645.4,475.7L650.7,470.4"/>
+<path d="M628.3,662.3L637.3,653.3M628.2,667.4L642.4,653.2M629.7,671.1L646.1,654.7M631.9,673.9L648.9,656.9M635,675.9L650.9,660M639.1,677L652,664.1M645.4,675.7L650.7,670.4"/>
+<path d="M628.3,762.3L637.3,753.3M628.2,767.4L642.4,753.2M629.7,771.1L646.1,754.7M631.9,773.9L648.9,756.9M635,775.9L650.9,760M639.1,777L652,764.1M645.4,775.7L650.7,770.4"/>
+<path d="M637.3,213.5L640,221L642.7,213.5"/>
+<path d="M637.3,313.5L640,321L642.7,313.5"/>
+<path d="M637.3,413.5L640,421L642.7,413.5"/>
+<path d="M637.3,513.5L640,521L642.7,513.5"/>
+<path d="M637.3,613.5L640,621L642.7,613.5"/>
+<path d="M637.3,713.5L640,721L642.7,713.5"/>
+<path d="M89.2,751.8L97.8,743.2M89.3,756.7L102.7,743.3M90.9,760.2L106.2,744.9M93.4,762.8L108.8,747.4M96.8,764.5L110.5,750.8M101.6,764.9L110.9,755.6"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="84" y="150" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE FOLDER</text>
+<text x="160" y="276" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">company.json</text>
+<text x="160" y="338" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">chat</text>
+<text x="160" y="400" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">compose.yaml</text>
+<text x="500" y="262" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">./chat up</text>
+<text x="680" y="118" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">IN ORDER · EACH STEP CHECKED BEFORE THE NEXT</text>
+<text x="737.5" y="171.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PREPARE</text>
+<text x="707" y="271.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CA</text>
+<text x="803.5" y="271.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COUCHDB</text>
+<text x="719.5" y="371.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">INIT</text>
+<text x="719.5" y="471.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PEER</text>
+<text x="828.5" y="471.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ORDERER</text>
+<text x="968" y="471.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CHAINCODE</text>
+<text x="725.5" y="571.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SETUP</text>
+<text x="725.5" y="671.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AGENT</text>
+<text x="816.5" y="671.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">APP</text>
+<text x="725.5" y="771.5" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PROXY</text>
+<text x="124" y="720" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RUNS A FEW SECONDS, THEN STOPS</text>
+<text x="124" y="760" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STAYS UP</text>
+</g>
+<g class="K K-new" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="112" y1="436" x2="448" y2="436"/>
+<text x="112" y="462" text-anchor="start" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WRITTEN BY ./chat up</text>
+<path d="M112,482L134.2,482L142,489.8L142,520L112,520ZM134.2,482L134.2,489.8L142,489.8"/>
+<text x="160" y="508" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.env</text>
+<text x="222" y="508" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the settings</text>
+<path d="M112,548L134.2,548L142,555.8L142,586L112,586ZM134.2,548L134.2,555.8L142,555.8"/>
+<text x="160" y="574" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">compose.generated.yaml</text>
+<text x="160" y="604" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">what it opens to the outside</text>
+</g>
+<g class="K K-key" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="680" y="213" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the company's root key and certificate, the first time only</text>
+<g class="lead"><line x1="817" y1="165" x2="1370" y2="165"/></g>
+<g class="acc"><circle cx="1420" cy="165" r="10"/><path d="M1430,165L1462,165M1452,165L1452,173M1459,165L1459,175"/><text x="1440" y="211" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A ROOT KEY</text></g>
+</g>
+<g class="K K-cert" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="680" y="313" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the certificate authority, and the peer's database</text>
+<text x="680" y="413" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the nodes' certificates, the home workspace's first block</text>
+<g class="lead"><line x1="781" y1="365" x2="1370" y2="365"/></g>
+<g class="acc"><rect x="1410" y="347" width="56" height="36" rx="4"/><path d="M1418,357L1446,357M1418,366L1438,366"/><circle cx="1454" cy="373" r="8"/><path d="M1450,380L1447,391M1458,380L1461,391"/><text x="1440" y="411" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CERTIFICATES</text></g>
+</g>
+<g class="K K-ledger" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="680" y="513" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the node: the peer, the orderer and the chat's rules</text>
+<text x="680" y="613" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">joins the home workspace, a ledger only this company is on</text>
+<g class="lead"><line x1="793" y1="565" x2="1370" y2="565"/></g>
+<g class="acc"><rect x="1396" y="553" width="24" height="24" rx="3"/><rect x="1428" y="553" width="24" height="24" rx="3"/><rect x="1460" y="553" width="24" height="24" rx="3"/><path d="M1420,565L1428,565M1452,565L1460,565"/><text x="1440" y="611" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A LEDGER</text></g>
+</g>
+<g class="K K-app" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="680" y="713" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the chat app, and the agent that holds the node's admin key</text>
+<text x="680" y="813" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">HTTPS, only when company.json asks for it</text>
+<g class="lead"><line x1="872" y1="665" x2="1370" y2="665"/></g>
+<g class="acc"><path d="M1410,649L1470,649Q1476,649 1476,655L1476,673Q1476,679 1470,679L1432,679L1420,690L1422,679L1410,679Q1404,679 1404,673L1404,655Q1404,649 1410,649Z"/><text x="1440" y="711" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE APP</text></g>
+</g>
+</svg>

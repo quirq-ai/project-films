@@ -1,0 +1,997 @@
+{
+  "10": {
+    "text": "So far it has run on stand-in machines, not two real servers, and a company cannot yet leave a workspace.",
+    "said": "So far it has run on stand-in machines, not two real servers, and a company cannot yet leave a workspace.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.516,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "far",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "it",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "has",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "run",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "on",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "stand-in",
+        "start": 1.44,
+        "end": 2.08
+      },
+      {
+        "text": "machines,",
+        "start": 2.08,
+        "end": 3.04
+      },
+      {
+        "text": "not",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "two",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "real",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "servers,",
+        "start": 4.08,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "a",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "company",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "cannot",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "yet",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "leave",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "a",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "workspace.",
+        "start": 6.72,
+        "end": 7.44
+      }
+    ],
+    "heard": "So far it has run on stand in machines, not two real servers, and a company cannot yet leave a workspace."
+  },
+  "11": {
+    "text": "Three files, Docker, and a node of its own. Fabric Chat node: your company's Fabric Chat server.",
+    "said": "Three files, Docker, and a node of its own. Fabric Chat node: your company's Fabric Chat server.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.1,
+    "words": [
+      {
+        "text": "Three",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "files,",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "Docker,",
+        "start": 1.04,
+        "end": 1.68
+      },
+      {
+        "text": "and",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "a",
+        "start": 1.84,
+        "end": 1.92
+      },
+      {
+        "text": "node",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "of",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "its",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "own.",
+        "start": 2.56,
+        "end": 3.2
+      },
+      {
+        "text": "Fabric",
+        "start": 3.2,
+        "end": 3.84
+      },
+      {
+        "text": "Chat",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "node:",
+        "start": 4.32,
+        "end": 4.88
+      },
+      {
+        "text": "your",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "company's",
+        "start": 5.12,
+        "end": 5.68
+      },
+      {
+        "text": "Fabric",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "Chat",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "server.",
+        "start": 6.48,
+        "end": 6.88
+      }
+    ],
+    "heard": "Three files, Docker, and a node of its own. Fabric Chat Node, your company's Fabric Chat server."
+  },
+  "01": {
+    "text": "Three files and Docker give a company its own Fabric Chat server, and none of the three holds a secret.",
+    "said": "Three files and Docker give a company its own Fabric Chat server, and none of the three holds a secret.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.888,
+    "words": [
+      {
+        "text": "Three",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "files",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "and",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "Docker",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "give",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.16
+      },
+      {
+        "text": "company",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "its",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "own",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "Fabric",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "Chat",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "server,",
+        "start": 4,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "none",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "of",
+        "start": 5.2,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "three",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "holds",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "a",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "secret.",
+        "start": 6.24,
+        "end": 6.8
+      }
+    ],
+    "heard": "Three files and Docker give a company its own fabric chat server, and none of the three holds a secret."
+  },
+  "02": {
+    "text": "This is Fabric Chat node: a template a company uses to stand up its own node, and share workspaces with others.",
+    "said": "This is Fabric Chat node: a template a company uses to stand up its own node, and share workspaces with others.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.87,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "Fabric",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "Chat",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "node:",
+        "start": 1.52,
+        "end": 2.24
+      },
+      {
+        "text": "a",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "template",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "a",
+        "start": 3.04,
+        "end": 3.12
+      },
+      {
+        "text": "company",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "uses",
+        "start": 3.52,
+        "end": 3.92
+      },
+      {
+        "text": "to",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "stand",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "up",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "its",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "own",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "node,",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "and",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "share",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "workspaces",
+        "start": 6.24,
+        "end": 7.12
+      },
+      {
+        "text": "with",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "others.",
+        "start": 7.28,
+        "end": 7.76
+      }
+    ],
+    "heard": "This is Fabric Chat Node, a template a company uses to stand up its own node and share workspaces with others."
+  },
+  "04": {
+    "text": "A company fills in one file. Its ID and its node's names go into every certificate, so they can never change.",
+    "said": "A company fills in one file. Its ID and its node's names go into every certificate, so they can never change.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 8.2,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "company",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "fills",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "text": "in",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "one",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "file.",
+        "start": 1.76,
+        "end": 2.56
+      },
+      {
+        "text": "Its",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "ID",
+        "start": 2.96,
+        "end": 3.52
+      },
+      {
+        "text": "and",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "its",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "node's",
+        "start": 3.84,
+        "end": 4.4
+      },
+      {
+        "text": "names",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "text": "go",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "into",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "every",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "certificate,",
+        "start": 5.6,
+        "end": 6.56
+      },
+      {
+        "text": "so",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "they",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "can",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "never",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "change.",
+        "start": 7.52,
+        "end": 8.08
+      }
+    ],
+    "heard": "A company fills in one file. Its ID and its node's names go into every certificate, so they can never change."
+  },
+  "05": {
+    "text": "The chat command writes two more files, then starts each part in turn: a root key, certificates, a ledger, the app.",
+    "said": "The chat command writes two more files, then starts each part in turn: a root key, certificates, a ledger, the app.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.149,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "chat",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "command",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "writes",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "two",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "more",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "files,",
+        "start": 1.76,
+        "end": 2.48
+      },
+      {
+        "text": "then",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "starts",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "each",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "part",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "in",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "turn:",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "text": "a",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "root",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "key,",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "certificates,",
+        "start": 6.08,
+        "end": 6.88
+      },
+      {
+        "text": "a",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "ledger,",
+        "start": 7.04,
+        "end": 7.6
+      },
+      {
+        "text": "the",
+        "start": 7.6,
+        "end": 7.68
+      },
+      {
+        "text": "app.",
+        "start": 7.68,
+        "end": 8.08
+      }
+    ],
+    "heard": "The chat command writes two more files, then starts each part in turn. A root key, certificates, a ledger, the app."
+  },
+  "06": {
+    "text": "Every key and password is made on the server and kept in Docker volumes. The folder holds settings, nothing secret.",
+    "said": "Every key and password is made on the server and kept in Docker volumes. The folder holds settings, nothing secret.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.284,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "key",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "and",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "password",
+        "start": 0.88,
+        "end": 1.44
+      },
+      {
+        "text": "is",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "made",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "on",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "server",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "and",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "kept",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "in",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "Docker",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "volumes.",
+        "start": 4.08,
+        "end": 5.04
+      },
+      {
+        "text": "The",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "folder",
+        "start": 5.2,
+        "end": 5.76
+      },
+      {
+        "text": "holds",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "settings,",
+        "start": 6.24,
+        "end": 7.04
+      },
+      {
+        "text": "nothing",
+        "start": 7.04,
+        "end": 7.6
+      },
+      {
+        "text": "secret.",
+        "start": 7.6,
+        "end": 8.16
+      }
+    ],
+    "heard": "Every key and password is made on the server and kept in Docker volumes. The folder holds settings, nothing secret."
+  },
+  "08": {
+    "text": "As it comes, the node is closed to every other server. Point three names to it, and one setting opens three ports.",
+    "said": "As it comes, the node is closed to every other server. Point three names to it, and one setting opens three ports.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.101,
+    "words": [
+      {
+        "text": "As",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "it",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "comes,",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "node",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "is",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "closed",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "to",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "every",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "other",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "server.",
+        "start": 2.96,
+        "end": 3.76
+      },
+      {
+        "text": "Point",
+        "start": 3.76,
+        "end": 4.32
+      },
+      {
+        "text": "three",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "names",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "to",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "it,",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "and",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "one",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "setting",
+        "start": 6.08,
+        "end": 6.64
+      },
+      {
+        "text": "opens",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "three",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "text": "ports.",
+        "start": 7.52,
+        "end": 8
+      }
+    ],
+    "heard": "As it comes, the node is closed to every other server. Point three names to it, and one setting opens three ports."
+  },
+  "09": {
+    "text": "Administrators swap cards and compare fingerprints. Then the invited node joins only if the first block matches the cards.",
+    "said": "Administrators swap cards and compare fingerprints. Then the invited node joins only if the first block matches the cards.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 9.235,
+    "words": [
+      {
+        "text": "Administrators",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "text": "swap",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "cards",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "and",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "compare",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "fingerprints.",
+        "start": 2.72,
+        "end": 4
+      },
+      {
+        "text": "Then",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "invited",
+        "start": 4.64,
+        "end": 5.28
+      },
+      {
+        "text": "node",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "joins",
+        "start": 5.76,
+        "end": 6.4
+      },
+      {
+        "text": "only",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "if",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "the",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "first",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "block",
+        "start": 7.44,
+        "end": 7.92
+      },
+      {
+        "text": "matches",
+        "start": 7.92,
+        "end": 8.32
+      },
+      {
+        "text": "the",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "cards.",
+        "start": 8.48,
+        "end": 8.96
+      }
+    ],
+    "heard": "Administrators swap cards and compare fingerprints. Then the invited node joins only if the first block matches the cards."
+  }
+}

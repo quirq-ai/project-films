@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="volumes" aria-label="Where every key is kept: the server's volumes, and the folder">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="120" width="960" height="700" rx="14"/>
+<ellipse cx="200" cy="232" rx="54" ry="15"/>
+<path d="M146,232L146,304A54 15 0 0 0 254,304L254,232"/>
+<ellipse cx="430" cy="232" rx="54" ry="15"/>
+<path d="M376,232L376,304A54 15 0 0 0 484,304L484,232"/>
+<ellipse cx="660" cy="232" rx="54" ry="15"/>
+<path d="M606,232L606,304A54 15 0 0 0 714,304L714,232"/>
+<ellipse cx="890" cy="232" rx="54" ry="15"/>
+<path d="M836,232L836,304A54 15 0 0 0 944,304L944,232"/>
+<ellipse cx="200" cy="427" rx="54" ry="15"/>
+<path d="M146,427L146,499A54 15 0 0 0 254,499L254,427"/>
+<ellipse cx="430" cy="427" rx="54" ry="15"/>
+<path d="M376,427L376,499A54 15 0 0 0 484,499L484,427"/>
+<ellipse cx="660" cy="427" rx="54" ry="15"/>
+<path d="M606,427L606,499A54 15 0 0 0 714,499L714,427"/>
+<ellipse cx="890" cy="427" rx="54" ry="15"/>
+<path d="M836,427L836,499A54 15 0 0 0 944,499L944,427"/>
+<ellipse cx="200" cy="622" rx="54" ry="15"/>
+<path d="M146,622L146,694A54 15 0 0 0 254,694L254,622"/>
+<ellipse cx="430" cy="622" rx="54" ry="15"/>
+<path d="M376,622L376,694A54 15 0 0 0 484,694L484,622"/>
+<ellipse cx="660" cy="622" rx="54" ry="15"/>
+<path d="M606,622L606,694A54 15 0 0 0 714,694L714,622"/>
+<path d="M1144,327.6L1144,662L1544,662L1544,327.6L1317.6,327.6L1272,282L1152,282Q1144,282 1144,290Z"/>
+<path d="M1176,350L1193.8,350L1200,356.2L1200,381L1176,381ZM1193.8,350L1193.8,356.2L1200,356.2"/>
+<path d="M1176,408L1193.8,408L1200,414.2L1200,439L1176,439ZM1193.8,408L1193.8,414.2L1200,414.2"/>
+<path d="M1176,466L1193.8,466L1200,472.2L1200,497L1176,497ZM1193.8,466L1193.8,472.2L1200,472.2"/>
+<path d="M1176,524L1193.8,524L1200,530.2L1200,555L1176,555ZM1193.8,524L1193.8,530.2L1200,530.2"/>
+<path d="M1176,582L1193.8,582L1200,588.2L1200,613L1176,613ZM1193.8,582L1193.8,588.2L1200,588.2"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="100" y1="186" x2="1000" y2="186"/>
+<path d="M146,268A54 15 0 0 0 254,268"/>
+<path d="M376,268A54 15 0 0 0 484,268"/>
+<path d="M606,268A54 15 0 0 0 714,268"/>
+<path d="M836,268A54 15 0 0 0 944,268"/>
+<path d="M146,463A54 15 0 0 0 254,463"/>
+<path d="M376,463A54 15 0 0 0 484,463"/>
+<path d="M606,463A54 15 0 0 0 714,463"/>
+<path d="M836,463A54 15 0 0 0 944,463"/>
+<path d="M146,658A54 15 0 0 0 254,658"/>
+<path d="M376,658A54 15 0 0 0 484,658"/>
+<path d="M606,658A54 15 0 0 0 714,658"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="100" y="166" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE SERVER · ITS DOCKER VOLUMES</text>
+<text x="200" y="350" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ca</text>
+<text x="200" y="377" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the root key</text>
+<text x="430" y="350" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">node</text>
+<text x="430" y="377" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the nodes' keys</text>
+<text x="660" y="350" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">data</text>
+<text x="660" y="377" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">people's keys, locked</text>
+<text x="890" y="350" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app</text>
+<text x="890" y="377" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the key to those</text>
+<text x="200" y="545" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">proxy</text>
+<text x="200" y="572" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the HTTPS key</text>
+<text x="430" y="545" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">peer</text>
+<text x="430" y="572" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the ledger</text>
+<text x="660" y="545" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">orderer</text>
+<text x="660" y="572" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the ledger</text>
+<text x="890" y="545" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">couchdb</text>
+<text x="890" y="572" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">an index of it</text>
+<text x="200" y="740" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">rules</text>
+<text x="200" y="767" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">small settings</text>
+<text x="430" y="740" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">couchdb-config</text>
+<text x="430" y="767" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">small settings</text>
+<text x="660" y="740" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">desk</text>
+<text x="660" y="767" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">requests, emptied</text>
+<text x="1150" y="262" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE FOLDER</text>
+<text x="1216" y="372" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">company.json</text>
+<text x="1216" y="430" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">chat</text>
+<text x="1216" y="488" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">compose.yaml</text>
+<text x="1216" y="546" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.env</text>
+<text x="1216" y="604" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">compose.generated.yaml</text>
+</g>
+<g class="K K-keys" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g class="kk"><circle cx="180" cy="272" r="10"/><path d="M190,272L222,272M212,272L212,280M219,272L219,282"/></g>
+<g class="kk"><circle cx="410" cy="272" r="10"/><path d="M420,272L452,272M442,272L442,280M449,272L449,282"/></g>
+<g class="kk"><circle cx="640" cy="272" r="10"/><path d="M650,272L682,272M672,272L672,280M679,272L679,282"/></g>
+<g class="kk"><circle cx="870" cy="272" r="10"/><path d="M880,272L912,272M902,272L902,280M909,272L909,282"/></g>
+<g class="kk"><circle cx="180" cy="467" r="10"/><path d="M190,467L222,467M212,467L212,475M219,467L219,477"/></g>
+</g>
+<g class="K K-none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<g class="acc"><circle cx="1466" cy="702" r="10"/><path d="M1476,702L1508,702M1498,702L1498,710M1505,702L1505,712"/><path d="M1450,722L1522,680"/></g>
+<text x="1150" y="712" text-anchor="start" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">settings, nothing secret</text>
+<text x="1150" y="750" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">except a backup you ask for,</text>
+<text x="1150" y="778" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">locked with a passphrase</text>
+</g>
+</svg>

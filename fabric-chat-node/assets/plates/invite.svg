@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="invite" aria-label="Sharing a workspace: cards, fingerprints, an invitation and its check">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M210,312L210,338M210,344L210,348M210,354L210,380M210,386L210,390M210,396L210,422M210,428L210,432M210,438L210,464M210,470L210,474M210,480L210,506"/>
+<path d="M1390,312L1390,338M1390,344L1390,348M1390,354L1390,380M1390,386L1390,390M1390,396L1390,422M1390,428L1390,432M1390,438L1390,464M1390,470L1390,474M1390,480L1390,506"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="210" cy="212" r="16"/>
+<path d="M180,268C180,238 240,238 240,268"/>
+<rect x="130" y="520" width="160" height="92" rx="10"/>
+<circle cx="1390" cy="212" r="16"/>
+<path d="M1360,268C1360,238 1420,238 1420,268"/>
+<rect x="1310" y="520" width="160" height="92" rx="10"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150,548L152,548M170,548L266,548M150,584L152,584M170,584L246,584"/>
+<path d="M1330,548L1332,548M1350,548L1446,548M1330,584L1332,584M1350,584L1426,584"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="210" y="132" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ASTER LABS</text>
+<text x="210" y="162" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">starts the workspace</text>
+<text x="210" y="294" text-anchor="middle" font-size="13" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ADMINISTRATOR</text>
+<text x="210" y="640" text-anchor="middle" font-size="13" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ITS NODE</text>
+<text x="1390" y="132" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXAMPLE CO</text>
+<text x="1390" y="162" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">is invited</text>
+<text x="1390" y="294" text-anchor="middle" font-size="13" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ADMINISTRATOR</text>
+<text x="1390" y="640" text-anchor="middle" font-size="13" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ITS NODE</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="142" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 · SWAP CARDS</text>
+<path d="M262,200L560,200M740,200L1334,200M1322.7,204.1L1334,200L1322.7,195.9"/>
+<path d="M1300,300L1040,300M860,300L304,300M315.3,295.9L304,300L315.3,304.1"/>
+<rect x="560" y="156" width="180" height="96" rx="8"/>
+<text x="576" y="186" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ASTER LABS</text>
+<path d="M576,210L656,210M576,228L620.1,228"/>
+<circle cx="706" cy="222" r="13"/>
+<path d="M700,234L696,248M712,234L716,248"/>
+<rect x="860" y="252" width="180" height="96" rx="8"/>
+<text x="876" y="282" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXAMPLE CO</text>
+<path d="M876,306L957.4,306M876,324L912.8,324"/>
+<circle cx="1006" cy="318" r="13"/>
+<path d="M1000,330L996,344M1012,330L1016,344"/>
+<text x="800" y="384" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a name, a root certificate, where its nodes are</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="428" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 · COMPARE FINGERPRINTS, BY PHONE</text>
+<path d="M684,472.1A6 6 0 1 1 696,472.1"/><path d="M679,473.9A11 11 0 1 1 701,473.9"/><path d="M674,475.6A16 16 0 1 1 706,475.6"/><path d="M669,477.4A21 21 0 1 1 711,477.4"/>
+<path d="M770,478Q766,456 784,454L816,454Q834,456 830,478L818,478L814,467L786,467L782,478Z"/>
+<path d="M904,472.1A6 6 0 1 1 916,472.1"/><path d="M899,473.9A11 11 0 1 1 921,473.9"/><path d="M894,475.6A16 16 0 1 1 926,475.6"/><path d="M889,477.4A21 21 0 1 1 931,477.4"/>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="528" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 · THE INVITATION</text>
+<path d="M300,572L740,572M860,572L1298,572M1286.7,576.1L1298,572L1286.7,567.9"/>
+<rect x="740" y="540" width="120" height="66" rx="6"/>
+<path d="M740,540L800,578L860,540"/>
+<text x="800" y="644" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">its cards, and a first block</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="694" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4 · ITS NODE WORKS IT OUT FROM THE CARDS</text>
+<rect x="560" y="716" width="210" height="80" rx="8"/>
+<text x="578" y="748" text-anchor="start" font-size="14" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FIRST BLOCK</text>
+<text x="578" y="774" text-anchor="start" font-size="14" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">IN THE INVITATION</text>
+<rect x="830" y="716" width="210" height="80" rx="8"/>
+<text x="848" y="748" text-anchor="start" font-size="14" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FIRST BLOCK</text>
+<text x="848" y="774" text-anchor="start" font-size="14" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FROM THE CARDS</text>
+</g>
+<g class="K K-5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<g class="acc"><path d="M1050,756Q1286,756 1304,598M1307,610.6L1304,598L1298.2,609.6"/><text x="1092" y="800" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5 · JOINS</text></g>
+</g>
+<g class="K K-eq" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<g class="acc"><path d="M784,746L816,746M784,762L816,762"/></g>
+<g class="acc"><text x="800" y="832" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">these companies, each with one vote, and no others</text></g>
+</g>
+</svg>
