@@ -1,0 +1,1 @@
+error: invite code is invalid, used or expired

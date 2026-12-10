@@ -1,0 +1,9 @@
+network design-team · you are bob (100.64.0.2)
+connect: alice/web → localhost:8080
+connect: alice/assets → localhost:8081
+peers:
+  alice        online  direct
+peers:
+  (no other members yet)
+connect alice/web: context deadline exceeded
+connect alice/web: context deadline exceeded

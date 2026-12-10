@@ -1,0 +1,1192 @@
+{
+  "10": {
+    "text": "A shared folder can be read, but never written. Paths that try to climb out of it find nothing.",
+    "said": "A shared folder can be read, but never written. Paths that try to climb out of it find nothing.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 6.227,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "shared",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "folder",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "can",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "be",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "read,",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "but",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "never",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "written.",
+        "start": 2.64,
+        "end": 3.52
+      },
+      {
+        "text": "Paths",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "that",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "try",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "to",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "climb",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "out",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "of",
+        "start": 4.96,
+        "end": 5.04
+      },
+      {
+        "text": "it",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "find",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "nothing.",
+        "start": 5.6,
+        "end": 5.92
+      }
+    ],
+    "heard": "A shared folder can be read, but never written. Paths that try to climb out of it find nothing."
+  },
+  "12": {
+    "text": "Identity is checked three times: by the server before any change, by Headscale's policy, and by each peer on every connection.",
+    "said": "Identity is checked three times: by the server before any change, by Headscale's policy, and by each peer on every connection.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 9.036,
+    "words": [
+      {
+        "text": "Identity",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "checked",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "three",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "times:",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "by",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "the",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "server",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "before",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "any",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "change,",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "by",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "Headscale's",
+        "start": 4.96,
+        "end": 6
+      },
+      {
+        "text": "policy,",
+        "start": 6,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "by",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "each",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "peer",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "on",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "every",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "connection.",
+        "start": 8.24,
+        "end": 8.88
+      }
+    ],
+    "heard": "Identity is checked three times by the server before any change, by Headscales policy, and by each peer on every connection."
+  },
+  "13": {
+    "text": "When Alice kicks Bob out, his access ends in about a second, and his old invite cannot bring him back.",
+    "said": "When Alice kicks Bob out, his access ends in about a second, and his old invite cannot bring him back.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 7.101,
+    "words": [
+      {
+        "text": "When",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "Alice",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "kicks",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "Bob",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "out,",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "his",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "access",
+        "start": 2.32,
+        "end": 2.88
+      },
+      {
+        "text": "ends",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "in",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "about",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "second,",
+        "start": 3.92,
+        "end": 4.48
+      },
+      {
+        "text": "and",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "his",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "old",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "invite",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "cannot",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "bring",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "him",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "back.",
+        "start": 6.64,
+        "end": 6.96
+      }
+    ],
+    "heard": "When Alice kicks Bob out, his access ends in about a second, and his old invite cannot bring him back."
+  },
+  "14": {
+    "text": "Underneath, two Go programs and one JSON file, beside Headscale and its own relay, on one server.",
+    "said": "Underneath, two Go programs and one JSON file, beside Headscale and its own relay, on one server.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 7.587,
+    "words": [
+      {
+        "text": "Underneath,",
+        "start": 0,
+        "end": 0.96
+      },
+      {
+        "text": "two",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "Go",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "programs",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "and",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "one",
+        "start": 2.32,
+        "end": 2.4
+      },
+      {
+        "text": "JSON",
+        "start": 2.56,
+        "end": 3.52
+      },
+      {
+        "text": "file,",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "text": "beside",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "Headscale",
+        "start": 4.56,
+        "end": 5.36
+      },
+      {
+        "text": "and",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "its",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "own",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "relay,",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "on",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "one",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "server.",
+        "start": 6.96,
+        "end": 7.52
+      }
+    ],
+    "heard": "Underneath, two Go programs and one JSON file, beside Headscale and its own relay on one server."
+  },
+  "15": {
+    "text": "That is lan. Your port, your folder, your team, and no one else.",
+    "said": "That is lan. Your port, your folder, your team, and no one else.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 4.004,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "lan.",
+        "start": 0.32,
+        "end": 1.2
+      },
+      {
+        "text": "Your",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "port,",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "your",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "folder,",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "your",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "team,",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "and",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "no",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "one",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "else.",
+        "start": 3.52,
+        "end": 3.84
+      }
+    ],
+    "heard": "That is Lan, your port, your folder, your team, and no one else."
+  },
+  "01": {
+    "text": "Bob types localhost, and gets the dev server Alice is running.",
+    "said": "Bob types localhost, and gets the dev server Alice is running.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 4.468,
+    "words": [
+      {
+        "text": "Bob",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "types",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "localhost,",
+        "start": 0.88,
+        "end": 1.68
+      },
+      {
+        "text": "and",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "gets",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "the",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "dev",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "server",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "Alice",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "is",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "running.",
+        "start": 4,
+        "end": 4.4
+      }
+    ],
+    "heard": "Bob types localhost and gets the dev server Alice is running."
+  },
+  "02": {
+    "text": "This is lan: private networks for developers. Share a port or a folder, with nothing exposed to the internet.",
+    "said": "This is lan: private networks for developers. Share a port or a folder, with nothing exposed to the internet.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.478,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "lan:",
+        "start": 0.4,
+        "end": 1.36
+      },
+      {
+        "text": "private",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "networks",
+        "start": 1.76,
+        "end": 2.32
+      },
+      {
+        "text": "for",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "developers.",
+        "start": 2.48,
+        "end": 3.6
+      },
+      {
+        "text": "Share",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "a",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "port",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "or",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "a",
+        "start": 4.72,
+        "end": 4.8
+      },
+      {
+        "text": "folder,",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "with",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "nothing",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "exposed",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "to",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "the",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "internet.",
+        "start": 6.8,
+        "end": 7.36
+      }
+    ],
+    "heard": "This is LAN, private networks for developers. Share a port or a folder with nothing exposed to the internet."
+  },
+  "04": {
+    "text": "It starts with one command. Alice gets a network, and an invite for one person, good for a day.",
+    "said": "It starts with one command. Alice gets a network, and an invite for one person, good for a day.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 6.336,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "starts",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "with",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "one",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "command.",
+        "start": 1.04,
+        "end": 1.92
+      },
+      {
+        "text": "Alice",
+        "start": 1.92,
+        "end": 2.48
+      },
+      {
+        "text": "gets",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "a",
+        "start": 2.8,
+        "end": 2.88
+      },
+      {
+        "text": "network,",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "and",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "an",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "invite",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "for",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "one",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "person,",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "good",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "for",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "a",
+        "start": 5.76,
+        "end": 5.84
+      },
+      {
+        "text": "day.",
+        "start": 5.84,
+        "end": 6.24
+      }
+    ],
+    "heard": "It starts with one command. Alice gets a network and an invite for one person good for a day."
+  },
+  "05": {
+    "text": "Bob joins with the code. The server keeps only its hash, marks it used, and has Headscale mint a five minute key.",
+    "said": "Bob joins with the code. The server keeps only its hash, marks it used, and has Headscale mint a five minute key.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.405,
+    "words": [
+      {
+        "text": "Bob",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "joins",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "with",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "code.",
+        "start": 1.36,
+        "end": 2.08
+      },
+      {
+        "text": "The",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "server",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "keeps",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "only",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "its",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "hash,",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "marks",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "it",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "used,",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "and",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "has",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "Headscale",
+        "start": 5.92,
+        "end": 6.64
+      },
+      {
+        "text": "mint",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "a",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "five",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "minute",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "key.",
+        "start": 7.92,
+        "end": 8.32
+      }
+    ],
+    "heard": "Bob joins with the code. The server keeps only its hash, marks it used, and has Headscale Mint a five minute key."
+  },
+  "06": {
+    "text": "Each network is one group in Headscale's policy. Members reach each other, and no one else.",
+    "said": "Each network is one group in Headscale's policy. Members reach each other, and no one else.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.258,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "network",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "one",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "group",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "in",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "Headscale's",
+        "start": 1.52,
+        "end": 2.56
+      },
+      {
+        "text": "policy.",
+        "start": 2.56,
+        "end": 3.44
+      },
+      {
+        "text": "Members",
+        "start": 3.44,
+        "end": 4.08
+      },
+      {
+        "text": "reach",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "each",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "other,",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "no",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "one",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "else.",
+        "start": 5.68,
+        "end": 6.16
+      }
+    ],
+    "heard": "Each network is one group in head scales policy. Members reach each other, and no one else."
+  },
+  "08": {
+    "text": "Then each of them runs lan up. WireGuard starts inside the program itself: no root, and no system VPN.",
+    "said": "Then each of them runs lan up. WireGuard starts inside the program itself: no root, and no system VPN.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.546,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "each",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "of",
+        "start": 0.56,
+        "end": 0.64
+      },
+      {
+        "text": "them",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "runs",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "lan",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "up.",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "WireGuard",
+        "start": 2.32,
+        "end": 3.36
+      },
+      {
+        "text": "starts",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "inside",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "the",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "program",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "itself:",
+        "start": 4.8,
+        "end": 5.52
+      },
+      {
+        "text": "no",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "root,",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "no",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "system",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "VPN.",
+        "start": 7.68,
+        "end": 8.4
+      }
+    ],
+    "heard": "Then each of them runs LAN up. WireGuard starts inside the program itself. No root and no system VPN."
+  },
+  "09": {
+    "text": "Bob's local port leads through the tunnel, directly when it can, to Alice's machine and her dev server.",
+    "said": "Bob's local port leads through the tunnel, directly when it can, to Alice's machine and her dev server.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.101,
+    "words": [
+      {
+        "text": "Bob's",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "local",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "port",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "leads",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "through",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.08
+      },
+      {
+        "text": "tunnel,",
+        "start": 2.08,
+        "end": 2.72
+      },
+      {
+        "text": "directly",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "text": "when",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "it",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "can,",
+        "start": 3.76,
+        "end": 4.4
+      },
+      {
+        "text": "to",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "Alice's",
+        "start": 4.64,
+        "end": 5.36
+      },
+      {
+        "text": "machine",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "and",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "her",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "dev",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "server.",
+        "start": 6.56,
+        "end": 7.04
+      }
+    ],
+    "heard": "Bob's local port leads through the tunnel, directly when it can, to Alice's machine and her dev server."
+  }
+}

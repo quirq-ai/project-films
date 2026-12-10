@@ -1,0 +1,47 @@
+# LOCAL RUN only (the lan film). Everything on 127.0.0.1; no outside DERP map, no
+# update check, no log upload. __DIR__ is replaced by run.sh.
+server_url: http://127.0.0.1:28080
+listen_addr: 127.0.0.1:28080
+metrics_listen_addr: 127.0.0.1:29090
+grpc_listen_addr: 127.0.0.1:28450
+noise:
+  private_key_path: __DIR__/noise_private.key
+prefixes:
+  v4: 100.64.0.0/10
+  v6: fd7a:115c:a1e0::/48
+  allocation: sequential
+derp:
+  # The embedded relay, as deploy/headscale/config.yaml has it, but on 127.0.0.1 and plain
+  # HTTP (the peers get TS_DEBUG_USE_DERP_HTTP=1, since there is no TLS on loopback).
+  server:
+    enabled: true
+    region_id: 999
+    region_code: lan
+    region_name: lan relay
+    verify_clients: true
+    stun_listen_addr: 127.0.0.1:28478
+    private_key_path: __DIR__/derp_server_private.key
+    automatically_add_embedded_derp_region: true
+    ipv4: 127.0.0.1
+  urls: []
+  paths: []
+  auto_update_enabled: false
+disable_check_updates: true
+database:
+  type: sqlite
+  sqlite:
+    path: __DIR__/db.sqlite
+policy:
+  mode: database
+dns:
+  magic_dns: true
+  base_domain: lan.internal
+  override_local_dns: false
+logtail:
+  enabled: false
+taildrop:
+  enabled: false
+unix_socket: __DIR__/headscale.sock
+unix_socket_permission: "0770"
+log:
+  level: warn

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="groups" aria-label="One group per network">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="620" y1="812" x2="1540" y2="812"/>
+<path d="M620,812L620,823.4M640,812L640,818M660,812L660,818M680,812L680,818M700,812L700,818M720,812L720,823.4M740,812L740,818M760,812L760,818M780,812L780,818M800,812L800,818M820,812L820,823.4M840,812L840,818M860,812L860,818M880,812L880,818M900,812L900,818M920,812L920,823.4M940,812L940,818M960,812L960,818M980,812L980,818M1000,812L1000,818M1020,812L1020,823.4M1040,812L1040,818M1060,812L1060,818M1080,812L1080,818M1100,812L1100,818M1120,812L1120,823.4M1140,812L1140,818M1160,812L1160,818M1180,812L1180,818M1200,812L1200,818M1220,812L1220,823.4M1240,812L1240,818M1260,812L1260,818M1280,812L1280,818M1300,812L1300,818M1320,812L1320,823.4M1340,812L1340,818M1360,812L1360,818M1380,812L1380,818M1400,812L1400,818M1420,812L1420,823.4M1440,812L1440,818M1460,812L1460,818M1480,812L1480,818M1500,812L1500,818M1520,812L1520,823.4M1540,812L1540,818"/>
+<path d="M1255,180L1255,206M1255,212L1255,216M1255,222L1255,248M1255,254L1255,258M1255,264L1255,290M1255,296L1255,300M1255,306L1255,332M1255,338L1255,342M1255,348L1255,374M1255,380L1255,384M1255,390L1255,416M1255,422L1255,426M1255,432L1255,458M1255,464L1255,468M1255,474L1255,500M1255,506L1255,510M1255,516L1255,542M1255,548L1255,552M1255,558L1255,584M1255,590L1255,594M1255,600L1255,626M1255,632L1255,636M1255,642L1255,655"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1300" y="300" width="240" height="300" rx="22"/>
+<rect x="670" y="300" width="150" height="93" rx="9"/>
+<path d="M656.5,409L833.5,409L820,393L670,393Z"/>
+<rect x="1020" y="300" width="150" height="93" rx="9"/>
+<path d="M1006.5,409L1183.5,409L1170,393L1020,393Z"/>
+<rect x="1345" y="372" width="150" height="93" rx="9"/>
+<path d="M1331.5,481L1508.5,481L1495,465L1345,465Z"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="634" y="214" width="562" height="412" rx="18"/>
+<rect x="1312" y="312" width="216" height="276" rx="14"/>
+<rect x="679" y="309" width="132" height="75" rx="4"/>
+<line x1="733" y1="401" x2="757" y2="401"/>
+<rect x="1029" y="309" width="132" height="75" rx="4"/>
+<line x1="1083" y1="401" x2="1107" y2="401"/>
+<rect x="1354" y="381" width="132" height="75" rx="4"/>
+<line x1="1408" y1="473" x2="1432" y2="473"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="1420" y="286" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">other-team</text>
+<text x="1420" y="540" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">carol</text>
+<text x="1420" y="566" text-anchor="middle" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100.64.0.3</text>
+<text x="1080" y="850" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE HEADSCALE · TWO NETWORKS</text>
+</g>
+<g class="K K-group" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="620" y="200" width="590" height="440" rx="26"/>
+<text x="640" y="186" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">group:68sd6m</text>
+<text x="1190" y="186" text-anchor="end" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">design-team</text>
+</g>
+<g class="K K-members" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="745" y="452" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">alice-68sd6m@</text>
+<text x="745" y="478" text-anchor="middle" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100.64.0.1</text>
+<text x="1095" y="452" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">bob-68sd6m@</text>
+<text x="1095" y="478" text-anchor="middle" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100.64.0.2</text>
+<line x1="700" y1="540" x2="1140" y2="540"/>
+<text x="920" y="584" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">rewritten on every join and every kick</text>
+</g>
+<g class="K K-link" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M838,336L1000,336M988.7,340.1L1000,336L988.7,331.9"/>
+<path d="M1000,356L838,356M849.3,351.9L838,356L849.3,360.1"/>
+<text x="919" y="318" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ACCEPT</text>
+<text x="919" y="386" text-anchor="middle" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">any port</text>
+</g>
+<g class="K K-no" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1332,440L1224,440M1235.3,435.9L1224,440L1235.3,444.1"/>
+<path d="M1243,422L1267,458M1267,422L1243,458"/>
+<text x="1255" y="690" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">carol asks for alice/web:</text>
+<text x="1255" y="724" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">no peer "alice" in this network</text>
+<text x="1255" y="756" text-anchor="middle" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE PROJECT'S E2E TEST</text>
+</g>
+</svg>

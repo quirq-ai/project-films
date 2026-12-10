@@ -1,0 +1,4 @@
+joined network design-team as bob
+
+go online:
+  lan up --net design-team

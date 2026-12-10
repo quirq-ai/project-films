@@ -1,0 +1,8 @@
+network design-team · you are alice (100.64.0.1)
+shares: web → :3000   assets → ./build (read-only)
+peers:
+  (no other members yet)
+peers:
+  bob          online  direct
+peers:
+  (no other members yet)

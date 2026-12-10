@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="path" aria-label="The path: Bob's local port, the tunnel, Alice's node and her dev server">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70,455L96,455M102,455L106,455M112,455L138,455M144,455L148,455M154,455L180,455M186,455L190,455M196,455L222,455M228,455L232,455M238,455L264,455M270,455L274,455M280,455L306,455M312,455L316,455M322,455L330,455"/>
+<path d="M530,455L556,455M562,455L566,455M572,455L598,455M604,455L608,455M614,455L640,455M646,455L650,455M656,455L682,455M688,455L692,455M698,455L724,455M730,455L734,455M740,455L766,455M772,455L776,455M782,455L808,455M814,455L818,455M824,455L850,455M856,455L860,455M866,455L892,455M898,455L902,455M908,455L934,455M940,455L944,455M950,455L976,455M982,455L986,455M992,455L1018,455M1024,455L1028,455M1034,455L1060,455M1066,455L1070,455"/>
+<path d="M1260,455L1286,455M1292,455L1296,455M1302,455L1328,455M1334,455L1338,455M1344,455L1370,455M1376,455L1380,455M1386,455L1412,455M1418,455L1422,455M1428,455L1454,455M1460,455L1464,455M1470,455L1496,455M1502,455L1506,455M1512,455L1530,455"/>
+<line x1="70" y1="812" x2="1530" y2="812"/>
+<path d="M70,812L70,823.4M90,812L90,818M110,812L110,818M130,812L130,818M150,812L150,818M170,812L170,823.4M190,812L190,818M210,812L210,818M230,812L230,818M250,812L250,818M270,812L270,823.4M290,812L290,818M310,812L310,818M330,812L330,818M350,812L350,818M370,812L370,823.4M390,812L390,818M410,812L410,818M430,812L430,818M450,812L450,818M470,812L470,823.4M490,812L490,818M510,812L510,818M530,812L530,818M550,812L550,818M570,812L570,823.4M590,812L590,818M610,812L610,818M630,812L630,818M650,812L650,818M670,812L670,823.4M690,812L690,818M710,812L710,818M730,812L730,818M750,812L750,818M770,812L770,823.4M790,812L790,818M810,812L810,818M830,812L830,818M850,812L850,818M870,812L870,823.4M890,812L890,818M910,812L910,818M930,812L930,818M950,812L950,818M970,812L970,823.4M990,812L990,818M1010,812L1010,818M1030,812L1030,818M1050,812L1050,818M1070,812L1070,823.4M1090,812L1090,818M1110,812L1110,818M1130,812L1130,818M1150,812L1150,818M1170,812L1170,823.4M1190,812L1190,818M1210,812L1210,818M1230,812L1230,818M1250,812L1250,818M1270,812L1270,823.4M1290,812L1290,818M1310,812L1310,818M1330,812L1330,818M1350,812L1350,818M1370,812L1370,823.4M1390,812L1390,818M1410,812L1410,818M1430,812L1430,818M1450,812L1450,818M1470,812L1470,823.4M1490,812L1490,818M1510,812L1510,818M1530,812L1530,818"/>
+<path d="M540,180L540,206M540,212L540,216M540,222L540,248M540,254L540,258M540,264L540,290M540,296L540,300M540,306L540,332M540,338L540,342M540,348L540,374M540,380L540,384M540,390L540,416M540,422L540,426M540,432L540,458M540,464L540,468M540,474L540,500M540,506L540,510M540,516L540,542M540,548L540,552M540,558L540,584M540,590L540,594M540,600L540,626M540,632L540,636M540,642L540,668M540,674L540,678M540,684L540,710M540,716L540,720M540,726L540,752M540,758L540,762M540,768L540,794"/>
+<path d="M1060,180L1060,206M1060,212L1060,216M1060,222L1060,248M1060,254L1060,258M1060,264L1060,290M1060,296L1060,300M1060,306L1060,332M1060,338L1060,342M1060,348L1060,374M1060,380L1060,384M1060,390L1060,416M1060,422L1060,426M1060,432L1060,458M1060,464L1060,468M1060,474L1060,500M1060,506L1060,510M1060,516L1060,542M1060,548L1060,552M1060,558L1060,584M1060,590L1060,594M1060,600L1060,626M1060,632L1060,636M1060,642L1060,668M1060,674L1060,678M1060,684L1060,710M1060,716L1060,720M1060,726L1060,752M1060,758L1060,762M1060,768L1060,794"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="170" width="470" height="600" rx="22"/>
+<rect x="1060" y="170" width="470" height="600" rx="22"/>
+<rect x="100" y="205" width="210" height="130" rx="9"/>
+<line x1="100" y1="227" x2="310" y2="227"/>
+<circle cx="205" cy="455" r="22"/>
+<rect x="340" y="380" width="180" height="150" rx="12"/>
+<rect x="1080" y="380" width="170" height="150" rx="12"/>
+<path d="M1305,429L1331,455L1305,481L1279,455Z"/>
+<rect x="1370" y="385" width="130" height="140" rx="8"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="82" y="182" width="446" height="576" rx="14"/>
+<rect x="1072" y="182" width="446" height="576" rx="14"/>
+<circle cx="112" cy="216" r="3.4"/>
+<circle cx="124" cy="216" r="3.4"/>
+<circle cx="136" cy="216" r="3.4"/>
+<path d="M116,245L127,254L116,263"/>
+<line x1="134" y1="263" x2="230.2" y2="263"/>
+<path d="M116,281L268.2,281M116,297L264.5,297M116,313L221.6,313"/>
+<circle cx="205" cy="455" r="12.1"/>
+<line x1="200.6" y1="455" x2="209.4" y2="455"/>
+<rect x="347" y="387" width="166" height="136" rx="5"/>
+<rect x="1087" y="387" width="156" height="136" rx="5"/>
+<line x1="1384" y1="408.3" x2="1441.5" y2="408.3"/>
+<circle cx="1470" cy="408.3" r="4"/>
+<circle cx="1484" cy="408.3" r="4"/>
+<line x1="1370" y1="431.7" x2="1500" y2="431.7"/>
+<line x1="1384" y1="455" x2="1441.5" y2="455"/>
+<circle cx="1470" cy="455" r="4"/>
+<circle cx="1484" cy="455" r="4"/>
+<line x1="1370" y1="478.3" x2="1500" y2="478.3"/>
+<line x1="1384" y1="501.7" x2="1441.5" y2="501.7"/>
+<circle cx="1470" cy="501.7" r="4"/>
+<circle cx="1484" cy="501.7" r="4"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="90" y="150" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BOB'S MACHINE</text>
+<text x="1510" y="150" text-anchor="end" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ALICE'S MACHINE</text>
+<text x="205" y="366" text-anchor="middle" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">curl localhost:8080</text>
+<text x="430" y="424" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BOB'S NODE</text>
+<text x="430" y="456" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tsnet</text>
+<text x="430" y="486" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100.64.0.2</text>
+<text x="1165" y="424" text-anchor="middle" font-size="17" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ALICE'S NODE</text>
+<text x="1165" y="456" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tsnet</text>
+<text x="1165" y="486" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100.64.0.1</text>
+<text x="1435" y="362" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DEV SERVER</text>
+<text x="305" y="848" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LOOPBACK · 127.0.0.1</text>
+<text x="800" y="848" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE NETWORK · 100.64.0.0/10</text>
+<text x="1295" y="848" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LOOPBACK · 127.0.0.1</text>
+</g>
+<g class="K K-port" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M205,380L205,425M201.2,414.7L205,425L208.8,414.7"/>
+<circle cx="205" cy="455" r="30"/>
+<path d="M235,455L332,455M321.7,458.8L332,455L321.7,451.2"/>
+<text x="205" y="512" text-anchor="middle" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">127.0.0.1:8080</text>
+<text x="205" y="542" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">loopback only</text>
+<line x1="100" y1="600" x2="420" y2="600"/>
+<text x="100" y="630" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONNECTS</text>
+<text x="100" y="662" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">alice/web</text>
+<text x="236" y="662" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">→ localhost:8080</text>
+<text x="100" y="690" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">alice/assets</text>
+<text x="236" y="690" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">→ localhost:8081</text>
+</g>
+<g class="K K-leads" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M430,372Q800,150 1158,372M1147.2,369.8L1158,372L1151.2,363.3"/>
+<text x="800" y="196" text-anchor="middle" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET /shares  on :7000</text>
+<text x="800" y="228" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">web is on :7001</text>
+</g>
+<g class="K K-tunnel" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="520" y1="431" x2="1080" y2="431"/>
+<line x1="520" y1="479" x2="1080" y2="479"/>
+<rect x="785" y="376" width="30" height="24" rx="4"/>
+<path d="M790.7,376L790.7,367A9.3,9.3 0 0 1 809.3,367L809.3,376"/>
+<circle cx="800" cy="387" r="3"/>
+<line x1="800" y1="390" x2="800" y2="394.7"/>
+<text x="800" y="340" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WIREGUARD</text>
+</g>
+<g class="K K-direct" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M522,455L1072,455M1059.8,459.5L1072,455L1059.8,450.5"/>
+<text x="800" y="516" text-anchor="middle" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DIRECT</text>
+</g>
+<g class="K K-relay" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M470,532Q560,664 754,660"/>
+<path d="M846,660Q1040,664 1130,538M1127.3,547.6L1130,538L1121.7,543.7"/>
+<rect x="762" y="628" width="76" height="64" rx="8"/>
+<line x1="776" y1="644" x2="803.8" y2="644"/>
+<circle cx="808" cy="644" r="4"/>
+<circle cx="822" cy="644" r="4"/>
+<line x1="762" y1="660" x2="838" y2="660"/>
+<line x1="776" y1="676" x2="803.8" y2="676"/>
+<circle cx="808" cy="676" r="4"/>
+<circle cx="822" cy="676" r="4"/>
+<text x="800" y="728" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OR THROUGH THE RELAY</text>
+<text x="800" y="758" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">relay(lan), when no direct path is found</text>
+</g>
+<g class="K K-machine" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1250,455L1276,455M1267.5,458.1L1276,455L1267.5,451.9"/>
+<text x="1305" y="512" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHOIS</text>
+<text x="1305" y="540" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a member?</text>
+<line x1="1090" y1="600" x2="1500" y2="600"/>
+<text x="1090" y="630" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SHARES ON HER NODE</text>
+<text x="1090" y="662" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">:7000</text>
+<text x="1160" y="662" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the manifest</text>
+<text x="1090" y="690" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">:7001</text>
+<text x="1160" y="690" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">web</text>
+<text x="1240" y="690" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">→ :3000</text>
+<text x="1090" y="718" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">:7002</text>
+<text x="1160" y="718" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">assets</text>
+<text x="1240" y="718" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">→ ./build, read-only</text>
+</g>
+<g class="K K-server" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1333,455L1366,455M1357.5,458.1L1366,455L1357.5,451.9"/>
+<text x="1435" y="566" text-anchor="middle" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">127.0.0.1:3000</text>
+<path d="M100,712L129.6,712L140,722.4L140,764L100,764ZM129.6,712L129.6,722.4L140,722.4"/>
+<path d="M108,732L126.7,732M108,743L116.4,743"/>
+<text x="156" y="746" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">hello from alice's dev server</text>
+</g>
+</svg>

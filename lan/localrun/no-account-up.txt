@@ -1,0 +1,2 @@
+error: not in any network yet: run `lan create <name>` or `lan join <code>`
+exit 1

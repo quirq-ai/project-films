@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="process" aria-label="Inside lan up">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M800,590L826,590M832,590L836,590M842,590L868,590M874,590L878,590M884,590L910,590M916,590L920,590M926,590L952,590M958,590L962,590M968,590L994,590M1000,590L1004,590M1010,590L1036,590M1042,590L1046,590M1052,590L1078,590M1084,590L1088,590M1094,590L1120,590M1126,590L1130,590M1136,590L1162,590M1168,590L1172,590M1178,590L1204,590M1210,590L1214,590M1220,590L1246,590M1252,590L1256,590M1262,590L1288,590M1294,590L1298,590M1304,590L1330,590M1336,590L1340,590M1346,590L1372,590M1378,590L1382,590M1388,590L1414,590M1420,590L1424,590M1430,590L1456,590M1462,590L1466,590M1472,590L1498,590M1504,590L1508,590M1514,590L1540,590M1546,590L1550,590M1556,590L1560,590"/>
+<line x1="800" y1="860" x2="1540" y2="860"/>
+<path d="M800,860L800,871.4M820,860L820,866M840,860L840,866M860,860L860,866M880,860L880,866M900,860L900,871.4M920,860L920,866M940,860L940,866M960,860L960,866M980,860L980,866M1000,860L1000,871.4M1020,860L1020,866M1040,860L1040,866M1060,860L1060,866M1080,860L1080,866M1100,860L1100,871.4M1120,860L1120,866M1140,860L1140,866M1160,860L1160,866M1180,860L1180,866M1200,860L1200,871.4M1220,860L1220,866M1240,860L1240,866M1260,860L1260,866M1280,860L1280,866M1300,860L1300,871.4M1320,860L1320,866M1340,860L1340,866M1360,860L1360,866M1380,860L1380,866M1400,860L1400,871.4M1420,860L1420,866M1440,860L1440,866M1460,860L1460,866M1480,860L1480,866M1500,860L1500,871.4M1520,860L1520,866M1540,860L1540,866"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="800" y="150" width="740" height="680" rx="24"/>
+<rect x="850" y="214" width="640" height="350" rx="18"/>
+<rect x="850" y="612" width="640" height="170" rx="10"/>
+<rect x="890" y="700" width="250" height="58" rx="8"/>
+<rect x="1200" y="700" width="250" height="58" rx="8"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="812" y="162" width="716" height="656" rx="16"/>
+<rect x="860" y="224" width="620" height="330" rx="12"/>
+<rect x="880" y="290" width="300" height="240" rx="12"/>
+<rect x="1210" y="290" width="252" height="50" rx="8"/>
+<rect x="1210" y="352" width="252" height="50" rx="8"/>
+<rect x="1210" y="414" width="252" height="50" rx="8"/>
+<rect x="1210" y="476" width="252" height="50" rx="8"/>
+<path d="M852,624.1L862.1,614M852,636.8L874.8,614M857.5,644L887.5,614M870.2,644L900.2,614M883,644L913,614M895.7,644L925.7,614M908.4,644L938.4,614M921.2,644L951.2,614M933.9,644L963.9,614M946.6,644L976.6,614M959.3,644L989.3,614M972.1,644L1002.1,614M984.8,644L1014.8,614M997.5,644L1027.5,614M1010.3,644L1040.3,614M1023,644L1053,614M1035.7,644L1065.7,614M1048.4,644L1078.4,614M1061.2,644L1091.2,614M1073.9,644L1103.9,614M1086.6,644L1116.6,614M1099.3,644L1129.3,614M1112.1,644L1142.1,614M1124.8,644L1154.8,614M1137.5,644L1167.5,614M1150.3,644L1180.3,614M1163,644L1193,614M1175.7,644L1205.7,614M1188.4,644L1218.4,614M1201.2,644L1231.2,614M1213.9,644L1243.9,614M1226.6,644L1256.6,614M1239.4,644L1269.4,614M1252.1,644L1282.1,614M1264.8,644L1294.8,614M1277.5,644L1307.5,614M1290.3,644L1320.3,614M1303,644L1333,614M1315.7,644L1345.7,614M1328.4,644L1358.4,614M1341.2,644L1371.2,614M1353.9,644L1383.9,614M1366.6,644L1396.6,614M1379.4,644L1409.4,614M1392.1,644L1422.1,614M1404.8,644L1434.8,614M1417.5,644L1447.5,614M1430.3,644L1460.3,614M1443,644L1473,614M1455.7,644L1485.7,614M1468.5,644L1488,624.5M1481.2,644L1488,637.2"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="820" y="132" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE MACHINE</text>
+<text x="878" y="258" text-anchor="start" font-size="22" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">lan up</text>
+<text x="1462" y="258" text-anchor="end" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one process, no daemon</text>
+<text x="1170" y="674" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE OPERATING SYSTEM</text>
+<text x="1015" y="737" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">root</text>
+<text x="1325" y="737" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">a system VPN</text>
+</g>
+<g class="K K-wg" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="880" y="290" width="300" height="240" rx="12"/>
+<rect x="1010" y="356" width="40" height="32" rx="4"/>
+<path d="M1017.6,356L1017.6,344A12.4,12.4 0 0 1 1042.4,344L1042.4,356"/>
+<circle cx="1030" cy="371" r="4"/>
+<line x1="1030" y1="374" x2="1030" y2="381"/>
+<text x="1030" y="444" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WIREGUARD</text>
+<text x="1030" y="474" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tsnet</text>
+<text x="1030" y="504" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100.64.0.1</text>
+</g>
+<g class="K K-parts" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="1226" y="322" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">:7000</text>
+<text x="1296" y="322" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the manifest</text>
+<text x="1226" y="384" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">:7001</text>
+<text x="1296" y="384" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">web → :3000</text>
+<text x="1226" y="446" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">:7002</text>
+<text x="1296" y="446" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">assets</text>
+<text x="1226" y="508" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">every 5 s</text>
+<text x="1336" y="508" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the roster</text>
+</g>
+<g class="K K-root" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="900" y1="750" x2="1130" y2="708"/>
+</g>
+<g class="K K-vpn" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1210" y1="750" x2="1440" y2="708"/>
+<text x="1170" y="804" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">neither is needed</text>
+</g>
+</svg>

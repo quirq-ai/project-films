@@ -1,0 +1,37 @@
+
+── build
+  built lan, lan-server; headscale headscale version v0.29.5
+
+── start headscale + lan-server
+  up
+
+── create, join, up
+  ✔ alice created design-team, invite lan_esmxgt426ab4jie6dfuysmntx4
+  ✔ bob joined
+  ✔ alice online and sharing
+  ✔ bob online and connected
+
+── 1. port share: bob → alice:3000-style dev server, direct path
+  ✔ curl localhost:18081 → "hello from alice's dev server"
+  ✔ bob's roster shows alice direct
+
+── 2. folder share: read-only, no escapes
+  ✔ download readme.txt
+  ✔ directory listing works
+  ✔ ../ traversal → 404
+  ✔ symlink escape → 404
+  ✔ PUT → 405 (read-only)
+
+── 3. isolation: carol (another network) can't see or reach alice
+  ✔ carol's roster is empty
+  ✔ carol's connect to alice/web gets nothing
+  ✔ alice never sees carol
+
+── 4. kick: bob loses access within 10s
+  ✔ alice kicked bob
+  ✔ bob lost access after 1s
+
+── 5. invites: used code is rejected
+  ✔ reusing bob's code → rejected
+
+passed 17, failed 0   (logs: e2e/.run/logs)

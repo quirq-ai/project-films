@@ -1,0 +1,18 @@
+{
+  "acls": [
+    {
+      "action": "accept",
+      "src": [
+        "group:68sd6m"
+      ],
+      "dst": [
+        "group:68sd6m:*"
+      ]
+    }
+  ],
+  "groups": {
+    "group:68sd6m": [
+      "alice-68sd6m@"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "networks": [
+    {
+      "id": "68sd6m",
+      "name": "design-team",
+      "owner": "dev_alice",
+      "created": "2026-12-10T21:45:38.450274Z"
+    }
+  ],
+  "members": [
+    {
+      "network": "68sd6m",
+      "clerkID": "dev_alice",
+      "handle": "alice",
+      "hsUser": "alice-68sd6m",
+      "hsUserID": "1"
+    }
+  ],
+  "invites": [
+    {
+      "hash": "d77039c1ac52dc04f4a9ce580d944fd4605c7dabae835ae286ae2984d89f9a46",
+      "network": "68sd6m",
+      "expires": "2026-12-12T03:15:38.450283+05:30",
+      "used": true
+    },
+    {
+      "hash": "8499965475eb2b1f6c8f4b2f4af66c8361627bae973f6d8cbac68d4bc4fecd44",
+      "network": "68sd6m",
+      "expires": "2026-12-12T03:15:51.897221+05:30",
+      "used": false
+    }
+  ]
+}

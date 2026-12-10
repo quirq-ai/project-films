@@ -1,0 +1,7 @@
+created network design-team (68sd6m); you are alice
+
+invite a teammate (24h, single use):
+  lan join lan_koq7w3ncwspedujj7m3htunfwm
+
+go online:
+  lan up

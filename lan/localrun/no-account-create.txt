@@ -1,0 +1,2 @@
+error: no server configured: run `lan login --server <url>`
+exit 1

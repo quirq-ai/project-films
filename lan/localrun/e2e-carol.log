@@ -1,0 +1,8 @@
+network other-team · you are carol (100.64.0.3)
+warning: no peer "alice" in this network (will retry on each connection)
+connect: alice/web → localhost:18083
+peers:
+  (no other members yet)
+connect alice/web: no peer "alice" in this network
+
+leaving.

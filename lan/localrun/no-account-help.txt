@@ -1,0 +1,14 @@
+lan — private developer networks
+
+  lan login [--server URL] [--token T]   log in with Clerk (--token for dev/CI)
+  lan create <name> [--as handle]        create a network → prints an invite code
+  lan invite [--net n]                   new invite code (24h, single use; owner)
+  lan join <code> [--as handle]          join a network
+  lan networks                           list networks you're in
+  lan up [--net n] [--port name=localport]... [--dir name=path]...
+         [--connect peer/share=localport]... [-v]
+                                         go online, share, and connect (Ctrl-C to leave)
+  lan kick <handle> [--net n]            remove a member (owner)
+
+env: LAN_SERVER (server URL), LAN_HOME (state dir, default ~/.lan)
+exit 0
