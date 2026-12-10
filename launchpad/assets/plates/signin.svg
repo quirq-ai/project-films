@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="signin" aria-label="auth login: xo signs you in; xo-launchpad reads the key, checks it and saves only the address">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M230,300L230,326M230,332L230,336M230,342L230,368M230,374L230,378M230,384L230,410M230,416L230,420M230,426L230,452M230,458L230,462M230,468L230,494M230,500L230,504M230,510L230,536M230,542L230,546M230,552L230,578M230,584L230,588M230,594L230,620M230,626L230,630M230,636L230,662M230,668L230,670"/>
+<path d="M600,300L600,326M600,332L600,336M600,342L600,368M600,374L600,378M600,384L600,410M600,416L600,420M600,426L600,452M600,458L600,462M600,468L600,494M600,500L600,504M600,510L600,536M600,542L600,546M600,552L600,578M600,584L600,588M600,594L600,620M600,626L600,630M600,636L600,662M600,668L600,670"/>
+<path d="M970,300L970,326M970,332L970,336M970,342L970,368M970,374L970,378M970,384L970,410M970,416L970,420M970,426L970,452M970,458L970,462M970,468L970,494M970,500L970,504M970,510L970,536M970,542L970,546M970,552L970,578M970,584L970,588M970,594L970,620M970,626L970,630M970,636L970,662M970,668L970,670"/>
+<path d="M1340,300L1340,326M1340,332L1340,336M1340,342L1340,368M1340,374L1340,378M1340,384L1340,410M1340,416L1340,420M1340,426L1340,452M1340,458L1340,462M1340,468L1340,494M1340,500L1340,504M1340,510L1340,536M1340,542L1340,546M1340,552L1340,578M1340,584L1340,588M1340,594L1340,620M1340,626L1340,630M1340,636L1340,662M1340,668L1340,670"/>
+<line x1="110" y1="288" x2="1490" y2="288"/>
+<path d="M110,288L110,297.5M140,288L140,293M170,288L170,293M200,288L200,293M230,288L230,293M260,288L260,297.5M290,288L290,293M320,288L320,293M350,288L350,293M380,288L380,293M410,288L410,297.5M440,288L440,293M470,288L470,293M500,288L500,293M530,288L530,293M560,288L560,297.5M590,288L590,293M620,288L620,293M650,288L650,293M680,288L680,293M710,288L710,297.5M740,288L740,293M770,288L770,293M800,288L800,293M830,288L830,293M860,288L860,297.5M890,288L890,293M920,288L920,293M950,288L950,293M980,288L980,293M1010,288L1010,297.5M1040,288L1040,293M1070,288L1070,293M1100,288L1100,293M1130,288L1130,293M1160,288L1160,297.5M1190,288L1190,293M1220,288L1220,293M1250,288L1250,293M1280,288L1280,293M1310,288L1310,297.5M1340,288L1340,293M1370,288L1370,293M1400,288L1400,293M1430,288L1430,293M1460,288L1460,297.5M1490,288L1490,293"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="154" y="104" width="152" height="100" rx="9"/>
+<line x1="154" y1="128" x2="306" y2="128"/>
+<rect x="524" y="104" width="152" height="100" rx="9"/>
+<line x1="524" y1="128" x2="676" y2="128"/>
+<path d="M926,100L991.1,100L1014,122.9L1014,208L926,208ZM991.1,100L991.1,122.9L1014,122.9"/>
+<rect x="1268" y="104" width="144" height="44" rx="7"/>
+<rect x="1268" y="158" width="144" height="44" rx="7"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="168" cy="116" r="3.6"/>
+<circle cx="180" cy="116" r="3.6"/>
+<circle cx="192" cy="116" r="3.6"/>
+<path d="M176,148L190,160L176,172"/>
+<line x1="200" y1="174" x2="224" y2="174"/>
+<path d="M176,190L214.1,190"/>
+<circle cx="538" cy="116" r="3.6"/>
+<circle cx="550" cy="116" r="3.6"/>
+<circle cx="562" cy="116" r="3.6"/>
+<path d="M546,148L560,160L546,172"/>
+<line x1="570" y1="174" x2="594" y2="174"/>
+<path d="M546,190L587.8,190"/>
+<path d="M940,140L991.9,140M940,155L990.7,155M940,170L997,170M940,185L971,185"/>
+<circle cx="1290" cy="126" r="4.5"/>
+<line x1="1310" y1="126" x2="1390" y2="126"/>
+<circle cx="1290" cy="180" r="4.5"/>
+<line x1="1310" y1="180" x2="1390" y2="180"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="230" y="244" text-anchor="middle" font-size="23" letter-spacing="1" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo-launchpad</text>
+<text x="230" y="274" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">auth login</text>
+<text x="600" y="244" text-anchor="middle" font-size="23" letter-spacing="1" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo</text>
+<text x="600" y="274" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">XO owns the sign-in</text>
+<text x="970" y="244" text-anchor="middle" font-size="20" letter-spacing="0.5" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.config/xo/credentials</text>
+<text x="970" y="274" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the key xo saves</text>
+<text x="1340" y="244" text-anchor="middle" font-size="23" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LAUNCHPAD API</text>
+<text x="1340" y="274" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">launchpad-beta-api.xo.builders</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="230" cy="346" r="17"/>
+<path d="M260,346L590,346M577.8,350.5L590,346L577.8,341.5"/>
+<text x="230" y="352.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="425" y="331" text-anchor="middle" font-size="21" letter-spacing="0.8" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo login xo --timeout 30</text>
+<path d="M608,414L960,414M947.8,418.5L960,414L947.8,409.5"/>
+<text x="785" y="399" text-anchor="middle" font-size="21" letter-spacing="0.8" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO SAVES YOUR KEY</text>
+<text x="785" y="448" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">ak_…</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="230" cy="506" r="17"/>
+<path d="M962,506L260,506M272.2,501.5L260,506L272.2,510.5"/>
+<text x="230" y="512.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="785" y="491" text-anchor="middle" font-size="21" letter-spacing="0.8" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">READ, NEVER WRITTEN</text>
+<text x="785" y="540" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a regular file, private, yours</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="230" cy="596" r="17"/>
+<path d="M260,596L1330,596M1317.8,600.5L1330,596L1317.8,591.5"/>
+<text x="230" y="602.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text x="1115" y="581" text-anchor="middle" font-size="21" letter-spacing="0.8" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET /launchpad/apps</text>
+<path d="M1332,656L240,656M252.2,651.5L240,656L252.2,660.5"/>
+<text x="1115" y="641" text-anchor="middle" font-size="21" letter-spacing="0.8" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ACCEPTED</text>
+</g>
+<g class="K K-4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M230,676L230,708M225.9,696.7L230,708L234.1,696.7"/>
+<path d="M186,718L251.1,718L274,740.9L274,822L186,822ZM251.1,718L251.1,740.9L274,740.9"/>
+<text x="310" y="744" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.config/xo-launchpad/config.json</text>
+<text x="310" y="784" text-anchor="start" font-size="22" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{"url": "https://launchpad-beta-api.xo.builders"}</text>
+<text x="310" y="820" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the address only: the key stays in xo's file</text>
+</g>
+</svg>

@@ -1,0 +1,947 @@
+{
+  "10": {
+    "text": "Point it at a new address, or at a route outside its thirty-seven user routes, and it stops before anything is sent.",
+    "said": "Point it at a new address, or at a route outside its thirty-seven user routes, and it stops before anything is sent.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.786,
+    "words": [
+      {
+        "text": "Point",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "it",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "at",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "text": "new",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "address,",
+        "start": 1.04,
+        "end": 1.76
+      },
+      {
+        "text": "or",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "at",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "a",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "route",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "outside",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "its",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "thirty-seven",
+        "start": 3.44,
+        "end": 4.16
+      },
+      {
+        "text": "user",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "routes,",
+        "start": 4.64,
+        "end": 5.36
+      },
+      {
+        "text": "and",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "it",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "stops",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "before",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "anything",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "is",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "sent.",
+        "start": 7.28,
+        "end": 7.68
+      }
+    ],
+    "heard": "Point it at a new address, or at a route outside its thirty-seven user routes, and it stops before anything is sent."
+  },
+  "11": {
+    "text": "Create an app, deploy it, and check on it, all from your terminal: the XO Launchpad CLI.",
+    "said": "Create an app, deploy it, and check on it, all from your terminal: the ex-oh Launchpad CLI.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.657,
+    "words": [
+      {
+        "text": "Create",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "an",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "app,",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "deploy",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "it,",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "and",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "check",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "on",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "it,",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "all",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "from",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "your",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "terminal:",
+        "start": 3.2,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "XO",
+        "start": 4.24,
+        "end": 4.96
+      },
+      {
+        "text": "Launchpad",
+        "start": 4.96,
+        "end": 5.6
+      },
+      {
+        "text": "CLI.",
+        "start": 5.76,
+        "end": 6.64
+      }
+    ],
+    "heard": "Create an app, deploy it, and check on it, all from your terminal. The Exo Launchpad CLI."
+  },
+  "01": {
+    "text": "One command creates a Launchpad app. Add dry run, and it prints the request it would send, and sends nothing.",
+    "said": "One command creates a Launchpad app. Add dry run, and it prints the request it would send, and sends nothing.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.716,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "command",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "creates",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "a",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "Launchpad",
+        "start": 1.28,
+        "end": 1.92
+      },
+      {
+        "text": "app.",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "Add",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "dry",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "run,",
+        "start": 3.76,
+        "end": 4.32
+      },
+      {
+        "text": "and",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "it",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "prints",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "the",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "request",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "it",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "would",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "send,",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "sends",
+        "start": 6.72,
+        "end": 7.12
+      },
+      {
+        "text": "nothing.",
+        "start": 7.12,
+        "end": 7.6
+      }
+    ],
+    "heard": "One command creates a launchpad app. Add dry run, and it prints the request it would send and sends nothing."
+  },
+  "02": {
+    "text": "This is the XO Launchpad CLI: create and deploy apps from your terminal, with the same sign-in as xo.",
+    "said": "This is the ex-oh Launchpad CLI: create and deploy apps from your terminal, with the same sign-in as ex-oh.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 8.207,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "the",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "XO",
+        "start": 0.48,
+        "end": 1.2
+      },
+      {
+        "text": "Launchpad",
+        "start": 1.2,
+        "end": 1.76
+      },
+      {
+        "text": "CLI:",
+        "start": 2,
+        "end": 3.2
+      },
+      {
+        "text": "create",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "and",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "deploy",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "apps",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "from",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "your",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "terminal,",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "with",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "same",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "sign-in",
+        "start": 6.48,
+        "end": 6.96
+      },
+      {
+        "text": "as",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "xo.",
+        "start": 7.36,
+        "end": 8.08
+      }
+    ],
+    "heard": "This is the EXO Launchpad CLI. Create and deploy apps from your terminal with the same sign-in as EXO."
+  },
+  "04": {
+    "text": "Without dry run, it prints the app's address and three Docker commands, and app docker shows them again later.",
+    "said": "Without dry run, it prints the app's address and three Docker commands, and app docker shows them again later.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.381,
+    "words": [
+      {
+        "text": "Without",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "dry",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "run,",
+        "start": 0.88,
+        "end": 1.44
+      },
+      {
+        "text": "it",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "prints",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "app's",
+        "start": 2.16,
+        "end": 2.72
+      },
+      {
+        "text": "address",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "and",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "three",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "Docker",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "commands,",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "app",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "docker",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "shows",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "them",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "again",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "later.",
+        "start": 6.88,
+        "end": 7.28
+      }
+    ],
+    "heard": "Without dry run, it prints the app's address and three Docker commands, and app Docker shows them again later."
+  },
+  "05": {
+    "text": "Then app deploy releases your image, and can wait on that exact release: ready, failed, replaced, or timed out.",
+    "said": "Then app deploy releases your image, and can wait on that exact release: ready, failed, replaced, or timed out.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.53,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "app",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "deploy",
+        "start": 0.64,
+        "end": 1.28
+      },
+      {
+        "text": "releases",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "your",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "image,",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "and",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "can",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "wait",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "on",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "that",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "exact",
+        "start": 3.6,
+        "end": 4.08
+      },
+      {
+        "text": "release:",
+        "start": 4.08,
+        "end": 5.12
+      },
+      {
+        "text": "ready,",
+        "start": 5.12,
+        "end": 5.92
+      },
+      {
+        "text": "failed,",
+        "start": 5.92,
+        "end": 6.64
+      },
+      {
+        "text": "replaced,",
+        "start": 6.64,
+        "end": 7.28
+      },
+      {
+        "text": "or",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "timed",
+        "start": 7.52,
+        "end": 8
+      },
+      {
+        "text": "out.",
+        "start": 8,
+        "end": 8.32
+      }
+    ],
+    "heard": "Then App Deploy releases your image and can wait on that exact release. Ready, failed, replaced, or timed out."
+  },
+  "06": {
+    "text": "The same app command does the rest: logs and releases, rollbacks and restarts, environment, ports and domains.",
+    "said": "The same app command does the rest: logs and releases, rollbacks and restarts, environment, ports and domains.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.339,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "same",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "app",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "command",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "does",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "rest:",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "logs",
+        "start": 2.4,
+        "end": 2.96
+      },
+      {
+        "text": "and",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "releases,",
+        "start": 3.2,
+        "end": 4.16
+      },
+      {
+        "text": "rollbacks",
+        "start": 4.16,
+        "end": 4.96
+      },
+      {
+        "text": "and",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "restarts,",
+        "start": 5.12,
+        "end": 6.08
+      },
+      {
+        "text": "environment,",
+        "start": 6.08,
+        "end": 6.96
+      },
+      {
+        "text": "ports",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "and",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "domains.",
+        "start": 7.52,
+        "end": 8.24
+      }
+    ],
+    "heard": "The same app command does the rest. Logs and releases, rollbacks and restarts, environment, ports and domains."
+  },
+  "08": {
+    "text": "auth login hands the sign-in to xo, reads the key xo saved, checks it, and keeps only an address.",
+    "said": "auth login hands the sign-in to ex-oh, reads the key ex-oh saved, checks it, and keeps only an address.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 7.845,
+    "words": [
+      {
+        "text": "auth",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "login",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "hands",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "sign-in",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "to",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "xo,",
+        "start": 1.92,
+        "end": 2.88
+      },
+      {
+        "text": "reads",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "key",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "xo",
+        "start": 3.76,
+        "end": 4.48
+      },
+      {
+        "text": "saved,",
+        "start": 4.48,
+        "end": 5.28
+      },
+      {
+        "text": "checks",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "it,",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "and",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "keeps",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "only",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "an",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "address.",
+        "start": 7.2,
+        "end": 7.76
+      }
+    ],
+    "heard": "Auth login hands the sign in to EXO, reads the key XO saved, checks it, and keeps only an address."
+  },
+  "09": {
+    "text": "That key goes to one approved address only: never along a redirect, never into Docker, never onto your screen.",
+    "said": "That key goes to one approved address only: never along a redirect, never into Docker, never onto your screen.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.978,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "key",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "goes",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "to",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "one",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "approved",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "address",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "only:",
+        "start": 2.4,
+        "end": 3.2
+      },
+      {
+        "text": "never",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "along",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "a",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "redirect,",
+        "start": 4.16,
+        "end": 5.12
+      },
+      {
+        "text": "never",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "into",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "Docker,",
+        "start": 5.68,
+        "end": 6.56
+      },
+      {
+        "text": "never",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "onto",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "your",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "screen.",
+        "start": 7.36,
+        "end": 7.84
+      }
+    ],
+    "heard": "That key goes to one approved address only. Never along a redirect, never into Docker, never onto your screen."
+  }
+}

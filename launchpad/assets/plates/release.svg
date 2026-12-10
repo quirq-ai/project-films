@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="release" aria-label="One release: app deploy --wait follows the release it started">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M330,300L330,326M330,332L330,336M330,342L330,368M330,374L330,378M330,384L330,410M330,416L330,420M330,426L330,452M330,458L330,462M330,468L330,494M330,500L330,504M330,510L330,536M330,542L330,546M330,552L330,578M330,584L330,588M330,594L330,620M330,626L330,630M330,636L330,640"/>
+<path d="M1270,300L1270,326M1270,332L1270,336M1270,342L1270,368M1270,374L1270,378M1270,384L1270,410M1270,416L1270,420M1270,426L1270,452M1270,458L1270,462M1270,468L1270,494M1270,500L1270,504M1270,510L1270,536M1270,542L1270,546M1270,552L1270,578M1270,584L1270,588M1270,594L1270,620M1270,626L1270,630M1270,636L1270,640"/>
+<line x1="110" y1="288" x2="1490" y2="288"/>
+<path d="M110,288L110,297.5M140,288L140,293M170,288L170,293M200,288L200,293M230,288L230,293M260,288L260,297.5M290,288L290,293M320,288L320,293M350,288L350,293M380,288L380,293M410,288L410,297.5M440,288L440,293M470,288L470,293M500,288L500,293M530,288L530,293M560,288L560,297.5M590,288L590,293M620,288L620,293M650,288L650,293M680,288L680,293M710,288L710,297.5M740,288L740,293M770,288L770,293M800,288L800,293M830,288L830,293M860,288L860,297.5M890,288L890,293M920,288L920,293M950,288L950,293M980,288L980,293M1010,288L1010,297.5M1040,288L1040,293M1070,288L1070,293M1100,288L1100,293M1130,288L1130,293M1160,288L1160,297.5M1190,288L1190,293M1220,288L1220,293M1250,288L1250,293M1280,288L1280,293M1310,288L1310,297.5M1340,288L1340,293M1370,288L1370,293M1400,288L1400,293M1430,288L1430,293M1460,288L1460,297.5M1490,288L1490,293"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="254" y="104" width="152" height="100" rx="9"/>
+<line x1="254" y1="128" x2="406" y2="128"/>
+<rect x="1198" y="104" width="144" height="44" rx="7"/>
+<rect x="1198" y="158" width="144" height="44" rx="7"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="268" cy="116" r="3.6"/>
+<circle cx="280" cy="116" r="3.6"/>
+<circle cx="292" cy="116" r="3.6"/>
+<path d="M276,148L290,160L276,172"/>
+<line x1="300" y1="174" x2="324" y2="174"/>
+<path d="M276,190L314.1,190"/>
+<circle cx="1220" cy="126" r="4.5"/>
+<line x1="1240" y1="126" x2="1320" y2="126"/>
+<circle cx="1220" cy="180" r="4.5"/>
+<line x1="1240" y1="180" x2="1320" y2="180"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="330" y="244" text-anchor="middle" font-size="23" letter-spacing="1" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo-launchpad</text>
+<text x="330" y="274" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">app deploy my-app --wait</text>
+<text x="1270" y="244" text-anchor="middle" font-size="23" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LAUNCHPAD API</text>
+<text x="1270" y="274" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">launchpad-beta-api.xo.builders</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="330" cy="330" r="17"/>
+<path d="M360,330L1260,330M1247.8,334.5L1260,330L1247.8,325.5"/>
+<text x="330" y="336.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="800" y="315" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST /launchpad/apps/{id}/deploy</text>
+<text x="800" y="362" text-anchor="middle" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{"tag": "latest"}</text>
+<path d="M1262,424L340,424M352.2,419.5L340,424L352.2,428.5"/>
+<text x="800" y="409" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A NEW RELEASE, WITH ITS ID</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="150" y="462" width="1300" height="182" rx="6"/>
+<path d="M150,500L288,500L306,482L306,462"/>
+<text x="164" y="489" text-anchor="start" font-size="18" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EVERY 2 s</text>
+<circle cx="330" cy="530" r="17"/>
+<path d="M360,530L1260,530M1247.8,534.5L1260,530L1247.8,525.5"/>
+<text x="330" y="536.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="800" y="515" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET /launchpad/apps/{id}/status</text>
+<path d="M1262,600L340,600M352.2,595.5L340,600L352.2,604.5"/>
+<text x="800" y="585" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">release id · app status · rollout status</text>
+</g>
+<g class="K K-3" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M245,650L245,682M240.9,670.7L245,682L249.1,670.7"/>
+<rect x="85" y="690" width="320" height="148" rx="10"/>
+<text x="245" y="726" text-anchor="middle" font-size="24" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">READY</text>
+<text x="245" y="762" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">app running,</text>
+<text x="245" y="790" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">rollout ready</text>
+<text x="245" y="824" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">exit 0</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M615,650L615,682M610.9,670.7L615,682L619.1,670.7"/>
+<rect x="455" y="690" width="320" height="148" rx="10"/>
+<text x="615" y="726" text-anchor="middle" font-size="24" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FAILED</text>
+<text x="615" y="762" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">failed, timeout, superseded</text>
+<text x="615" y="790" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">or stopped: it says why</text>
+<text x="615" y="824" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">exit 1</text>
+</g>
+<g class="K K-5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M985,650L985,682M980.9,670.7L985,682L989.1,670.7"/>
+<rect x="825" y="690" width="320" height="148" rx="10"/>
+<text x="985" y="726" text-anchor="middle" font-size="24" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REPLACED</text>
+<text x="985" y="762" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">another release</text>
+<text x="985" y="790" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">took its place</text>
+<text x="985" y="824" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">exit 1</text>
+</g>
+<g class="K K-6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1355,650L1355,682M1350.9,670.7L1355,682L1359.1,670.7"/>
+<rect x="1195" y="690" width="320" height="148" rx="10"/>
+<text x="1355" y="726" text-anchor="middle" font-size="24" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TIMED OUT</text>
+<text x="1355" y="762" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">after 600 s; the deploy</text>
+<text x="1355" y="790" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">continues on the server</text>
+<text x="1355" y="824" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">exit 1</text>
+</g>
+</svg>
