@@ -1,0 +1,1027 @@
+{
+  "10": {
+    "text": "Only four items are written by hand. One script reads the installed Astryx packages and generates all the rest.",
+    "said": "Only four items are written by hand. One script reads the installed Astrix packages and generates all the rest.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.376,
+    "words": [
+      {
+        "text": "Only",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "four",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "items",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "are",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "written",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "by",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "hand.",
+        "start": 2.08,
+        "end": 2.8
+      },
+      {
+        "text": "One",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "script",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "reads",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "the",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "installed",
+        "start": 4.32,
+        "end": 4.88
+      },
+      {
+        "text": "Astryx",
+        "start": 4.88,
+        "end": 5.68
+      },
+      {
+        "text": "packages",
+        "start": 5.68,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "generates",
+        "start": 6.8,
+        "end": 7.36
+      },
+      {
+        "text": "all",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "the",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "rest.",
+        "start": 7.84,
+        "end": 8.24
+      }
+    ],
+    "heard": "Only four items are written by hand. One script reads the installed asterisk packages and generates all the rest."
+  },
+  "11": {
+    "text": "The docs site reads the same catalog. Every page is prerendered, and every preview runs live in its own frame.",
+    "said": "The docs site reads the same catalog. Every page is prerendered, and every preview runs live in its own frame.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.976,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "docs",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "site",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "reads",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "the",
+        "start": 1.36,
+        "end": 1.44
+      },
+      {
+        "text": "same",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "catalog.",
+        "start": 1.76,
+        "end": 2.88
+      },
+      {
+        "text": "Every",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "page",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "is",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "prerendered,",
+        "start": 3.84,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "every",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "preview",
+        "start": 5.36,
+        "end": 6
+      },
+      {
+        "text": "runs",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "live",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "in",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "its",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "own",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "frame.",
+        "start": 7.36,
+        "end": 7.84
+      }
+    ],
+    "heard": "The docs site reads the same catalog. Every page is pre-rendered, and every preview runs live in its own frame."
+  },
+  "12": {
+    "text": "Pick a component, a block, or a whole page. Quirq UI: one command, and the code is yours.",
+    "said": "Pick a component, a block, or a whole page. Kwirk UI: one command, and the code is yours.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.747,
+    "words": [
+      {
+        "text": "Pick",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "component,",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "block,",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "or",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "a",
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "text": "whole",
+        "start": 1.68,
+        "end": 2
+      },
+      {
+        "text": "page.",
+        "start": 2,
+        "end": 2.88
+      },
+      {
+        "text": "Quirq",
+        "start": 2.88,
+        "end": 3.52
+      },
+      {
+        "text": "UI:",
+        "start": 3.52,
+        "end": 4.4
+      },
+      {
+        "text": "one",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "command,",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "and",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "code",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "is",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "yours.",
+        "start": 6,
+        "end": 6.56
+      }
+    ],
+    "heard": "Pick a component, a block, or a whole page. Quirk UI, one command, and the code is yours."
+  },
+  "01": {
+    "text": "One command, and this whole dashboard becomes a page in your own app.",
+    "said": "One command, and this whole dashboard becomes a page in your own app.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 4.574,
+    "words": [
+      {
+        "text": "One",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "command,",
+        "start": 0.48,
+        "end": 1.2
+      },
+      {
+        "text": "and",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "this",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "whole",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "dashboard",
+        "start": 1.92,
+        "end": 2.64
+      },
+      {
+        "text": "becomes",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "a",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "page",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "in",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "your",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "own",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "app.",
+        "start": 4.16,
+        "end": 4.48
+      }
+    ],
+    "heard": "One command, and this whole dashboard becomes a page in your own app."
+  },
+  "02": {
+    "text": "This is Quirq UI: Meta's open source Astryx components, blocks and page templates, served as a shadcn registry.",
+    "said": "This is Kwirk UI: Meta's open source Astrix components, blocks and page templates, served as a shad C N registry.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 9.003,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "Quirq",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "UI:",
+        "start": 0.8,
+        "end": 1.44
+      },
+      {
+        "text": "Meta's",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "open",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "source",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "Astryx",
+        "start": 3.04,
+        "end": 3.76
+      },
+      {
+        "text": "components,",
+        "start": 3.76,
+        "end": 4.56
+      },
+      {
+        "text": "blocks",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "page",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "templates,",
+        "start": 5.6,
+        "end": 6.48
+      },
+      {
+        "text": "served",
+        "start": 6.48,
+        "end": 6.96
+      },
+      {
+        "text": "as",
+        "start": 6.96,
+        "end": 7.04
+      },
+      {
+        "text": "a",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "shadcn",
+        "start": 7.2,
+        "end": 8.32
+      },
+      {
+        "text": "registry.",
+        "start": 8.32,
+        "end": 8.88
+      }
+    ],
+    "heard": "This is Quirk UI. Meta's open source asterisk components, blocks and page templates, served as a Shad CN registry."
+  },
+  "04": {
+    "text": "A hundred and sixty-six components, in eleven categories. Each installs as a thin wrapper you are free to change.",
+    "said": "A hundred and sixty-six components, in eleven categories. Each installs as a thin wrapper you are free to change.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 8.395,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.16,
+        "end": 0.236
+      },
+      {
+        "text": "hundred",
+        "start": 0.236,
+        "end": 0.768
+      },
+      {
+        "text": "and",
+        "start": 0.768,
+        "end": 0.996
+      },
+      {
+        "text": "sixty-six",
+        "start": 0.996,
+        "end": 1.68
+      },
+      {
+        "text": "components,",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "in",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "eleven",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "categories.",
+        "start": 3.28,
+        "end": 4.48
+      },
+      {
+        "text": "Each",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "installs",
+        "start": 5.04,
+        "end": 5.76
+      },
+      {
+        "text": "as",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "a",
+        "start": 5.92,
+        "end": 6
+      },
+      {
+        "text": "thin",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "wrapper",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "text": "you",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "are",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "free",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "to",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "change.",
+        "start": 7.76,
+        "end": 8.24
+      }
+    ],
+    "heard": "166 components in 11 categories. Each installs as a thin wrapper you are free to change."
+  },
+  "05": {
+    "text": "Six hundred and fifty-nine blocks are ready-made compositions, like this two-month calendar, each with a live preview and its code.",
+    "said": "Six hundred and fifty-nine blocks are ready-made compositions, like this two-month calendar, each with a live preview and its code.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.917,
+    "words": [
+      {
+        "text": "Six",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "hundred",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "and",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "text": "fifty-nine",
+        "start": 0.8,
+        "end": 1.6
+      },
+      {
+        "text": "blocks",
+        "start": 1.6,
+        "end": 2.16
+      },
+      {
+        "text": "are",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "ready-made",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "compositions,",
+        "start": 3.12,
+        "end": 4.24
+      },
+      {
+        "text": "like",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "this",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "two-month",
+        "start": 4.8,
+        "end": 5.44
+      },
+      {
+        "text": "calendar,",
+        "start": 5.52,
+        "end": 6.32
+      },
+      {
+        "text": "each",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "with",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "a",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "live",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "preview",
+        "start": 7.36,
+        "end": 7.92
+      },
+      {
+        "text": "and",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "its",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "code.",
+        "start": 8.32,
+        "end": 8.8
+      }
+    ],
+    "heard": "Six hundred and fifty nine blocks are ready made compositions, like this two month calendar, each with a live preview and its code."
+  },
+  "06": {
+    "text": "And fifty-five page templates, from dashboards and kanban boards to chat and checkout, each installed as its own route.",
+    "said": "And fifty-five page templates, from dashboards and kanban boards to chat and checkout, each installed as its own route.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.313,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "fifty-five",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "page",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "templates,",
+        "start": 1.36,
+        "end": 2.24
+      },
+      {
+        "text": "from",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "dashboards",
+        "start": 2.56,
+        "end": 3.28
+      },
+      {
+        "text": "and",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "kanban",
+        "start": 3.44,
+        "end": 4.16
+      },
+      {
+        "text": "boards",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "to",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "chat",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "checkout,",
+        "start": 5.2,
+        "end": 6.24
+      },
+      {
+        "text": "each",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "installed",
+        "start": 6.64,
+        "end": 7.2
+      },
+      {
+        "text": "as",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "its",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "own",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "route.",
+        "start": 7.76,
+        "end": 8.16
+      }
+    ],
+    "heard": "And 55 page templates, from dashboards and Canban boards to chat and checkout, each installed as its own route."
+  },
+  "08": {
+    "text": "Behind every install is one small JSON file. It carries the source code itself, and a link to astryx-base.",
+    "said": "Behind every install is one small JSON file. It carries the source code itself, and a link to Astrix base.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.443,
+    "words": [
+      {
+        "text": "Behind",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "every",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "install",
+        "start": 0.88,
+        "end": 1.52
+      },
+      {
+        "text": "is",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "one",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "small",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "JSON",
+        "start": 2.48,
+        "end": 3.28
+      },
+      {
+        "text": "file.",
+        "start": 3.44,
+        "end": 4.08
+      },
+      {
+        "text": "It",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "carries",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "the",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "source",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "code",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "itself,",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "and",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "a",
+        "start": 6.56,
+        "end": 6.64
+      },
+      {
+        "text": "link",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "to",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "astryx-base.",
+        "start": 7.12,
+        "end": 8.4
+      }
+    ],
+    "heard": "Behind every install is one small JSON file. It carries the source code itself and a link to Asterix Base."
+  },
+  "09": {
+    "text": "The CLI follows that link, installs the design system the first time, then writes each file where its kind belongs.",
+    "said": "The CLI follows that link, installs the design system the first time, then writes each file where its kind belongs.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.402,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "CLI",
+        "start": 0.24,
+        "end": 1.04
+      },
+      {
+        "text": "follows",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "that",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "link,",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "installs",
+        "start": 2.4,
+        "end": 3.04
+      },
+      {
+        "text": "the",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "design",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "system",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "first",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "time,",
+        "start": 4.72,
+        "end": 5.36
+      },
+      {
+        "text": "then",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "writes",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "each",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "file",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "where",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "its",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "kind",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "belongs.",
+        "start": 7.68,
+        "end": 8.24
+      }
+    ],
+    "heard": "The CLI follows that link, installs the design system the first time, then writes each file where its kind belongs."
+  }
+}

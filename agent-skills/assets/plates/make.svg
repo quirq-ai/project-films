@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="make" aria-label="Steps 5 to 8: voice, plates, scenes, music">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="80" y1="628" x2="410" y2="628"/>
+<line x1="450" y1="628" x2="780" y2="628"/>
+<line x1="820" y1="628" x2="1150" y2="628"/>
+<line x1="1190" y1="628" x2="1520" y2="628"/>
+<path d="M398,420L440,420M431.5,423.1L440,420L431.5,416.9"/>
+<path d="M768,420L810,420M801.5,423.1L810,420L801.5,416.9"/>
+<path d="M1138,420L1180,420M1171.5,423.1L1180,420L1171.5,416.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="80" y="270" text-anchor="start" font-size="58" class="display" font-family="Instrument Serif, serif" fill="currentColor">5</text>
+<text x="126" y="262" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VOICE</text>
+<path d="M98,300L224,300L248,324L248,530L98,530ZM224,300L224,324L248,324"/>
+<path d="M116,338L204.7,338M116,360L208.7,360M116,382L218.7,382M116,404L220.7,404M116,426L223.8,426M116,448L214.9,448M116,470L217.1,470M116,492L185.8,492"/>
+<path d="M258,415L290,415M282.5,417.7L290,415L282.5,412.3"/>
+<line x1="300" y1="405" x2="300" y2="425"/>
+<line x1="307" y1="392" x2="307" y2="438"/>
+<line x1="314" y1="375" x2="314" y2="455"/>
+<line x1="321" y1="386" x2="321" y2="444"/>
+<line x1="328" y1="355" x2="328" y2="475"/>
+<line x1="335" y1="369" x2="335" y2="461"/>
+<line x1="342" y1="395" x2="342" y2="435"/>
+<line x1="349" y1="363" x2="349" y2="467"/>
+<line x1="356" y1="380" x2="356" y2="450"/>
+<line x1="363" y1="350" x2="363" y2="480"/>
+<line x1="370" y1="388" x2="370" y2="442"/>
+<line x1="377" y1="372" x2="377" y2="458"/>
+<line x1="384" y1="398" x2="384" y2="432"/>
+<line x1="391" y1="385" x2="391" y2="445"/>
+<text x="80" y="664" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/script.mjs</text>
+<text x="80" y="702" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one line per frame,</text>
+<text x="80" y="734" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">voiced, then heard back</text>
+</g>
+<g class="K K-6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="450" y="270" text-anchor="start" font-size="58" class="display" font-family="Instrument Serif, serif" fill="currentColor">6</text>
+<text x="496" y="262" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PLATES</text>
+<line x1="468" y1="322" x2="468" y2="538"/>
+<line x1="652" y1="322" x2="652" y2="538"/>
+<path d="M468,322L560,298L652,322L560,346Z"/>
+<text x="666" y="328" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONSTRUCTION</text>
+<path d="M468,376L560,352L652,376L560,400Z"/>
+<text x="666" y="382" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MAIN</text>
+<path d="M468,430L560,406L652,430L560,454Z"/>
+<text x="666" y="436" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DETAIL</text>
+<g class="acc"><path d="M468,484L560,460L652,484L560,508Z"/><text x="666" y="490" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ACCENT</text></g>
+<path d="M468,538L560,514L652,538L560,562Z"/>
+<text x="666" y="544" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LABELS</text>
+<text x="450" y="664" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">assets/plates/src/</text>
+<text x="450" y="702" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">five layers, one idea,</text>
+<text x="450" y="734" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">drawn on as it is named</text>
+</g>
+<g class="K K-7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="820" y="270" text-anchor="start" font-size="58" class="display" font-family="Instrument Serif, serif" fill="currentColor">7</text>
+<text x="866" y="262" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SCENES</text>
+<path d="M850,300L898.8,300L916,317.2L916,384L850,384ZM898.8,300L898.8,317.2L916,317.2"/>
+<path d="M862,330L895.7,330M862,344L896.8,344M862,358L876.4,358"/>
+<path d="M883,392L883,430M880.6,423.4L883,430L885.4,423.4"/>
+<path d="M942,300L990.8,300L1008,317.2L1008,384L942,384ZM990.8,300L990.8,317.2L1008,317.2"/>
+<path d="M954,330L992.5,330M954,344L992.4,344M954,358L969.2,358"/>
+<path d="M975,392L975,430M972.6,423.4L975,430L977.4,423.4"/>
+<path d="M1034,300L1082.8,300L1100,317.2L1100,384L1034,384ZM1082.8,300L1082.8,317.2L1100,317.2"/>
+<path d="M1046,330L1085.2,330M1046,344L1081.5,344M1046,358L1064.7,358"/>
+<path d="M1067,392L1067,430M1064.6,423.4L1067,430L1069.4,423.4"/>
+<rect x="840" y="440" width="290" height="100" rx="6"/>
+<line x1="840" y1="490" x2="1130" y2="490"/>
+<rect x="852" y="454" width="52" height="26" rx="3"/>
+<rect x="912" y="454" width="66" height="26" rx="3"/>
+<rect x="986" y="454" width="40" height="26" rx="3"/>
+<rect x="1034" y="454" width="70" height="26" rx="3"/>
+<rect x="852" y="502" width="36" height="26" rx="3"/>
+<rect x="896" y="502" width="88" height="26" rx="3"/>
+<rect x="992" y="502" width="58" height="26" rx="3"/>
+<rect x="1058" y="502" width="60" height="26" rx="3"/>
+<line x1="1010" y1="432" x2="1010" y2="548"/>
+<path d="M1002,432L1018,432L1010,442Z"/>
+<text x="820" y="664" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/scenes/</text>
+<text x="820" y="702" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one module per frame,</text>
+<text x="820" y="734" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">following src/ENGINE.md</text>
+</g>
+<g class="K K-8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="1190" y="270" text-anchor="start" font-size="58" class="display" font-family="Instrument Serif, serif" fill="currentColor">8</text>
+<text x="1236" y="262" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MUSIC</text>
+<line x1="1205" y1="478" x2="1505" y2="478"/>
+<path d="M1205,462C1235,462 1250,452 1262,430C1272,410 1280,374 1290,374C1300,374 1308,410 1318,430C1330,452 1345,458 1360,458C1375,458 1390,452 1402,430C1412,410 1420,358 1430,358C1440,358 1448,410 1458,430C1470,452 1485,460 1505,460"/>
+<path d="M1290,330L1290,336M1290,342L1290,348M1290,354L1290,360M1290,366L1290,372M1290,378L1290,384M1290,390L1290,396M1290,402L1290,408M1290,414L1290,420M1290,426L1290,432M1290,438L1290,444M1290,450L1290,456M1290,462L1290,468M1290,474L1290,478"/>
+<path d="M1430,330L1430,336M1430,342L1430,348M1430,354L1430,360M1430,366L1430,372M1430,378L1430,384M1430,390L1430,396M1430,402L1430,408M1430,414L1430,420M1430,426L1430,432M1430,438L1430,444M1430,450L1430,456M1430,462L1430,468M1430,474L1430,478"/>
+<text x="1290" y="318" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">I</text>
+<text x="1430" y="318" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">II</text>
+<circle cx="1222" cy="572" r="9"/>
+<circle cx="1260" cy="572" r="9"/>
+<circle cx="1298" cy="572" r="9"/>
+<circle cx="1336" cy="572" r="9"/>
+<circle cx="1374" cy="572" r="9"/>
+<circle cx="1412" cy="572" r="9"/>
+<circle cx="1450" cy="572" r="9"/>
+<circle cx="1488" cy="572" r="9"/>
+<text x="1190" y="664" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/music.mjs</text>
+<text x="1190" y="702" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a bed that swells,</text>
+<text x="1190" y="734" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">eight sound marks</text>
+</g>
+<g class="K K-8s" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g class="acc"><path d="M1262,430C1272,410 1280,374 1290,374C1300,374 1308,410 1318,430"/><path d="M1402,430C1412,410 1420,358 1430,358C1440,358 1448,410 1458,430"/></g>
+</g>
+</svg>

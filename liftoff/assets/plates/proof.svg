@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="proof" aria-label="The proof: ask the registry what the tag points to now, and compare digests">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M346,300L372,300M378,300L382,300M388,300L414,300M420,300L424,300M430,300L456,300M462,300L466,300M472,300L498,300M504,300L508,300M514,300L540,300M546,300L550,300M556,300L582,300M588,300L592,300M598,300L624,300M630,300L634,300M640,300L666,300M672,300L676,300M682,300L708,300M714,300L718,300M724,300L750,300M756,300L760,300M766,300L792,300M798,300L802,300M808,300L834,300M840,300L844,300M850,300L876,300M882,300L886,300M892,300L918,300M924,300L928,300M934,300L960,300M966,300L970,300M976,300L1002,300M1008,300L1012,300M1018,300L1044,300M1050,300L1054,300M1060,300L1086,300M1092,300L1096,300M1102,300L1128,300M1134,300L1138,300M1144,300L1170,300M1176,300L1180,300M1186,300L1212,300M1218,300L1222,300M1228,300L1254,300"/>
+<path d="M110,646L110,655.5M140,646L140,651M170,646L170,651M200,646L200,651M230,646L230,651M260,646L260,655.5M290,646L290,651M320,646L320,651M350,646L350,651M380,646L380,651M410,646L410,655.5M440,646L440,651M470,646L470,651M500,646L500,651M530,646L530,651M560,646L560,655.5M590,646L590,651M620,646L620,651M650,646L650,651M680,646L680,651M710,646L710,655.5M740,646L740,651M770,646L770,651M800,646L800,651M830,646L830,651M860,646L860,655.5M890,646L890,651M920,646L920,651M950,646L950,651M980,646L980,651M1010,646L1010,655.5M1040,646L1040,651M1070,646L1070,651M1100,646L1100,651M1130,646L1130,651M1160,646L1160,655.5M1190,646L1190,651M1220,646L1220,651M1250,646L1250,651M1280,646L1280,651M1310,646L1310,655.5M1340,646L1340,651M1370,646L1370,651M1400,646L1400,651M1430,646L1430,651M1460,646L1460,655.5M1490,646L1490,651"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="110" y="222" width="220" height="140" rx="10"/>
+<path d="M202,362L194,388M238,362L246,388M160,388L280,388"/>
+<rect x="1270" y="222" width="220" height="150" rx="8"/>
+<line x1="1270" y1="272" x2="1490" y2="272"/>
+<line x1="1270" y1="322" x2="1490" y2="322"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="110" y1="246" x2="330" y2="246"/>
+<circle cx="126" cy="234" r="3.6"/>
+<circle cx="138" cy="234" r="3.6"/>
+<circle cx="150" cy="234" r="3.6"/>
+<path d="M140,280L156,294L140,308"/>
+<line x1="166" y1="310" x2="230" y2="310"/>
+<line x1="140" y1="332" x2="280" y2="332"/>
+<rect x="1360" y="240" width="40" height="12" rx="3"/>
+<rect x="1360" y="290" width="40" height="12" rx="3"/>
+<rect x="1360" y="340" width="40" height="12" rx="3"/>
+<circle cx="1464" cy="247" r="4"/>
+<circle cx="1464" cy="297" r="4"/>
+<circle cx="1464" cy="347" r="4"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="220" y="204" text-anchor="middle" font-size="22" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LIFTOFF</text>
+<text x="220" y="430" text-anchor="middle" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DOCKER PUSH REPORTED</text>
+<text x="220" y="462" text-anchor="middle" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sha256:0cd91d70e25c…</text>
+<text x="1380" y="204" text-anchor="middle" font-size="22" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REGISTRY</text>
+<text x="1380" y="430" text-anchor="middle" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DOCKER-CONTENT-DIGEST</text>
+</g>
+<g class="K K-ask" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M350,274L1250,274M1237.8,278.5L1250,274L1237.8,269.5"/>
+<text x="800" y="254" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HEAD /v2/my-app-xo-abc123/app/manifests/latest</text>
+<text x="800" y="214" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">signed in as the same push account</text>
+</g>
+<g class="K K-tag" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1270,322L1262,330"/>
+<path d="M1262,330L1248,316L1176,316L1176,344L1248,344Z"/>
+<circle cx="1244" cy="330" r="4"/>
+<text x="1210" y="336" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">latest</text>
+</g>
+<g class="K K-answer" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1250,352L350,352M362.2,347.5L350,352L362.2,356.5"/>
+<text x="800" y="384" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">200 · Docker-Content-Digest</text>
+<text x="1380" y="462" text-anchor="middle" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sha256:0cd91d70e25c…</text>
+</g>
+<g class="K K-cmp" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M220,480L220,530L752,530"/>
+<path d="M1380,480L1380,530L848,530"/>
+<text x="800" y="541" text-anchor="middle" font-size="34" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">=</text>
+</g>
+<g class="K K-pushed" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="102" y1="476" x2="338" y2="476"/>
+</g>
+<g class="K K-seal" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="800" cy="530" r="44"/>
+<path d="M850,530L859,530M849.6,536.5L854.5,537.2M848.3,542.9L853.1,544.2M846.2,549.1L850.8,551M843.3,555L851.1,559.5M839.7,560.4L843.6,563.5M835.4,565.4L838.9,568.9M830.4,569.7L833.5,573.6M825,573.3L829.5,581.1M819.1,576.2L821,580.8M812.9,578.3L814.2,583.1M806.5,579.6L807.2,584.5M800,580L800,589M793.5,579.6L792.8,584.5M787.1,578.3L785.8,583.1M780.9,576.2L779,580.8M775,573.3L770.5,581.1M769.6,569.7L766.5,573.6M764.6,565.4L761.1,568.9M760.3,560.4L756.4,563.5M756.7,555L748.9,559.5M753.8,549.1L749.2,551M751.7,542.9L746.9,544.2M750.4,536.5L745.5,537.2M750,530L741,530M750.4,523.5L745.5,522.8M751.7,517.1L746.9,515.8M753.8,510.9L749.2,509M756.7,505L748.9,500.5M760.3,499.6L756.4,496.5M764.6,494.6L761.1,491.1M769.6,490.3L766.5,486.4M775,486.7L770.5,478.9M780.9,483.8L779,479.2M787.1,481.7L785.8,476.9M793.5,480.4L792.8,475.5M800,480L800,471M806.5,480.4L807.2,475.5M812.9,481.7L814.2,476.9M819.1,483.8L821,479.2M825,486.7L829.5,478.9M830.4,490.3L833.5,486.4M835.4,494.6L838.9,491.1M839.7,499.6L843.6,496.5M843.3,505L851.1,500.5M846.2,510.9L850.8,509M848.3,517.1L853.1,515.8M849.6,523.5L854.5,522.8"/>
+<text x="800" y="616" text-anchor="middle" font-size="24" letter-spacing="6" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VERIFIED</text>
+</g>
+<g class="K K-out" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="160" y="690" text-anchor="start" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE REGISTRY SAYS</text>
+<text x="560" y="690" text-anchor="start" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE DEPLOY</text>
+<text x="160" y="730" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">another digest</text>
+<text x="560" y="730" text-anchor="start" font-size="17" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FAILED AT VERIFY</text>
+<text x="940" y="730" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">something else pushed to this tag in between</text>
+<text x="160" y="772" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no such tag</text>
+<text x="560" y="772" text-anchor="start" font-size="17" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FAILED AT VERIFY</text>
+<text x="940" y="772" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the tag does not exist, right after the push</text>
+<text x="160" y="814" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">cannot read it back</text>
+<text x="560" y="814" text-anchor="start" font-size="17" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PUSHED, NOT CONFIRMED</text>
+<text x="940" y="814" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the push itself still counts</text>
+</g>
+</svg>

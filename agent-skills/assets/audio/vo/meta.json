@@ -1,0 +1,1127 @@
+{
+  "10": {
+    "text": "Every line must trace to the facts, and each take is transcribed back: an agent cannot listen, but it can read.",
+    "said": "Every line must trace to the facts, and each take is transcribed back: an agent cannot listen, but it can read.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.847,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "line",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "must",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "trace",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "to",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "the",
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "text": "facts,",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "and",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "each",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "take",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "is",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "transcribed",
+        "start": 3.52,
+        "end": 4.4
+      },
+      {
+        "text": "back:",
+        "start": 4.4,
+        "end": 5.04
+      },
+      {
+        "text": "an",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "agent",
+        "start": 5.28,
+        "end": 5.84
+      },
+      {
+        "text": "cannot",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "listen,",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "but",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "it",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "can",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "read.",
+        "start": 7.36,
+        "end": 7.76
+      }
+    ],
+    "heard": "Every line must trace to the facts, and each take is transcribed back. An agent cannot listen, but it can read."
+  },
+  "11": {
+    "text": "A gate checks layout, motion and contrast. Then the render: the film, a web copy, captions and a poster.",
+    "said": "A gate checks layout, motion and contrast. Then the render: the film, a web copy, captions and a poster.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.829,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "gate",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "checks",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "layout,",
+        "start": 0.8,
+        "end": 1.44
+      },
+      {
+        "text": "motion",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "and",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "contrast.",
+        "start": 2.08,
+        "end": 3.2
+      },
+      {
+        "text": "Then",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "the",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "render:",
+        "start": 3.76,
+        "end": 4.48
+      },
+      {
+        "text": "the",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "film,",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "a",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "web",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "copy,",
+        "start": 5.68,
+        "end": 6.24
+      },
+      {
+        "text": "captions",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "and",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "a",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "poster.",
+        "start": 7.12,
+        "end": 7.68
+      }
+    ],
+    "heard": "A gate checks layout, motion, and contrast. Then the render, the film, a web copy, captions, and a poster."
+  },
+  "12": {
+    "text": "The forty-two films on qtube came from a working copy of this skill. So did this one.",
+    "said": "The forty-two films on cue tube came from a working copy of this skill. So did this one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.036,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "forty-two",
+        "start": 0.24,
+        "end": 0.88
+      },
+      {
+        "text": "films",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "on",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "qtube",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "came",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "from",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "a",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "working",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "copy",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "of",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "this",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "skill.",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "text": "So",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "did",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "this",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "one.",
+        "start": 5.6,
+        "end": 5.92
+      }
+    ],
+    "heard": "The forty two films on Q Tube came from a working copy of this skill. So did this one."
+  },
+  "13": {
+    "text": "One folder teaches it. One prompt starts it. agent-skills: a whole job, from one prompt.",
+    "said": "One folder teaches it. One prompt starts it. agent-skills: a whole job, from one prompt.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 6.856,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "folder",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "teaches",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "it.",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "One",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "prompt",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "starts",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "it.",
+        "start": 2.96,
+        "end": 3.52
+      },
+      {
+        "text": "agent-skills:",
+        "start": 3.52,
+        "end": 4.8
+      },
+      {
+        "text": "a",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "whole",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "job,",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "from",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "one",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "prompt.",
+        "start": 6.16,
+        "end": 6.72
+      }
+    ],
+    "heard": "One folder teaches it. One prompt starts it. Agent skills, a whole job from one prompt."
+  },
+  "01": {
+    "text": "Make an explainer film for this repo. One plain sentence, and an agent does the whole job.",
+    "said": "Make an explainer film for this repo. One plain sentence, and an agent does the whole job.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.517,
+    "words": [
+      {
+        "text": "Make",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "an",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "explainer",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "film",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "for",
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "text": "this",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "repo.",
+        "start": 1.76,
+        "end": 2.72
+      },
+      {
+        "text": "One",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "plain",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "sentence,",
+        "start": 3.6,
+        "end": 4.32
+      },
+      {
+        "text": "and",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "an",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "agent",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "does",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "the",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "whole",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "job.",
+        "start": 5.92,
+        "end": 6.4
+      }
+    ],
+    "heard": "Make an explainer film for this repo. One plain sentence, and an agent does the whole job."
+  },
+  "02": {
+    "text": "This is agent-skills: skills that let an agent do a whole job from one prompt.",
+    "said": "This is agent-skills: skills that let an agent do a whole job from one prompt.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 5.475,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "agent-skills:",
+        "start": 0.48,
+        "end": 1.84
+      },
+      {
+        "text": "skills",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "that",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "let",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "an",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "agent",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "do",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "a",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "whole",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "job",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "from",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "one",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "prompt.",
+        "start": 4.8,
+        "end": 5.44
+      }
+    ],
+    "heard": "This is agent skills, skills that let an agent do a whole job from one prompt."
+  },
+  "04": {
+    "text": "So far the repository holds one skill, explainer-film, in a folder of its own under skills.",
+    "said": "So far the repository holds one skill, explainer-film, in a folder of its own under skills.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.101,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "far",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "repository",
+        "start": 0.72,
+        "end": 1.44
+      },
+      {
+        "text": "holds",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "one",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "skill,",
+        "start": 2.24,
+        "end": 3.12
+      },
+      {
+        "text": "explainer-film,",
+        "start": 3.12,
+        "end": 4.64
+      },
+      {
+        "text": "in",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "a",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "folder",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "of",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "its",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "own",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "under",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "skills.",
+        "start": 6.32,
+        "end": 6.96
+      }
+    ],
+    "heard": "So far the repository holds one skill, explainer film, in a folder of its own under skills."
+  },
+  "05": {
+    "text": "Inside, SKILL.md says what it does, when to use it, and the steps. Beside it sits whatever it needs.",
+    "said": "Inside, skill dot M D says what it does, when to use it, and the steps. Beside it sits whatever it needs.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.738,
+    "words": [
+      {
+        "text": "Inside,",
+        "start": 0,
+        "end": 0.88
+      },
+      {
+        "text": "SKILL.md",
+        "start": 0.88,
+        "end": 2.24
+      },
+      {
+        "text": "says",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "what",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "it",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "does,",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "when",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "to",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "use",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "it,",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "and",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "the",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "steps.",
+        "start": 4.64,
+        "end": 5.52
+      },
+      {
+        "text": "Beside",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "it",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "sits",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "whatever",
+        "start": 6.56,
+        "end": 6.96
+      },
+      {
+        "text": "it",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "needs.",
+        "start": 7.12,
+        "end": 7.52
+      }
+    ],
+    "heard": "Inside, skill.md says what it does, when to use it, and the steps. Beside it sits whatever it needs."
+  },
+  "06": {
+    "text": "Linked into Claude Code, a skill puts only its description in front of the agent, until a request calls for the rest.",
+    "said": "Linked into Claude Code, a skill puts only its description in front of the agent, until a request calls for the rest.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 7.915,
+    "words": [
+      {
+        "text": "Linked",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "into",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "Claude",
+        "start": 0.64,
+        "end": 1.28
+      },
+      {
+        "text": "Code,",
+        "start": 1.28,
+        "end": 2
+      },
+      {
+        "text": "a",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "skill",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "text": "puts",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "only",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "its",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "description",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "text": "in",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "front",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "of",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "the",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "agent,",
+        "start": 4.96,
+        "end": 5.68
+      },
+      {
+        "text": "until",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "a",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "request",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "calls",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "for",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "the",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "rest.",
+        "start": 7.44,
+        "end": 7.76
+      }
+    ],
+    "heard": "Linked into clawed code, a skill puts only its description in front of the agent, until a request calls for the rest."
+  },
+  "08": {
+    "text": "Asked for a film, the agent works through ten steps. It reads the product, then writes the brief, facts and storyboard.",
+    "said": "Asked for a film, the agent works through ten steps. It reads the product, then writes the brief, facts and storyboard.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.152,
+    "words": [
+      {
+        "text": "Asked",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "for",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "a",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "film,",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "agent",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "works",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "through",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "ten",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "steps.",
+        "start": 2.8,
+        "end": 3.6
+      },
+      {
+        "text": "It",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "reads",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "product,",
+        "start": 4.48,
+        "end": 5.12
+      },
+      {
+        "text": "then",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "writes",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "the",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "brief,",
+        "start": 5.92,
+        "end": 6.56
+      },
+      {
+        "text": "facts",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "and",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "storyboard.",
+        "start": 7.2,
+        "end": 8.08
+      }
+    ],
+    "heard": "Asked for a film, the agent works through 10 steps. It reads the product, then writes the brief, facts, and storyboard."
+  },
+  "09": {
+    "text": "Then it voices the script, engraves the plates, builds each scene, and scores a music bed that swells on the turns.",
+    "said": "Then it voices the script, engraves the plates, builds each scene, and scores a music bed that swells on the turns.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.013,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "it",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "voices",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "the",
+        "start": 0.96,
+        "end": 1.04
+      },
+      {
+        "text": "script,",
+        "start": 1.04,
+        "end": 1.84
+      },
+      {
+        "text": "engraves",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "the",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "plates,",
+        "start": 2.64,
+        "end": 3.36
+      },
+      {
+        "text": "builds",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "each",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "scene,",
+        "start": 4.08,
+        "end": 4.64
+      },
+      {
+        "text": "and",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "scores",
+        "start": 4.88,
+        "end": 5.52
+      },
+      {
+        "text": "a",
+        "start": 5.52,
+        "end": 5.6
+      },
+      {
+        "text": "music",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "bed",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "that",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "swells",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "on",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "the",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "turns.",
+        "start": 7.36,
+        "end": 7.92
+      }
+    ],
+    "heard": "Then it voices the script, engraves the plates, builds each scene, and scores a music bed that swells on the turns."
+  }
+}

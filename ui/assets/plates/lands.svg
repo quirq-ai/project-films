@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="lands" aria-label="Where an add lands: your terminal, the registry's /r/ folder, your app">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M573,118L573,144M573,150L573,154M573,160L573,186M573,192L573,196M573,202L573,228M573,234L573,238M573,244L573,270M573,276L573,280M573,286L573,312M573,318L573,322M573,328L573,354M573,360L573,364M573,370L573,396M573,402L573,406M573,412L573,438M573,444L573,448M573,454L573,480M573,486L573,490M573,496L573,522M573,528L573,532M573,538L573,564M573,570L573,574M573,580L573,606M573,612L573,616M573,622L573,648M573,654L573,658M573,664L573,690M573,696L573,700M573,706L573,732M573,738L573,742M573,748L573,774M573,780L573,784"/>
+<path d="M1195,252L1195,278M1195,284L1195,288M1195,294L1195,320M1195,326L1195,330M1195,336L1195,362M1195,368L1195,372M1195,378L1195,404M1195,410L1195,414M1195,420L1195,446M1195,452L1195,456M1195,462L1195,488M1195,494L1195,498M1195,504L1195,530M1195,536L1195,540M1195,546L1195,572M1195,578L1195,582M1195,588L1195,614M1195,620L1195,624M1195,630L1195,656M1195,662L1195,666M1195,672L1195,698M1195,704L1195,708M1195,714L1195,740M1195,746L1195,750M1195,756L1195,782M1195,788L1195,790"/>
+<line x1="70" y1="118" x2="1530" y2="118"/>
+<path d="M70,118L70,127.5M94.3,118L94.3,123M118.7,118L118.7,123M143,118L143,123M167.3,118L167.3,123M191.7,118L191.7,127.5M216,118L216,123M240.3,118L240.3,123M264.7,118L264.7,123M289,118L289,123M313.3,118L313.3,127.5M337.7,118L337.7,123M362,118L362,123M386.3,118L386.3,123M410.7,118L410.7,123M435,118L435,127.5M459.3,118L459.3,123M483.7,118L483.7,123M508,118L508,123M532.3,118L532.3,123M556.7,118L556.7,127.5M581,118L581,123M605.3,118L605.3,123M629.7,118L629.7,123M654,118L654,123M678.3,118L678.3,127.5M702.7,118L702.7,123M727,118L727,123M751.3,118L751.3,123M775.7,118L775.7,123M800,118L800,127.5M824.3,118L824.3,123M848.7,118L848.7,123M873,118L873,123M897.3,118L897.3,123M921.7,118L921.7,127.5M946,118L946,123M970.3,118L970.3,123M994.7,118L994.7,123M1019,118L1019,123M1043.3,118L1043.3,127.5M1067.7,118L1067.7,123M1092,118L1092,123M1116.3,118L1116.3,123M1140.7,118L1140.7,123M1165,118L1165,127.5M1189.3,118L1189.3,123M1213.7,118L1213.7,123M1238,118L1238,123M1262.3,118L1262.3,123M1286.7,118L1286.7,127.5M1311,118L1311,123M1335.3,118L1335.3,123M1359.7,118L1359.7,123M1384,118L1384,123M1408.3,118L1408.3,127.5M1432.7,118L1432.7,123M1457,118L1457,123M1481.3,118L1481.3,123M1505.7,118L1505.7,123M1530,118L1530,127.5"/>
+<path d="M368,284L378,284M386,284L396,284M404,284L414,284M422,284L432,284M440,284L450,284M458,284L468,284M476,284L486,284M494,284L498,284"/>
+<path d="M884,284L894,284M902,284L912,284M920,284L930,284M938,284L948,284M956,284L966,284M974,284L984,284M992,284L1002,284M1010,284L1020,284M1028,284L1038,284M1046,284L1056,284M1064,284L1074,284M1082,284L1092,284M1100,284L1108,284"/>
+<path d="M884,610L894,610M902,610L912,610M920,610L930,610M938,610L948,610M956,610L966,610M974,610L984,610M992,610L1002,610M1010,610L1020,610M1028,610L1038,610M1046,610L1056,610M1064,610L1074,610M1082,610L1092,610M1100,610L1108,610"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="80" y="200" width="280" height="168" rx="12"/>
+<line x1="80" y1="228" x2="360" y2="228"/>
+<path d="M500,244.4L500,790L880,790L880,244.4L703.6,244.4L629.2,170L508,170Q500,170 500,178Z"/>
+<path d="M536,238L590.8,238L610,257.2L610,330L536,330ZM590.8,238L590.8,257.2L610,257.2"/>
+<path d="M536,564L590.8,564L610,583.2L610,656L536,656ZM590.8,564L590.8,583.2L610,583.2"/>
+<path d="M1110,202L1110,246L1174,246L1174,202L1136.5,202L1130.5,196L1118,196Q1110,196 1110,204Z"/>
+<path d="M1172,255L1206,255L1218,267L1218,313L1172,313ZM1206,255L1206,267L1218,267"/>
+<path d="M1172,363L1206,363L1218,375L1218,421L1172,421ZM1206,363L1206,375L1218,375"/>
+<path d="M1172,471L1206,471L1218,483L1218,529L1172,529ZM1206,471L1206,483L1218,483"/>
+<rect x="1168" y="584" width="56" height="52" rx="6"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="96" cy="214" r="4"/>
+<circle cx="110" cy="214" r="4"/>
+<circle cx="124" cy="214" r="4"/>
+<path d="M100,330L279.1,330M100,346L187.8,346"/>
+<path d="M548,278L585.3,278M548,292L585,292M548,306L574.1,306"/>
+<path d="M548,604L590.5,604M548,618L584.4,618M548,632L563.7,632"/>
+<path d="M563,423L607.4,423L623,438.6L623,497L563,497ZM607.4,423L607.4,438.6L623,438.6"/>
+<path d="M554,414L598.4,414L614,429.6L614,488L554,488ZM598.4,414L598.4,429.6L614,429.6"/>
+<path d="M545,405L589.4,405L605,420.6L605,479L545,479ZM589.4,405L589.4,420.6L605,420.6"/>
+<path d="M536,396L580.4,396L596,411.6L596,470L536,470ZM580.4,396L580.4,411.6L596,411.6"/>
+<path d="M1132,252L1132,610"/>
+<path d="M1132,284L1162,284"/>
+<path d="M1132,392L1162,392"/>
+<path d="M1132,500L1162,500"/>
+<path d="M1132,610L1162,610"/>
+<path d="M1168,596.7L1180.7,584M1168,609.4L1193.4,584M1168,622.1L1206.1,584M1168,634.9L1218.9,584M1179.6,636L1224,591.6M1192.3,636L1224,604.3M1205.1,636L1224,617.1M1217.8,636L1224,629.8"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="220" y="156" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR TERMINAL</text>
+<text x="100" y="272" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$ npx shadcn@latest add</text>
+<text x="100" y="300" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">  …/r/button.json</text>
+<text x="690" y="156" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">UI.QUIRQ.DEV/R/</text>
+<text x="632" y="280" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">button.json</text>
+<text x="632" y="308" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1,170 bytes</text>
+<text x="632" y="606" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">astryx-base.json</text>
+<text x="632" y="634" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">411 bytes</text>
+<text x="632" y="438" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">one file per item</text>
+<text x="632" y="464" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">883 in all</text>
+<text x="1330" y="156" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR APP</text>
+<text x="1190" y="232" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">your-app/</text>
+<text x="1240" y="291" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">components/ui/button.tsx</text>
+<text x="1240" y="399" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">components/&lt;BlockId&gt;.tsx</text>
+<text x="1240" y="507" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app/&lt;id&gt;/page.tsx</text>
+<text x="1240" y="617" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">node_modules/</text>
+<text x="70" y="826" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Once per app, before the first add: the setup item astryx-nextjs (globals.css and the Theme provider).</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="384" cy="284" r="15"/>
+<text x="384" y="290" text-anchor="middle" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<path d="M402,284L520,284M507.8,288.5L520,284L507.8,279.5"/>
+<text x="461" y="262" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FETCH</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M528,304Q430,447 526,590M516.3,582.9L526,590L523.1,578.3"/>
+<circle cx="475" cy="447" r="15"/>
+<text x="475" y="453" text-anchor="middle" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="446" y="441" text-anchor="end" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FOLLOW</text>
+<text x="446" y="467" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">registryDependencies</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="904" cy="610" r="15"/>
+<text x="904" y="616" text-anchor="middle" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<path d="M922,610L1160,610M1147.8,614.5L1160,610L1147.8,605.5"/>
+<text x="1040" y="588" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">INSTALL</text>
+<text x="1240" y="648" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">@astryxdesign/core ^0.6.5</text>
+<text x="1240" y="672" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">@astryxdesign/theme-neutral ^0.6.5</text>
+<text x="1240" y="696" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">@stylexjs/stylex ^0.19.0</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="1018" y="658" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the first time</text>
+<text x="1018" y="684" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">you add anything</text>
+</g>
+<g class="K K-5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="904" cy="284" r="15"/>
+<text x="904" y="290" text-anchor="middle" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<path d="M922,284L1162,284M1148.8,288.8L1162,284L1148.8,279.2"/>
+<text x="1040" y="262" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WRITE</text>
+<text x="1040" y="318" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">files[].content</text>
+</g>
+<g class="K K-6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="1240" y="318" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">type registry:ui</text>
+<text x="1240" y="426" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">type registry:component</text>
+<text x="1240" y="534" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">type registry:page</text>
+</g>
+</svg>

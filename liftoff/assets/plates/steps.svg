@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="steps" aria-label="Four steps: login, build, push, verify, and where the password goes">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60,440L86,440M92,440L96,440M102,440L128,440M134,440L138,440M144,440L170,440M176,440L180,440M186,440L212,440M218,440L222,440M228,440L254,440M260,440L264,440M270,440L296,440M302,440L306,440M312,440L338,440M344,440L348,440M354,440L380,440M386,440L390,440M396,440L422,440M428,440L432,440M438,440L464,440M470,440L474,440M480,440L506,440M512,440L516,440M522,440L548,440M554,440L558,440M564,440L590,440M596,440L600,440M606,440L632,440M638,440L642,440M648,440L674,440M680,440L684,440M690,440L716,440M722,440L726,440M732,440L758,440M764,440L768,440M774,440L800,440M806,440L810,440M816,440L842,440M848,440L852,440M858,440L884,440M890,440L894,440M900,440L926,440M932,440L936,440M942,440L968,440M974,440L978,440M984,440L1010,440M1016,440L1020,440M1026,440L1052,440M1058,440L1062,440M1068,440L1094,440M1100,440L1104,440M1110,440L1136,440M1142,440L1146,440M1152,440L1178,440M1184,440L1188,440M1194,440L1220,440M1226,440L1230,440M1236,440L1262,440M1268,440L1272,440M1278,440L1304,440M1310,440L1314,440M1320,440L1346,440M1352,440L1356,440M1362,440L1388,440M1394,440L1398,440M1404,440L1430,440M1436,440L1440,440M1446,440L1472,440M1478,440L1482,440M1488,440L1500,440"/>
+<path d="M335,343L335,369M335,375L335,379M335,385L335,411M335,417L335,421M335,427L335,453M335,459L335,463M335,469L335,495M335,501L335,505M335,511L335,529"/>
+<path d="M665,343L665,369M665,375L665,379M665,385L665,411M665,417L665,421M665,427L665,453M665,459L665,463M665,469L665,495M665,501L665,505M665,511L665,529"/>
+<path d="M995,343L995,369M995,375L995,379M995,385L995,411M995,417L995,421M995,427L995,453M995,459L995,463M995,469L995,495M995,501L995,505M995,511L995,529"/>
+<path d="M1325,343L1325,369M1325,375L1325,379M1325,385L1325,411M1325,417L1325,421M1325,427L1325,453M1325,459L1325,463M1325,469L1325,495M1325,501L1325,505M1325,511L1325,529"/>
+<path d="M60,724L60,733.5M90,724L90,729M120,724L120,729M150,724L150,729M180,724L180,733.5M210,724L210,729M240,724L240,729M270,724L270,729M300,724L300,733.5M330,724L330,729M360,724L360,729M390,724L390,729M420,724L420,733.5M450,724L450,729M480,724L480,729M510,724L510,729M540,724L540,733.5M570,724L570,729M600,724L600,729M630,724L630,729M660,724L660,733.5M690,724L690,729M720,724L720,729M750,724L750,729M780,724L780,733.5M810,724L810,729M840,724L840,729M870,724L870,729M900,724L900,733.5M930,724L930,729M960,724L960,729M990,724L990,729M1020,724L1020,733.5M1050,724L1050,729M1080,724L1080,729M1110,724L1110,729M1140,724L1140,733.5M1170,724L1170,729M1200,724L1200,729M1230,724L1230,729M1260,724L1260,733.5M1290,724L1290,729M1320,724L1320,729M1350,724L1350,729M1380,724L1380,733.5M1410,724L1410,729M1440,724L1440,729M1470,724L1470,729M1500,724L1500,733.5"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="84" y1="380" x2="84" y2="505"/>
+<line x1="136" y1="380" x2="136" y2="505"/>
+<rect x="72" y="424" width="76" height="24" rx="3"/>
+<rect x="230" y="365" width="210" height="150" rx="12"/>
+<rect x="560" y="365" width="210" height="150" rx="12"/>
+<rect x="890" y="365" width="210" height="150" rx="12"/>
+<rect x="1220" y="365" width="210" height="150" rx="12"/>
+<path d="M150,440L224,440M213.7,443.8L224,440L213.7,436.2"/>
+<path d="M446,440L554,440M543.7,443.8L554,440L543.7,436.2"/>
+<path d="M776,440L884,440M873.7,443.8L884,440L873.7,436.2"/>
+<path d="M1106,440L1214,440M1203.7,443.8L1214,440L1203.7,436.2"/>
+<rect x="70" y="150" width="104" height="88" rx="8"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M72,427.5L75.5,424M72,437.4L85.4,424M72,447.3L95.3,424M81.2,448L105.2,424M91.1,448L115.1,424M101,448L125,424M110.9,448L134.9,424M120.8,448L144.8,424M130.7,448L148,430.7M140.6,448L148,440.6"/>
+<circle cx="293" cy="440" r="20"/>
+<circle cx="293" cy="440" r="7"/>
+<path d="M313,440L387,440M365,440L365,458M379,440L379,453"/>
+<path d="M665,405.6L709,427.6L665,449.6L621,427.6Z"/>
+<path d="M621,427.6L621,471.6L665,493.6L709,471.6L709,427.6M665,449.6L665,493.6"/>
+<path d="M949,458L949,484L1041,484L1041,458"/>
+<path d="M995,470L995,390M999.8,403.2L995,390L990.2,403.2"/>
+<circle cx="1311" cy="428" r="34"/>
+<path d="M1335,452L1367,484"/>
+<path d="M1296,429L1307,440L1328,416"/>
+<circle cx="122" cy="194" r="22"/>
+<circle cx="122" cy="194" r="6"/>
+<path d="M122,172L122,178M144,194L138,194M122,216L122,210M100,194L106,194"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="110" y="552" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CHECKS</text>
+<text x="110" y="668" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">anything</text>
+<text x="110" y="694" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">missing</text>
+<text x="335" y="552" text-anchor="middle" font-size="23" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 · LOGIN</text>
+<text x="335" y="586" text-anchor="middle" font-size="16.5" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">docker login &lt;registry&gt;</text>
+<text x="335" y="610" text-anchor="middle" font-size="16.5" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-u &lt;user&gt; --password-stdin</text>
+<text x="335" y="668" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">login rejected:</text>
+<text x="335" y="694" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">nothing is built</text>
+<text x="665" y="552" text-anchor="middle" font-size="23" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 · BUILD</text>
+<text x="665" y="586" text-anchor="middle" font-size="16.5" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">docker build --platform</text>
+<text x="665" y="610" text-anchor="middle" font-size="16.5" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">linux/amd64 -t &lt;image&gt; .</text>
+<text x="665" y="668" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">fails, or wrong platform:</text>
+<text x="665" y="694" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">nothing is pushed</text>
+<text x="995" y="552" text-anchor="middle" font-size="23" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 · PUSH</text>
+<text x="995" y="586" text-anchor="middle" font-size="16.5" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">docker push &lt;image&gt;</text>
+<text x="995" y="668" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the registry refuses it</text>
+<text x="1325" y="552" text-anchor="middle" font-size="23" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4 · VERIFY</text>
+<text x="1325" y="586" text-anchor="middle" font-size="16.5" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HEAD /v2/&lt;repo&gt;/</text>
+<text x="1325" y="610" text-anchor="middle" font-size="16.5" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">manifests/&lt;tag&gt;</text>
+<text x="1325" y="668" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">tag missing, or</text>
+<text x="1325" y="694" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">another image</text>
+<text x="60" y="640" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STOPS IF</text>
+<text x="122" y="266" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VAULT</text>
+</g>
+<g class="K K-stdin" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M174,194L262,194L262,357"/>
+<path d="M255,345L262,357L269,345"/>
+<text x="276" y="330" text-anchor="start" font-size="18" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STDIN</text>
+</g>
+<g class="K K-never" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="70" y="312" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">over stdin, never</text>
+<text x="70" y="336" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">on a command line</text>
+</g>
+<g class="K K-write" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M122,150L122,124L995,124L995,188"/>
+<path d="M988,176L995,188L1002,176"/>
+<text x="560" y="110" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FOR THE PUSH: WRITTEN INTO ITS OWN config.json, MODE 0600</text>
+</g>
+<g class="K K-tmp" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M301,204.6L301,268L405,268L405,204.6L351.2,204.6L342.6,196L309,196Q301,196 301,204Z"/>
+<path d="M353,272L353,357"/>
+<text x="419" y="216" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THROWAWAY CONFIG</text>
+<text x="419" y="239" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">liftoff-docker-…</text>
+<path d="M943,204.6L943,268L1047,268L1047,204.6L993.2,204.6L984.6,196L951,196Q943,196 943,204Z"/>
+<path d="M995,272L995,357"/>
+<text x="1061" y="216" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THROWAWAY CONFIG</text>
+<text x="1061" y="239" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">liftoff-docker-…</text>
+</g>
+<g class="K K-del" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M313,202L393,262M393,202L313,262"/>
+<path d="M955,202L1035,262M1035,202L955,262"/>
+<text x="419" y="266" text-anchor="start" font-size="17" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DELETED</text>
+<text x="1061" y="266" text-anchor="start" font-size="17" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DELETED</text>
+</g>
+<g class="K K-own" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="643" y="228" width="44" height="34" rx="5"/>
+<path d="M652,228L652,216A13 13 0 0 1 678,216L678,228"/>
+<path d="M665,240L665,250"/>
+<text x="665" y="294" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR OWN DOCKER LOGIN</text>
+<text x="665" y="318" text-anchor="middle" font-size="16" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NEVER CHANGED</text>
+</g>
+<g class="K K-scrub" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="784" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and every line of output is scrubbed of it, in all three forms:</text>
+<text x="800" y="820" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">password · base64(password) · base64(user:password) → [hidden]</text>
+</g>
+</svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="plan" aria-label="Steps 1 to 4: read, brief, facts, storyboard">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="80" y1="628" x2="410" y2="628"/>
+<line x1="450" y1="628" x2="780" y2="628"/>
+<line x1="820" y1="628" x2="1150" y2="628"/>
+<line x1="1190" y1="628" x2="1520" y2="628"/>
+<path d="M398,404L440,404M431.5,407.1L440,404L431.5,400.9"/>
+<path d="M768,404L810,404M801.5,407.1L810,404L801.5,400.9"/>
+<path d="M1138,404L1180,404M1171.5,407.1L1180,404L1171.5,400.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="80" y="270" text-anchor="start" font-size="58" class="display" font-family="Instrument Serif, serif" fill="currentColor">1</text>
+<text x="126" y="262" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">READ THE PRODUCT</text>
+<rect x="112" y="304" width="266" height="170" rx="10"/>
+<line x1="112" y1="330" x2="378" y2="330"/>
+<circle cx="128" cy="317" r="3.5"/>
+<circle cx="142" cy="317" r="3.5"/>
+<circle cx="156" cy="317" r="3.5"/>
+<rect x="132" y="346" width="110" height="62" rx="4"/>
+<path d="M256,356L349.1,356M256,372L346.8,372M256,388L320.6,388"/>
+<path d="M132,428L323.7,428M132,444L218.7,444"/>
+<path d="M98,312L98,290L120,290"/>
+<path d="M392,312L392,290L370,290"/>
+<path d="M392,466L392,488L370,488"/>
+<path d="M98,466L98,488L120,488"/>
+<path d="M245,496L245,530M241.9,521.5L245,530L248.1,521.5"/>
+<rect x="152" y="540" width="124" height="74" rx="6"/>
+<text x="214" y="584" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">@2x</text>
+<rect x="292" y="558" width="62" height="38" rx="4"/>
+<text x="323" y="583" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1x</text>
+<text x="80" y="664" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">scripts/capture.mjs</text>
+<text x="80" y="702" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">real screens at 2x,</text>
+<text x="80" y="734" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">never a mock</text>
+</g>
+<g class="K K-2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="450" y="270" text-anchor="start" font-size="58" class="display" font-family="Instrument Serif, serif" fill="currentColor">2</text>
+<text x="496" y="262" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BRIEF</text>
+<path d="M525,298L665.4,298L705,337.6L705,534L525,534ZM665.4,298L665.4,337.6L705,337.6"/>
+<line x1="547" y1="334" x2="627" y2="334"/>
+<path d="M547,362L661.2,362M547,380L680.7,380M547,398L616.7,398"/>
+<line x1="549" y1="438" x2="549" y2="500"/>
+<path d="M563,444L665.8,444M563,470L668.6,470M563,496L622.3,496"/>
+<text x="450" y="664" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BRIEF.md</text>
+<text x="450" y="702" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the message, the audience,</text>
+<text x="450" y="734" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the requester's own words</text>
+</g>
+<g class="K K-3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="820" y="270" text-anchor="start" font-size="58" class="display" font-family="Instrument Serif, serif" fill="currentColor">3</text>
+<text x="866" y="262" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FACTS</text>
+<rect x="845" y="298" width="282" height="236" rx="6"/>
+<line x1="845" y1="336" x2="1127" y2="336"/>
+<line x1="952" y1="298" x2="952" y2="534"/>
+<line x1="1042" y1="298" x2="1042" y2="534"/>
+<line x1="862" y1="318" x2="914" y2="318"/>
+<line x1="966" y1="318" x2="1004" y2="318"/>
+<line x1="1056" y1="318" x2="1104" y2="318"/>
+<line x1="862" y1="364" x2="926" y2="364"/>
+<line x1="966" y1="364" x2="1012" y2="364"/>
+<path d="M1062,362L1069,369L1084,355"/>
+<line x1="1092" y1="364" x2="1110" y2="364"/>
+<line x1="862" y1="402" x2="932" y2="402"/>
+<line x1="966" y1="402" x2="1000" y2="402"/>
+<path d="M1062,400L1069,407L1084,393"/>
+<line x1="1092" y1="402" x2="1110" y2="402"/>
+<line x1="862" y1="440" x2="918" y2="440"/>
+<line x1="966" y1="440" x2="1006" y2="440"/>
+<path d="M1062,438L1069,445L1084,431"/>
+<line x1="1092" y1="440" x2="1110" y2="440"/>
+<line x1="862" y1="478" x2="924" y2="478"/>
+<line x1="966" y1="478" x2="1012" y2="478"/>
+<path d="M1062,476L1069,483L1084,469"/>
+<line x1="1092" y1="478" x2="1110" y2="478"/>
+<line x1="862" y1="516" x2="930" y2="516"/>
+<line x1="966" y1="516" x2="1000" y2="516"/>
+<path d="M1062,514L1069,521L1084,507"/>
+<line x1="1092" y1="516" x2="1110" y2="516"/>
+<text x="820" y="664" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FACTS.md</text>
+<text x="820" y="702" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every claim, and where</text>
+<text x="820" y="734" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">it was checked</text>
+</g>
+<g class="K K-4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="1190" y="270" text-anchor="start" font-size="58" class="display" font-family="Instrument Serif, serif" fill="currentColor">4</text>
+<text x="1236" y="262" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STORYBOARD</text>
+<rect x="1205" y="298" width="300" height="200" rx="6"/>
+<rect x="1220" y="312" width="82" height="56" rx="3"/>
+<line x1="1220" y1="382" x2="1278" y2="382"/>
+<path d="M1232,356L1254,332L1270,346L1290,326"/>
+<rect x="1314" y="312" width="82" height="56" rx="3"/>
+<line x1="1314" y1="382" x2="1372" y2="382"/>
+<circle cx="1355" cy="340" r="12"/>
+<rect x="1408" y="312" width="82" height="56" rx="3"/>
+<line x1="1408" y1="382" x2="1466" y2="382"/>
+<path d="M1420,356L1442,332L1458,346L1478,326"/>
+<rect x="1220" y="404" width="82" height="56" rx="3"/>
+<line x1="1220" y1="474" x2="1278" y2="474"/>
+<circle cx="1261" cy="432" r="12"/>
+<rect x="1314" y="404" width="82" height="56" rx="3"/>
+<line x1="1314" y1="474" x2="1372" y2="474"/>
+<path d="M1326,448L1348,424L1364,438L1384,418"/>
+<rect x="1408" y="404" width="82" height="56" rx="3"/>
+<line x1="1408" y1="474" x2="1466" y2="474"/>
+<circle cx="1449" cy="432" r="12"/>
+<line x1="1205" y1="540" x2="1505" y2="540"/>
+<path d="M1205,540L1205,551.4M1220,540L1220,546M1235,540L1235,546M1250,540L1250,546M1265,540L1265,546M1280,540L1280,551.4M1295,540L1295,546M1310,540L1310,546M1325,540L1325,546M1340,540L1340,546M1355,540L1355,551.4M1370,540L1370,546M1385,540L1385,546M1400,540L1400,546M1415,540L1415,546M1430,540L1430,551.4M1445,540L1445,546M1460,540L1460,546M1475,540L1475,546M1490,540L1490,546M1505,540L1505,551.4"/>
+<text x="1190" y="664" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STORYBOARD.md</text>
+<text x="1190" y="702" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one block per frame, and</text>
+<text x="1190" y="734" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/film.mjs</text>
+</g>
+</svg>

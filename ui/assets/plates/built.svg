@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="built" aria-label="How the registry is made: the installed Astryx packages, one generator script, what it writes">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70" y1="118" x2="1530" y2="118"/>
+<path d="M70,118L70,127.5M94.3,118L94.3,123M118.7,118L118.7,123M143,118L143,123M167.3,118L167.3,123M191.7,118L191.7,127.5M216,118L216,123M240.3,118L240.3,123M264.7,118L264.7,123M289,118L289,123M313.3,118L313.3,127.5M337.7,118L337.7,123M362,118L362,123M386.3,118L386.3,123M410.7,118L410.7,123M435,118L435,127.5M459.3,118L459.3,123M483.7,118L483.7,123M508,118L508,123M532.3,118L532.3,123M556.7,118L556.7,127.5M581,118L581,123M605.3,118L605.3,123M629.7,118L629.7,123M654,118L654,123M678.3,118L678.3,127.5M702.7,118L702.7,123M727,118L727,123M751.3,118L751.3,123M775.7,118L775.7,123M800,118L800,127.5M824.3,118L824.3,123M848.7,118L848.7,123M873,118L873,123M897.3,118L897.3,123M921.7,118L921.7,127.5M946,118L946,123M970.3,118L970.3,123M994.7,118L994.7,123M1019,118L1019,123M1043.3,118L1043.3,127.5M1067.7,118L1067.7,123M1092,118L1092,123M1116.3,118L1116.3,123M1140.7,118L1140.7,123M1165,118L1165,127.5M1189.3,118L1189.3,123M1213.7,118L1213.7,123M1238,118L1238,123M1262.3,118L1262.3,123M1286.7,118L1286.7,127.5M1311,118L1311,123M1335.3,118L1335.3,123M1359.7,118L1359.7,123M1384,118L1384,123M1408.3,118L1408.3,127.5M1432.7,118L1432.7,123M1457,118L1457,123M1481.3,118L1481.3,123M1505.7,118L1505.7,123M1530,118L1530,127.5"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="196" width="360" height="150" rx="12"/>
+<rect x="70" y="376" width="360" height="170" rx="12"/>
+<path d="M700,296L814,296L850,332L850,492L700,492ZM814,296L814,332L850,332"/>
+<path d="M1090,195.3L1090,234L1142,234L1142,195.3L1111.9,195.3L1106.6,190L1098,190Q1090,190 1090,198Z"/>
+<path d="M1090,301L1124,301L1136,313L1136,359L1090,359ZM1124,301L1124,313L1136,313"/>
+<path d="M1090,417L1124,417L1136,429L1136,475L1090,475ZM1124,417L1124,429L1136,429"/>
+<path d="M1090,533L1124,533L1136,545L1136,591L1090,591ZM1124,533L1124,545L1136,545"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M71,200.4L74.4,197M71,211.7L85.7,197M71,223L97,197M71,234.3L97,208.3M71,245.6L97,219.6M71,256.9L97,230.9M71,268.3L97,242.3M71,279.6L97,253.6M71,290.9L97,264.9M71,302.2L97,276.2M71,313.5L97,287.5M71,324.8L97,298.8M71,336.1L97,310.1M73.5,345L97,321.5M84.8,345L97,332.8M96.1,345L97,344.1"/>
+<path d="M71,387.7L81.7,377M71,399L93,377M71,410.4L97,384.4M71,421.7L97,395.7M71,433L97,407M71,444.3L97,418.3M71,455.6L97,429.6M71,466.9L97,440.9M71,478.2L97,452.2M71,489.6L97,463.6M71,500.9L97,474.9M71,512.2L97,486.2M71,523.5L97,497.5M71,534.8L97,508.8M72.1,545L97,520.1M83.4,545L97,531.4M94.8,545L97,542.8"/>
+<path d="M730,366L716,380L730,394M820,366L834,380L820,394"/>
+<path d="M742,370L807.7,370M742,386L769.1,386"/>
+<path d="M724,420L814.6,420M724,436L817.1,436M724,452L818.8,452M724,468L763.8,468"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="250" y="156" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NODE_MODULES/</text>
+<text x="114" y="240" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">@astryxdesign/core</text>
+<text x="114" y="268" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.6.5</text>
+<text x="114" y="308" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/**/&lt;Name&gt;.doc.mjs</text>
+<text x="114" y="420" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">@astryxdesign/cli</text>
+<text x="114" y="448" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.6.5</text>
+<text x="114" y="488" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">astryx component --list</text>
+<text x="114" y="514" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">assets/templates</text>
+<text x="775" y="156" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE SCRIPT</text>
+<text x="775" y="552" text-anchor="middle" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">generate-registry.mjs</text>
+<text x="775" y="580" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">bun run registry:generate</text>
+<text x="1310" y="156" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GENERATED</text>
+<text x="1160" y="212" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">registry/astryx/</text>
+<text x="1160" y="238" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the sources: components, blocks, pages</text>
+<text x="1160" y="328" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">catalog.generated.ts</text>
+<text x="1160" y="354" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">880 entries, for the docs</text>
+<text x="1160" y="444" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">previews.generated.ts</text>
+<text x="1160" y="470" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">714 preview loaders</text>
+<text x="1160" y="560" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">registry.json</text>
+<text x="1160" y="586" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">883 items</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="606" width="360" height="190" rx="12"/>
+<text x="94" y="646" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BY HAND · 4</text>
+<text x="94" y="688" text-anchor="start" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">astryx-base</text>
+<text x="94" y="716" text-anchor="start" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">astryx-nextjs</text>
+<text x="94" y="744" text-anchor="start" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">button</text>
+<text x="94" y="772" text-anchor="start" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">metric-strip</text>
+<path d="M442,702Q760,730 1080,588M1071.4,596.3L1080,588L1068,588.8"/>
+<text x="760" y="748" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">kept as written</text>
+</g>
+<g class="K K-2" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="674" y="274" width="202" height="240" rx="18"/>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M442,271L664,366M652,365.3L664,366L655.3,357.8"/>
+<path d="M442,461L664,436M653.3,441.4L664,436L652.3,433.2"/>
+<text x="560" y="392" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">READS</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M886,394Q980,214 1076,214M1064.7,218.1L1076,214L1064.7,209.9"/>
+<path d="M886,394Q980,330 1076,330M1064.7,334.1L1076,330L1064.7,325.9"/>
+<path d="M886,394Q980,446 1076,446M1064.7,450.1L1076,446L1064.7,441.9"/>
+<path d="M886,394Q980,562 1076,562M1064.7,566.1L1076,562L1064.7,557.9"/>
+</g>
+<g class="K K-5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1113,600L1113,694M1108.9,682.7L1113,694L1117.1,682.7"/>
+<rect x="1080" y="700" width="460" height="104" rx="12"/>
+<text x="1140" y="648" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">build-registry.mjs: shadcn build</text>
+<text x="1104" y="744" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">public/r/&lt;name&gt;.json</text>
+<text x="1104" y="774" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">homepage https://ui.quirq.dev</text>
+</g>
+</svg>

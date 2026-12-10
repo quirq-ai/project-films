@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="rail" aria-label="The run: ten steps from one prompt to a film">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M174,590L217,590M210,585L217,590L210,595"/>
+<path d="M325,590L368,590M361,585L368,590L361,595"/>
+<path d="M476,590L519,590M512,585L519,590L512,595"/>
+<path d="M627,590L670,590M663,585L670,590L663,595"/>
+<path d="M778,590L821,590M814,585L821,590L814,595"/>
+<path d="M929,590L972,590M965,585L972,590L965,595"/>
+<path d="M1080,590L1123,590M1116,585L1123,590L1116,595"/>
+<path d="M1231,590L1274,590M1267,585L1274,590L1267,595"/>
+<path d="M1382,590L1425,590M1418,585L1425,590L1418,595"/>
+<line x1="80" y1="702" x2="1520" y2="702"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="74" y="554" width="92" height="72" rx="6"/>
+<line x1="74" y1="568" x2="166" y2="568"/>
+<path d="M241,550L283,550L301,568L301,630L241,630ZM283,550L283,568L301,568"/>
+<rect x="380" y="554" width="84" height="72" rx="4"/>
+<rect x="529" y="558" width="26" height="20" rx="2"/>
+<rect x="560" y="558" width="26" height="20" rx="2"/>
+<rect x="591" y="558" width="26" height="20" rx="2"/>
+<rect x="529" y="592" width="26" height="20" rx="2"/>
+<rect x="560" y="592" width="26" height="20" rx="2"/>
+<rect x="591" y="592" width="26" height="20" rx="2"/>
+<line x1="682" y1="586" x2="682" y2="594"/>
+<line x1="689" y1="581" x2="689" y2="599"/>
+<line x1="696" y1="575" x2="696" y2="605"/>
+<line x1="703" y1="579" x2="703" y2="601"/>
+<line x1="710" y1="570" x2="710" y2="610"/>
+<line x1="717" y1="576" x2="717" y2="604"/>
+<line x1="724" y1="583" x2="724" y2="597"/>
+<line x1="731" y1="574" x2="731" y2="606"/>
+<line x1="738" y1="579" x2="738" y2="601"/>
+<line x1="745" y1="572" x2="745" y2="608"/>
+<line x1="752" y1="582" x2="752" y2="598"/>
+<line x1="759" y1="578" x2="759" y2="602"/>
+<line x1="766" y1="585" x2="766" y2="595"/>
+<path d="M831,568L875,556L919,568L875,580Z"/>
+<path d="M831,590L875,578L919,590L875,602Z"/>
+<path d="M831,612L875,600L919,612L875,624Z"/>
+<rect x="980" y="560" width="92" height="60" rx="5"/>
+<path d="M1131,606Q1147,606 1155,584Q1161,564 1169,594Q1177,608 1189,602Q1199,598 1203,570Q1209,558 1215,590Q1219,604 1223,606"/>
+<circle cx="1328" cy="590" r="30"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="82" cy="561" r="2.4"/>
+<circle cx="90" cy="561" r="2.4"/>
+<circle cx="98" cy="561" r="2.4"/>
+<path d="M90,586L90,577L99,577"/>
+<path d="M150,586L150,577L141,577"/>
+<path d="M150,609L150,618L141,618"/>
+<path d="M90,609L90,618L99,618"/>
+<circle cx="120" cy="597" r="7"/>
+<line x1="251" y1="565" x2="273" y2="565"/>
+<path d="M251,578L284.3,578M251,588L269.4,588"/>
+<line x1="251" y1="600" x2="251" y2="620"/>
+<path d="M257,603L285.8,603M257,616L270,616"/>
+<line x1="380" y1="572" x2="464" y2="572"/>
+<line x1="380" y1="590" x2="464" y2="590"/>
+<line x1="380" y1="608" x2="464" y2="608"/>
+<line x1="436" y1="554" x2="436" y2="626"/>
+<line x1="388" y1="563" x2="426" y2="563"/>
+<path d="M443,563L448,567L457,558"/>
+<line x1="388" y1="581" x2="426" y2="581"/>
+<path d="M443,581L448,585L457,576"/>
+<line x1="388" y1="599" x2="426" y2="599"/>
+<path d="M443,599L448,603L457,594"/>
+<line x1="388" y1="617" x2="426" y2="617"/>
+<path d="M443,617L448,621L457,612"/>
+<line x1="529" y1="584" x2="547" y2="584"/>
+<line x1="534" y1="573" x2="550" y2="563"/>
+<line x1="560" y1="584" x2="578" y2="584"/>
+<circle cx="573" cy="568" r="4.5"/>
+<line x1="591" y1="584" x2="609" y2="584"/>
+<line x1="596" y1="573" x2="612" y2="563"/>
+<line x1="529" y1="618" x2="547" y2="618"/>
+<circle cx="542" cy="602" r="4.5"/>
+<line x1="560" y1="618" x2="578" y2="618"/>
+<line x1="565" y1="607" x2="581" y2="597"/>
+<line x1="591" y1="618" x2="609" y2="618"/>
+<circle cx="604" cy="602" r="4.5"/>
+<line x1="831" y1="568" x2="831" y2="612"/>
+<line x1="919" y1="568" x2="919" y2="612"/>
+<rect x="986" y="570" width="24" height="14" rx="2"/>
+<rect x="1014" y="570" width="30" height="14" rx="2"/>
+<rect x="1048" y="570" width="18" height="14" rx="2"/>
+<rect x="986" y="592" width="36" height="14" rx="2"/>
+<rect x="1026" y="592" width="40" height="14" rx="2"/>
+<line x1="1034" y1="563" x2="1034" y2="617"/>
+<line x1="1131" y1="616" x2="1223" y2="616"/>
+<path d="M1162,558L1162,562M1162,566L1162,570M1162,574L1162,578M1162,582L1162,586M1162,590L1162,594M1162,598L1162,602M1162,606L1162,610M1162,614L1162,616"/>
+<path d="M1207,556L1207,560M1207,564L1207,568M1207,572L1207,576M1207,580L1207,584M1207,588L1207,592M1207,596L1207,600M1207,604L1207,608M1207,612L1207,616"/>
+<path d="M1314,591L1324,601L1343,579"/>
+<path d="M1363,590L1368,590M1360.3,603.4L1365,605.3M1352.7,614.7L1356.3,618.3M1341.4,622.3L1343.3,627M1328,625L1328,630M1314.6,622.3L1312.7,627M1303.3,614.7L1299.7,618.3M1295.7,603.4L1291,605.3M1293,590L1288,590M1295.7,576.6L1291,574.7M1303.3,565.3L1299.7,561.7M1314.6,557.7L1312.7,553M1328,555L1328,550M1341.4,557.7L1343.3,553M1352.7,565.3L1356.3,561.7M1360.3,576.6L1365,574.7"/>
+<rect x="1439" y="562" width="7" height="5" rx="1"/>
+<rect x="1439" y="613" width="7" height="5" rx="1"/>
+<rect x="1452" y="562" width="7" height="5" rx="1"/>
+<rect x="1452" y="613" width="7" height="5" rx="1"/>
+<rect x="1465" y="562" width="7" height="5" rx="1"/>
+<rect x="1465" y="613" width="7" height="5" rx="1"/>
+<rect x="1478" y="562" width="7" height="5" rx="1"/>
+<rect x="1478" y="613" width="7" height="5" rx="1"/>
+<rect x="1491" y="562" width="7" height="5" rx="1"/>
+<rect x="1491" y="613" width="7" height="5" rx="1"/>
+<rect x="1504" y="562" width="7" height="5" rx="1"/>
+<rect x="1504" y="613" width="7" height="5" rx="1"/>
+<rect x="1517" y="562" width="7" height="5" rx="1"/>
+<rect x="1517" y="613" width="7" height="5" rx="1"/>
+<rect x="1443" y="572" width="72" height="36" rx="2"/>
+<path d="M1473,581L1489,590L1473,599Z"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1433" y="558" width="92" height="64" rx="4"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="120" y="530" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="120" y="670" text-anchor="middle" font-size="19" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">READ</text>
+<text x="271" y="530" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="271" y="670" text-anchor="middle" font-size="19" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BRIEF</text>
+<text x="422" y="530" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text x="422" y="670" text-anchor="middle" font-size="19" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FACTS</text>
+<text x="573" y="530" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="573" y="670" text-anchor="middle" font-size="19" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STORYBOARD</text>
+<text x="724" y="530" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5</text>
+<text x="724" y="670" text-anchor="middle" font-size="19" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VOICE</text>
+<text x="875" y="530" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6</text>
+<text x="875" y="670" text-anchor="middle" font-size="19" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PLATES</text>
+<text x="1026" y="530" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7</text>
+<text x="1026" y="670" text-anchor="middle" font-size="19" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SCENES</text>
+<text x="1177" y="530" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">8</text>
+<text x="1177" y="670" text-anchor="middle" font-size="19" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MUSIC</text>
+<text x="1328" y="530" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">9</text>
+<text x="1328" y="670" text-anchor="middle" font-size="19" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GATE</text>
+<text x="1479" y="530" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">10</text>
+<text x="1479" y="670" text-anchor="middle" font-size="19" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RENDER</text>
+<text x="800" y="738" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SKILL.md · THE RUN · TEN STEPS FROM ONE PROMPT TO A FILM</text>
+</g>
+</svg>

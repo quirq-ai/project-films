@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="anatomy" aria-label="Inside a skill: SKILL.md and whatever it needs">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M850,196L850,206M850,214L850,224M850,232L850,242M850,250L850,260M850,268L850,278M850,286L850,296M850,304L850,314M850,322L850,332M850,340L850,350M850,358L850,368M850,376L850,386M850,394L850,404M850,412L850,422M850,430L850,440M850,448L850,458M850,466L850,476M850,484L850,494M850,502L850,512M850,520L850,530M850,538L850,548M850,556L850,566M850,574L850,584M850,592L850,602M850,610L850,620M850,628L850,638M850,646L850,656M850,664L850,674M850,682L850,692M850,700L850,710M850,718L850,728M850,736L850,746M850,754L850,764M850,772L850,782M850,790L850,800"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60,160L60,840L1540,840L1540,160L540,160L512,120L74,120Q60,120 60,134Z"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="92" y="150" text-anchor="start" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">skills/explainer-film/</text>
+</g>
+<g class="K K-page" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120,190L552.4,190L590,227.6L590,800L120,800ZM552.4,190L552.4,227.6L590,227.6"/>
+<text x="146" y="226" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">---</text>
+<text x="146" y="254" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">name: explainer-film</text>
+<text x="146" y="282" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">description: Make a narrated</text>
+<text x="146" y="306" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">explainer film (1 to 3 minutes, 1080p ...</text>
+<text x="146" y="334" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Use when asked for an explainer</text>
+<text x="146" y="358" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">video, a product walkthrough film ...</text>
+<text x="146" y="386" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">---</text>
+<text x="146" y="428" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor"># Explainer film</text>
+<path d="M146,456L504.2,456M146,476L495.3,476M146,496L394.4,496"/>
+<text x="146" y="548" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">## The run</text>
+<text x="174" y="578" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1.</text>
+<text x="182" y="578" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Read the product.</text>
+<line x1="366" y1="573" x2="456" y2="573"/>
+<text x="174" y="599" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2.</text>
+<text x="182" y="599" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Brief.</text>
+<line x1="366" y1="594" x2="493" y2="594"/>
+<text x="174" y="620" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3.</text>
+<text x="182" y="620" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Facts.</text>
+<line x1="366" y1="615" x2="530" y2="615"/>
+<text x="174" y="641" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4.</text>
+<text x="182" y="641" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Storyboard.</text>
+<line x1="366" y1="636" x2="457" y2="636"/>
+<text x="174" y="662" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5.</text>
+<text x="182" y="662" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Script and voice.</text>
+<line x1="366" y1="657" x2="494" y2="657"/>
+<text x="174" y="683" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6.</text>
+<text x="182" y="683" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Plates.</text>
+<line x1="366" y1="678" x2="531" y2="678"/>
+<text x="174" y="704" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7.</text>
+<text x="182" y="704" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Scenes.</text>
+<line x1="366" y1="699" x2="458" y2="699"/>
+<text x="174" y="725" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">8.</text>
+<text x="182" y="725" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Music and sound.</text>
+<line x1="366" y1="720" x2="495" y2="720"/>
+<text x="174" y="746" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">9.</text>
+<text x="182" y="746" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Gate.</text>
+<line x1="366" y1="741" x2="532" y2="741"/>
+<text x="174" y="767" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">10.</text>
+<text x="182" y="767" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Render and deliver.</text>
+<line x1="366" y1="762" x2="459" y2="762"/>
+<text x="120" y="826" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SKILL.md · 164 LINES</text>
+</g>
+<g class="K K-what" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<g class="acc"><path d="M604,266L614,266L614,314L604,314M614,290L628,290"/><text x="638" y="297" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHAT IT DOES</text></g>
+</g>
+<g class="K K-when" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<g class="acc"><path d="M604,318L614,318L614,366L604,366M614,342L628,342"/><text x="638" y="349" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHEN TO USE IT</text></g>
+</g>
+<g class="K K-steps" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<g class="acc"><path d="M604,560L614,560L614,778L604,778M614,669L628,669"/><text x="638" y="676" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE STEPS</text></g>
+</g>
+<g class="K K-tpl" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M890,207L890,288L1018,288L1018,207L942,207L931,196L898,196Q890,196 890,204Z"/>
+<text x="1044" y="232" text-anchor="start" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">template/</text>
+<text x="1044" y="266" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">41 files: the engine</text>
+<text x="1044" y="298" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">scripts/ 12 · src/ 14 · assets/ 5</text>
+</g>
+<g class="K K-ref" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M890,415L890,496L1018,496L1018,415L942,415L931,404L898,404Q890,404 890,412Z"/>
+<text x="1044" y="440" text-anchor="start" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">references/</text>
+<text x="1044" y="474" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">22 files: craft.md and</text>
+<text x="1044" y="506" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">two example films</text>
+</g>
+<g class="K K-assets" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M906,600L979,600L1002,623L1002,724L906,724ZM979,600L979,623L1002,623"/>
+<path d="M922,640L985.7,640M922,656L976.8,656M922,672L977.2,672M922,688L944.7,688"/>
+<text x="1044" y="642" text-anchor="start" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ASSETS.md</text>
+<text x="1044" y="676" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the third-party material</text>
+<text x="1044" y="708" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">it uses, listed</text>
+</g>
+<g class="K K-beside" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="880" y="790" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">beside it: whatever it needs</text>
+</g>
+</svg>
