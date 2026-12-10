@@ -1,0 +1,1047 @@
+{
+  "10": {
+    "text": "The real output comes back, and a list of JSON records becomes a table: here, the beds watered weekly.",
+    "said": "The real output comes back, and a list of JSON records becomes a table: here, the beds watered weekly.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.085,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "real",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "output",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "text": "comes",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "back,",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "and",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "list",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "of",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "JSON",
+        "start": 2.64,
+        "end": 3.52
+      },
+      {
+        "text": "records",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "becomes",
+        "start": 4,
+        "end": 4.4
+      },
+      {
+        "text": "a",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "table:",
+        "start": 4.64,
+        "end": 5.44
+      },
+      {
+        "text": "here,",
+        "start": 5.44,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "beds",
+        "start": 6.4,
+        "end": 6.8
+      },
+      {
+        "text": "watered",
+        "start": 6.88,
+        "end": 7.44
+      },
+      {
+        "text": "weekly.",
+        "start": 7.44,
+        "end": 8
+      }
+    ],
+    "heard": "The real output comes back, and a list of Jason records becomes a table. Here, the beds watered weakly."
+  },
+  "11": {
+    "text": "Known interpreters, sign-ins and interactive programs never run here: you get the exact command, for your own terminal.",
+    "said": "Known interpreters, sign-ins and interactive programs never run here: you get the exact command, for your own terminal.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 8.575,
+    "words": [
+      {
+        "text": "Known",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "interpreters,",
+        "start": 0.56,
+        "end": 1.68
+      },
+      {
+        "text": "sign-ins",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "and",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "interactive",
+        "start": 2.72,
+        "end": 3.36
+      },
+      {
+        "text": "programs",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "never",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "run",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "here:",
+        "start": 4.64,
+        "end": 5.28
+      },
+      {
+        "text": "you",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "get",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "the",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "exact",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "command,",
+        "start": 6.4,
+        "end": 7.2
+      },
+      {
+        "text": "for",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "your",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "own",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "text": "terminal.",
+        "start": 7.92,
+        "end": 8.48
+      }
+    ],
+    "heard": "Known interpreters, sign ins and interactive programs never run here. You get the exact command for your own terminal."
+  },
+  "12": {
+    "text": "From the help already on your machine: cli console. Your command-line tools, in one local workspace.",
+    "said": "From the help already on your machine: CLI console. Your command-line tools, in one local workspace.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 7.476,
+    "words": [
+      {
+        "text": "From",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "the",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "help",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "already",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "on",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "your",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "machine:",
+        "start": 1.36,
+        "end": 2.32
+      },
+      {
+        "text": "cli",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "console.",
+        "start": 3.2,
+        "end": 4.08
+      },
+      {
+        "text": "Your",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "command-line",
+        "start": 4.32,
+        "end": 5.2
+      },
+      {
+        "text": "tools,",
+        "start": 5.2,
+        "end": 5.76
+      },
+      {
+        "text": "in",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "one",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "local",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "workspace.",
+        "start": 6.64,
+        "end": 7.44
+      }
+    ],
+    "heard": "From the help already on your machine, CLI console, your command line tools in one local workspace."
+  },
+  "01": {
+    "text": "Your command-line tools already document themselves. Here is git status, describing its own options in its manual page.",
+    "said": "Your command-line tools already document themselves. Here is git status, describing its own options in its manual page.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 8.848,
+    "words": [
+      {
+        "text": "Your",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "command-line",
+        "start": 0.32,
+        "end": 1.04
+      },
+      {
+        "text": "tools",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "already",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "document",
+        "start": 2,
+        "end": 2.56
+      },
+      {
+        "text": "themselves.",
+        "start": 2.56,
+        "end": 3.6
+      },
+      {
+        "text": "Here",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "is",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "git",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "status,",
+        "start": 4.8,
+        "end": 5.6
+      },
+      {
+        "text": "describing",
+        "start": 5.6,
+        "end": 6.32
+      },
+      {
+        "text": "its",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "own",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "options",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "text": "in",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "its",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "manual",
+        "start": 7.68,
+        "end": 8.24
+      },
+      {
+        "text": "page.",
+        "start": 8.24,
+        "end": 8.8
+      }
+    ],
+    "heard": "Your command line tools already document themselves. Here is Git status, describing its own options in its manual page."
+  },
+  "02": {
+    "text": "cli console turns that help into forms you can fill in, and runs a command only after you review it.",
+    "said": "CLI console turns that help into forms you can fill in, and runs a command only after you review it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.463,
+    "words": [
+      {
+        "text": "cli",
+        "start": 0.08,
+        "end": 0.72
+      },
+      {
+        "text": "console",
+        "start": 0.88,
+        "end": 1.52
+      },
+      {
+        "text": "turns",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "that",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "help",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "into",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "forms",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "you",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "can",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "fill",
+        "start": 3.6,
+        "end": 4.08
+      },
+      {
+        "text": "in,",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "and",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "runs",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "a",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "command",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "only",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "after",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "you",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "review",
+        "start": 6.72,
+        "end": 7.12
+      },
+      {
+        "text": "it.",
+        "start": 7.12,
+        "end": 7.36
+      }
+    ],
+    "heard": "CLI console turns that help into forms you can fill in, and runs a command only after you review it."
+  },
+  "04": {
+    "text": "It lists the programs on your PATH. Pick one, and its console is generated the first time you open it.",
+    "said": "It lists the programs on your path. Pick one, and its console is generated the first time you open it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.125,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "lists",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "the",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "programs",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "text": "on",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "your",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "PATH.",
+        "start": 1.68,
+        "end": 2.48
+      },
+      {
+        "text": "Pick",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "one,",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "and",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "its",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "console",
+        "start": 3.92,
+        "end": 4.56
+      },
+      {
+        "text": "is",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "generated",
+        "start": 4.88,
+        "end": 5.52
+      },
+      {
+        "text": "the",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "first",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "time",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "you",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "open",
+        "start": 6.4,
+        "end": 6.8
+      },
+      {
+        "text": "it.",
+        "start": 6.8,
+        "end": 7.12
+      }
+    ],
+    "heard": "It lists the programs on your path. Pick one, and its console is generated the first time you open it."
+  },
+  "05": {
+    "text": "Familiar tools are asked for their help. Anything else is only read from its manual page, and never started.",
+    "said": "Familiar tools are asked for their help. Anything else is only read from its manual page, and never started.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.586,
+    "words": [
+      {
+        "text": "Familiar",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "tools",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "are",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "asked",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "for",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "their",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "help.",
+        "start": 2.08,
+        "end": 2.64
+      },
+      {
+        "text": "Anything",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "else",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "is",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "only",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "read",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "from",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "its",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "manual",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "page,",
+        "start": 5.6,
+        "end": 6.24
+      },
+      {
+        "text": "and",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "never",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "started.",
+        "start": 6.88,
+        "end": 7.44
+      }
+    ],
+    "heard": "Familiar tools are asked for their help. Anything else is only read from its manual page, and never started."
+  },
+  "06": {
+    "text": "Each flag becomes a switch or a field. git status gets fifteen from its manual page, saved until git changes.",
+    "said": "Each flag becomes a switch or a field. git status gets fifteen from its manual page, saved until git changes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.678,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "flag",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "becomes",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "switch",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "or",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "a",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "field.",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "git",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "status",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "gets",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "fifteen",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "text": "from",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "its",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "manual",
+        "start": 5.36,
+        "end": 5.92
+      },
+      {
+        "text": "page,",
+        "start": 5.92,
+        "end": 6.64
+      },
+      {
+        "text": "saved",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "until",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "git",
+        "start": 7.6,
+        "end": 8
+      },
+      {
+        "text": "changes.",
+        "start": 8,
+        "end": 8.56
+      }
+    ],
+    "heard": "Each flag becomes a switch or a field. Git status gets fifteen from its manual page, saved until Git changes."
+  },
+  "08": {
+    "text": "Switch on short and branch, and the exact command is written out. Nothing runs until you review it and confirm.",
+    "said": "Switch on short and branch, and the exact command is written out. Nothing runs until you review it and confirm.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 7.714,
+    "words": [
+      {
+        "text": "Switch",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "on",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "short",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "and",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "branch,",
+        "start": 1.44,
+        "end": 2.08
+      },
+      {
+        "text": "and",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "the",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "exact",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "command",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "is",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "written",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "out.",
+        "start": 4.08,
+        "end": 4.64
+      },
+      {
+        "text": "Nothing",
+        "start": 4.64,
+        "end": 5.28
+      },
+      {
+        "text": "runs",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "until",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "you",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "review",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "it",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "and",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "confirm.",
+        "start": 7.04,
+        "end": 7.6
+      }
+    ],
+    "heard": "Switch on short and branch, and the exact command is written out. Nothing runs until you review it and confirm."
+  },
+  "09": {
+    "text": "The console answers only this machine. Each preview is used once, then the program starts directly, with no shell.",
+    "said": "The console answers only this machine. Each preview is used once, then the program starts directly, with no shell.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.277,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "console",
+        "start": 0.24,
+        "end": 0.88
+      },
+      {
+        "text": "answers",
+        "start": 0.88,
+        "end": 1.44
+      },
+      {
+        "text": "only",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "this",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "machine.",
+        "start": 2,
+        "end": 2.88
+      },
+      {
+        "text": "Each",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "preview",
+        "start": 3.28,
+        "end": 3.84
+      },
+      {
+        "text": "is",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "used",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "once,",
+        "start": 4.48,
+        "end": 5.12
+      },
+      {
+        "text": "then",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "program",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "starts",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "directly,",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "with",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "no",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "shell.",
+        "start": 7.6,
+        "end": 8.16
+      }
+    ],
+    "heard": "The console answers only this machine. Each preview is used once, then the program starts directly with no shell."
+  }
+}

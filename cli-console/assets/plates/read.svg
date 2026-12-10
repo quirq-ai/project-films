@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="read" aria-label="Read, never start: familiar tools are asked for their help, any other program is only read from its manual">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M440,104L440,115.4M462.1,104L462.1,110M484.2,104L484.2,110M506.3,104L506.3,110M528.4,104L528.4,110M550.5,104L550.5,115.4M572.6,104L572.6,110M594.7,104L594.7,110M616.8,104L616.8,110M638.9,104L638.9,110M661,104L661,115.4M683.1,104L683.1,110M705.2,104L705.2,110M727.3,104L727.3,110M749.4,104L749.4,110M771.5,104L771.5,115.4M793.6,104L793.6,110M815.7,104L815.7,110M837.8,104L837.8,110M859.9,104L859.9,110M882,104L882,115.4M904.1,104L904.1,110M926.2,104L926.2,110M948.3,104L948.3,110M970.4,104L970.4,110M992.5,104L992.5,115.4M1014.6,104L1014.6,110M1036.7,104L1036.7,110M1058.8,104L1058.8,110M1080.9,104L1080.9,110M1103,104L1103,115.4M1125.1,104L1125.1,110M1147.2,104L1147.2,110M1169.3,104L1169.3,110M1191.4,104L1191.4,110M1213.5,104L1213.5,115.4M1235.6,104L1235.6,110M1257.7,104L1257.7,110M1279.8,104L1279.8,110M1301.9,104L1301.9,110M1324,104L1324,115.4M1346.1,104L1346.1,110M1368.2,104L1368.2,110M1390.3,104L1390.3,110M1412.4,104L1412.4,110M1434.5,104L1434.5,115.4M1456.6,104L1456.6,110M1478.7,104L1478.7,110M1500.8,104L1500.8,110M1522.9,104L1522.9,110M1545,104L1545,115.4"/>
+<path d="M105,545L115,545M123,545L133,545M141,545L151,545M159,545L169,545M177,545L187,545M195,545L205,545M213,545L223,545M231,545L241,545M249,545L259,545M267,545L277,545M285,545L295,545M303,545L313,545M321,545L331,545M339,545L349,545"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="90" y="150" width="280" height="670" rx="14"/>
+<line x1="90" y1="214" x2="370" y2="214"/>
+<rect x="600" y="190" width="330" height="210" rx="12"/>
+<line x1="600" y1="230" x2="930" y2="230"/>
+<path d="M600,612Q682,592 765,614L765,762Q682,740 600,762Z"/>
+<path d="M765,614Q848,592 930,612L930,762Q848,740 765,762"/>
+<path d="M1010,385L1121,385L1160,424L1160,585L1010,585ZM1121,385L1121,424L1160,424"/>
+<rect x="1255" y="345" width="290" height="280" rx="14"/>
+<line x1="1255" y1="385" x2="1545" y2="385"/>
+<line x1="1335" y1="385" x2="1335" y2="625"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="116" y="291" width="26" height="26" rx="6"/>
+<rect x="116" y="349" width="26" height="26" rx="6"/>
+<rect x="116" y="407" width="26" height="26" rx="6"/>
+<rect x="116" y="465" width="26" height="26" rx="6"/>
+<rect x="116" y="581" width="26" height="26" rx="6"/>
+<rect x="116" y="639" width="26" height="26" rx="6"/>
+<rect x="116" y="697" width="26" height="26" rx="6"/>
+<rect x="116" y="755" width="26" height="26" rx="6"/>
+<circle cx="624" cy="210" r="4.5"/>
+<circle cx="642" cy="210" r="4.5"/>
+<circle cx="660" cy="210" r="4.5"/>
+<path d="M622,646L723.7,646M622,666L730,666M622,686L729.4,686M622,706L742.7,706M622,726L684.4,726"/>
+<path d="M786,646L904.2,646M786,666L897.9,666M786,686L886.8,686M786,706L888.4,706M786,726L838.5,726"/>
+<path d="M1030,432L1118.2,432M1030,452L1117.4,452M1030,472L1130.4,472M1030,492L1119,492M1030,512L1118.8,512M1030,532L1128,532M1030,552L1095.5,552"/>
+<line x1="1272" y1="420" x2="1318" y2="420"/>
+<line x1="1272" y1="454" x2="1306" y2="454"/>
+<line x1="1272" y1="488" x2="1318" y2="488"/>
+<line x1="1272" y1="522" x2="1306" y2="522"/>
+<line x1="1355" y1="425" x2="1440" y2="425"/>
+<rect x="1478" y="413" width="46" height="24" rx="12"/>
+<circle cx="1490" cy="425" r="7"/>
+<line x1="1355" y1="475" x2="1426" y2="475"/>
+<rect x="1478" y="463" width="46" height="24" rx="12"/>
+<circle cx="1512" cy="475" r="7"/>
+<line x1="1355" y1="525" x2="1412" y2="525"/>
+<rect x="1478" y="513" width="46" height="24" rx="12"/>
+<circle cx="1490" cy="525" r="7"/>
+<line x1="1355" y1="575" x2="1440" y2="575"/>
+<rect x="1478" y="563" width="46" height="24" rx="12"/>
+<circle cx="1512" cy="575" r="7"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="230" y="194" text-anchor="middle" font-size="26" letter-spacing="8" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PATH</text>
+<text x="230" y="250" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/usr/bin  /bin</text>
+<text x="230" y="130" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">950 PROGRAMS · LOCAL RUN</text>
+<text x="158" y="312" text-anchor="start" font-size="23" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">git</text>
+<text x="158" y="370" text-anchor="start" font-size="23" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">curl</text>
+<text x="158" y="428" text-anchor="start" font-size="23" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">jq</text>
+<text x="158" y="486" text-anchor="start" font-size="23" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">python3</text>
+<text x="158" y="602" text-anchor="start" font-size="23" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">aa</text>
+<text x="158" y="660" text-anchor="start" font-size="23" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">actool</text>
+<text x="158" y="718" text-anchor="start" font-size="23" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">afclip</text>
+<text x="158" y="776" text-anchor="start" font-size="23" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">afconvert</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M384,290L400,290L400,494L384,494M400,392L420,392"/>
+<path d="M420,392Q505,300 588,300M575.8,304.5L588,300L575.8,295.5"/>
+<text x="765" y="172" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">32 FAMILIAR NAMES</text>
+<text x="626" y="276" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$ git help -a</text>
+<text x="626" y="318" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$ jq --help</text>
+<text x="626" y="360" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$ curl --help all</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M936,300Q984,300 1002,412M995.7,400.7L1002,412L1004.5,399.2"/>
+<path d="M1168,485L1246,485M1234.7,489.1L1246,485L1234.7,480.9"/>
+<text x="765" y="434" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ASKED FOR THEIR HELP</text>
+<text x="1085" y="616" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HELP TEXT</text>
+<text x="1400" y="660" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONSOLE</text>
+<text x="1400" y="694" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PARSED · SAVED · REUSED</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M384,580L400,580L400,784L384,784M400,682L420,682"/>
+<path d="M420,682Q505,682 588,682M575.8,686.5L588,682L575.8,677.5"/>
+<text x="765" y="574" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANY OTHER PROGRAM</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M936,690Q984,690 1002,560M1004.7,572.7L1002,560L995.9,571.5"/>
+<text x="765" y="800" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">READ WITH /usr/bin/man</text>
+</g>
+<g class="K K-5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="505" cy="770" r="27"/>
+<path d="M497,757L518,770L497,783Z"/>
+<path d="M480,745L530,795M530,745L480,795"/>
+<text x="505" y="832" text-anchor="middle" font-size="20" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NEVER STARTED</text>
+</g>
+</svg>

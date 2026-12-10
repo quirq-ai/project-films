@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="run" aria-label="One preview, one run: loopback only, a preview used once, the program spawned with no shell">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60,420L86,420M92,420L96,420M102,420L128,420M134,420L138,420M144,420L170,420M176,420L180,420M186,420L212,420M218,420L222,420M228,420L254,420M260,420L264,420M270,420L296,420M302,420L306,420M312,420L338,420M344,420L348,420M354,420L380,420M386,420L390,420M396,420L422,420M428,420L432,420M438,420L464,420M470,420L474,420M480,420L506,420M512,420L516,420M522,420L548,420M554,420L558,420M564,420L590,420M596,420L600,420M606,420L632,420M638,420L642,420M648,420L674,420M680,420L684,420M690,420L716,420M722,420L726,420M732,420L758,420M764,420L768,420M774,420L800,420M806,420L810,420M816,420L822,420"/>
+<path d="M1162,420L1188,420M1194,420L1198,420M1204,420L1230,420M1236,420L1240,420M1246,420L1272,420M1278,420L1282,420M1288,420L1314,420M1320,420L1324,420M1330,420L1356,420M1362,420L1366,420M1372,420L1398,420M1404,420L1408,420M1414,420L1440,420M1446,420L1450,420M1456,420L1482,420M1488,420L1492,420M1498,420L1524,420M1530,420L1534,420M1540,420L1545,420"/>
+<path d="M300,640L300,628.6M320.2,640L320.2,634M340.4,640L340.4,634M360.6,640L360.6,634M380.8,640L380.8,634M401,640L401,628.6M421.2,640L421.2,634M441.4,640L441.4,634M461.6,640L461.6,634M481.8,640L481.8,634M502,640L502,628.6M522.2,640L522.2,634M542.4,640L542.4,634M562.6,640L562.6,634M582.8,640L582.8,634M603,640L603,628.6M623.2,640L623.2,634M643.4,640L643.4,634M663.6,640L663.6,634M683.8,640L683.8,634M704,640L704,628.6M724.2,640L724.2,634M744.4,640L744.4,634M764.6,640L764.6,634M784.8,640L784.8,634M805,640L805,628.6M825.2,640L825.2,634M845.4,640L845.4,634M865.6,640L865.6,634M885.8,640L885.8,634M906,640L906,628.6M926.2,640L926.2,634M946.4,640L946.4,634M966.6,640L966.6,634M986.8,640L986.8,634M1007,640L1007,628.6M1027.2,640L1027.2,634M1047.4,640L1047.4,634M1067.6,640L1067.6,634M1087.8,640L1087.8,634M1108,640L1108,628.6M1128.2,640L1128.2,634M1148.4,640L1148.4,634M1168.6,640L1168.6,634M1188.8,640L1188.8,634M1209,640L1209,628.6M1229.2,640L1229.2,634M1249.4,640L1249.4,634M1269.6,640L1269.6,634M1289.8,640L1289.8,634M1310,640L1310,628.6"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="330" width="240" height="180" rx="12"/>
+<line x1="70" y1="368" x2="310" y2="368"/>
+<rect x="530" y="340" width="200" height="160" rx="12"/>
+<path d="M740,420L822,420M810.7,424.1L822,420L810.7,415.9"/>
+<path d="M846,290L1138,290Q1152,290 1152,304L1152,404A16,16 0 0 0 1152,436L1152,536Q1152,550 1138,550L846,550Q832,550 832,536L832,436A16,16 0 0 0 832,404L832,304Q832,290 846,290Z"/>
+<rect x="1250" y="330" width="290" height="180" rx="12"/>
+<rect x="300" y="676" width="320" height="130" rx="12"/>
+<rect x="640" y="676" width="320" height="130" rx="12"/>
+<rect x="980" y="676" width="320" height="130" rx="12"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="92" cy="349" r="4.2"/>
+<circle cx="108" cy="349" r="4.2"/>
+<circle cx="124" cy="349" r="4.2"/>
+<rect x="96" y="388" width="188" height="30" rx="15"/>
+<path d="M98,446L251.3,446M98,466L260.9,466M98,486L180.9,486"/>
+<path d="M568,400L592,420L568,440"/>
+<line x1="604" y1="444" x2="636" y2="444"/>
+<line x1="852" y1="346" x2="1132" y2="346"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="190" y="548" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR BROWSER</text>
+<text x="630" y="548" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE CONSOLE</text>
+<text x="992" y="330" text-anchor="middle" font-size="19" letter-spacing="5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PREVIEW</text>
+<text x="856" y="390" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">git status --short --branch</text>
+<text x="856" y="424" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">in garden-log/</text>
+<text x="856" y="458" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">expires in 2 min</text>
+<text x="1395" y="392" text-anchor="middle" font-size="32" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">git</text>
+<text x="1395" y="548" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE PROGRAM</text>
+<text x="460" y="744" text-anchor="middle" font-size="54" class="display" font-family="Instrument Serif, serif" fill="currentColor">4</text>
+<text x="460" y="786" text-anchor="middle" font-size="16" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RUNNING AT ONCE, AT MOST</text>
+<text x="800" y="744" text-anchor="middle" font-size="54" class="display" font-family="Instrument Serif, serif" fill="currentColor">2 min</text>
+<text x="800" y="786" text-anchor="middle" font-size="16" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PER RUN, THEN STOPPED</text>
+<text x="1140" y="744" text-anchor="middle" font-size="54" class="display" font-family="Instrument Serif, serif" fill="currentColor">512 KiB</text>
+<text x="1140" y="786" text-anchor="middle" font-size="16" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OF OUTPUT, THEN STOPPED</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M320,420L520,420M508.7,424.1L520,420L508.7,415.9"/>
+<text x="420" y="398" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LOOPBACK ONLY</text>
+<text x="420" y="452" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">127.0.0.1</text>
+<text x="190" y="409" text-anchor="middle" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">127.0.0.1</text>
+</g>
+<g class="K K-2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="900" y="482" width="184" height="46" rx="6"/>
+<text x="992" y="513" text-anchor="middle" font-size="20" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">USED ONCE</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1162,420L1240,420M1228.7,424.1L1240,420L1228.7,415.9"/>
+<text x="1201" y="398" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONFIRMED</text>
+<rect x="1274" y="428" width="66" height="34" rx="7"/>
+<text x="1307" y="451" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">status</text>
+<rect x="1350" y="428" width="76" height="34" rx="7"/>
+<text x="1388" y="451" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">--short</text>
+<rect x="1436" y="428" width="84" height="34" rx="7"/>
+<text x="1478" y="451" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">--branch</text>
+<text x="1395" y="490" text-anchor="middle" font-size="15" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AN ARGUMENT LIST</text>
+</g>
+<g class="K K-4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1140" y="206" width="140" height="56" rx="9"/>
+<text x="1210" y="241" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sh -c</text>
+<path d="M1128,272L1292,196"/>
+<text x="1210" y="180" text-anchor="middle" font-size="20" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NO SHELL</text>
+</g>
+</svg>
