@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="up" aria-label="Up: create, build, push, release, ready">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="90" y1="836" x2="1510" y2="836"/>
+<path d="M90,836L90,826.5M113.7,836L113.7,831M137.3,836L137.3,831M161,836L161,831M184.7,836L184.7,831M208.3,836L208.3,826.5M232,836L232,831M255.7,836L255.7,831M279.3,836L279.3,831M303,836L303,831M326.7,836L326.7,826.5M350.3,836L350.3,831M374,836L374,831M397.7,836L397.7,831M421.3,836L421.3,831M445,836L445,826.5M468.7,836L468.7,831M492.3,836L492.3,831M516,836L516,831M539.7,836L539.7,831M563.3,836L563.3,826.5M587,836L587,831M610.7,836L610.7,831M634.3,836L634.3,831M658,836L658,831M681.7,836L681.7,826.5M705.3,836L705.3,831M729,836L729,831M752.7,836L752.7,831M776.3,836L776.3,831M800,836L800,826.5M823.7,836L823.7,831M847.3,836L847.3,831M871,836L871,831M894.7,836L894.7,831M918.3,836L918.3,826.5M942,836L942,831M965.7,836L965.7,831M989.3,836L989.3,831M1013,836L1013,831M1036.7,836L1036.7,826.5M1060.3,836L1060.3,831M1084,836L1084,831M1107.7,836L1107.7,831M1131.3,836L1131.3,831M1155,836L1155,826.5M1178.7,836L1178.7,831M1202.3,836L1202.3,831M1226,836L1226,831M1249.7,836L1249.7,831M1273.3,836L1273.3,826.5M1297,836L1297,831M1320.7,836L1320.7,831M1344.3,836L1344.3,831M1368,836L1368,831M1391.7,836L1391.7,826.5M1415.3,836L1415.3,831M1439,836L1439,831M1462.7,836L1462.7,831M1486.3,836L1486.3,831M1510,836L1510,826.5"/>
+<path d="M800,206L800,232M800,238L800,242M800,248L800,274"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="400" y="136" width="800" height="64" rx="32"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="800" y="177" text-anchor="middle" font-size="24" letter-spacing="0.3" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo_app.py up NAME --port PORT --context .</text>
+<text x="384" y="178" text-anchor="end" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one helper:</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M470,204Q285,216 285,280M280.9,268.7L285,280L289.1,268.7"/>
+<rect x="100" y="290" width="370" height="160" rx="12"/>
+<text x="126" y="338" text-anchor="start" font-size="26" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CREATE</text>
+<text x="126" y="382" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app create NAME</text>
+<text x="126" y="414" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">--template blank …</text>
+<path d="M426,306L450,318L450,344L426,356L402,344L402,318Z"/>
+<path d="M402,318L426,330L450,318M426,330L426,356"/>
+<text x="106" y="490" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">only if the name is new</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M480,370L590,370M578.7,374.1L590,370L578.7,365.9"/>
+<rect x="600" y="290" width="400" height="160" rx="12"/>
+<text x="626" y="338" text-anchor="start" font-size="26" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BUILD</text>
+<text x="626" y="382" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">docker buildx build</text>
+<text x="626" y="414" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">--platform linux/amd64</text>
+<path d="M922,324L952,310L982,324L952,338Z"/>
+<path d="M922,336L952,350L982,336"/>
+<text x="606" y="490" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">your folder, as one image</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1010,370L1120,370M1108.7,374.1L1120,370L1108.7,365.9"/>
+<rect x="1130" y="290" width="370" height="160" rx="12"/>
+<text x="1156" y="338" text-anchor="start" font-size="26" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PUSH</text>
+<text x="1156" y="382" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">--push</text>
+<text x="1156" y="414" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">registry.xo.builders</text>
+<rect x="1426" y="306" width="56" height="48" rx="5"/>
+<line x1="1426" y1="330" x2="1482" y2="330"/>
+<rect x="1434" y="312" width="12" height="12" rx="2"/>
+<rect x="1450" y="336" width="12" height="12" rx="2"/>
+<text x="1136" y="490" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the registry Launchpad names</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1315,510L1315,590M1310.9,578.7L1315,590L1319.1,578.7"/>
+<rect x="790" y="600" width="710" height="160" rx="12"/>
+<text x="816" y="648" text-anchor="start" font-size="26" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RELEASE</text>
+<text x="816" y="692" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the one the push started (up to 30 s)</text>
+<text x="816" y="724" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">or: app deploy --digest sha256:…</text>
+<circle cx="1454" cy="640" r="24"/>
+<path d="M1454,640L1454,625M1454,640L1465,646"/>
+</g>
+<g class="K K-5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M780,680L670,680M681.3,675.9L670,680L681.3,684.1"/>
+<rect x="100" y="600" width="560" height="160" rx="12"/>
+<text x="126" y="648" text-anchor="start" font-size="26" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">READY</text>
+<text x="126" y="692" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app status, every 3 s,</text>
+<text x="126" y="724" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">until running · ready</text>
+<circle cx="616" cy="640" r="22"/>
+<path d="M606,640L613,648L627,631"/>
+<text x="106" y="800" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">it waits up to 600 s</text>
+</g>
+</svg>

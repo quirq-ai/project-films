@@ -1,0 +1,1242 @@
+{
+  "10": {
+    "text": "Launchpad shows a new app's push password once. The helper writes it straight into that app's own Docker config, never printing it.",
+    "said": "Launchpad shows a new app's push password once. The helper writes it straight into that app's own Docker config, never printing it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.869,
+    "words": [
+      {
+        "text": "Launchpad",
+        "start": 0.08,
+        "end": 0.72
+      },
+      {
+        "text": "shows",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.2
+      },
+      {
+        "text": "new",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "app's",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "push",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "password",
+        "start": 2.32,
+        "end": 2.96
+      },
+      {
+        "text": "once.",
+        "start": 2.96,
+        "end": 3.68
+      },
+      {
+        "text": "The",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "helper",
+        "start": 3.92,
+        "end": 4.48
+      },
+      {
+        "text": "writes",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "it",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "straight",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "into",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "that",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "app's",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "own",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "Docker",
+        "start": 6.32,
+        "end": 6.8
+      },
+      {
+        "text": "config,",
+        "start": 6.96,
+        "end": 7.76
+      },
+      {
+        "text": "never",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "printing",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "text": "it.",
+        "start": 8.56,
+        "end": 8.8
+      }
+    ],
+    "heard": "Launchpad shows a new app's push password once. The helper writes it straight into that app's own Docker config, never printing it."
+  },
+  "11": {
+    "text": "Your keychain and Docker logins stay untouched, and Claude is told to ask before stop, rollback, delete, env replacement or credential rotation.",
+    "said": "Your keychain and Docker logins stay untouched, and Claude is told to ask before stop, rollback, delete, environment replacement or credential rotation.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 11.55,
+    "words": [
+      {
+        "text": "Your",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "keychain",
+        "start": 0.16,
+        "end": 0.88
+      },
+      {
+        "text": "and",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "Docker",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "logins",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "stay",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "untouched,",
+        "start": 2.48,
+        "end": 3.44
+      },
+      {
+        "text": "and",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "Claude",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "is",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "told",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "to",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "ask",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "before",
+        "start": 4.96,
+        "end": 5.52
+      },
+      {
+        "text": "stop,",
+        "start": 5.52,
+        "end": 6.32
+      },
+      {
+        "text": "rollback,",
+        "start": 6.32,
+        "end": 7.36
+      },
+      {
+        "text": "delete,",
+        "start": 7.36,
+        "end": 8.32
+      },
+      {
+        "text": "env",
+        "start": 8.32,
+        "end": 9.12
+      },
+      {
+        "text": "replacement",
+        "start": 9.12,
+        "end": 9.68
+      },
+      {
+        "text": "or",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "credential",
+        "start": 10,
+        "end": 10.8
+      },
+      {
+        "text": "rotation.",
+        "start": 10.8,
+        "end": 11.44
+      }
+    ],
+    "heard": "Your keychain and Docker logins stay untouched, and Claude is told to ask before stop, rollback, delete, environment replacement or credential rotation."
+  },
+  "12": {
+    "text": "Eleven tests run the real helper against stand-ins for Launchpad and Docker, and fail if a password is ever printed.",
+    "said": "Eleven tests run the real helper against stand-ins for Launchpad and Docker, and fail if a password is ever printed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 8.05,
+    "words": [
+      {
+        "text": "Eleven",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "tests",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "run",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "the",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "real",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "helper",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "against",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "stand-ins",
+        "start": 2.64,
+        "end": 3.28
+      },
+      {
+        "text": "for",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "Launchpad",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "and",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "Docker,",
+        "start": 4.64,
+        "end": 5.52
+      },
+      {
+        "text": "and",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "fail",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "if",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "a",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "password",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "is",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "ever",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "printed.",
+        "start": 7.44,
+        "end": 7.92
+      }
+    ],
+    "heard": "Eleven tests run the real helper against stand-ins for launchpad and Docker, and fail if a password is ever printed."
+  },
+  "13": {
+    "text": "One sentence in, a live URL out, and no password in the chat. The XO plugin for Claude Code.",
+    "said": "One sentence in, a live URL out, and no password in the chat. The ex-oh plugin for Claude Code.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 7.558,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "sentence",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "in,",
+        "start": 0.88,
+        "end": 1.44
+      },
+      {
+        "text": "a",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "live",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "URL",
+        "start": 1.92,
+        "end": 2.48
+      },
+      {
+        "text": "out,",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "and",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "no",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "password",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "text": "in",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "the",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "chat.",
+        "start": 4.4,
+        "end": 5.12
+      },
+      {
+        "text": "The",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "XO",
+        "start": 5.36,
+        "end": 6
+      },
+      {
+        "text": "plugin",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "for",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "Claude",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "Code.",
+        "start": 7.04,
+        "end": 7.52
+      }
+    ],
+    "heard": "One sentence in, a live URL out, and no password in the chat. The XO plugin for Claud Code."
+  },
+  "01": {
+    "text": "Deploy this to XO. From that one sentence, Claude takes your project all the way to a live URL.",
+    "said": "Deploy this to ex-oh. From that one sentence, Claude takes your project all the way to a live URL.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.531,
+    "words": [
+      {
+        "text": "Deploy",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "this",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "to",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "XO.",
+        "start": 0.88,
+        "end": 2
+      },
+      {
+        "text": "From",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "that",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "one",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "sentence,",
+        "start": 2.96,
+        "end": 3.6
+      },
+      {
+        "text": "Claude",
+        "start": 3.6,
+        "end": 4.32
+      },
+      {
+        "text": "takes",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "your",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "project",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "all",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "the",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "way",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "to",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "a",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "live",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "URL.",
+        "start": 6.64,
+        "end": 7.44
+      }
+    ],
+    "heard": "Deploy this to EXO. From that one sentence, Claude takes your project all the way to a live URL."
+  },
+  "02": {
+    "text": "This is the XO plugin for Claude Code. Two commands install it; then Claude deploys and runs apps on XO Launchpad.",
+    "said": "This is the ex-oh plugin for Claude Code. Two commands install it; then Claude deploys and runs apps on ex-oh Launchpad.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 8.871,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "the",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "XO",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "text": "plugin",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "for",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "Claude",
+        "start": 1.68,
+        "end": 2.24
+      },
+      {
+        "text": "Code.",
+        "start": 2.24,
+        "end": 2.96
+      },
+      {
+        "text": "Two",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "commands",
+        "start": 3.28,
+        "end": 4
+      },
+      {
+        "text": "install",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "it;",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "then",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "Claude",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "deploys",
+        "start": 5.84,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "runs",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "apps",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "on",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "XO",
+        "start": 7.52,
+        "end": 8.16
+      },
+      {
+        "text": "Launchpad.",
+        "start": 8.16,
+        "end": 8.8
+      }
+    ],
+    "heard": "This is the EXO plugin for Claude Code. Two commands install it, then Claude deploys and runs apps on EXO launchpad."
+  },
+  "04": {
+    "text": "It adds five slash commands, and a launchpad skill that loads on its own when you ask in plain words.",
+    "said": "It adds five slash commands, and a launchpad skill that loads on its own when you ask in plain words.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.035,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "adds",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "five",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "slash",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "commands,",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "and",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "a",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "launchpad",
+        "start": 2.72,
+        "end": 3.6
+      },
+      {
+        "text": "skill",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "that",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "loads",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "on",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "its",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "own",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "when",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "you",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "ask",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "in",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "plain",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "words.",
+        "start": 6.4,
+        "end": 6.88
+      }
+    ],
+    "heard": "It adds five slash commands, and a launch pad skill that loads on its own when you ask in plain words."
+  },
+  "05": {
+    "text": "Claude starts every session with a doctor: the Launchpad CLI, your sign-in, Docker and buildx, checked in one call that changes nothing.",
+    "said": "Claude starts every session with a doctor: the Launchpad CLI, your sign-in, Docker and build-ex, checked in one call that changes nothing.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 10.212,
+    "words": [
+      {
+        "text": "Claude",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "starts",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "every",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "session",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "with",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "a",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "doctor:",
+        "start": 1.84,
+        "end": 2.72
+      },
+      {
+        "text": "the",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "Launchpad",
+        "start": 2.88,
+        "end": 3.84
+      },
+      {
+        "text": "CLI,",
+        "start": 3.84,
+        "end": 4.8
+      },
+      {
+        "text": "your",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "sign-in,",
+        "start": 5.12,
+        "end": 6
+      },
+      {
+        "text": "Docker",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "and",
+        "start": 6.56,
+        "end": 6.64
+      },
+      {
+        "text": "buildx,",
+        "start": 6.64,
+        "end": 7.28
+      },
+      {
+        "text": "checked",
+        "start": 7.68,
+        "end": 8.16
+      },
+      {
+        "text": "in",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "one",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "call",
+        "start": 8.56,
+        "end": 8.96
+      },
+      {
+        "text": "that",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "changes",
+        "start": 9.12,
+        "end": 9.6
+      },
+      {
+        "text": "nothing.",
+        "start": 9.6,
+        "end": 10.08
+      }
+    ],
+    "heard": "Claude starts every session with a doctor. The launch pad CLI, your sign in, docker and build ex checked in one call that changes nothing."
+  },
+  "06": {
+    "text": "No Dockerfile? Claude writes one from six recipes, with an ignore file that keeps your environment secrets out of the image.",
+    "said": "No Docker file? Claude writes one from six recipes, with an ignore file that keeps your environment secrets out of the image.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.776,
+    "words": [
+      {
+        "text": "No",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "Dockerfile?",
+        "start": 0.32,
+        "end": 1.68
+      },
+      {
+        "text": "Claude",
+        "start": 1.68,
+        "end": 2.32
+      },
+      {
+        "text": "writes",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "one",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "from",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "six",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "recipes,",
+        "start": 3.52,
+        "end": 4.4
+      },
+      {
+        "text": "with",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "an",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "ignore",
+        "start": 4.8,
+        "end": 5.44
+      },
+      {
+        "text": "file",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "text": "that",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "keeps",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "your",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "environment",
+        "start": 6.56,
+        "end": 7.28
+      },
+      {
+        "text": "secrets",
+        "start": 7.28,
+        "end": 7.84
+      },
+      {
+        "text": "out",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "text": "of",
+        "start": 8,
+        "end": 8.08
+      },
+      {
+        "text": "the",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "image.",
+        "start": 8.24,
+        "end": 8.64
+      }
+    ],
+    "heard": "No Docker file. Claude writes one from six recipes, with an ignore file that keeps your environment secrets out of the image."
+  },
+  "07": {
+    "text": "Then one helper creates the app, builds it for Linux, pushes it to XO's registry, and waits until the release is ready.",
+    "said": "Then one helper creates the app, builds it for Linux, pushes it to ex-oh's registry, and waits until the release is ready.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 8.63,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "one",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "helper",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "creates",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "app,",
+        "start": 1.68,
+        "end": 2.24
+      },
+      {
+        "text": "builds",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "it",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "for",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "Linux,",
+        "start": 2.96,
+        "end": 3.92
+      },
+      {
+        "text": "pushes",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "it",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "to",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "XO's",
+        "start": 4.64,
+        "end": 5.52
+      },
+      {
+        "text": "registry,",
+        "start": 5.52,
+        "end": 6.32
+      },
+      {
+        "text": "and",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "waits",
+        "start": 6.56,
+        "end": 6.96
+      },
+      {
+        "text": "until",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "the",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "release",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "is",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "ready.",
+        "start": 8.08,
+        "end": 8.48
+      }
+    ],
+    "heard": "Then one helper creates the app, builds it for Linux, pushes it to Exo's registry, and waits until the release is ready."
+  },
+  "08": {
+    "text": "It answers in one JSON object, and Claude replies with the URL, the status and the release number.",
+    "said": "It answers in one JSON object, and Claude replies with the URL, the status and the release number.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 7.862,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "answers",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "in",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "one",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "JSON",
+        "start": 1.2,
+        "end": 2
+      },
+      {
+        "text": "object,",
+        "start": 2.08,
+        "end": 2.8
+      },
+      {
+        "text": "and",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "Claude",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "replies",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "with",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "the",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "URL,",
+        "start": 4.64,
+        "end": 5.76
+      },
+      {
+        "text": "the",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "status",
+        "start": 6,
+        "end": 6.56
+      },
+      {
+        "text": "and",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "the",
+        "start": 6.8,
+        "end": 6.88
+      },
+      {
+        "text": "release",
+        "start": 6.88,
+        "end": 7.36
+      },
+      {
+        "text": "number.",
+        "start": 7.36,
+        "end": 7.76
+      }
+    ],
+    "heard": "It answers in one JSON object, and Claude replies with the URL, the status, and the release number."
+  }
+}

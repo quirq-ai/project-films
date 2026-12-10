@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="doctor" aria-label="The doctor: four checks in one call that changes nothing">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M390,220L416,220M422,220L426,220M432,220L458,220M464,220L468,220M474,220L500,220M506,220L510,220M516,220L542,220M548,220L552,220M558,220L584,220M590,220L594,220M600,220L626,220M632,220L636,220M642,220L668,220M674,220L678,220M684,220L710,220M716,220L720,220M726,220L752,220M758,220L762,220M768,220L794,220M800,220L804,220M810,220L836,220M842,220L846,220M852,220L878,220M884,220L888,220M894,220L920,220M926,220L930,220M936,220L962,220M968,220L972,220M978,220L1004,220M1010,220L1014,220M1020,220L1046,220M1052,220L1056,220M1062,220L1088,220M1094,220L1098,220M1104,220L1130,220M1136,220L1140,220M1146,220L1172,220M1178,220L1182,220M1188,220L1214,220M1220,220L1224,220M1230,220L1256,220M1262,220L1266,220M1272,220L1298,220M1304,220L1308,220M1314,220L1340,220M1346,220L1350,220M1356,220L1382,220M1388,220L1392,220M1398,220L1424,220M1430,220L1434,220M1440,220L1466,220M1472,220L1476,220M1482,220L1500,220"/>
+<path d="M390,520L416,520M422,520L426,520M432,520L458,520M464,520L468,520M474,520L500,520M506,520L510,520M516,520L542,520M548,520L552,520M558,520L584,520M590,520L594,520M600,520L626,520M632,520L636,520M642,520L668,520M674,520L678,520M684,520L710,520M716,520L720,520M726,520L752,520M758,520L762,520M768,520L794,520M800,520L804,520M810,520L836,520M842,520L846,520M852,520L878,520M884,520L888,520M894,520L920,520M926,520L930,520M936,520L962,520M968,520L972,520M978,520L1004,520M1010,520L1014,520M1020,520L1046,520M1052,520L1056,520M1062,520L1088,520M1094,520L1098,520M1104,520L1130,520M1136,520L1140,520M1146,520L1172,520M1178,520L1182,520M1188,520L1214,520M1220,520L1224,520M1230,520L1256,520M1262,520L1266,520M1272,520L1298,520M1304,520L1308,520M1314,520L1340,520M1346,520L1350,520M1356,520L1382,520M1388,520L1392,520M1398,520L1424,520M1430,520L1434,520M1440,520L1466,520M1472,520L1476,520M1482,520L1500,520"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="310" width="300" height="120" rx="12"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70" y1="344" x2="370" y2="344"/>
+<circle cx="88" cy="327" r="3.6"/>
+<circle cx="102" cy="327" r="3.6"/>
+<circle cx="116" cy="327" r="3.6"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="220" y="382" text-anchor="middle" font-size="22" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo_app.py</text>
+<text x="220" y="414" text-anchor="middle" font-size="28" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">doctor</text>
+<text x="220" y="288" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one call, every session</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M378,356Q420,220 460,220M448.7,224.1L460,220L448.7,215.9"/>
+<rect x="470" y="150" width="370" height="140" rx="12"/>
+<circle cx="806" cy="186" r="15"/>
+<path d="M799,186L804,192L814,180"/>
+<text x="496" y="200" text-anchor="start" font-size="27" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo-launchpad</text>
+<text x="496" y="248" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo-launchpad --version</text>
+<text x="476" y="330" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">missing: install it, with pip or uv</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M850,220L1030,220M1018.7,224.1L1030,220L1018.7,215.9"/>
+<text x="940" y="204" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">if ok</text>
+<rect x="1040" y="150" width="370" height="140" rx="12"/>
+<circle cx="1376" cy="186" r="15"/>
+<path d="M1369,186L1374,192L1384,180"/>
+<text x="1066" y="200" text-anchor="start" font-size="27" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sign-in</text>
+<text x="1066" y="248" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo-launchpad auth status</text>
+<text x="1046" y="330" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">signed out: you sign in yourself,</text>
+<text x="1046" y="364" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo-launchpad auth login</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M378,384Q420,520 460,520M448.7,524.1L460,520L448.7,515.9"/>
+<rect x="470" y="450" width="370" height="140" rx="12"/>
+<circle cx="806" cy="486" r="15"/>
+<path d="M799,486L804,492L814,480"/>
+<text x="496" y="500" text-anchor="start" font-size="27" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">docker</text>
+<text x="496" y="548" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">docker version</text>
+<text x="476" y="630" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">not running: start Docker Desktop</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M850,520L1030,520M1018.7,524.1L1030,520L1018.7,515.9"/>
+<text x="940" y="504" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">if ok</text>
+<rect x="1040" y="450" width="370" height="140" rx="12"/>
+<circle cx="1376" cy="486" r="15"/>
+<path d="M1369,486L1374,492L1384,480"/>
+<text x="1066" y="500" text-anchor="start" font-size="27" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">buildx</text>
+<text x="1066" y="548" text-anchor="start" font-size="20" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">docker buildx version</text>
+<text x="1046" y="630" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">missing: update Docker, or add buildx</text>
+</g>
+<g class="K K-5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M470,700L470,724L1410,724L1410,700"/>
+<path d="M940,724L940,744"/>
+<text x="940" y="790" text-anchor="middle" font-size="27" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">READS ONLY · CHANGES NOTHING</text>
+<text x="940" y="828" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one JSON object back: ok, and one entry per check</text>
+</g>
+</svg>
