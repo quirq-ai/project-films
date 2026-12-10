@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="auto" aria-label="Score to strings: every solo note fingered before playback, notes booked 0.15 s ahead, four orchestra parts panned around the solo">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M60,134L60,110L84,110M736,110L760,110L760,134M60,506L60,530L84,530M736,530L760,530L760,506"/>
+<path d="M820,134L820,110L844,110M1516,110L1540,110L1540,134M820,506L820,530L844,530M1516,530L1540,530L1540,506"/>
+<line x1="60" y1="576" x2="1540" y2="576"/>
+<path d="M60,576L60,585.5M80,576L80,581M100,576L100,581M120,576L120,581M140,576L140,581M160,576L160,585.5M180,576L180,581M200,576L200,581M220,576L220,581M240,576L240,581M260,576L260,585.5M280,576L280,581M300,576L300,581M320,576L320,581M340,576L340,581M360,576L360,585.5M380,576L380,581M400,576L400,581M420,576L420,581M440,576L440,581M460,576L460,585.5M480,576L480,581M500,576L500,581M520,576L520,581M540,576L540,581M560,576L560,585.5M580,576L580,581M600,576L600,581M620,576L620,581M640,576L640,581M660,576L660,585.5M680,576L680,581M700,576L700,581M720,576L720,581M740,576L740,581M760,576L760,585.5M780,576L780,581M800,576L800,581M820,576L820,581M840,576L840,581M860,576L860,585.5M880,576L880,581M900,576L900,581M920,576L920,581M940,576L940,581M960,576L960,585.5M980,576L980,581M1000,576L1000,581M1020,576L1020,581M1040,576L1040,581M1060,576L1060,585.5M1080,576L1080,581M1100,576L1100,581M1120,576L1120,581M1140,576L1140,581M1160,576L1160,585.5M1180,576L1180,581M1200,576L1200,581M1220,576L1220,581M1240,576L1240,581M1260,576L1260,585.5M1280,576L1280,581M1300,576L1300,581M1320,576L1320,581M1340,576L1340,581M1360,576L1360,585.5M1380,576L1380,581M1400,576L1400,581M1420,576L1420,581M1440,576L1440,581M1460,576L1460,585.5M1480,576L1480,581M1500,576L1500,581M1520,576L1520,581M1540,576L1540,581"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="92" y="156" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BEFORE IT PLAYS: EVERY NOTE FINGERED</text>
+<text x="852" y="156" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHILE IT PLAYS: BOOKED JUST AHEAD</text>
+<text x="800" y="622" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE ORCHESTRA, LEFT TO RIGHT</text>
+</g>
+<g class="K K-score" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="92" y="200" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Spring, I. Allegro: six of its first solo notes</text>
+<text x="92" y="244" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BEAT</text>
+<text x="210" y="244" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NOTE</text>
+<g stroke-width="1.4"><line x1="92" y1="256" x2="728" y2="256"/></g>
+<text x="92" y="286" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="210" y="286" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">E5</text>
+<text x="92" y="318" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.5</text>
+<text x="210" y="318" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">G#5</text>
+<text x="92" y="350" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="210" y="350" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">F#5</text>
+<text x="92" y="382" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2.25</text>
+<text x="210" y="382" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">E5</text>
+<text x="92" y="414" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2.5</text>
+<text x="210" y="414" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">B5</text>
+<text x="92" y="446" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4.25</text>
+<text x="210" y="446" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A5</text>
+</g>
+<g class="K K-fing" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="340" y="244" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STRING</text>
+<text x="470" y="244" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FINGER</text>
+<text x="340" y="286" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">E</text>
+<text x="470" y="286" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPEN</text>
+<text x="340" y="318" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">E</text>
+<text x="470" y="318" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2, HIGH</text>
+<text x="340" y="350" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">E</text>
+<text x="470" y="350" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="340" y="382" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">E</text>
+<text x="470" y="382" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPEN</text>
+<text x="340" y="414" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">E</text>
+<text x="470" y="414" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="340" y="446" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">E</text>
+<text x="470" y="446" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<g stroke-width="1.4"><line x1="92" y1="470" x2="728" y2="470"/></g>
+<text x="92" y="496" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">820 NOTES IN ALL: 513 IN FIRST POSITION, 102 OPEN,</text>
+<text x="92" y="520" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">86 IN THIRD, 107 IN FIFTH, 12 IN SEVENTH</text>
+</g>
+<g class="K K-clock" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="2"><line x1="880" y1="330" x2="1500" y2="330"/><path d="M1480,330L1508,330M1498.6,333.4L1508,330L1498.6,326.6"/></g>
+<text x="1508" y="362" text-anchor="end" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TIME</text>
+<g stroke-width="1.6"><path d="M890,266L890,280M915,266L915,280M940,266L940,280M965,266L965,280M990,266L990,280M1015,266L1015,280M1040,266L1040,280M1065,266L1065,280M1090,266L1090,280"/></g>
+<text x="1108" y="279" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A CHECK EVERY 25 MS</text>
+<g stroke-width="2.6"><line x1="940" y1="290" x2="940" y2="370"/></g>
+<text x="940" y="250" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NOW</text>
+<g stroke-width="1.6"><path d="M940,300L1090,300L1090,360L940,360"/></g>
+<text x="1015" y="392" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NEXT 0.15 S: BOOKED</text>
+<g stroke-width="2.2"><rect x="1000" y="321" width="104" height="18" rx="3"/></g><g stroke-width="1"><path d="M1006,330L1098,330M1006,326L1098,326M1006,334L1098,334"/></g>
+<g stroke-width="2.2"><rect x="1261" y="321" width="104" height="18" rx="3"/></g>
+<text x="852" y="430" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EACH BOOKED NOTE STARTS AND STOPS ON</text>
+<text x="852" y="454" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE AUDIO CLOCK; ITS STRING AND FINGER</text>
+<text x="852" y="478" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LIGHT UP THE MOMENT IT SOUNDS.</text>
+</g>
+<g class="K K-parts" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="2.2"><circle cx="512" cy="716" r="11"/></g>
+<text x="512" y="682" text-anchor="middle" font-size="16" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VIOLIN I</text>
+<text x="512" y="760" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">705 NOTES</text>
+<g stroke-width="2.2"><circle cx="672" cy="716" r="11"/></g>
+<text x="672" y="682" text-anchor="middle" font-size="16" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VIOLIN II</text>
+<text x="672" y="760" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">697 NOTES</text>
+<g stroke-width="3"><circle cx="800" cy="716" r="15"/></g>
+<text x="800" y="682" text-anchor="middle" font-size="16" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SOLO</text>
+<text x="800" y="760" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">820 NOTES</text>
+<g stroke-width="2.2"><circle cx="928" cy="716" r="11"/></g>
+<text x="928" y="682" text-anchor="middle" font-size="16" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VIOLA</text>
+<text x="928" y="760" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">450 NOTES</text>
+<g stroke-width="2.2"><circle cx="1088" cy="716" r="11"/></g>
+<text x="1088" y="682" text-anchor="middle" font-size="16" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CELLO</text>
+<text x="1088" y="760" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">501 NOTES</text>
+<text x="92" y="826" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EACH PART NOTE: TWO SAWTOOTHS 12 CENTS APART, THROUGH A LOWPASS.</text>
+<text x="92" y="850" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ALL 19,900 PART NOTES ARE ONE 233 KB FILE, LOADED THE FIRST TIME A SEASON PLAYS.</text>
+</g>
+<g class="K K-pan" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1.6"><line x1="160" y1="716" x2="1440" y2="716"/></g>
+<g stroke-width="1.6"><path d="M160,708L160,724M480,708L480,724M800,708L800,724M1120,708L1120,724M1440,708L1440,724"/></g>
+<text x="160" y="760" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LEFT</text>
+<text x="1440" y="760" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RIGHT</text>
+<text x="512" y="786" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-0.45</text>
+<text x="672" y="786" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-0.20</text>
+<text x="800" y="786" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="928" y="786" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">+0.20</text>
+<text x="1088" y="786" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">+0.45</text>
+</g>
+</svg>

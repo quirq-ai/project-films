@@ -1,0 +1,7 @@
+[
+ {"waitFor": "#begin.ready"},
+ {"click": "#begin"},
+ {"wait": 3000},
+ {"record": "rt1x", "ms": 4000, "during": [{"wait": 500}, {"downSpot": [2, 2]}, {"wait": 3000}, {"up": true}]},
+ {"record": "rt2xb", "ms": 4000, "scale": 1, "during": [{"wait": 200}, {"downSpot": [2, 2]}, {"wait": 3500}, {"up": true}]}
+]

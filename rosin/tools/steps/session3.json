@@ -1,0 +1,20 @@
+[
+ {"waitFor": "#begin.ready", "timeout": 400000},
+ {"click": "#begin"},
+ {"wait": 4500},
+ {"record": "bowpluck", "ms": 8600, "scale": 1, "during": [
+   {"wait": 350}, {"downSpot": [2, 5]}, {"wait": 2500}, {"up": true},
+   {"wait": 600}, {"click": "#modePluck"},
+   {"wait": 500}, {"downSpot": [2, 5]}, {"wait": 1800}, {"up": true},
+   {"wait": 250}, {"downSpot": [2, 2]}, {"wait": 1800}, {"up": true}
+ ]},
+ {"wait": 1200}, {"click": "#modeBow"}, {"wait": 800},
+ {"record": "midi", "ms": 16500, "scale": 1, "during": [
+   {"wait": 600}, {"upload": ["#midiFile", "tools/sample/my-tune.mid"]}, {"wait": 4800}, {"click": "#auto"}
+ ]},
+ {"wait": 1500},
+ {"upload": ["#midiFile", "tools/sample/my-tune.mid"]},
+ {"wait": 1200},
+ {"shot": "midi-loaded"},
+ {"wait": 300}
+]

@@ -1,0 +1,17 @@
+[
+ {"waitFor": "#begin.ready"},
+ {"click": "#begin"},
+ {"wait": 4500},
+ {"record": "turn", "ms": 7600, "scale": 1, "during": [
+   {"wait": 400}, {"drag": [[600, 430], [600, 640]], "ms": 2600}, {"wait": 1200}, {"drag": [[600, 640], [600, 430]], "ms": 2600}
+ ]},
+ {"wait": 1500},
+ {"upload": ["#midiFile", "tools/sample/my-tune.mid"]},
+ {"wait": 1500},
+ {"shot": "midi-loaded"},
+ {"record": "midi", "ms": 11800, "scale": 1, "during": [
+   {"wait": 400}, {"click": "#auto"}
+ ]},
+ {"shot": "midi-end"},
+ {"wait": 300}
+]

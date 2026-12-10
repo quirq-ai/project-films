@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="cn" aria-label="Crank-Nicolson: one tridiagonal solve a step, absorbing edges, stationary states stay still">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M860,540L1500,540M1491.5,543.1L1500,540L1491.5,536.9M868.5,536.9L860,540L868.5,543.1"/>
+<path d="M860,562L860,571.5M880,562L880,567M900,562L900,567M920,562L920,567M940,562L940,571.5M960,562L960,567M980,562L980,567M1000,562L1000,567M1020,562L1020,571.5M1040,562L1040,567M1060,562L1060,567M1080,562L1080,567M1100,562L1100,571.5M1120,562L1120,567M1140,562L1140,567M1160,562L1160,567M1180,562L1180,571.5M1200,562L1200,567M1220,562L1220,567M1240,562L1240,567M1260,562L1260,571.5M1280,562L1280,567M1300,562L1300,567M1320,562L1320,567M1340,562L1340,571.5M1360,562L1360,567M1380,562L1380,567M1400,562L1400,567M1420,562L1420,571.5M1440,562L1440,567M1460,562L1460,567M1480,562L1480,567M1500,562L1500,571.5"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="110" y="330" width="300" height="300"/>
+<line x1="860" y1="500" x2="1500" y2="500"/>
+<rect x="1176" y="396" width="16" height="104"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="860,410 865.5,418.8 871,427.1 876.5,435 882,442.4 887.5,449.4 893,455.9 898.5,462 904,467.6 909.5,472.8 915,477.5 920.5,481.8 926,485.6 931.5,489 937,491.9 942.5,494.4 948,496.4 953.5,498 959,499.1 964.5,499.8 970,500"/>
+<polyline points="1500,410 1494.5,418.8 1489,427.1 1483.5,435 1478,442.4 1472.5,449.4 1467,455.9 1461.5,462 1456,467.6 1450.5,472.8 1445,477.5 1439.5,481.8 1434,485.6 1428.5,489 1423,491.9 1417.5,494.4 1412,496.4 1406.5,498 1401,499.1 1395.5,499.8 1390,500"/>
+<polyline points="930,499.9 932,499.9 934,499.8 936,499.7 938,499.6 940,499.6 942,499.5 944,499.6 946,499.7 948,500 950,499.6 952,499.1 954,498.4 956,497.6 958,496.9 960,496.3 962,495.9 964,496 966,496.6 968,497.9 970,500 972,497.2 974,493.8 976,490 978,486.2 980,483 982,480.7 984,480.1 986,481.5 988,485.3 990,491.5 992,499.9 994,489.9 996,478.9 998,468.1 1000,458.7 1002,452 1004,448.9 1006,450.4 1008,456.7 1010,467.6 1012,482.4 1014,500 1016,481.4 1018,463.4 1020,448 1022,436.7 1024,430.8 1026,430.8 1028,436.7 1030,448 1032,463.4 1034,481.4 1036,500 1038,482.4 1040,467.6 1042,456.7 1044,450.4 1046,448.9 1048,452 1050,458.7 1052,468.1 1054,478.9 1056,489.9 1058,499.9 1060,491.5 1062,485.3 1064,481.5 1066,480.1 1068,480.7 1070,483 1072,486.2 1074,490 1076,493.8 1078,497.2 1080,500 1082,497.9 1084,496.6 1086,496 1088,495.9 1090,496.3 1092,496.9 1094,497.6 1096,498.4 1098,499.1 1100,499.6 1102,500 1104,499.7 1106,499.6 1108,499.5 1110,499.6 1112,499.6 1114,499.7 1116,499.8 1118,499.9 1120,499.9"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M444,344L444,616M439.9,604.7L444,616L448.1,604.7"/>
+<path d="M480,616L480,344M484.1,355.3L480,344L475.9,355.3"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="110" y="674" text-anchor="start" font-size="21" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THREE DIAGONALS</text>
+<text x="110" y="704" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ZERO EVERYWHERE ELSE</text>
+<text x="502" y="450" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">forward sweep,</text>
+<text x="502" y="484" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">then back up:</text>
+<text x="502" y="518" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one solve a step</text>
+<text x="1180" y="604" text-anchor="middle" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6,001 POINTS · 192 NM</text>
+<text x="864" y="396" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-iW</text>
+<text x="1496" y="396" text-anchor="end" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-iW</text>
+<text x="860" y="350" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">tunneling: absorbing edges, 9 nm</text>
+<text x="1500" y="300" text-anchor="end" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one step: 35 attoseconds</text>
+<text x="1500" y="334" text-anchor="end" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dt = 0.004 UNITS</text>
+<text x="1500" y="780" text-anchor="end" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE BOX</text>
+<text x="1500" y="818" text-anchor="end" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">levels from the same H, 481 points:</text>
+<text x="1500" y="852" text-anchor="end" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Sturm bisection, inverse iteration</text>
+</g>
+<g class="K K-eq t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="100" y1="226" x2="880" y2="226"/>
+<g class="K-lbl" stroke="none"><text x="100" y="150" text-anchor="start" font-size="30" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">(1 + i dt/2 H) ψ(t+dt) = (1 - i dt/2 H) ψ(t)</text><text x="100" y="200" text-anchor="start" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">H = -½ d²/dx² + V - iW</text></g>
+</g>
+<g class="K K-tri t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="120" y1="362" x2="378" y2="620"/>
+<line x1="120" y1="340" x2="400" y2="620"/>
+<line x1="142" y1="340" x2="400" y2="598"/>
+<g class="K-lbl" stroke="none"><text x="358" y="416" text-anchor="middle" font-size="30" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text><text x="162" y="570" text-anchor="middle" font-size="30" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text></g>
+</g>
+<g class="K K-still t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="640,900 644,899.4 648,897.7 652,894.8 656,890.9 660,886 664,880.1 668,873.6 672,866.3 676,858.5 680,850.4 684,842.1 688,833.7 692,825.5 696,817.5 700,810 704,803.1 708,796.8 712,791.5 716,787 720,783.6 724,781.3 728,780.1 732,780.1 736,781.3 740,783.6 744,787 748,791.5 752,796.8 756,803.1 760,810 764,817.5 768,825.5 772,833.7 776,842.1 780,850.4 784,858.5 788,866.3 792,873.6 796,880.1 800,886 804,890.9 808,894.8 812,897.7 816,899.4 820,900 824,899.4 828,897.7 832,894.8 836,890.9 840,886 844,880.1 848,873.6 852,866.3 856,858.5 860,850.4 864,842.1 868,833.7 872,825.5 876,817.5 880,810 884,803.1 888,796.8 892,791.5 896,787 900,783.6 904,781.3 908,780.1 912,780.1 916,781.3 920,783.6 924,787 928,791.5 932,796.8 936,803.1 940,810 944,817.5 948,825.5 952,833.7 956,842.1 960,850.4 964,858.5 968,866.3 972,873.6 976,880.1 980,886 984,890.9 988,894.8 992,897.7 996,899.4 1000,900"/>
+<line x1="640" y1="900" x2="1000" y2="900"/>
+<polyline points="670,866 674,865.4 678,863.7 682,860.8 686,856.9 690,852 694,846.1 698,839.6 702,832.3 706,824.5 710,816.4 714,808.1 718,799.7 722,791.5 726,783.5 730,776 734,769.1 738,762.8 742,757.5 746,753 750,749.6 754,747.3 758,746.1 762,746.1 766,747.3 770,749.6 774,753 778,757.5 782,762.8 786,769.1 790,776 794,783.5 798,791.5 802,799.7 806,808.1 810,816.4 814,824.5 818,832.3 822,839.6 826,846.1 830,852 834,856.9 838,860.8 842,863.7 846,865.4 850,866 854,865.4 858,863.7 862,860.8 866,856.9 870,852 874,846.1 878,839.6 882,832.3 886,824.5 890,816.4 894,808.1 898,799.7 902,791.5 906,783.5 910,776 914,769.1 918,762.8 922,757.5 926,753 930,749.6 934,747.3 938,746.1 942,746.1 946,747.3 950,749.6 954,753 958,757.5 962,762.8 966,769.1 970,776 974,783.5 978,791.5 982,799.7 986,808.1 990,816.4 994,824.5 998,832.3 1002,839.6 1006,846.1 1010,852 1014,856.9 1018,860.8 1022,863.7 1026,865.4 1030,866"/>
+<line x1="670" y1="866" x2="1030" y2="866"/>
+<polyline points="700,832 704,831.4 708,829.7 712,826.8 716,822.9 720,818 724,812.1 728,805.6 732,798.3 736,790.5 740,782.4 744,774.1 748,765.7 752,757.5 756,749.5 760,742 764,735.1 768,728.8 772,723.5 776,719 780,715.6 784,713.3 788,712.1 792,712.1 796,713.3 800,715.6 804,719 808,723.5 812,728.8 816,735.1 820,742 824,749.5 828,757.5 832,765.7 836,774.1 840,782.4 844,790.5 848,798.3 852,805.6 856,812.1 860,818 864,822.9 868,826.8 872,829.7 876,831.4 880,832 884,831.4 888,829.7 892,826.8 896,822.9 900,818 904,812.1 908,805.6 912,798.3 916,790.5 920,782.4 924,774.1 928,765.7 932,757.5 936,749.5 940,742 944,735.1 948,728.8 952,723.5 956,719 960,715.6 964,713.3 968,712.1 972,712.1 976,713.3 980,715.6 984,719 988,723.5 992,728.8 996,735.1 1000,742 1004,749.5 1008,757.5 1012,765.7 1016,774.1 1020,782.4 1024,790.5 1028,798.3 1032,805.6 1036,812.1 1040,818 1044,822.9 1048,826.8 1052,829.7 1056,831.4 1060,832"/>
+<line x1="700" y1="832" x2="1060" y2="832"/>
+<g class="K-lbl" stroke="none"><text x="1014" y="906" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">t</text><text x="1044" y="872" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">t + dt</text><text x="1074" y="838" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">t + 2dt</text><text x="640" y="690" text-anchor="start" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">|ψ|² unchanged, step after step</text></g>
+</g>
+</svg>

@@ -1,0 +1,54 @@
+[
+ {"waitFor": "#begin.ready"},
+ {"wait": 500},
+ {"shot": "intro"},
+ {"click": "#begin"},
+ {"wait": 4500},
+ {"shot": "page"},
+ {"record": "hook", "ms": 6800, "scale": 1, "during": [
+   {"wait": 350}, {"downSpot": [2, 2]}, {"wait": 2700}, {"up": true},
+   {"wait": 450}, {"downSpot": [2, 5]}, {"wait": 2300}, {"up": true}
+ ]},
+ {"wait": 800},
+ {"down": ".cell[data-s=\"2\"][data-step=\"2\"]"}, {"wait": 900}, {"shot": "chart-b"}, {"up": true},
+ {"wait": 900},
+ {"record": "chart", "ms": 5200, "scale": 1, "during": [
+   {"wait": 450}, {"down": ".cell[data-s=\"2\"][data-step=\"2\"]"}, {"wait": 3800}, {"up": true}
+ ]},
+ {"wait": 800},
+ {"down": ".cell[data-s=\"3\"][data-step=\"8\"]"}, {"wait": 900}, {"shot": "chart-pos3"}, {"up": true},
+ {"wait": 800},
+ {"move": [800, 320]},
+ {"wheel": -250, "at": [800, 320]}, {"wait": 900},
+ {"wheel": -250, "at": [800, 320]}, {"wait": 2200},
+ {"keydown": "KeyE"}, {"wait": 800}, {"shot": "labels-notes"},
+ {"click": "#labFingers"}, {"wait": 500}, {"shot": "labels-fingers"}, {"keyup": "KeyE"},
+ {"wait": 500}, {"click": "#labNotes"}, {"wait": 800},
+ {"record": "labels", "ms": 5200, "scale": 1, "during": [
+   {"wait": 300}, {"keydown": "KeyE"}, {"wait": 2000}, {"click": "#labFingers"}, {"wait": 2400}, {"keyup": "KeyE"}
+ ]},
+ {"wait": 600}, {"click": "#labNotes"},
+ {"click": "#viewBtn"}, {"wait": 2500},
+ {"shot": "reset"},
+ {"record": "bowpluck", "ms": 7600, "scale": 1, "during": [
+   {"wait": 350}, {"downSpot": [2, 5]}, {"wait": 2500}, {"up": true},
+   {"wait": 550}, {"click": "#modePluck"},
+   {"wait": 550}, {"downSpot": [2, 5]}, {"wait": 90}, {"up": true},
+   {"wait": 1500}, {"downSpot": [2, 2]}, {"wait": 90}, {"up": true}
+ ]},
+ {"wait": 1500}, {"click": "#modeBow"}, {"wait": 600},
+ {"select": ["#piece", "spring-1"]}, {"wait": 800},
+ {"shot": "spring-ready"},
+ {"record": "auto", "ms": 21000, "scale": 1, "during": [
+   {"wait": 400}, {"click": "#auto"}
+ ]},
+ {"shot": "auto-still"},
+ {"wait": 1300},
+ {"shot": "auto-still2"},
+ {"click": "#auto"},
+ {"wait": 1200},
+ {"record": "turn", "ms": 7000, "scale": 1, "during": [
+   {"wait": 300}, {"drag": [[760, 330], [980, 300]], "ms": 2200}, {"wait": 900}, {"drag": [[980, 300], [760, 330]], "ms": 2200}
+ ]},
+ {"wait": 300}
+]

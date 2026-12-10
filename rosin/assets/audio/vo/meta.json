@@ -1,0 +1,1242 @@
+{
+  "10": {
+    "text": "No recordings: two sawtooth waves, through filters the code calls the body. Bowing adds vibrato and a breath of noise.",
+    "said": "No recordings: two sawtooth waves, through filters the code calls the body. Bowing adds vibrato and a breath of noise.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 9.024,
+    "words": [
+      {
+        "text": "No",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "recordings:",
+        "start": 0.4,
+        "end": 1.36
+      },
+      {
+        "text": "two",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "sawtooth",
+        "start": 1.6,
+        "end": 2.32
+      },
+      {
+        "text": "waves,",
+        "start": 2.48,
+        "end": 3.12
+      },
+      {
+        "text": "through",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "filters",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "text": "the",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "code",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "calls",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "the",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "body.",
+        "start": 5.2,
+        "end": 6
+      },
+      {
+        "text": "Bowing",
+        "start": 6,
+        "end": 6.72
+      },
+      {
+        "text": "adds",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "vibrato",
+        "start": 6.96,
+        "end": 7.52
+      },
+      {
+        "text": "and",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "a",
+        "start": 7.92,
+        "end": 8
+      },
+      {
+        "text": "breath",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "of",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "noise.",
+        "start": 8.4,
+        "end": 8.88
+      }
+    ],
+    "heard": "No recordings, two sawtooth waves, through filters the code calls the body. Bowing adds vibrato and a breath of noise."
+  },
+  "11": {
+    "text": "Press Auto for Vivaldi's Four Seasons, with the orchestra, and watch every string and finger light up.",
+    "said": "Press Auto for Vivaldi's Four Seasons, with the orchestra, and watch every string and finger light up.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.755,
+    "words": [
+      {
+        "text": "Press",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "Auto",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "for",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "text": "Vivaldi's",
+        "start": 0.8,
+        "end": 1.76
+      },
+      {
+        "text": "Four",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "Seasons,",
+        "start": 2.08,
+        "end": 2.88
+      },
+      {
+        "text": "with",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "the",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "orchestra,",
+        "start": 3.28,
+        "end": 4.16
+      },
+      {
+        "text": "and",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "watch",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "every",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "string",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "and",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "finger",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "light",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "up.",
+        "start": 6.4,
+        "end": 6.64
+      }
+    ],
+    "heard": "Press auto for Vivaldi's four seasons, with the orchestra, and watch every string and finger light up."
+  },
+  "12": {
+    "text": "Each solo note gets its string and finger before playback, and four orchestra parts sit left to right around it.",
+    "said": "Each solo note gets its string and finger before playback, and four orchestra parts sit left to right around it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 7.275,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "solo",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "note",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "gets",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "its",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "string",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "and",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "finger",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "before",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "playback,",
+        "start": 2.96,
+        "end": 3.92
+      },
+      {
+        "text": "and",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "four",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "orchestra",
+        "start": 4.48,
+        "end": 5.12
+      },
+      {
+        "text": "parts",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "sit",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "left",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "to",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "right",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "around",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "it.",
+        "start": 6.96,
+        "end": 7.2
+      }
+    ],
+    "heard": "Each solo note gets its string and finger before playback, and four orchestra parts sit left to right around it."
+  },
+  "13": {
+    "text": "Or bring your own MIDI file: Rosin keeps the melody and moves it into the violin's range.",
+    "said": "Or bring your own MIDI file: Rosin keeps the melody and moves it into the violin's range.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 6.112,
+    "words": [
+      {
+        "text": "Or",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "text": "bring",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "your",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "own",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "MIDI",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "file:",
+        "start": 1.44,
+        "end": 2.16
+      },
+      {
+        "text": "Rosin",
+        "start": 2.16,
+        "end": 2.96
+      },
+      {
+        "text": "keeps",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "the",
+        "start": 3.28,
+        "end": 3.36
+      },
+      {
+        "text": "melody",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "and",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "moves",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "it",
+        "start": 4.32,
+        "end": 4.4
+      },
+      {
+        "text": "into",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "the",
+        "start": 4.64,
+        "end": 4.72
+      },
+      {
+        "text": "violin's",
+        "start": 4.72,
+        "end": 5.6
+      },
+      {
+        "text": "range.",
+        "start": 5.6,
+        "end": 6
+      }
+    ],
+    "heard": "Or bring your own MIDI file. Rosin keeps the melody and moves it into the violin's range."
+  },
+  "14": {
+    "text": "Now you know where the B goes, and every other note too. Rosin: learn the violin, one note at a time.",
+    "said": "Now you know where the B goes, and every other note too. Rosin: learn the violin, one note at a time.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 7.232,
+    "words": [
+      {
+        "text": "Now",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "you",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "know",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "where",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "the",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "B",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "goes,",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "and",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "every",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "other",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "note",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "too.",
+        "start": 2.72,
+        "end": 3.52
+      },
+      {
+        "text": "Rosin:",
+        "start": 3.52,
+        "end": 4.64
+      },
+      {
+        "text": "learn",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "the",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "violin,",
+        "start": 5.2,
+        "end": 5.92
+      },
+      {
+        "text": "one",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "note",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "at",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "a",
+        "start": 6.64,
+        "end": 6.72
+      },
+      {
+        "text": "time.",
+        "start": 6.72,
+        "end": 7.04
+      }
+    ],
+    "heard": "Now you know where the B goes and every other note too. Rosin, learn the violin one note at a time."
+  },
+  "01": {
+    "text": "Where does a B go on a violin? This one: first finger, on the A string.",
+    "said": "Where does a B go on a violin? This one: first finger, on the A string.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 4.906,
+    "words": [
+      {
+        "text": "Where",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "does",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "B",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "go",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "on",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.12
+      },
+      {
+        "text": "violin?",
+        "start": 1.12,
+        "end": 2.08
+      },
+      {
+        "text": "This",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "one:",
+        "start": 2.4,
+        "end": 2.96
+      },
+      {
+        "text": "first",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "finger,",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "on",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "the",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "A",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "string.",
+        "start": 4.4,
+        "end": 4.8
+      }
+    ],
+    "heard": "Where does a B go on a violin? This one, first finger on the a string."
+  },
+  "02": {
+    "text": "This is Rosin: learn the violin one note at a time, on a real instrument scanned in 3D.",
+    "said": "This is Rosin: learn the violin one note at a time, on a real instrument scanned in 3D.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.052,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "Rosin:",
+        "start": 0.32,
+        "end": 1.44
+      },
+      {
+        "text": "learn",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "the",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "violin",
+        "start": 2,
+        "end": 2.64
+      },
+      {
+        "text": "one",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "note",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "at",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "a",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "time,",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "on",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "a",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "real",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "instrument",
+        "start": 4.8,
+        "end": 5.44
+      },
+      {
+        "text": "scanned",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "in",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "3D.",
+        "start": 6.16,
+        "end": 6.96
+      }
+    ],
+    "heard": "This is Rosin. Learn the violin one note at a time, on a real instrument scanned in three D."
+  },
+  "04": {
+    "text": "Just over two million splats arrive packed: every 256 share a box, and the graphics card decodes each as it draws.",
+    "said": "Just over two million splats arrive packed: every two hundred and fifty-six share a box, and the graphics card decodes each as it draws.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 9.6,
+    "words": [
+      {
+        "text": "Just",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "over",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "two",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "million",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "splats",
+        "start": 1.28,
+        "end": 1.92
+      },
+      {
+        "text": "arrive",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "packed:",
+        "start": 2.4,
+        "end": 3.2
+      },
+      {
+        "text": "every",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "256",
+        "start": 3.68,
+        "end": 5.2
+      },
+      {
+        "text": "share",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "a",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "box,",
+        "start": 5.76,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "the",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "graphics",
+        "start": 6.72,
+        "end": 7.28
+      },
+      {
+        "text": "card",
+        "start": 7.28,
+        "end": 7.68
+      },
+      {
+        "text": "decodes",
+        "start": 7.68,
+        "end": 8.32
+      },
+      {
+        "text": "each",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "as",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "it",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "draws.",
+        "start": 8.88,
+        "end": 9.52
+      }
+    ],
+    "heard": "Just over two million splats arrive packed. Every two hundred and fifty six share a box, and the graphics card decodes each as it draws."
+  },
+  "05": {
+    "text": "Touch B on the chart: the A string lights, and a first finger lands eleven percent of the way to the bridge.",
+    "said": "Touch B on the chart: the A string lights, and a first finger lands eleven percent of the way to the bridge.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.677,
+    "words": [
+      {
+        "text": "Touch",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "B",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "on",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "chart:",
+        "start": 0.96,
+        "end": 1.6
+      },
+      {
+        "text": "the",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "A",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "string",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "lights,",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "and",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "a",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "first",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "finger",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "lands",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "eleven",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "percent",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "of",
+        "start": 5.36,
+        "end": 5.44
+      },
+      {
+        "text": "the",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "way",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "to",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "the",
+        "start": 6,
+        "end": 6.08
+      },
+      {
+        "text": "bridge.",
+        "start": 6.08,
+        "end": 6.56
+      }
+    ],
+    "heard": "Touch B on the chart, the a string lights, and a first finger lands eleven percent of the way to the bridge."
+  },
+  "06": {
+    "text": "Each half step takes about six percent off what is left of the string: seven in first position, three more in third.",
+    "said": "Each half step takes about six percent off what is left of the string: seven in first position, three more in third.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 7.751,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "half",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "step",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "takes",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "about",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "six",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "percent",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "off",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "what",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "is",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "left",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "of",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "string:",
+        "start": 3.44,
+        "end": 4.4
+      },
+      {
+        "text": "seven",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "in",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "first",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "position,",
+        "start": 5.44,
+        "end": 6.24
+      },
+      {
+        "text": "three",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "more",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "in",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "third.",
+        "start": 7.04,
+        "end": 7.6
+      }
+    ],
+    "heard": "Each half step takes about six percent off what is left of the string. Seven in first position, three more in third."
+  },
+  "07": {
+    "text": "Switch from notes to fingers, and every stop shows which finger plays it.",
+    "said": "Switch from notes to fingers, and every stop shows which finger plays it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 4.523,
+    "words": [
+      {
+        "text": "Switch",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "from",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "notes",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "to",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "fingers,",
+        "start": 1.2,
+        "end": 2
+      },
+      {
+        "text": "and",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "every",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "stop",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "shows",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "which",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "finger",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "plays",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "it.",
+        "start": 4.24,
+        "end": 4.48
+      }
+    ],
+    "heard": "Switch from notes to fingers, and every stop shows which finger plays it."
+  },
+  "09": {
+    "text": "Bow, and the note holds while you press. Pluck, and it rings, then fades on its own.",
+    "said": "Bow, and the note holds while you press. Pluck, and it rings, then fades on its own.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 5.871,
+    "words": [
+      {
+        "text": "Bow,",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "and",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "the",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "note",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "holds",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "while",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "you",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "press.",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "Pluck,",
+        "start": 2.64,
+        "end": 3.28
+      },
+      {
+        "text": "and",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "it",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "rings,",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "then",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "fades",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "on",
+        "start": 5.04,
+        "end": 5.12
+      },
+      {
+        "text": "its",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "own.",
+        "start": 5.28,
+        "end": 5.52
+      }
+    ],
+    "heard": "Bow and the note holds while you press. Pluck, and it rings, then fades on its own."
+  }
+}

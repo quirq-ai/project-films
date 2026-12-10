@@ -1,0 +1,18 @@
+[
+ {"waitFor": "#begin.ready"},
+ {"click": "#begin"},
+ {"wait": 4000},
+ {"move": [800, 320]},
+ {"wheel": -250, "at": [800, 320]},
+ {"wait": 1800},
+ {"keydown": "KeyE"},
+ {"wait": 600},
+ {"shot": "z1"},
+ {"keyup": "KeyE"},
+ {"wheel": -250, "at": [800, 320]},
+ {"wait": 1800},
+ {"keydown": "KeyE"},
+ {"wait": 600},
+ {"shot": "z2"},
+ {"keyup": "KeyE"}
+]
