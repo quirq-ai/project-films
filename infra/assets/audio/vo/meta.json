@@ -1,0 +1,1152 @@
+{
+  "11": {
+    "text": "On this Mac, the installer checked out that commit, verified it, and refused to go back a generation.",
+    "said": "On this Mac, the installer checked out that commit, verified it, and refused to go back a generation.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.246,
+    "words": [
+      {
+        "text": "On",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "this",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "Mac,",
+        "start": 0.4,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "installer",
+        "start": 1.36,
+        "end": 2.08
+      },
+      {
+        "text": "checked",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "out",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "that",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "commit,",
+        "start": 2.88,
+        "end": 3.68
+      },
+      {
+        "text": "verified",
+        "start": 3.68,
+        "end": 4.4
+      },
+      {
+        "text": "it,",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "and",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "refused",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "to",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "go",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "back",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "a",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "generation.",
+        "start": 6.4,
+        "end": 7.12
+      }
+    ],
+    "heard": "On this Mac, the installer checked out that commit, verified it, and refused to go back a generation."
+  },
+  "12": {
+    "text": "Tools move the same way: toolchains publishes Python by digest, and rollers moves the pin through sync, stopping at a pull request.",
+    "said": "Tools move the same way: toolchains publishes Python by digest, and rollers moves the pin through sync, stopping at a pull request.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 9.824,
+    "words": [
+      {
+        "text": "Tools",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "move",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "same",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "way:",
+        "start": 1.36,
+        "end": 1.92
+      },
+      {
+        "text": "toolchains",
+        "start": 1.92,
+        "end": 2.88
+      },
+      {
+        "text": "publishes",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "Python",
+        "start": 3.36,
+        "end": 3.92
+      },
+      {
+        "text": "by",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "digest,",
+        "start": 4.08,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "rollers",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "moves",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "the",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "pin",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "through",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "text": "sync,",
+        "start": 7.28,
+        "end": 8
+      },
+      {
+        "text": "stopping",
+        "start": 8,
+        "end": 8.4
+      },
+      {
+        "text": "at",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "a",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "pull",
+        "start": 8.72,
+        "end": 9.12
+      },
+      {
+        "text": "request.",
+        "start": 9.12,
+        "end": 9.76
+      }
+    ],
+    "heard": "Tools move the same way. ToolChains publishes Python by digest, and Rollers moves the pin through sync, stopping at a pull request."
+  },
+  "13": {
+    "text": "Setup brings a new machine in: one local form installs qq, which builds, tests and sends changes to the gate.",
+    "said": "Setup brings a new machine in: one local form installs Q Q, which builds, tests and sends changes to the gate.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 8.747,
+    "words": [
+      {
+        "text": "Setup",
+        "start": 0.08,
+        "end": 0.56
+      },
+      {
+        "text": "brings",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "new",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "machine",
+        "start": 1.12,
+        "end": 1.68
+      },
+      {
+        "text": "in:",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "one",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "local",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "form",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "installs",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "qq,",
+        "start": 4,
+        "end": 5.12
+      },
+      {
+        "text": "which",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "builds,",
+        "start": 5.36,
+        "end": 6.24
+      },
+      {
+        "text": "tests",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "and",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "sends",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "changes",
+        "start": 7.44,
+        "end": 8
+      },
+      {
+        "text": "to",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "the",
+        "start": 8.16,
+        "end": 8.24
+      },
+      {
+        "text": "gate.",
+        "start": 8.24,
+        "end": 8.64
+      }
+    ],
+    "heard": "Setup brings a new machine in. One local form installs QQ, which builds, tests, and sends changes to the gate."
+  },
+  "14": {
+    "text": "From pull request to installed release, every step left a record anyone can read. quirq infra.",
+    "said": "From pull request to installed release, every step left a record anyone can read. kwirk infra.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 7.04,
+    "words": [
+      {
+        "text": "From",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "pull",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "request",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "to",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "installed",
+        "start": 1.36,
+        "end": 2
+      },
+      {
+        "text": "release,",
+        "start": 2,
+        "end": 2.8
+      },
+      {
+        "text": "every",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "step",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "left",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "record",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "text": "anyone",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "text": "can",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "read.",
+        "start": 5.12,
+        "end": 5.84
+      },
+      {
+        "text": "quirq",
+        "start": 5.84,
+        "end": 6.4
+      },
+      {
+        "text": "infra.",
+        "start": 6.4,
+        "end": 6.96
+      }
+    ],
+    "heard": "From pull request to installed release, every step left a record anyone can read. Quirk infra."
+  },
+  "01": {
+    "text": "Ask the installer what xo-space's canary channel holds: one commit, one digest, generation fifteen.",
+    "said": "Ask the installer what X O space's canary channel holds: one commit, one digest, generation fifteen.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 8.467,
+    "words": [
+      {
+        "text": "Ask",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "the",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "installer",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "text": "what",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "xo-space's",
+        "start": 1.36,
+        "end": 2.48
+      },
+      {
+        "text": "canary",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "channel",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "holds:",
+        "start": 3.44,
+        "end": 4.24
+      },
+      {
+        "text": "one",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "commit,",
+        "start": 4.64,
+        "end": 5.44
+      },
+      {
+        "text": "one",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "digest,",
+        "start": 5.76,
+        "end": 6.88
+      },
+      {
+        "text": "generation",
+        "start": 6.88,
+        "end": 7.68
+      },
+      {
+        "text": "fifteen.",
+        "start": 7.68,
+        "end": 8.24
+      }
+    ],
+    "heard": "Ask the installer what XO space's Canary channel holds. One commit, one digest, generation fifteen."
+  },
+  "02": {
+    "text": "It began as a pull request. quirq infra is thirteen repos that take changes from there to here, recording every step.",
+    "said": "It began as a pull request. kwirk infra is thirteen repos that take changes from there to here, recording every step.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 8.357,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "began",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "as",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "pull",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "request.",
+        "start": 1.36,
+        "end": 2.24
+      },
+      {
+        "text": "quirq",
+        "start": 2.24,
+        "end": 2.88
+      },
+      {
+        "text": "infra",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "is",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "thirteen",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "repos",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "that",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "take",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "changes",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "from",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "there",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "to",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "here,",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "text": "recording",
+        "start": 6.88,
+        "end": 7.52
+      },
+      {
+        "text": "every",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "step.",
+        "start": 7.84,
+        "end": 8.24
+      }
+    ],
+    "heard": "It began as a pull request. Quirk infra is thirteen repos that take changes from there to here, recording every step."
+  },
+  "04": {
+    "text": "Its check was generated, not hand-written: infra-config renders it from one builder entry, and the gate requires it.",
+    "said": "Its check was generated, not hand-written: infra config renders it from one builder entry, and the gate requires it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 8.297,
+    "words": [
+      {
+        "text": "Its",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "check",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "was",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "generated,",
+        "start": 0.96,
+        "end": 1.68
+      },
+      {
+        "text": "not",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "hand-written:",
+        "start": 2.16,
+        "end": 3.46
+      },
+      {
+        "text": "infra-config",
+        "start": 3.46,
+        "end": 4.56
+      },
+      {
+        "text": "renders",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "it",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "from",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "one",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "builder",
+        "start": 5.52,
+        "end": 6.16
+      },
+      {
+        "text": "entry,",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "the",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "gate",
+        "start": 6.96,
+        "end": 7.44
+      },
+      {
+        "text": "requires",
+        "start": 7.44,
+        "end": 7.92
+      },
+      {
+        "text": "it.",
+        "start": 7.92,
+        "end": 8.16
+      }
+    ],
+    "heard": "Its check was generated, not handwritten. Infraconfig renders it from one builder entry, and the gate requires it."
+  },
+  "05": {
+    "text": "Main moved while it waited. The merge queue tested the exact result, including three tests the pull request never ran.",
+    "said": "Main moved while it waited. The merge queue tested the exact result, including three tests the pull request never ran.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.826,
+    "words": [
+      {
+        "text": "Main",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "moved",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "while",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "it",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "waited.",
+        "start": 1.36,
+        "end": 2.16
+      },
+      {
+        "text": "The",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "merge",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "queue",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "tested",
+        "start": 3.52,
+        "end": 3.92
+      },
+      {
+        "text": "the",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "exact",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "result,",
+        "start": 4.56,
+        "end": 5.36
+      },
+      {
+        "text": "including",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "three",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "tests",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "the",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "pull",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "request",
+        "start": 7.36,
+        "end": 8
+      },
+      {
+        "text": "never",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "ran.",
+        "start": 8.24,
+        "end": 8.64
+      }
+    ],
+    "heard": "Main moved while it waited. The merge queue tested the exact result, including three tests the pull request never ran."
+  },
+  "07": {
+    "text": "The main branch built it again. test-pipelines kept the results permanently, the gardener recorded it green, and perf timed its server start.",
+    "said": "The main branch built it again. test pipelines kept the results permanently, the gardener recorded it green, and perf timed its server start.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 9.707,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "main",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "branch",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "built",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "it",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "again.",
+        "start": 1.44,
+        "end": 2.24
+      },
+      {
+        "text": "test-pipelines",
+        "start": 2.24,
+        "end": 3.44
+      },
+      {
+        "text": "kept",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "the",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "results",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "permanently,",
+        "start": 4.32,
+        "end": 5.2
+      },
+      {
+        "text": "the",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "gardener",
+        "start": 5.36,
+        "end": 6.08
+      },
+      {
+        "text": "recorded",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "it",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "green,",
+        "start": 6.72,
+        "end": 7.28
+      },
+      {
+        "text": "and",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "perf",
+        "start": 7.52,
+        "end": 8.16
+      },
+      {
+        "text": "timed",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "its",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "text": "server",
+        "start": 8.64,
+        "end": 9.2
+      },
+      {
+        "text": "start.",
+        "start": 9.2,
+        "end": 9.6
+      }
+    ],
+    "heard": "The main branch built it again. Test pipelines kept the results permanently, the gardener recorded it green, and Perf timed its server start."
+  },
+  "08": {
+    "text": "release named it last known good. The canary built it through recipes, ran every suite, then property tests with a thousand examples.",
+    "said": "release named it last known good. The canary built it through recipes, ran every suite, then property tests with a thousand examples.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 9.789,
+    "words": [
+      {
+        "text": "release",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "named",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "it",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "last",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "known",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "good.",
+        "start": 1.76,
+        "end": 2.24
+      },
+      {
+        "text": "The",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "canary",
+        "start": 2.64,
+        "end": 3.28
+      },
+      {
+        "text": "built",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "it",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "through",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "recipes,",
+        "start": 4.08,
+        "end": 5.12
+      },
+      {
+        "text": "ran",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "every",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "suite,",
+        "start": 6,
+        "end": 6.72
+      },
+      {
+        "text": "then",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "property",
+        "start": 7.04,
+        "end": 7.6
+      },
+      {
+        "text": "tests",
+        "start": 7.6,
+        "end": 8.08
+      },
+      {
+        "text": "with",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "a",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "thousand",
+        "start": 8.4,
+        "end": 8.96
+      },
+      {
+        "text": "examples.",
+        "start": 8.96,
+        "end": 9.6
+      }
+    ],
+    "heard": "Release named it last known good. The canary built it through recipes, ran every suite, then property tests with a thousand examples."
+  },
+  "09": {
+    "text": "Deployed and probed, it was promoted: release recorded the operation, then moved the canary pointer.",
+    "said": "Deployed and probed, it was promoted: release recorded the operation, then moved the canary pointer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.253,
+    "words": [
+      {
+        "text": "Deployed",
+        "start": 0.08,
+        "end": 0.8
+      },
+      {
+        "text": "and",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "probed,",
+        "start": 1.04,
+        "end": 1.68
+      },
+      {
+        "text": "it",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "was",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "promoted:",
+        "start": 2.08,
+        "end": 3.04
+      },
+      {
+        "text": "release",
+        "start": 3.04,
+        "end": 3.84
+      },
+      {
+        "text": "recorded",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "operation,",
+        "start": 4.48,
+        "end": 5.28
+      },
+      {
+        "text": "then",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "moved",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "canary",
+        "start": 6.08,
+        "end": 6.64
+      },
+      {
+        "text": "pointer.",
+        "start": 6.64,
+        "end": 7.12
+      }
+    ],
+    "heard": "Deployed and probed, it was promoted. Release recorded the operation, then moved the canary pointer."
+  }
+}

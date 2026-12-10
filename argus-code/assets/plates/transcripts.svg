@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="transcripts" aria-label="Transcripts on disk: Claude Code and Codex session files">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100,96L100,122M100,128L100,132M100,138L100,164M100,170L100,174M100,180L100,206M100,212L100,216M100,222L100,248M100,254L100,258M100,264L100,290M100,296L100,300M100,306L100,332M100,338L100,342M100,348L100,374M100,380L100,384M100,390L100,416M100,422L100,426M100,432L100,458M100,464L100,468M100,474L100,500M100,506L100,510M100,516L100,542M100,548L100,552M100,558L100,584M100,590L100,594M100,600L100,626M100,632L100,636M100,642L100,668M100,674L100,678M100,684L100,710M100,716L100,720M100,726L100,752M100,758L100,762M100,768L100,794M100,800L100,804M100,810L100,836M100,842L100,846"/>
+<line x1="36" y1="96" x2="36" y2="846"/>
+<path d="M36,96L47.4,96M36,121L42,121M36,146L42,146M36,171L42,171M36,196L42,196M36,221L47.4,221M36,246L42,246M36,271L42,271M36,296L42,296M36,321L42,321M36,346L47.4,346M36,371L42,371M36,396L42,396M36,421L42,421M36,446L42,446M36,471L47.4,471M36,496L42,496M36,521L42,521M36,546L42,546M36,571L42,571M36,596L47.4,596M36,621L42,621M36,646L42,646M36,671L42,671M36,696L42,696M36,721L47.4,721M36,746L42,746M36,771L42,771M36,796L42,796M36,821L42,821M36,846L47.4,846"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<rect x="290" y="404" width="212" height="282" rx="6"/>
+<path d="M396,690L396,694M396,698L396,700"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62,112.6L62,190L186,190L186,112.6L112.2,112.6L101.7,102L70,102Q62,102 62,110Z"/>
+<path d="M150,222.6L150,286L252,286L252,222.6L191.3,222.6L182.6,214L158,214Q150,214 150,222Z"/>
+<path d="M228,312.6L228,376L330,376L330,312.6L269.3,312.6L260.6,304L236,304Q228,304 228,312Z"/>
+<path d="M300,410L449.8,410L492,452.2L492,676L300,676ZM449.8,410L449.8,452.2L492,452.2"/>
+<path d="M524,418L598,418L624,444L624,536L524,536ZM598,418L598,444L624,444"/>
+<path d="M542,434L616,434L642,460L642,552L542,552ZM616,434L616,460L642,460"/>
+<path d="M62,712.6L62,790L186,790L186,712.6L112.2,712.6L101.7,702L70,702Q62,702 62,710Z"/>
+<path d="M380,708L451,708L476,733L476,832L380,832ZM451,708L451,733L476,733"/>
+<path d="M398,722L469,722L494,747L494,846L398,846ZM469,722L469,747L494,747"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100,190L100,248L150,248"/>
+<path d="M180,286L180,338L228,338"/>
+<path d="M258,376L258,424L300,424"/>
+<path d="M318,466L454.7,466"/>
+<path d="M318,483L449.2,483"/>
+<path d="M318,500L451.6,500"/>
+<path d="M318,517L456.8,517"/>
+<path d="M318,534L443,534"/>
+<path d="M318,551L447.9,551"/>
+<path d="M318,568L454.2,568"/>
+<path d="M318,585L467.1,585"/>
+<path d="M318,602L462.6,602"/>
+<path d="M318,636L467.9,636"/>
+<path d="M318,653L462.5,653"/>
+<path d="M318,668L340,668M329,657L329,679"/>
+<path d="M556,476L611.5,476M556,491L610.1,491M556,506L616.9,506M556,521L589.2,521"/>
+<path d="M660,576L508,576M510.5,572.9L502,576L510.5,579.1"/>
+<path d="M186,766L380,766"/>
+<path d="M414,764L464.4,764M414,779L473,779M414,794L469,794M414,809L471.7,809M414,824L441.8,824"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M318,619L470,619"/>
+<circle cx="318" cy="619" r="5"/>
+<path d="M492,619L985,619"/>
+<path d="M985,589L985,649"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="204" y="156" text-anchor="start" font-size="26" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.claude/</text>
+<text x="270" y="258" text-anchor="start" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">projects/</text>
+<text x="348" y="348" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-Users-demo-projects-demo-shop/</text>
+<text x="300" y="394" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&lt;session&gt;.jsonl</text>
+<text x="668" y="466" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&lt;session&gt;/subagents/</text>
+<text x="668" y="494" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">agent-*.jsonl</text>
+<text x="668" y="566" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one JSON object per line,</text>
+<text x="668" y="596" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">appended as the session runs</text>
+<text x="204" y="736" text-anchor="start" font-size="26" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.codex/</text>
+<text x="530" y="752" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sessions/&lt;y&gt;/&lt;m&gt;/&lt;d&gt;/</text>
+<text x="530" y="780" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">rollout-*.jsonl</text>
+<text x="530" y="826" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Codex: rollout files, filed by date</text>
+<text x="980" y="653" text-anchor="end" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LINE 10</text>
+</g>
+</svg>

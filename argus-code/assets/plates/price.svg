@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="price" aria-label="One turn, priced: counts times rates per million tokens">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="120" y1="236" x2="1480" y2="236"/>
+<line x1="120" y1="338" x2="1480" y2="338"/>
+<line x1="120" y1="428" x2="1480" y2="428"/>
+<line x1="120" y1="518" x2="1480" y2="518"/>
+<line x1="120" y1="608" x2="1480" y2="608"/>
+<line x1="960" y1="250" x2="960" y2="640"/>
+<path d="M960,622L960,631.5M976.7,622L976.7,627M993.3,622L993.3,627M1010,622L1010,627M1026.7,622L1026.7,627M1043.3,622L1043.3,627M1060,622L1060,631.5M1076.7,622L1076.7,627M1093.3,622L1093.3,627M1110,622L1110,627M1126.7,622L1126.7,627M1143.3,622L1143.3,627M1160,622L1160,631.5M1176.7,622L1176.7,627M1193.3,622L1193.3,627M1210,622L1210,627M1226.7,622L1226.7,627M1243.3,622L1243.3,627M1260,622L1260,631.5"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="120" y1="650" x2="1480" y2="650"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="120" y="124" text-anchor="start" font-size="24" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE TURN  ·  claude-opus-5-5</text>
+<text x="1480" y="124" text-anchor="end" font-size="24" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PRICE TABLE 2026-10-04</text>
+<text x="120" y="164" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">turn 5 of the made-up session</text>
+<text x="1480" y="164" text-anchor="end" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">rates in US dollars per million tokens</text>
+<text x="120" y="222" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COUNT</text>
+<text x="640" y="222" text-anchor="end" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOKENS</text>
+<text x="880" y="222" text-anchor="end" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RATE</text>
+<text x="964" y="222" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SHARE</text>
+<text x="1480" y="222" text-anchor="end" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COST</text>
+</g>
+<g class="K K-1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="120" y="300" text-anchor="start" font-size="27" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">fresh input</text>
+<text x="640" y="306" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">1,500</text>
+<text x="680" y="298" text-anchor="start" font-size="30" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×</text>
+<text x="880" y="306" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">$4</text>
+<rect x="960" y="270" width="100" height="34" rx="3"/>
+<path d="M1058.2,270L1060,271.1M1044.2,270L1060,279.1M1030.2,270L1060,287.2M1016.2,270L1060,295.3M1002.2,270L1060,303.4M988.2,270L1047.1,304M974.2,270L1033.1,304M960.2,270L1019.1,304M960,278L1005.1,304M960,286.1L991.1,304M960,294.1L977.1,304M960,302.2L963.1,304"/>
+<text x="1480" y="306" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">$0.0060</text>
+</g>
+<g class="K K-2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="120" y="390" text-anchor="start" font-size="27" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">output</text>
+<text x="640" y="396" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">900</text>
+<text x="680" y="388" text-anchor="start" font-size="30" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×</text>
+<text x="880" y="396" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">$20</text>
+<rect x="960" y="360" width="300" height="34" rx="3"/>
+<path d="M960,363L963,360M960,372.9L972.9,360M960,382.8L982.8,360M960,392.7L992.7,360M968.6,394L1002.6,360M978.5,394L1012.5,360M988.4,394L1022.4,360M998.3,394L1032.3,360M1008.2,394L1042.2,360M1018.1,394L1052.1,360M1028,394L1062,360M1037.9,394L1071.9,360M1047.8,394L1081.8,360M1057.7,394L1091.7,360M1067.6,394L1101.6,360M1077.5,394L1111.5,360M1087.4,394L1121.4,360M1097.3,394L1131.3,360M1107.2,394L1141.2,360M1117.1,394L1151.1,360M1127,394L1161,360M1136.9,394L1170.9,360M1146.8,394L1180.8,360M1156.7,394L1190.7,360M1166.6,394L1200.6,360M1176.5,394L1210.5,360M1186.4,394L1220.4,360M1196.3,394L1230.3,360M1206.2,394L1240.2,360M1216.1,394L1250.1,360M1226,394L1260,360M1235.9,394L1260,369.9M1245.8,394L1260,379.8M1255.7,394L1260,389.7"/>
+<text x="1480" y="396" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">$0.0180</text>
+</g>
+<g class="K K-3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="120" y="480" text-anchor="start" font-size="27" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cache read</text>
+<text x="640" y="486" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">40,000</text>
+<text x="680" y="478" text-anchor="start" font-size="30" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×</text>
+<text x="880" y="486" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">$0.20</text>
+<rect x="960" y="450" width="133.3" height="34" rx="3"/>
+<path d="M1087.2,450L1093.3,456.2M1077.3,450L1093.3,466.1M1067.4,450L1093.3,476M1057.5,450L1091.5,484M1047.6,450L1081.6,484M1037.7,450L1071.7,484M1027.8,450L1061.8,484M1017.9,450L1051.9,484M1008,450L1042,484M998.1,450L1032.1,484M988.2,450L1022.2,484M978.3,450L1012.3,484M968.4,450L1002.4,484M960,451.5L992.5,484M960,461.4L982.6,484M960,471.3L972.7,484M960,481.2L962.8,484"/>
+<text x="1480" y="486" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">$0.0080</text>
+</g>
+<g class="K K-4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="120" y="570" text-anchor="start" font-size="27" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cache write, 5 min</text>
+<text x="640" y="576" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">2,000</text>
+<text x="680" y="568" text-anchor="start" font-size="30" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×</text>
+<text x="880" y="576" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">$5</text>
+<rect x="960" y="540" width="166.7" height="34" rx="3"/>
+<path d="M1121.4,540L1121.4,574M1114.4,540L1114.4,574M1107.4,540L1107.4,574M1100.4,540L1100.4,574M1093.4,540L1093.4,574M1086.4,540L1086.4,574M1079.4,540L1079.4,574M1072.4,540L1072.4,574M1065.4,540L1065.4,574M1058.4,540L1058.4,574M1051.4,540L1051.4,574M1044.4,540L1044.4,574M1037.4,540L1037.4,574M1030.4,540L1030.4,574M1023.4,540L1023.4,574M1016.4,540L1016.4,574M1009.4,540L1009.4,574M1002.4,540L1002.4,574M995.4,540L995.4,574M988.4,540L988.4,574M981.4,540L981.4,574M974.4,540L974.4,574M967.4,540L967.4,574M960.4,540L960.4,574"/>
+<text x="1480" y="576" text-anchor="end" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">$0.0100</text>
+<text x="120" y="599" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cache write, 1 h:  0 × $8 = $0</text>
+</g>
+<g class="K K-5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<text x="120" y="704" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE TURN</text>
+<rect x="300" y="676" width="100" height="40" rx="3"/>
+<path d="M395.1,676L400,678.9M381.1,676L400,686.9M367.1,676L400,695M353.1,676L400,703.1M339.1,676L400,711.2M325.1,676L394.3,716M311.1,676L380.3,716M300,677.7L366.3,716M300,685.8L352.3,716M300,693.9L338.3,716M300,701.9L324.3,716M300,710L310.3,716"/>
+<rect x="400" y="676" width="300" height="40" rx="3"/>
+<path d="M400,681.5L405.5,676M400,691.4L415.4,676M400,701.3L425.3,676M400,711.2L435.2,676M405.1,716L445.1,676M415,716L455,676M424.9,716L464.9,676M434.8,716L474.8,676M444.7,716L484.7,676M454.6,716L494.6,676M464.5,716L504.5,676M474.4,716L514.4,676M484.3,716L524.3,676M494.2,716L534.2,676M504.1,716L544.1,676M514,716L554,676M523.9,716L563.9,676M533.8,716L573.8,676M543.7,716L583.7,676M553.6,716L593.6,676M563.5,716L603.5,676M573.4,716L613.4,676M583.3,716L623.3,676M593.2,716L633.2,676M603.1,716L643.1,676M613,716L653,676M622.9,716L662.9,676M632.8,716L672.8,676M642.7,716L682.7,676M652.6,716L692.6,676M662.5,716L700,678.5M672.4,716L700,688.4M682.3,716L700,698.3M692.2,716L700,708.2"/>
+<rect x="700" y="676" width="133.3" height="40" rx="3"/>
+<path d="M825.3,676L833.3,684M815.4,676L833.3,693.9M805.5,676L833.3,703.8M795.6,676L833.3,713.7M785.7,676L825.7,716M775.8,676L815.8,716M765.9,676L805.9,716M756,676L796,716M746.1,676L786.1,716M736.2,676L776.2,716M726.3,676L766.3,716M716.4,676L756.4,716M706.5,676L746.5,716M700,679.4L736.6,716M700,689.3L726.7,716M700,699.2L716.8,716M700,709.1L706.9,716"/>
+<rect x="833.3" y="676" width="166.7" height="40" rx="3"/>
+<path d="M995.4,676L995.4,716M988.4,676L988.4,716M981.4,676L981.4,716M974.4,676L974.4,716M967.4,676L967.4,716M960.4,676L960.4,716M953.4,676L953.4,716M946.4,676L946.4,716M939.4,676L939.4,716M932.4,676L932.4,716M925.4,676L925.4,716M918.4,676L918.4,716M911.4,676L911.4,716M904.4,676L904.4,716M897.4,676L897.4,716M890.4,676L890.4,716M883.4,676L883.4,716M876.4,676L876.4,716M869.4,676L869.4,716M862.4,676L862.4,716M855.4,676L855.4,716M848.4,676L848.4,716M841.4,676L841.4,716M834.4,676L834.4,716"/>
+<text x="1480" y="758" text-anchor="end" font-size="108" class="display" font-family="Instrument Serif, serif" fill="currentColor">$0.042</text>
+<path d="M1180,776L1480,776"/>
+</g>
+<g class="K K-f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="120" y="806" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">pricing/compute.py:  ( fresh × input + output × output + read × cache_read</text>
+<text x="350" y="832" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">+ 5 min writes × cache_write_5m + 1 h writes × cache_write_1h ) ÷ 1,000,000</text>
+</g>
+</svg>

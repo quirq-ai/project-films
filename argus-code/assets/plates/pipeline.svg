@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="pipeline" aria-label="The write path: transcripts, watcher, adapters, rows, SQLite">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="60" y1="520" x2="1540" y2="520"/>
+<path d="M60,520L60,529.5M80,520L80,525M100,520L100,525M120,520L120,525M140,520L140,525M160,520L160,529.5M180,520L180,525M200,520L200,525M220,520L220,525M240,520L240,525M260,520L260,529.5M280,520L280,525M300,520L300,525M320,520L320,525M340,520L340,525M360,520L360,529.5M380,520L380,525M400,520L400,525M420,520L420,525M440,520L440,525M460,520L460,529.5M480,520L480,525M500,520L500,525M520,520L520,525M540,520L540,525M560,520L560,529.5M580,520L580,525M600,520L600,525M620,520L620,525M640,520L640,525M660,520L660,529.5M680,520L680,525M700,520L700,525M720,520L720,525M740,520L740,525M760,520L760,529.5M780,520L780,525M800,520L800,525M820,520L820,525M840,520L840,525M860,520L860,529.5M880,520L880,525M900,520L900,525M920,520L920,525M940,520L940,525M960,520L960,529.5M980,520L980,525M1000,520L1000,525M1020,520L1020,525M1040,520L1040,525M1060,520L1060,529.5M1080,520L1080,525M1100,520L1100,525M1120,520L1120,525M1140,520L1140,525M1160,520L1160,529.5M1180,520L1180,525M1200,520L1200,525M1220,520L1220,525M1240,520L1240,525M1260,520L1260,529.5M1280,520L1280,525M1300,520L1300,525M1320,520L1320,525M1340,520L1340,525M1360,520L1360,529.5M1380,520L1380,525M1400,520L1400,525M1420,520L1420,525M1440,520L1440,525M1460,520L1460,529.5M1480,520L1480,525M1500,520L1500,525M1520,520L1520,525M1540,520L1540,525"/>
+<path d="M175,196L175,202M175,208L175,214M175,220L175,222"/>
+<path d="M175,400L175,406M175,412L175,418"/>
+<path d="M470,196L470,202M470,208L470,214M470,220L470,222"/>
+<path d="M470,400L470,406M470,412L470,418"/>
+<path d="M765,196L765,202M765,208L765,214M765,220L765,222"/>
+<path d="M765,400L765,406M765,412L765,418"/>
+<path d="M1072,196L1072,202M1072,208L1072,214M1072,220L1072,222"/>
+<path d="M1072,400L1072,406M1072,412L1072,418"/>
+<path d="M1370,196L1370,202M1370,208L1370,214M1370,220L1370,222"/>
+<path d="M1370,400L1370,406M1370,412L1370,418"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M72,196L161.7,196L190,224.3L190,346L72,346ZM161.7,196L161.7,224.3L190,224.3"/>
+<path d="M160,236L249.7,236L278,264.3L278,386L160,386ZM249.7,236L249.7,264.3L278,264.3"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M88,236L154.7,236M88,252L158.8,252M88,268L158.4,268M88,284L167.1,284M88,300L161.3,300M88,316L129.7,316"/>
+<path d="M176,276L243.8,276M176,292L243.2,292M176,308L253.3,308M176,324L244.5,324M176,340L244.3,340M176,356L220.3,356"/>
+<path d="M208,404L226,404M217,395L217,413"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="175" y="174" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TRANSCRIPTS</text>
+<text x="175" y="446" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.claude/projects/</text>
+<text x="175" y="474" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.codex/sessions/</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M296,310L372,310M360.7,314.1L372,310L360.7,305.9"/>
+<circle cx="470" cy="310" r="86"/>
+<circle cx="470" cy="310" r="6"/>
+<path d="M536,310L552,310"/>
+<path d="M534.1,347L541,351"/>
+<path d="M507,374.1L511,381"/>
+<path d="M470,376L470,392"/>
+<path d="M433,374.1L429,381"/>
+<path d="M405.9,347L399,351"/>
+<path d="M404,310L388,310"/>
+<path d="M405.9,273L399,269"/>
+<path d="M433,245.9L429,239"/>
+<path d="M470,244L470,228"/>
+<path d="M507,245.9L511,239"/>
+<path d="M534.1,273L541,269"/>
+<g class="hand"><path d="M470,310L522,280"/></g>
+<text x="470" y="350" text-anchor="middle" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100 ms</text>
+<text x="470" y="174" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WATCHER</text>
+<text x="470" y="446" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">watchdog observer</text>
+<text x="470" y="474" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100 ms quiet, per file</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M566,310L636,310M624.7,314.1L636,310L624.7,305.9"/>
+<rect x="650" y="232" width="230" height="66" rx="8"/>
+<rect x="650" y="322" width="230" height="66" rx="8"/>
+<text x="765" y="272" text-anchor="middle" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">claude_code</text>
+<text x="765" y="362" text-anchor="middle" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">codex</text>
+<path d="M636,310L644,265M636,310L644,355"/>
+<text x="765" y="174" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ADAPTERS</text>
+<text x="765" y="446" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">parse, validate, de-dup</text>
+<text x="765" y="474" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">by message.id / response_id</text>
+</g>
+<g class="K K-3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M890,310L958,310M946.7,314.1L958,310L946.7,305.9"/>
+<rect x="972" y="216" width="200" height="54" rx="5"/>
+<line x1="972" y1="234" x2="1172" y2="234"/>
+<line x1="1042" y1="234" x2="1042" y2="270"/>
+<line x1="1082" y1="234" x2="1082" y2="270"/>
+<line x1="1122" y1="234" x2="1122" y2="270"/>
+<text x="984" y="230" text-anchor="start" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sessions</text>
+<rect x="972" y="283" width="200" height="54" rx="5"/>
+<line x1="972" y1="301" x2="1172" y2="301"/>
+<line x1="1042" y1="301" x2="1042" y2="337"/>
+<line x1="1082" y1="301" x2="1082" y2="337"/>
+<line x1="1122" y1="301" x2="1122" y2="337"/>
+<text x="984" y="297" text-anchor="start" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">turns</text>
+<rect x="972" y="350" width="200" height="54" rx="5"/>
+<line x1="972" y1="368" x2="1172" y2="368"/>
+<line x1="1042" y1="368" x2="1042" y2="404"/>
+<line x1="1082" y1="368" x2="1082" y2="404"/>
+<line x1="1122" y1="368" x2="1122" y2="404"/>
+<text x="984" y="364" text-anchor="start" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tool_calls</text>
+<text x="1072" y="174" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ROWS</text>
+<text x="1072" y="446" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">one turn per message</text>
+<text x="1072" y="474" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">each turn priced</text>
+<rect x="150" y="580" width="1250" height="198" rx="4"/>
+<line x1="150" y1="620" x2="1400" y2="620"/>
+<text x="164" y="607" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">model</text>
+<line x1="400" y1="580" x2="400" y2="778"/>
+<text x="414" y="607" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">fresh_input_tokens</text>
+<line x1="630" y1="580" x2="630" y2="778"/>
+<text x="644" y="607" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">output_tokens</text>
+<line x1="810" y1="580" x2="810" y2="778"/>
+<text x="824" y="607" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cache_read_tokens</text>
+<line x1="1030" y1="580" x2="1030" y2="778"/>
+<text x="1044" y="607" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cache_write_tokens</text>
+<line x1="1250" y1="580" x2="1250" y2="778"/>
+<text x="1264" y="607" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cost_usd</text>
+<text x="164" y="654" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">claude-opus-5-5</text>
+<text x="614" y="654" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1300</text>
+<text x="794" y="654" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">760</text>
+<text x="1014" y="654" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">21900</text>
+<text x="1234" y="654" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2400</text>
+<text x="1384" y="654" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.03678</text>
+<g class="hl"><rect x="154" y="676" width="1242" height="38" rx="3"/><text x="164" y="702" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">claude-opus-5-5</text><text x="614" y="702" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1500</text><text x="794" y="702" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">900</text><text x="1014" y="702" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">40000</text><text x="1234" y="702" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2000</text><text x="1384" y="702" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.042</text></g>
+<text x="164" y="750" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">claude-opus-5-5</text>
+<text x="614" y="750" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">800</text>
+<text x="794" y="750" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">380</text>
+<text x="1014" y="750" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">42000</text>
+<text x="1234" y="750" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1600</text>
+<text x="1384" y="750" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.0272</text>
+<text x="150" y="566" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TURNS · THREE ROWS FROM THE LOCAL RUN</text>
+<text x="1400" y="816" text-anchor="end" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">turn 5: priced at $0.042</text>
+</g>
+<g class="K K-4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1182,310L1250,310M1238.7,314.1L1250,310L1238.7,305.9"/>
+<ellipse cx="1370" cy="236" rx="100" ry="24"/>
+<path d="M1270,236L1270,384A100 24 0 0 0 1470,384L1470,236"/>
+<path d="M1270,276A100 24 0 0 0 1470,276M1270,344A100 24 0 0 0 1470,344"/>
+<text x="1370" y="330" text-anchor="middle" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">argus.db</text>
+<text x="1370" y="174" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SQLITE · WAL</text>
+<text x="1370" y="446" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.argus/argus.db</text>
+<text x="1370" y="474" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">one file</text>
+</g>
+</svg>

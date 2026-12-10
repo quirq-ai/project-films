@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="reuse" aria-label="Reuse first: reply in place, extend a channel, open a sub-channel, open a channel">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="60" y1="150" x2="1540" y2="150"/>
+<path d="M60,150L60,140.5M81.1,150L81.1,145M102.3,150L102.3,145M123.4,150L123.4,145M144.6,150L144.6,145M165.7,150L165.7,140.5M186.9,150L186.9,145M208,150L208,145M229.1,150L229.1,145M250.3,150L250.3,145M271.4,150L271.4,140.5M292.6,150L292.6,145M313.7,150L313.7,145M334.9,150L334.9,145M356,150L356,145M377.1,150L377.1,140.5M398.3,150L398.3,145M419.4,150L419.4,145M440.6,150L440.6,145M461.7,150L461.7,145M482.9,150L482.9,140.5M504,150L504,145M525.1,150L525.1,145M546.3,150L546.3,145M567.4,150L567.4,145M588.6,150L588.6,140.5M609.7,150L609.7,145M630.9,150L630.9,145M652,150L652,145M673.1,150L673.1,145M694.3,150L694.3,140.5M715.4,150L715.4,145M736.6,150L736.6,145M757.7,150L757.7,145M778.9,150L778.9,145M800,150L800,140.5M821.1,150L821.1,145M842.3,150L842.3,145M863.4,150L863.4,145M884.6,150L884.6,145M905.7,150L905.7,140.5M926.9,150L926.9,145M948,150L948,145M969.1,150L969.1,145M990.3,150L990.3,145M1011.4,150L1011.4,140.5M1032.6,150L1032.6,145M1053.7,150L1053.7,145M1074.9,150L1074.9,145M1096,150L1096,145M1117.1,150L1117.1,140.5M1138.3,150L1138.3,145M1159.4,150L1159.4,145M1180.6,150L1180.6,145M1201.7,150L1201.7,145M1222.9,150L1222.9,140.5M1244,150L1244,145M1265.1,150L1265.1,145M1286.3,150L1286.3,145M1307.4,150L1307.4,145M1328.6,150L1328.6,140.5M1349.7,150L1349.7,145M1370.9,150L1370.9,145M1392,150L1392,145M1413.1,150L1413.1,145M1434.3,150L1434.3,140.5M1455.4,150L1455.4,145M1476.6,150L1476.6,145M1497.7,150L1497.7,145M1518.9,150L1518.9,145M1540,150L1540,140.5"/>
+<path d="M82,236L82,820M77.9,808.7L82,820L86.1,808.7"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="130" y1="262" x2="465" y2="262"/>
+<line x1="465" y1="262" x2="465" y2="412"/>
+<line x1="465" y1="412" x2="800" y2="412"/>
+<line x1="800" y1="412" x2="800" y2="562"/>
+<line x1="800" y1="562" x2="1135" y2="562"/>
+<line x1="1135" y1="562" x2="1135" y2="712"/>
+<line x1="1135" y1="712" x2="1470" y2="712"/>
+<line x1="1470" y1="712" x2="1470" y2="782"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M142,268L142,275.6M156.1,268L156.1,272M170.3,268L170.3,272M184.4,268L184.4,272M198.5,268L198.5,272M212.7,268L212.7,272M226.8,268L226.8,272M241,268L241,272M255.1,268L255.1,272M269.2,268L269.2,272M283.4,268L283.4,272M297.5,268L297.5,272M311.6,268L311.6,272M325.8,268L325.8,272M339.9,268L339.9,272M354,268L354,272M368.2,268L368.2,272M382.3,268L382.3,272M396.5,268L396.5,272M410.6,268L410.6,272M424.7,268L424.7,272M438.9,268L438.9,272M453,268L453,272"/>
+<path d="M477,418L477,425.6M491.1,418L491.1,422M505.3,418L505.3,422M519.4,418L519.4,422M533.5,418L533.5,422M547.7,418L547.7,422M561.8,418L561.8,422M576,418L576,422M590.1,418L590.1,422M604.2,418L604.2,422M618.4,418L618.4,422M632.5,418L632.5,422M646.6,418L646.6,422M660.8,418L660.8,422M674.9,418L674.9,422M689,418L689,422M703.2,418L703.2,422M717.3,418L717.3,422M731.5,418L731.5,422M745.6,418L745.6,422M759.7,418L759.7,422M773.9,418L773.9,422M788,418L788,422"/>
+<path d="M812,568L812,575.6M826.1,568L826.1,572M840.3,568L840.3,572M854.4,568L854.4,572M868.5,568L868.5,572M882.7,568L882.7,572M896.8,568L896.8,572M911,568L911,572M925.1,568L925.1,572M939.2,568L939.2,572M953.4,568L953.4,572M967.5,568L967.5,572M981.6,568L981.6,572M995.8,568L995.8,572M1009.9,568L1009.9,572M1024,568L1024,572M1038.2,568L1038.2,572M1052.3,568L1052.3,572M1066.5,568L1066.5,572M1080.6,568L1080.6,572M1094.7,568L1094.7,572M1108.9,568L1108.9,572M1123,568L1123,572"/>
+<path d="M1147,718L1147,725.6M1161.1,718L1161.1,722M1175.3,718L1175.3,722M1189.4,718L1189.4,722M1203.5,718L1203.5,722M1217.7,718L1217.7,722M1231.8,718L1231.8,722M1246,718L1246,722M1260.1,718L1260.1,722M1274.2,718L1274.2,722M1288.4,718L1288.4,722M1302.5,718L1302.5,722M1316.6,718L1316.6,722M1330.8,718L1330.8,722M1344.9,718L1344.9,722M1359,718L1359,722M1373.2,718L1373.2,722M1387.3,718L1387.3,722M1401.5,718L1401.5,722M1415.6,718L1415.6,722M1429.7,718L1429.7,722M1443.9,718L1443.9,722M1458,718L1458,722"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="60" y="128" text-anchor="start" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TRY IN THIS ORDER</text>
+<text x="1540" y="128" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONTRIBUTING.md · BEFORE OPENING ANYTHING, REUSE</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M235.5,160L327.5,160Q335.5,160 335.5,168L335.5,200Q335.5,208 327.5,208L257.5,208L245.5,220L247.5,208L235.5,208Q227.5,208 227.5,200L227.5,168Q227.5,160 235.5,160Z"/>
+<path d="M239.5,176L309.5,176M239.5,190L278.1,190"/>
+<path d="M291.5,216L359.5,216Q367.5,216 367.5,224L367.5,242Q367.5,250 359.5,250L351.5,250L357.5,258L341.5,250L291.5,250Q283.5,250 283.5,242L283.5,224Q283.5,216 291.5,216Z"/>
+<path d="M293.5,230L329.4,230"/>
+<circle cx="156" cy="220" r="19"/>
+<text stroke="none" x="156" y="226.5" text-anchor="middle" font-size="20" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text stroke="none" x="136" y="304" text-anchor="start" font-size="21" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REPLY IN PLACE</text>
+<text stroke="none" x="136" y="338" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">answer it in the channel</text>
+<text stroke="none" x="136" y="366" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">it was posted in</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M566.5,327.6L566.5,398L678.5,398L678.5,327.6L611.9,327.6L602.3,318L574.5,318Q566.5,318 566.5,326Z"/>
+<path d="M624.5,298L667.4,298L682.5,313.1L682.5,372L624.5,372ZM667.4,298L667.4,313.1L682.5,313.1"/>
+<path d="M632.5,316L671.2,316M632.5,327L665.6,327M632.5,338L646.8,338"/>
+<path d="M702.5,346L702.5,370M690.5,358L714.5,358"/>
+<circle cx="491" cy="370" r="19"/>
+<text stroke="none" x="491" y="376.5" text-anchor="middle" font-size="20" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text stroke="none" x="471" y="454" text-anchor="start" font-size="21" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXTEND A CHANNEL</text>
+<text stroke="none" x="471" y="488" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">its Input covers the ask,</text>
+<text stroke="none" x="471" y="516" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">or does with a sentence added</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M897.5,470.8L897.5,550L1037.5,550L1037.5,470.8L953.1,470.8L942.3,460L905.5,460Q897.5,460 897.5,468Z"/>
+<path d="M949.5,500L949.5,544L1023.5,544L1023.5,500L979.2,500L973.2,494L957.5,494Q949.5,494 949.5,502Z"/>
+<path d="M959.5,522L1009.3,522M959.5,532L980,532"/>
+<circle cx="826" cy="520" r="19"/>
+<text stroke="none" x="826" y="526.5" text-anchor="middle" font-size="20" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text stroke="none" x="806" y="604" text-anchor="start" font-size="21" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPEN A SUB-CHANNEL</text>
+<text stroke="none" x="806" y="638" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">part of the work needs its</text>
+<text stroke="none" x="806" y="666" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">own output and its own owner</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1236.5,622.6L1236.5,700L1368.5,700L1368.5,622.6L1289.3,622.6L1278.7,612L1244.5,612Q1236.5,612 1236.5,620Z"/>
+<circle cx="1364.5" cy="616" r="20"/>
+<path d="M1364.5,606L1364.5,626M1354.5,616L1374.5,616"/>
+<circle cx="1161" cy="670" r="19"/>
+<text stroke="none" x="1161" y="676.5" text-anchor="middle" font-size="20" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text stroke="none" x="1141" y="754" text-anchor="start" font-size="21" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPEN A CHANNEL</text>
+<text stroke="none" x="1141" y="788" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a new deliverable that no</text>
+<text stroke="none" x="1141" y="816" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">channel's Input covers</text>
+</g>
+<g class="K K-t" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="1302.5" y="552" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tanker-mooring-simulator</text>
+<path d="M1302.5,562L1302.5,586M1299.4,577.5L1302.5,586L1305.6,577.5"/>
+<text stroke="none" x="973.5" y="404" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">its build</text>
+<path d="M973.5,414L973.5,438M970.4,429.5L973.5,438L976.6,429.5"/>
+</g>
+</svg>

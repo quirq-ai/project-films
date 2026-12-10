@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="tools" aria-label="The tools move the same way: toolchains publishes by digest, rollers moves the pin through sync, and the roll stops at a pull request">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60,370L86,370M92,370L96,370M102,370L128,370M134,370L138,370M144,370L170,370M176,370L180,370M186,370L212,370M218,370L222,370M228,370L254,370M260,370L264,370M270,370L296,370M302,370L306,370M312,370L338,370M344,370L348,370M354,370L380,370M386,370L390,370M396,370L422,370M428,370L432,370M438,370L464,370M470,370L474,370M480,370L506,370M512,370L516,370M522,370L548,370M554,370L558,370M564,370L590,370M596,370L600,370M606,370L632,370M638,370L642,370M648,370L674,370M680,370L684,370M690,370L716,370M722,370L726,370M732,370L758,370M764,370L768,370M774,370L800,370M806,370L810,370M816,370L842,370M848,370L852,370M858,370L884,370M890,370L894,370M900,370L926,370M932,370L936,370M942,370L968,370M974,370L978,370M984,370L1010,370M1016,370L1020,370M1026,370L1052,370M1058,370L1062,370M1068,370L1094,370M1100,370L1104,370M1110,370L1136,370M1142,370L1146,370M1152,370L1178,370M1184,370L1188,370M1194,370L1220,370M1226,370L1230,370M1236,370L1262,370M1268,370L1272,370M1278,370L1304,370M1310,370L1314,370M1320,370L1346,370M1352,370L1356,370M1362,370L1388,370M1394,370L1398,370M1404,370L1430,370M1436,370L1440,370M1446,370L1472,370M1478,370L1482,370M1488,370L1514,370M1520,370L1524,370M1530,370L1556,370"/>
+<path d="M190,250L190,276M190,282L190,286M190,292L190,318M190,324L190,328M190,334L190,360M190,366L190,370M190,376L190,402M190,408L190,412M190,418L190,444M190,450L190,454M190,460L190,486M190,492L190,496M190,502L190,528M190,534L190,538M190,544L190,570M190,576L190,580M190,586L190,600"/>
+<path d="M610,250L610,276M610,282L610,286M610,292L610,318M610,324L610,328M610,334L610,360M610,366L610,370M610,376L610,402M610,408L610,412M610,418L610,444M610,450L610,454M610,460L610,486M610,492L610,496M610,502L610,528M610,534L610,538M610,544L610,570M610,576L610,580M610,586L610,600"/>
+<path d="M965,250L965,276M965,282L965,286M965,292L965,318M965,324L965,328M965,334L965,360M965,366L965,370M965,376L965,402M965,408L965,412M965,418L965,444M965,450L965,454M965,460L965,486M965,492L965,496M965,502L965,528M965,534L965,538M965,544L965,570M965,576L965,580M965,586L965,600"/>
+<path d="M1340,250L1340,276M1340,282L1340,286M1340,292L1340,318M1340,324L1340,328M1340,334L1340,360M1340,366L1340,370M1340,376L1340,402M1340,408L1340,412M1340,418L1340,444M1340,450L1340,454M1340,460L1340,486M1340,492L1340,496M1340,502L1340,528M1340,534L1340,538M1340,544L1340,570M1340,576L1340,580M1340,586L1340,600"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M190,293.5L265,335.5L190,376L115,335.5Z"/>
+<path d="M115,335.5L115,421L190,461.5L190,376"/>
+<path d="M265,335.5L265,421L190,461.5"/>
+<path d="M136,361L136,424M157,371.5L157,434.5"/>
+<text x="190" y="500" text-anchor="middle" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOOLCHAINS</text>
+<text x="190" y="536" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">CPython 3.14.8, built by CI</text>
+<text x="190" y="568" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">OCI on ghcr.io, by digest</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M292,370L532,370M519.8,374.5L532,370L519.8,365.5"/>
+<path d="M318,292L476,292L496,311L476,330L318,330Z"/>
+<circle cx="334" cy="311" r="5"/>
+<text x="348" y="317" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sha256:32c0b7…</text>
+<text x="412" y="404" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">promoted.toml</text>
+</g>
+<g class="K K-3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M558,370A52,52 0 1 1 610,422M622.2,417.5L610,422L622.2,426.5"/>
+<circle cx="610" cy="370" r="16"/>
+<path d="M686,370L888,370M875.8,374.5L888,370L875.8,365.5"/>
+<line x1="610" y1="592" x2="610" y2="672"/>
+<text x="610" y="500" text-anchor="middle" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ROLLERS</text>
+<text x="610" y="536" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">reads the promoted digest,</text>
+<text x="610" y="568" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">checks every pin weekly</text>
+</g>
+<g class="K K-4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M900,288L996.2,288L1030,321.8L1030,453L900,453ZM996.2,288L996.2,321.8L1030,321.8"/>
+<path d="M923,340L998.2,340M923,360L996.4,360M923,380L1005.5,380M923,400L1001.2,400M923,420L975.2,420"/>
+<line x1="965" y1="592" x2="965" y2="672"/>
+<path d="M1046,370L1252,370M1239.8,374.5L1252,370L1239.8,365.5"/>
+<text x="965" y="500" text-anchor="middle" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SYNC</text>
+<text x="965" y="536" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">infra/repo.toml, edited</text>
+<text x="965" y="568" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">only through qqsync</text>
+</g>
+<g class="K K-5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1310" cy="310" r="15"/>
+<circle cx="1310" cy="430" r="15"/>
+<circle cx="1380" cy="330" r="15"/>
+<path d="M1310,325L1310,415"/>
+<path d="M1380,345C1380,390 1310,380 1310,414"/>
+<path d="M1402,370L1490,370"/>
+<line x1="1496" y1="348" x2="1496" y2="392"/>
+<text x="1340" y="500" text-anchor="middle" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PULL REQUEST</text>
+<text x="1340" y="536" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">auto-merge is off, so</text>
+<text x="1340" y="568" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">for now a roll stops here</text>
+</g>
+</svg>

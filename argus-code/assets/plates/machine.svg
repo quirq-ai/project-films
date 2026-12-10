@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="machine" aria-label="One machine: everything stays on it, nothing goes out">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M415,150L415,168M415,174L415,177M415,183L415,201M415,207L415,210M415,216L415,234M415,240L415,243M415,249L415,267M415,273L415,276M415,282L415,300M415,306L415,309M415,315L415,333M415,339L415,342M415,348L415,366M415,372L415,375M415,381L415,399M415,405L415,408M415,414L415,432M415,438L415,441M415,447L415,465M415,471L415,474M415,480L415,498M415,504L415,507M415,513L415,520"/>
+<path d="M110,275L128,275M134,275L137,275M143,275L161,275M167,275L170,275M176,275L194,275M200,275L203,275M209,275L227,275M233,275L236,275M242,275L260,275M266,275L269,275M275,275L293,275M299,275L302,275M308,275L326,275M332,275L335,275M341,275L359,275M365,275L368,275M374,275L392,275M398,275L401,275M407,275L425,275M431,275L434,275M440,275L458,275M464,275L467,275M473,275L491,275M497,275L500,275M506,275L524,275M530,275L533,275M539,275L557,275M563,275L566,275M572,275L590,275M596,275L599,275M605,275L623,275M629,275L632,275M638,275L656,275M662,275L665,275M671,275L689,275M695,275L698,275M704,275L722,275M728,275L731,275M737,275L755,275M761,275L764,275M770,275L788,275M794,275L797,275M803,275L821,275M827,275L830,275M836,275L854,275M860,275L863,275M869,275L887,275M893,275L896,275M902,275L920,275M926,275L929,275M935,275L953,275M959,275L962,275M968,275L986,275M992,275L995,275M1001,275L1019,275M1025,275L1028,275M1034,275L1052,275M1058,275L1060,275"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100,150L151.8,150L172,170.2L172,242L100,242ZM151.8,150L151.8,170.2L172,170.2"/>
+<path d="M100,320L151.8,320L172,340.2L172,412L100,412ZM151.8,320L151.8,340.2L172,340.2"/>
+<rect x="300" y="206" width="230" height="140" rx="12"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M112,186L150.3,186M112,198L152.7,198M112,210L152.5,210M112,222L141.1,222"/>
+<path d="M112,356L156.5,356M112,368L150,368M112,380L149.9,380M112,392L139.5,392"/>
+<path d="M184,200L292,248M282,247.3L292,248L284.8,241.1"/>
+<path d="M184,366L292,314M285,321.2L292,314L282,315"/>
+<path d="M415,346L415,390M411.6,380.6L415,390L418.4,380.6"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="136" y="268" text-anchor="middle" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.claude/</text>
+<text x="136" y="438" text-anchor="middle" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.codex/</text>
+<text x="415" y="268" text-anchor="middle" font-size="30" letter-spacing="8" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ARGUS</text>
+<text x="415" y="306" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">reads · prices · serves</text>
+<text x="1330" y="316" text-anchor="middle" font-size="20" letter-spacing="6" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OUTSIDE</text>
+</g>
+<g class="K K-mine" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="60" y="60" width="1040" height="470" rx="26"/>
+<text x="90" y="100" text-anchor="start" font-size="22" letter-spacing="6" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR MACHINE</text>
+</g>
+<g class="K K-loop" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="640" y="150" width="380" height="230" rx="10"/>
+<line x1="640" y1="190" x2="1020" y2="190"/>
+<circle cx="664" cy="170" r="5"/>
+<circle cx="682" cy="170" r="5"/>
+<circle cx="700" cy="170" r="5"/>
+<text x="730" y="177" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">127.0.0.1:4242</text>
+<path d="M664,222L838.3,222M664,244L842.9,244M664,266L846.3,266M664,288L831.9,288M664,310L849.3,310M664,332L753.3,332"/>
+<rect x="892" y="214" width="104" height="140" rx="4"/>
+<path d="M534,262L632,262M622.6,265.4L632,262L622.6,258.6M632,290L534,290M543.4,286.6L534,290L543.4,293.4"/>
+<text x="583" y="246" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">loopback</text>
+</g>
+<g class="K K-out" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M530,330L600,470L1070,470"/>
+<path d="M1076,446L1124,494M1124,446L1076,494"/>
+<text x="1290" y="448" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NO TELEMETRY</text>
+<text x="1290" y="512" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no analytics, no LLM calls</text>
+</g>
+<g class="K K-refresh" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M470,206L470,198M470,191L470,183M470,176L470,168M470,161L470,153M470,146L470,138M470,131L470,123M470,116L470,110"/>
+<path d="M470,110L478,110M485,110L493,110M500,110L508,110M515,110L523,110M530,110L538,110M545,110L553,110M560,110L568,110M575,110L583,110M590,110L598,110M605,110L613,110M620,110L628,110M635,110L643,110M650,110L658,110M665,110L673,110M680,110L688,110M695,110L703,110M710,110L718,110M725,110L733,110M740,110L748,110M755,110L763,110M770,110L778,110M785,110L793,110M800,110L808,110M815,110L823,110M830,110L838,110M845,110L853,110M860,110L868,110M875,110L883,110M890,110L898,110M905,110L913,110M920,110L928,110M935,110L943,110M950,110L958,110M965,110L973,110M980,110L988,110M995,110L1003,110M1010,110L1018,110M1025,110L1033,110M1040,110L1048,110M1055,110L1063,110M1070,110L1078,110M1085,110L1093,110M1100,110L1108,110M1115,110L1123,110M1130,110L1138,110M1145,110L1153,110M1160,110L1168,110M1175,110L1180,110"/>
+<path d="M466.9,191.5L470,200L473.1,191.5"/>
+<text x="1196" y="104" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">argus pricing refresh</text>
+<text x="1196" y="138" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">manual: one JSON price file</text>
+</g>
+<g class="K K-file" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="415" cy="412" rx="74" ry="16"/>
+<path d="M341,412L341,470A74 16 0 0 0 489,470L489,412"/>
+<path d="M341,441A74 16 0 0 0 489,441"/>
+<text x="415" y="516" text-anchor="middle" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.argus/argus.db</text>
+</g>
+</svg>

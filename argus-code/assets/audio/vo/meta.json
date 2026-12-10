@@ -1,0 +1,1147 @@
+{
+  "10": {
+    "text": "Sub-agents fold into the session that started them, each with its own cost and the task as it was given.",
+    "said": "Sub-agents fold into the session that started them, each with its own cost and the task as it was given.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.019,
+    "words": [
+      {
+        "text": "Sub-agents",
+        "start": 0.08,
+        "end": 0.88
+      },
+      {
+        "text": "fold",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "into",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "session",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "that",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "started",
+        "start": 2.32,
+        "end": 2.88
+      },
+      {
+        "text": "them,",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "each",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "with",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "its",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "own",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "cost",
+        "start": 4.56,
+        "end": 5.12
+      },
+      {
+        "text": "and",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "task",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "as",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "it",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "was",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "given.",
+        "start": 6.48,
+        "end": 6.88
+      }
+    ],
+    "heard": "Sub agents fold into the session that started them, each with its own cost, and the task as it was given."
+  },
+  "11": {
+    "text": "Every ten minutes, three detectors compare the last week with the four weeks before: tool errors, spending, and cache hits.",
+    "said": "Every ten minutes, three detectors compare the last week with the four weeks before: tool errors, spending, and cache hits.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 8.597,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "ten",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "minutes,",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "three",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "detectors",
+        "start": 1.52,
+        "end": 2.24
+      },
+      {
+        "text": "compare",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.72,
+        "end": 2.8
+      },
+      {
+        "text": "last",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "week",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "with",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "the",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "four",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "weeks",
+        "start": 4,
+        "end": 4.4
+      },
+      {
+        "text": "before:",
+        "start": 4.4,
+        "end": 5.28
+      },
+      {
+        "text": "tool",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "errors,",
+        "start": 5.92,
+        "end": 6.72
+      },
+      {
+        "text": "spending,",
+        "start": 6.72,
+        "end": 7.28
+      },
+      {
+        "text": "and",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "cache",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "hits.",
+        "start": 7.92,
+        "end": 8.32
+      }
+    ],
+    "heard": "Every ten minutes, three detectors compare the last week with the four weeks before. Tool errors, spending, and cash hits."
+  },
+  "12": {
+    "text": "And none of it leaves your machine: Argus listens only on localhost, sends no telemetry, and keeps one file.",
+    "said": "And none of it leaves your machine: Argus listens only on localhost, sends no telemetry, and keeps one file.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 7.964,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "none",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "of",
+        "start": 0.4,
+        "end": 0.48
+      },
+      {
+        "text": "it",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "leaves",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "your",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "machine:",
+        "start": 1.12,
+        "end": 2.08
+      },
+      {
+        "text": "Argus",
+        "start": 2.08,
+        "end": 2.64
+      },
+      {
+        "text": "listens",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "only",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "on",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "localhost,",
+        "start": 3.76,
+        "end": 5.04
+      },
+      {
+        "text": "sends",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "no",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "telemetry,",
+        "start": 5.68,
+        "end": 6.56
+      },
+      {
+        "text": "and",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "keeps",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "one",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "file.",
+        "start": 7.28,
+        "end": 7.84
+      }
+    ],
+    "heard": "And none of it leaves your machine. Argus listens only on local host, sends no telemetry, and keeps one file."
+  },
+  "13": {
+    "text": "Every turn, every token, kept on your own machine. Argus: local-first, permanent, and honest about cost.",
+    "said": "Every turn, every token, kept on your own machine. Argus: local-first, permanent, and honest about cost.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 8.144,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "turn,",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "every",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "token,",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "kept",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "on",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "your",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "own",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "machine.",
+        "start": 2.64,
+        "end": 3.68
+      },
+      {
+        "text": "Argus:",
+        "start": 3.68,
+        "end": 4.8
+      },
+      {
+        "text": "local-first,",
+        "start": 4.8,
+        "end": 5.92
+      },
+      {
+        "text": "permanent,",
+        "start": 5.92,
+        "end": 6.48
+      },
+      {
+        "text": "and",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "honest",
+        "start": 6.72,
+        "end": 7.12
+      },
+      {
+        "text": "about",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "cost.",
+        "start": 7.36,
+        "end": 7.76
+      }
+    ],
+    "heard": "Every turn, every token kept on your own machine. Argus, local first, permanent, and honest about cost."
+  },
+  "01": {
+    "text": "Every Claude Code and Codex session leaves a transcript on disk: every turn, every tool call, every token.",
+    "said": "Every Claude Code and Codex session leaves a transcript on disk: every turn, every tool call, every token.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 8.038,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "Claude",
+        "start": 0.24,
+        "end": 0.88
+      },
+      {
+        "text": "Code",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "and",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "Codex",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "session",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "leaves",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "a",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "transcript",
+        "start": 2.88,
+        "end": 3.52
+      },
+      {
+        "text": "on",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "disk:",
+        "start": 3.68,
+        "end": 4.64
+      },
+      {
+        "text": "every",
+        "start": 4.64,
+        "end": 5.2
+      },
+      {
+        "text": "turn,",
+        "start": 5.2,
+        "end": 5.84
+      },
+      {
+        "text": "every",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "tool",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "call,",
+        "start": 6.64,
+        "end": 7.12
+      },
+      {
+        "text": "every",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "token.",
+        "start": 7.36,
+        "end": 7.76
+      }
+    ],
+    "heard": "Every clawed code and codex session leaves a transcript on disk. Every turn, every tool call, every token."
+  },
+  "02": {
+    "text": "This is Argus. It reads those transcripts and shows what your agents actually did, and what it cost.",
+    "said": "This is Argus. It reads those transcripts and shows what your agents actually did, and what it cost.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.04,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "Argus.",
+        "start": 0.4,
+        "end": 1.44
+      },
+      {
+        "text": "It",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "reads",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "those",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "transcripts",
+        "start": 2.4,
+        "end": 3.2
+      },
+      {
+        "text": "and",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "shows",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "what",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "your",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "agents",
+        "start": 4.24,
+        "end": 4.8
+      },
+      {
+        "text": "actually",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "did,",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "and",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "what",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "it",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "cost.",
+        "start": 6.4,
+        "end": 6.8
+      }
+    ],
+    "heard": "This is Argus. It reads those transcripts and shows what your agents actually did and what it cost."
+  },
+  "04": {
+    "text": "A watcher tails each file as it grows, and an adapter for each agent turns new lines into rows in SQLite.",
+    "said": "A watcher tails each file as it grows, and an adapter for each agent turns new lines into rows in S-Q-L-ite.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 8.061,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "watcher",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "tails",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "each",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "file",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "as",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "it",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "grows,",
+        "start": 2.16,
+        "end": 2.96
+      },
+      {
+        "text": "and",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "an",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "adapter",
+        "start": 3.28,
+        "end": 3.84
+      },
+      {
+        "text": "for",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "each",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "agent",
+        "start": 4.32,
+        "end": 4.88
+      },
+      {
+        "text": "turns",
+        "start": 4.88,
+        "end": 5.28
+      },
+      {
+        "text": "new",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "lines",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "into",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "rows",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "in",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "SQLite.",
+        "start": 6.88,
+        "end": 8
+      }
+    ],
+    "heard": "A watcher tails each file as it grows, and an adapter for each agent turns new lines into rows in SQLite."
+  },
+  "05": {
+    "text": "By default, Claude Code deletes transcripts after thirty days. Argus keeps every row, for good.",
+    "said": "By default, Claude Code deletes transcripts after thirty days. Argus keeps every row, for good.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.25,
+    "words": [
+      {
+        "text": "By",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "default,",
+        "start": 0.24,
+        "end": 0.96
+      },
+      {
+        "text": "Claude",
+        "start": 0.96,
+        "end": 1.6
+      },
+      {
+        "text": "Code",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "deletes",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "transcripts",
+        "start": 2.48,
+        "end": 3.2
+      },
+      {
+        "text": "after",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "thirty",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "days.",
+        "start": 3.92,
+        "end": 4.72
+      },
+      {
+        "text": "Argus",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "keeps",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "every",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "row,",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "for",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "good.",
+        "start": 6.64,
+        "end": 6.96
+      }
+    ],
+    "heard": "By default, Clawed Code deletes transcripts after thirty days. Argus keeps every row for good."
+  },
+  "06": {
+    "text": "Each turn is priced from its own counts: fresh input, output, cache reads and writes, at the model's rates per million.",
+    "said": "Each turn is priced from its own counts: fresh input, output, cache reads and writes, at the model's rates per million.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.744,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "turn",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "priced",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "from",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "its",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "own",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "counts:",
+        "start": 1.76,
+        "end": 2.72
+      },
+      {
+        "text": "fresh",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "text": "input,",
+        "start": 3.28,
+        "end": 4.16
+      },
+      {
+        "text": "output,",
+        "start": 4.16,
+        "end": 4.96
+      },
+      {
+        "text": "cache",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "reads",
+        "start": 5.36,
+        "end": 5.92
+      },
+      {
+        "text": "and",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "writes,",
+        "start": 6.08,
+        "end": 6.72
+      },
+      {
+        "text": "at",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "the",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "model's",
+        "start": 7.04,
+        "end": 7.6
+      },
+      {
+        "text": "rates",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "text": "per",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "million.",
+        "start": 8.08,
+        "end": 8.48
+      }
+    ],
+    "heard": "Each turn is priced from its own counts. Fresh input, output, cash reads and writes, at the model's rates per million."
+  },
+  "07": {
+    "text": "In a local run, the same turn shows four point two cents. Tokens are exact; costs are estimates.",
+    "said": "In a local run, the same turn shows four point two cents. Tokens are exact; costs are estimates.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.279,
+    "words": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "a",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "local",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "run,",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "same",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "turn",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "shows",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "four",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "point",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "two",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "cents.",
+        "start": 3.52,
+        "end": 4.32
+      },
+      {
+        "text": "Tokens",
+        "start": 4.32,
+        "end": 4.96
+      },
+      {
+        "text": "are",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "exact;",
+        "start": 5.12,
+        "end": 5.84
+      },
+      {
+        "text": "costs",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "are",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "estimates.",
+        "start": 6.48,
+        "end": 7.04
+      }
+    ],
+    "heard": "In a local run, the same turn shows four point two cents. Tokens are exact, costs are estimates."
+  },
+  "09": {
+    "text": "Open a session to see its shape: tokens per turn, the cost adding up, and the turn where a tool failed.",
+    "said": "Open a session to see its shape: tokens per turn, the cost adding up, and the turn where a tool failed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.464,
+    "words": [
+      {
+        "text": "Open",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "session",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "to",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "see",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "its",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "shape:",
+        "start": 1.52,
+        "end": 2.24
+      },
+      {
+        "text": "tokens",
+        "start": 2.24,
+        "end": 2.88
+      },
+      {
+        "text": "per",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "turn,",
+        "start": 3.12,
+        "end": 3.76
+      },
+      {
+        "text": "the",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "cost",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "adding",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "up,",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "and",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "the",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "turn",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "where",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "a",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "tool",
+        "start": 6.4,
+        "end": 6.8
+      },
+      {
+        "text": "failed.",
+        "start": 6.8,
+        "end": 7.36
+      }
+    ],
+    "heard": "Open a session to see its shape. Tokens per turn, the cost adding up, and the turn where a tool failed."
+  }
+}

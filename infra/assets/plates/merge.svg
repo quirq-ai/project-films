@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="merge" aria-label="The exact merge: main moved while PR #304 waited, and the merge queue tested the merge result">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60,600L86,600M92,600L96,600M102,600L128,600M134,600L138,600M144,600L170,600M176,600L180,600M186,600L212,600M218,600L222,600M228,600L254,600M260,600L264,600M270,600L296,600M302,600L306,600M312,600L338,600M344,600L348,600M354,600L380,600M386,600L390,600M396,600L422,600M428,600L432,600M438,600L464,600M470,600L474,600M480,600L506,600M512,600L516,600M522,600L548,600M554,600L558,600M564,600L590,600M596,600L600,600M606,600L632,600M638,600L642,600M648,600L674,600M680,600L684,600M690,600L716,600M722,600L726,600M732,600L758,600M764,600L768,600M774,600L800,600M806,600L810,600M816,600L842,600M848,600L852,600M858,600L884,600M890,600L894,600M900,600L926,600M932,600L936,600M942,600L968,600M974,600L978,600M984,600L1010,600M1016,600L1020,600M1026,600L1052,600M1058,600L1062,600M1068,600L1094,600M1100,600L1104,600M1110,600L1136,600M1142,600L1146,600M1152,600L1178,600M1184,600L1188,600M1194,600L1220,600M1226,600L1230,600M1236,600L1262,600M1268,600L1272,600M1278,600L1304,600M1310,600L1314,600M1320,600L1346,600M1352,600L1356,600M1362,600L1388,600M1394,600L1398,600M1404,600L1430,600M1436,600L1440,600M1446,600L1472,600M1478,600L1482,600M1488,600L1514,600M1520,600L1524,600M1530,600L1556,600"/>
+<path d="M230,170L230,196M230,202L230,206M230,212L230,238M230,244L230,248M230,254L230,280M230,286L230,290M230,296L230,322M230,328L230,332M230,338L230,364M230,370L230,374M230,380L230,406M230,412L230,416M230,422L230,448M230,454L230,458M230,464L230,490M230,496L230,500M230,506L230,532M230,538L230,542M230,548L230,574M230,580L230,584M230,590L230,616M230,622L230,626M230,632L230,658M230,664L230,668M230,674L230,700M230,706L230,710M230,716L230,742M230,748L230,752M230,758L230,784M230,790L230,794M230,800L230,826M230,832L230,836M230,842L230,850"/>
+<path d="M780,520L780,546M780,552L780,556M780,562L780,588M780,594L780,598M780,604L780,630M780,636L780,640M780,646L780,672M780,678L780,682M780,688L780,714"/>
+<path d="M1260,520L1260,546M1260,552L1260,556M1260,562L1260,588M1260,594L1260,598M1260,604L1260,630M1260,636L1260,640"/>
+<path d="M60,330L86,330M92,330L96,330M102,330L128,330M134,330L138,330M144,330L170,330M176,330L180,330M186,330L212,330M218,330L222,330M228,330L254,330M260,330L264,330M270,330L296,330M302,330L306,330M312,330L338,330M344,330L348,330M354,330L380,330M386,330L390,330M396,330L422,330M428,330L432,330M438,330L464,330M470,330L474,330M480,330L506,330M512,330L516,330M522,330L548,330M554,330L558,330M564,330L580,330"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="80" y1="600" x2="215" y2="600"/>
+<line x1="245" y1="600" x2="765" y2="600"/>
+<line x1="795" y1="600" x2="1245" y2="600"/>
+<path d="M1275,600L1540,600M1526.8,604.8L1540,600L1526.8,595.2"/>
+<circle cx="230" cy="600" r="15"/>
+<path d="M230,585C230,420 330,330 455,330"/>
+<circle cx="470" cy="330" r="15"/>
+<line x1="485" y1="330" x2="596" y2="330"/>
+<rect x="600" y="190" width="440" height="190" rx="14"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="625" y1="240" x2="1015" y2="240"/>
+<circle cx="470" cy="330" r="6"/>
+<circle cx="230" cy="600" r="6"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="80" y="578" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MAIN</text>
+<text x="230" y="652" text-anchor="middle" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1fa7924</text>
+<text x="230" y="688" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the PR's base</text>
+<text x="470" y="254" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PR #304 · 41511eb</text>
+<text x="470" y="292" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">opened 07:06</text>
+<text x="625" y="226" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PULL_REQUEST RUN</text>
+<text x="625" y="318" text-anchor="start" font-size="80" class="display" font-family="Instrument Serif, serif" fill="currentColor">4,380</text>
+<text x="858" y="290" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">tests passed</text>
+<text x="858" y="324" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">07:06 to 07:19</text>
+<text x="625" y="368" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">kind presubmit · base 1fa7924</text>
+</g>
+<g class="K K-1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="780" cy="600" r="15"/>
+<circle cx="780" cy="600" r="6"/>
+<text x="780" y="652" text-anchor="middle" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2fa1de4</text>
+<text x="780" y="688" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">#305 lands, 08:37</text>
+</g>
+<g class="K K-2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M478,343C520,430 560,450 640,450L1150,450C1220,450 1260,500 1260,585"/>
+<circle cx="1260" cy="600" r="15"/>
+<circle cx="1260" cy="600" r="6"/>
+<line x1="1260" y1="615" x2="1260" y2="650"/>
+<rect x="1010" y="650" width="470" height="190" rx="14"/>
+<line x1="1035" y1="700" x2="1455" y2="700"/>
+<text x="895" y="430" text-anchor="middle" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MERGE QUEUE</text>
+<text x="895" y="490" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">#304 on top of 2fa1de4</text>
+<text x="1288" y="578" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1d90251</text>
+<text x="1288" y="544" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">merged 09:13</text>
+<text x="1035" y="686" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MERGE_GROUP RUN</text>
+<text x="1035" y="776" text-anchor="start" font-size="80" class="display" font-family="Instrument Serif, serif" fill="currentColor">4,383</text>
+<text x="1292" y="748" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">tests passed</text>
+<text x="1292" y="782" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">09:00 to 09:13</text>
+<text x="1035" y="826" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">kind gate · commit 1d90251</text>
+</g>
+<g class="K K-3" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M842,704Q930,700 1006,736M993.1,734.8L1006,736L996.9,726.7"/>
+<ellipse cx="1136" cy="748" rx="124" ry="46"/>
+<text x="770" y="758" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">3 new tests the PR run never saw</text>
+</g>
+</svg>

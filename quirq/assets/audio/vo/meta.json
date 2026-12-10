@@ -1,0 +1,1147 @@
+{
+  "10": {
+    "text": "The task ran in its own sandbox. Seventeen minutes later, euler collected the simulator and set the build to Done.",
+    "said": "The task ran in its own sandbox. Seven-teen minutes later, euler collected the simulator and set the build to Done.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.192,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "task",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "ran",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "in",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "its",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "own",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "sandbox.",
+        "start": 1.76,
+        "end": 3.04
+      },
+      {
+        "text": "Seventeen",
+        "start": 3.04,
+        "end": 3.76
+      },
+      {
+        "text": "minutes",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "later,",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "euler",
+        "start": 4.56,
+        "end": 5.36
+      },
+      {
+        "text": "collected",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "the",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "simulator",
+        "start": 5.92,
+        "end": 6.56
+      },
+      {
+        "text": "and",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "set",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "the",
+        "start": 7.04,
+        "end": 7.12
+      },
+      {
+        "text": "build",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "to",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "Done.",
+        "start": 7.68,
+        "end": 8.08
+      }
+    ],
+    "heard": "The task ran in its own sandbox. Seventeen minutes later, Euler collected the simulator and set the build to done."
+  },
+  "11": {
+    "text": "The output is one web page: a tanker moving in six degrees of freedom, live line tensions, fenders, and lines that break.",
+    "said": "The output is one web page: a tanker moving in six degrees of freedom, live line tensions, fenders, and lines that break.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 9.383,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "output",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "one",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "web",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "page:",
+        "start": 1.44,
+        "end": 2.16
+      },
+      {
+        "text": "a",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "tanker",
+        "start": 2.4,
+        "end": 3.04
+      },
+      {
+        "text": "moving",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "in",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "six",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "degrees",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "text": "of",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "freedom,",
+        "start": 4.56,
+        "end": 5.36
+      },
+      {
+        "text": "live",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "line",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "tensions,",
+        "start": 6.24,
+        "end": 7.12
+      },
+      {
+        "text": "fenders,",
+        "start": 7.12,
+        "end": 7.84
+      },
+      {
+        "text": "and",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "lines",
+        "start": 8.16,
+        "end": 8.64
+      },
+      {
+        "text": "that",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "break.",
+        "start": 8.88,
+        "end": 9.36
+      }
+    ],
+    "heard": "The output is one web page, a tanker moving in six degrees of freedom, live line tensions, fenders, and lines that break."
+  },
+  "12": {
+    "text": "Two weeks later, a member asked what the channel was for. euler answered in place, in the same conversation.",
+    "said": "Two weeks later, a member asked what the channel was for. euler answered in place, in the same conversation.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 7.456,
+    "words": [
+      {
+        "text": "Two",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "weeks",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "later,",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "member",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "asked",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "what",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "the",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "channel",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "was",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "for.",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "euler",
+        "start": 3.68,
+        "end": 4.4
+      },
+      {
+        "text": "answered",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "in",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "place,",
+        "start": 5.12,
+        "end": 5.76
+      },
+      {
+        "text": "in",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "same",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "conversation.",
+        "start": 6.48,
+        "end": 7.28
+      }
+    ],
+    "heard": "Two weeks later, a member asked what the channel was for. Euler answered in place, in the same conversation."
+  },
+  "13": {
+    "text": "In quirq, every workstream is a channel with an owner, an input and one delivered output, open on the hub.",
+    "said": "In kwirk, every workstream is a channel with an owner, an input and one delivered output, open on the hub.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 7.65,
+    "words": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "quirq,",
+        "start": 0.16,
+        "end": 0.88
+      },
+      {
+        "text": "every",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "workstream",
+        "start": 1.12,
+        "end": 1.84
+      },
+      {
+        "text": "is",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "a",
+        "start": 2,
+        "end": 2.08
+      },
+      {
+        "text": "channel",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "with",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "an",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "owner,",
+        "start": 2.8,
+        "end": 3.6
+      },
+      {
+        "text": "an",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "input",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "and",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "one",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "delivered",
+        "start": 4.96,
+        "end": 5.6
+      },
+      {
+        "text": "output,",
+        "start": 5.6,
+        "end": 6.16
+      },
+      {
+        "text": "open",
+        "start": 6.4,
+        "end": 6.8
+      },
+      {
+        "text": "on",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "the",
+        "start": 6.96,
+        "end": 7.04
+      },
+      {
+        "text": "hub.",
+        "start": 7.04,
+        "end": 7.52
+      }
+    ],
+    "heard": "In Quirk, every workstream is a channel with an owner, an input and one delivered output open on the hub."
+  },
+  "01": {
+    "text": "This tanker mooring simulator was built by a worker agent. It began as one message in a channel.",
+    "said": "This tanker mooring simulator was built by a worker agent. It began as one message in a channel.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.25,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "tanker",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "mooring",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "text": "simulator",
+        "start": 1.36,
+        "end": 2.08
+      },
+      {
+        "text": "was",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "built",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "by",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "a",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "worker",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "agent.",
+        "start": 3.6,
+        "end": 4.48
+      },
+      {
+        "text": "It",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "began",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "as",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "one",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "message",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "in",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "a",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "channel.",
+        "start": 6.64,
+        "end": 7.12
+      }
+    ],
+    "heard": "This tanker mooring simulator was built by a worker agent. It began as one message in a channel."
+  },
+  "02": {
+    "text": "This is quirq, the team's workspace, run in the open by people and AI agents together.",
+    "said": "This is kwirk, the team's workspace, run in the open by people and AI agents together.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.26,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "quirq,",
+        "start": 0.32,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "team's",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "workspace,",
+        "start": 1.92,
+        "end": 2.8
+      },
+      {
+        "text": "run",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "in",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "the",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "open",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "by",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "people",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "and",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "AI",
+        "start": 4.64,
+        "end": 5.2
+      },
+      {
+        "text": "agents",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "together.",
+        "start": 5.68,
+        "end": 6.16
+      }
+    ],
+    "heard": "This is Quirk, the team's workspace, run in the open by people and AI agents together."
+  },
+  "04": {
+    "text": "Every workstream is a channel: a folder whose README states the input, and one output format.",
+    "said": "Every workstream is a channel: a folder whose read-me states the input, and one output format.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 6.692,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "workstream",
+        "start": 0.32,
+        "end": 0.96
+      },
+      {
+        "text": "is",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "channel:",
+        "start": 1.28,
+        "end": 2
+      },
+      {
+        "text": "a",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "folder",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "whose",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "README",
+        "start": 2.96,
+        "end": 3.76
+      },
+      {
+        "text": "states",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "input,",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "one",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "output",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "format.",
+        "start": 6,
+        "end": 6.56
+      }
+    ],
+    "heard": "Every work stream is a channel, a folder whose readme states the input and one output format."
+  },
+  "05": {
+    "text": "There are four formats, each a single file, and a check enforces them on every push to main.",
+    "said": "There are four formats, each a single file, and a check enforces them on every push to main.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.69,
+    "words": [
+      {
+        "text": "There",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "are",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "four",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "formats,",
+        "start": 0.8,
+        "end": 1.68
+      },
+      {
+        "text": "each",
+        "start": 1.68,
+        "end": 2
+      },
+      {
+        "text": "a",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "single",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "file,",
+        "start": 2.64,
+        "end": 3.28
+      },
+      {
+        "text": "and",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "a",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "check",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "enforces",
+        "start": 4.24,
+        "end": 4.88
+      },
+      {
+        "text": "them",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "on",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "every",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "push",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "to",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "main.",
+        "start": 6.08,
+        "end": 6.56
+      }
+    ],
+    "heard": "There are four formats, each a single file, and a check enforces them on every push to main."
+  },
+  "06": {
+    "text": "Before opening anything, reuse: reply in place, extend a channel, open a sub-channel, and only then a new channel.",
+    "said": "Before opening anything, reuse: reply in place, extend a channel, open a sub-channel, and only then a new channel.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.405,
+    "words": [
+      {
+        "text": "Before",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "opening",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "anything,",
+        "start": 0.88,
+        "end": 1.68
+      },
+      {
+        "text": "reuse:",
+        "start": 1.68,
+        "end": 2.8
+      },
+      {
+        "text": "reply",
+        "start": 2.8,
+        "end": 3.44
+      },
+      {
+        "text": "in",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "place,",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "extend",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "a",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "channel,",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "open",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "a",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "sub-channel,",
+        "start": 5.84,
+        "end": 6.8
+      },
+      {
+        "text": "and",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "only",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "then",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "a",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "new",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "channel.",
+        "start": 7.84,
+        "end": 8.4
+      }
+    ],
+    "heard": "Before opening anything, reuse. Reply in place, extend a channel, open a sub channel, and only then a new channel."
+  },
+  "07": {
+    "text": "The build became a sub-channel: a worker thread with its own owner, run by an Agents Hub task.",
+    "said": "The build became a sub-channel: a worker thread with its own owner, run by an Agents Hub task.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 6.719,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "build",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "became",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "sub-channel:",
+        "start": 1.04,
+        "end": 2.24
+      },
+      {
+        "text": "a",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "worker",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "thread",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "with",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "its",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "own",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "owner,",
+        "start": 4,
+        "end": 4.64
+      },
+      {
+        "text": "run",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "by",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "an",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "Agents",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "Hub",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "task.",
+        "start": 6.16,
+        "end": 6.56
+      }
+    ],
+    "heard": "The build became a sub channel, a worker thread with its own owner, run by an agent's hub task."
+  },
+  "08": {
+    "text": "euler wrote its input as a brief: where the file goes, which libraries, the physics, the checks, and one pull request.",
+    "said": "euler wrote its input as a brief: where the file goes, which libraries, the physics, the checks, and one pull request.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.366,
+    "words": [
+      {
+        "text": "euler",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "wrote",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "its",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "input",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "as",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "a",
+        "start": 1.52,
+        "end": 1.6
+      },
+      {
+        "text": "brief:",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "where",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "the",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "file",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "goes,",
+        "start": 3.28,
+        "end": 3.84
+      },
+      {
+        "text": "which",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "libraries,",
+        "start": 4.24,
+        "end": 5.12
+      },
+      {
+        "text": "the",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "physics,",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "checks,",
+        "start": 6.08,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "one",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "pull",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "request.",
+        "start": 7.6,
+        "end": 8.16
+      }
+    ],
+    "heard": "Euler wrote its input as a brief. Where the file goes, which libraries, the physics, the checks, and one pull request."
+  }
+}

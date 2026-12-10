@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="canary" aria-label="The daily canary of 8 Dec 2026: select lkgr, build through recipes, verify, fuzz smoke, deploy and probe, promote">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M340,250L340,276M340,282L340,286M340,292L340,318M340,324L340,328M340,334L340,360M340,366L340,370M340,376L340,402M340,408L340,412M340,418L340,444M340,450L340,454M340,460L340,486M340,492L340,496M340,502L340,528M340,534L340,538M340,544L340,570M340,576L340,580M340,586L340,612M340,618L340,622M340,628L340,654M340,660L340,664M340,670L340,696M340,702L340,706M340,712L340,720"/>
+<path d="M1477.2,250L1477.2,276M1477.2,282L1477.2,286M1477.2,292L1477.2,318M1477.2,324L1477.2,328M1477.2,334L1477.2,360M1477.2,366L1477.2,370M1477.2,376L1477.2,402M1477.2,408L1477.2,412M1477.2,418L1477.2,444M1477.2,450L1477.2,454M1477.2,460L1477.2,486M1477.2,492L1477.2,496M1477.2,502L1477.2,528M1477.2,534L1477.2,538M1477.2,544L1477.2,570M1477.2,576L1477.2,580M1477.2,586L1477.2,612M1477.2,618L1477.2,622M1477.2,628L1477.2,654M1477.2,660L1477.2,664M1477.2,670L1477.2,696M1477.2,702L1477.2,706M1477.2,712L1477.2,720"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="340" y1="720" x2="1520" y2="720"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M340,720L340,733.3M379.3,720L379.3,727M418.7,720L418.7,727M458,720L458,727M497.3,720L497.3,727M536.7,720L536.7,733.3M576,720L576,727M615.3,720L615.3,727M654.7,720L654.7,727M694,720L694,727M733.3,720L733.3,733.3M772.7,720L772.7,727M812,720L812,727M851.3,720L851.3,727M890.7,720L890.7,727M930,720L930,733.3M969.3,720L969.3,727M1008.7,720L1008.7,727M1048,720L1048,727M1087.3,720L1087.3,727M1126.7,720L1126.7,733.3M1166,720L1166,727M1205.3,720L1205.3,727M1244.7,720L1244.7,727M1284,720L1284,727M1323.3,720L1323.3,733.3M1362.7,720L1362.7,727M1402,720L1402,727M1441.3,720L1441.3,727M1480.7,720L1480.7,727M1520,720L1520,733.3"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="340" y="764" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="733.3" y="764" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">10</text>
+<text x="1126.7" y="764" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">20</text>
+<text x="1520" y="764" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">30 MIN</text>
+<text x="80" y="196" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">release-state · canary/xo-space/runs/2026-12-08.json</text>
+<text x="80" y="234" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">run 47976786856 · the stages run one after another</text>
+</g>
+<g class="K K-1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="120" y1="280" x2="120" y2="430"/>
+<path d="M120,282L206,304L120,326"/>
+<circle cx="120" cy="430" r="5"/>
+<path d="M214,306Q280,300 332,312M321.1,313.4L332,312L322.8,306"/>
+<text x="80" y="478" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LKGR</text>
+<text x="80" y="510" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1d90251</text>
+<text x="80" y="546" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">generation 21</text>
+<text x="80" y="578" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">16:15, 7 Dec</text>
+</g>
+<g class="K K-2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="340" y="290" width="13" height="44" rx="4"/>
+<text x="375" y="310" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">build · 19.8 s</text>
+<text x="375" y="344" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">through recipes: python-service, pytest · artifact sha256:5c27f946…</text>
+<text x="80" y="832" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Each build action is named by its digest, the key remote-build would cache by. Nothing calls remote-build yet.</text>
+</g>
+<g class="K K-3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="353" y="400" width="560.6" height="44" rx="4"/>
+<path d="M357,405.7L358.7,404M357,419.9L372.8,404M357,434L387,404M365.1,440L401.1,404M379.3,440L415.3,404M393.4,440L429.4,404M407.5,440L443.5,404M421.7,440L457.7,404M435.8,440L471.8,404M450,440L486,404M464.1,440L500.1,404M478.3,440L514.3,404M492.4,440L528.4,404M506.5,440L542.5,404M520.7,440L556.7,404M534.8,440L570.8,404M549,440L585,404M563.1,440L599.1,404M577.3,440L613.3,404M591.4,440L627.4,404M605.5,440L641.5,404M619.7,440L655.7,404M633.8,440L669.8,404M648,440L684,404M662.1,440L698.1,404M676.2,440L712.2,404M690.4,440L726.4,404M704.5,440L740.5,404M718.7,440L754.7,404M732.8,440L768.8,404M747,440L783,404M761.1,440L797.1,404M775.2,440L811.2,404M789.4,440L825.4,404M803.5,440L839.5,404M817.7,440L853.7,404M831.8,440L867.8,404M846,440L882,404M860.1,440L896.1,404M874.2,440L909.6,404.6M888.4,440L909.6,418.8M902.5,440L909.6,432.9"/>
+<text x="931.6" y="420" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">verify · 855.2 s</text>
+<text x="931.6" y="454" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">full test suites passed</text>
+</g>
+<g class="K K-4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="913.6" y="510" width="550.3" height="44" rx="4"/>
+<path d="M1456.1,514L1460,517.8M1442,514L1460,532M1427.8,514L1460,546.1M1413.7,514L1449.7,550M1399.6,514L1435.6,550M1385.4,514L1421.4,550M1371.3,514L1407.3,550M1357.1,514L1393.1,550M1343,514L1379,550M1328.8,514L1364.8,550M1314.7,514L1350.7,550M1300.6,514L1336.6,550M1286.4,514L1322.4,550M1272.3,514L1308.3,550M1258.1,514L1294.1,550M1244,514L1280,550M1229.8,514L1265.8,550M1215.7,514L1251.7,550M1201.6,514L1237.6,550M1187.4,514L1223.4,550M1173.3,514L1209.3,550M1159.1,514L1195.1,550M1145,514L1181,550M1130.9,514L1166.9,550M1116.7,514L1152.7,550M1102.6,514L1138.6,550M1088.4,514L1124.4,550M1074.3,514L1110.3,550M1060.1,514L1096.1,550M1046,514L1082,550M1031.9,514L1067.9,550M1017.7,514L1053.7,550M1003.6,514L1039.6,550M989.4,514L1025.4,550M975.3,514L1011.3,550M961.1,514L997.1,550M947,514L983,550M932.9,514L968.9,550M918.7,514L954.7,550M917.6,527L940.6,550M917.6,541.2L926.4,550"/>
+<text x="895.6" y="530" text-anchor="end" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">fuzz smoke · 839.5 s</text>
+<text x="895.6" y="564" text-anchor="end" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">property tests, 1,000 examples, seed 2412379154</text>
+</g>
+<g class="K K-5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1464" y="620" width="13.2" height="44" rx="4"/>
+<line x1="1477.2" y1="590" x2="1477.2" y2="720"/>
+<text x="1446" y="640" text-anchor="end" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">deploy and probe · 20.2 s</text>
+<text x="1446" y="674" text-anchor="end" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">1 probe path passed</text>
+<text x="1491.2" y="612" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">promote</text>
+</g>
+</svg>
