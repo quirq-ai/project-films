@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="biro" aria-label="How the biro look is made: nudged points, a second pass, a seed per piece">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="120" y1="206" x2="686" y2="206"/>
+<line x1="120" y1="356" x2="686" y2="356"/>
+<line x1="120" y1="506" x2="686" y2="506"/>
+<line x1="120" y1="656" x2="686" y2="656"/>
+<line x1="900" y1="156" x2="1260" y2="156"/>
+<line x1="900" y1="156" x2="900" y2="516"/>
+<line x1="900" y1="192" x2="1260" y2="192"/>
+<line x1="936" y1="156" x2="936" y2="516"/>
+<line x1="900" y1="228" x2="1260" y2="228"/>
+<line x1="972" y1="156" x2="972" y2="516"/>
+<line x1="900" y1="264" x2="1260" y2="264"/>
+<line x1="1008" y1="156" x2="1008" y2="516"/>
+<line x1="900" y1="300" x2="1260" y2="300"/>
+<line x1="1044" y1="156" x2="1044" y2="516"/>
+<line x1="900" y1="336" x2="1260" y2="336"/>
+<line x1="1080" y1="156" x2="1080" y2="516"/>
+<line x1="900" y1="372" x2="1260" y2="372"/>
+<line x1="1116" y1="156" x2="1116" y2="516"/>
+<line x1="900" y1="408" x2="1260" y2="408"/>
+<line x1="1152" y1="156" x2="1152" y2="516"/>
+<line x1="900" y1="444" x2="1260" y2="444"/>
+<line x1="1188" y1="156" x2="1188" y2="516"/>
+<line x1="900" y1="480" x2="1260" y2="480"/>
+<line x1="1224" y1="156" x2="1224" y2="516"/>
+<line x1="900" y1="516" x2="1260" y2="516"/>
+<line x1="1260" y1="156" x2="1260" y2="516"/>
+<line x1="890" y1="494.4" x2="1270" y2="494.4"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="120" cy="206" r="4"/>
+<circle cx="160.4" cy="206" r="4"/>
+<circle cx="200.9" cy="206" r="4"/>
+<circle cx="241.3" cy="206" r="4"/>
+<circle cx="281.7" cy="206" r="4"/>
+<circle cx="322.1" cy="206" r="4"/>
+<circle cx="362.6" cy="206" r="4"/>
+<circle cx="403" cy="206" r="4"/>
+<circle cx="443.4" cy="206" r="4"/>
+<circle cx="483.9" cy="206" r="4"/>
+<circle cx="524.3" cy="206" r="4"/>
+<circle cx="564.7" cy="206" r="4"/>
+<circle cx="605.1" cy="206" r="4"/>
+<circle cx="645.6" cy="206" r="4"/>
+<circle cx="686" cy="206" r="4"/>
+<path d="M986.4,495.3Q1033.2,491.3 1056.6,493.6Q1080,495.9 1103.4,496.5Q1126.8,497 1150.3,495.7Q1173.8,494.3 1163.7,476.5Q1153.7,458.6 1155.6,433.1Q1157.6,407.6 1164.8,379.1Q1172,350.6 1170.1,321.1Q1168.2,291.6 1153.5,269.8Q1138.7,248.1 1122.6,237.8Q1106.4,227.6 1111.7,206.7Q1116.9,185.7 1097.4,204Q1077.9,222.4 1066.9,207Q1055.8,191.6 1053.7,213.7Q1051.6,235.8 1034,246.8Q1016.3,257.7 1002.3,275.9Q988.2,294 971.2,315.4Q954.2,336.8 959.4,352Q964.7,367.3 982.3,366.4Q999.9,365.5 1010.8,379.5Q1021.7,393.5 1018.5,415.1Q1015.2,436.8 1011,447.2Q1006.8,457.7 996,475.8L985.3,493.9"/>
+<path d="M986.4,495Q1033.2,493.3 1056.6,493.5Q1080,493.8 1103.4,492.1Q1126.8,490.4 1150.2,492.4Q1173.6,494.4 1163.1,476.4Q1152.6,458.5 1156,433.3Q1159.4,408.1 1165.4,379.4Q1171.3,350.7 1168.1,322.2Q1164.9,293.8 1150.7,272.4Q1136.5,251.1 1121.9,239.4Q1107.3,227.8 1112.7,207.3Q1118,186.8 1096.9,205.3Q1075.9,223.9 1066.1,207.8Q1056.4,191.7 1054.9,215.3Q1053.5,239 1032.3,246.2Q1011,253.5 998.1,272.7Q985.1,291.9 970.1,314.2Q955.2,336.5 959.9,351.9Q964.7,367.2 982.9,365.8Q1001.2,364.5 1011.2,379Q1021.3,393.4 1018.5,415.2Q1015.8,437 1011.7,447.6Q1007.5,458.1 996.3,475.5L985.2,492.9" stroke-width="1.9" opacity="0.55"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1104.5,239.1Q1119,281.1 1128.5,301.5L1138,321.9"/>
+<path d="M1122.5,228.3Q1135.2,265 1143.8,282.6L1152.4,300.3"/>
+<path d="M972.2,358.4L1001.7,350.8"/>
+<circle cx="1018.8" cy="285.6" r="8.6"/>
+<circle cx="986.4" cy="494.4" r="3.4"/>
+<circle cx="1173.6" cy="494.4" r="3.4"/>
+<circle cx="1152" cy="458.4" r="3.4"/>
+<circle cx="1159.2" cy="408" r="3.4"/>
+<circle cx="1173.6" cy="350.4" r="3.4"/>
+<circle cx="1166.4" cy="292.8" r="3.4"/>
+<circle cx="1137.6" cy="249.6" r="3.4"/>
+<circle cx="1108.8" cy="228" r="3.4"/>
+<circle cx="1116" cy="184.8" r="3.4"/>
+<circle cx="1080" cy="220.8" r="3.4"/>
+<circle cx="1058.4" cy="192" r="3.4"/>
+<circle cx="1051.2" cy="235.2" r="3.4"/>
+<circle cx="1015.2" cy="256.8" r="3.4"/>
+<circle cx="986.4" cy="292.8" r="3.4"/>
+<circle cx="957.6" cy="336" r="3.4"/>
+<circle cx="964.8" cy="368.4" r="3.4"/>
+<circle cx="1000.8" cy="364.8" r="3.4"/>
+<circle cx="1022.4" cy="393.6" r="3.4"/>
+<circle cx="1015.2" cy="436.8" r="3.4"/>
+<circle cx="1008" cy="458.4" r="3.4"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1476,641.9Q1486,641.7 1491,641.9L1495.9,642"/>
+<path d="M1476,653.9Q1486,653.7 1491,653.9L1496.1,654"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="96" y="154" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 · A STRAIGHT RUN, CUT INTO POINTS</text>
+<text x="96" y="304" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 · EACH POINT NUDGED SIDEWAYS</text>
+<text x="96" y="454" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 · JOINED THROUGH THE MIDPOINTS</text>
+<text x="96" y="604" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4 · DRAWN TWICE: 0.72 WIDTH, 0.55 INK, 1.5x WOBBLE</text>
+<text x="700" y="213" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every 40 px</text>
+<text x="96" y="742" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the board's fourth line, seed hashSeed('h', 3): its nudges here drawn twenty times larger</text>
+<text x="96" y="776" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">doodle.js:31-88 · app.js:116-119</text>
+<text x="900" y="134" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE KNIGHT: 20 POINTS IN A 100 x 100 BOX</text>
+<text x="1278" y="499.4" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BASE, y = 94</text>
+<text x="900" y="550" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A POINT EVERY 13, NUDGED UP TO 1.0 · doodle.js:169-183, 252</text>
+</g>
+<g class="K K-nudge" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="120" cy="362.2" r="4"/>
+<path d="M120.0 356L120.0 358.2"/>
+<circle cx="160.4" cy="367" r="4"/>
+<path d="M160.4 356L160.4 363.0"/>
+<circle cx="200.9" cy="347.5" r="4"/>
+<path d="M200.9 356L200.9 351.5"/>
+<circle cx="241.3" cy="363.2" r="4"/>
+<path d="M241.3 356L241.3 359.2"/>
+<circle cx="281.7" cy="344.2" r="4"/>
+<path d="M281.7 356L281.7 348.2"/>
+<circle cx="322.1" cy="373.9" r="4"/>
+<path d="M322.1 356L322.1 369.9"/>
+<circle cx="362.6" cy="375.2" r="4"/>
+<path d="M362.6 356L362.6 371.2"/>
+<circle cx="403" cy="369" r="4"/>
+<path d="M403.0 356L403.0 365.0"/>
+<circle cx="443.4" cy="345.3" r="4"/>
+<path d="M443.4 356L443.4 349.3"/>
+<circle cx="483.9" cy="372.1" r="4"/>
+<path d="M483.9 356L483.9 368.1"/>
+<circle cx="524.3" cy="337.8" r="4"/>
+<path d="M524.3 356L524.3 341.8"/>
+<circle cx="564.7" cy="348.5" r="4"/>
+<path d="M564.7 356L564.7 352.5"/>
+<circle cx="605.1" cy="335.7" r="4"/>
+<path d="M605.1 356L605.1 339.7"/>
+<circle cx="645.6" cy="336.5" r="4"/>
+<path d="M645.6 356L645.6 340.5"/>
+<circle cx="686.3" cy="360.2" r="4"/>
+<path d="M686.3 356L686.3 356.2"/>
+<text x="700" y="363" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">up to 1.1 px</text>
+</g>
+<g class="K K-curve" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120,512.2Q160.4,517 180.6,507.3Q200.9,497.5 221.1,505.3Q241.3,513.2 261.5,503.7Q281.7,494.2 301.9,509Q322.1,523.9 342.4,524.5Q362.6,525.2 382.8,522.1Q403,519 423.2,507.2Q443.4,495.3 463.6,508.7Q483.9,522.1 504.1,504.9Q524.3,487.8 544.5,493.2Q564.7,498.5 584.9,492.1Q605.1,485.7 625.4,486.1Q645.6,486.5 665.9,498.4L686.3,510.2"/>
+</g>
+<g class="K K-twice" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120,662.2Q160.4,667 180.6,657.3Q200.9,647.5 221.1,655.3Q241.3,663.2 261.5,653.7Q281.7,644.2 301.9,659Q322.1,673.9 342.4,674.5Q362.6,675.2 382.8,672.1Q403,669 423.2,657.2Q443.4,645.3 463.6,658.7Q483.9,672.1 504.1,654.9Q524.3,637.8 544.5,643.2Q564.7,648.5 584.9,642.1Q605.1,635.7 625.4,636.1Q645.6,636.5 665.9,648.4L686.3,660.2"/>
+<path d="M120,653.7Q160.4,624.3 180.6,624.1Q200.9,624 221.1,628.5Q241.3,632.9 261.5,645.9Q281.7,658.9 301.9,651.8Q322.1,644.6 342.4,641.1Q362.6,637.6 382.8,656.9Q403,676.2 423.2,658.3Q443.4,640.4 463.6,641.5Q483.9,642.5 504.1,660.8Q524.3,679 544.5,676.2Q564.7,673.4 584.9,678.1Q605.1,682.8 625.4,685.5Q645.6,688.1 665.7,674.5L685.8,660.8" stroke-width="1.6" opacity="0.55"/>
+</g>
+<g class="K K-seed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="880" y="616" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PIECE 26, WHITE'S b1 KNIGHT</text>
+<text x="880" y="652" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">hashSeed('pc', 26) = 3,547,850,300</text>
+<text x="880" y="686" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">first nudges: +0.25 -0.86 +0.42 +0.74 +0.07</text>
+<text x="880" y="726" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the same numbers every frame, so it never boils</text>
+</g>
+<g class="K K-same" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1406.1,684.7Q1418,683.7 1424,684.3Q1430,684.9 1436,685Q1442,685.2 1448,684.8Q1454,684.4 1451.4,679.9Q1448.8,675.3 1449.3,668.8Q1449.8,662.3 1451.7,655Q1453.5,647.7 1453,640.2Q1452.6,632.6 1448.8,627.1Q1445,621.5 1440.9,618.9Q1436.7,616.3 1438.1,610.9Q1439.4,605.6 1434.4,610.3Q1429.5,615 1426.6,611Q1423.8,607.1 1423.3,612.7Q1422.7,618.4 1418.2,621.2Q1413.7,624 1410.1,628.6Q1406.5,633.3 1402.2,638.7Q1397.9,644.2 1399.2,648.1Q1400.5,652 1405,651.8Q1409.5,651.5 1412.3,655.1Q1415.1,658.7 1414.3,664.2Q1413.4,669.8 1412.4,672.4Q1411.3,675.1 1408.5,679.7L1405.8,684.3"/>
+<path d="M1406.1,684.6Q1418,684.2 1424,684.3Q1430,684.3 1436,683.9Q1442,683.5 1447.9,684Q1453.9,684.5 1451.2,679.9Q1448.5,675.3 1449.4,668.9Q1450.3,662.4 1451.8,655.1Q1453.3,647.8 1452.5,640.5Q1451.7,633.2 1448.1,627.8Q1444.4,622.3 1440.7,619.3Q1437,616.3 1438.3,611.1Q1439.7,605.9 1434.3,610.6Q1429,615.3 1426.5,611.2Q1424,607.1 1423.6,613.2Q1423.2,619.2 1417.8,621.1Q1412.4,622.9 1409.1,627.8Q1405.8,632.7 1401.9,638.4Q1398.1,644.1 1399.3,648.1Q1400.5,652 1405.2,651.6Q1409.9,651.3 1412.4,655Q1415,658.7 1414.3,664.2Q1413.6,669.8 1412.5,672.5Q1411.5,675.2 1408.6,679.7L1405.8,684.1" stroke-width="1.6" opacity="0.55"/>
+<path d="M1436.3,619.2Q1440,630 1442.4,635.2L1444.8,640.4"/>
+<path d="M1440.9,616.5Q1444.1,625.8 1446.3,630.4L1448.5,634.9"/>
+<path d="M1402.4,649.7L1410,647.8"/>
+<circle cx="1414.4" cy="631.1" r="2.2"/>
+<text x="1430" y="714" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FRAME 1</text>
+<path d="M1522.1,684.7Q1534,683.7 1540,684.3Q1546,684.9 1552,685Q1558,685.2 1564,684.8Q1570,684.4 1567.4,679.9Q1564.8,675.3 1565.3,668.8Q1565.8,662.3 1567.7,655Q1569.5,647.7 1569,640.2Q1568.6,632.6 1564.8,627.1Q1561,621.5 1556.9,618.9Q1552.7,616.3 1554.1,610.9Q1555.4,605.6 1550.4,610.3Q1545.5,615 1542.6,611Q1539.8,607.1 1539.3,612.7Q1538.7,618.4 1534.2,621.2Q1529.7,624 1526.1,628.6Q1522.5,633.3 1518.2,638.7Q1513.9,644.2 1515.2,648.1Q1516.5,652 1521,651.8Q1525.5,651.5 1528.3,655.1Q1531.1,658.7 1530.3,664.2Q1529.4,669.8 1528.4,672.4Q1527.3,675.1 1524.5,679.7L1521.8,684.3"/>
+<path d="M1522.1,684.6Q1534,684.2 1540,684.3Q1546,684.3 1552,683.9Q1558,683.5 1563.9,684Q1569.9,684.5 1567.2,679.9Q1564.5,675.3 1565.4,668.9Q1566.3,662.4 1567.8,655.1Q1569.3,647.8 1568.5,640.5Q1567.7,633.2 1564.1,627.8Q1560.4,622.3 1556.7,619.3Q1553,616.3 1554.3,611.1Q1555.7,605.9 1550.3,610.6Q1545,615.3 1542.5,611.2Q1540,607.1 1539.6,613.2Q1539.2,619.2 1533.8,621.1Q1528.4,622.9 1525.1,627.8Q1521.8,632.7 1517.9,638.4Q1514.1,644.1 1515.3,648.1Q1516.5,652 1521.2,651.6Q1525.9,651.3 1528.4,655Q1531,658.7 1530.3,664.2Q1529.6,669.8 1528.5,672.5Q1527.5,675.2 1524.6,679.7L1521.8,684.1" stroke-width="1.6" opacity="0.55"/>
+<path d="M1552.3,619.2Q1556,630 1558.4,635.2L1560.8,640.4"/>
+<path d="M1556.9,616.5Q1560.1,625.8 1562.3,630.4L1564.5,634.9"/>
+<path d="M1518.4,649.7L1526,647.8"/>
+<circle cx="1530.4" cy="631.1" r="2.2"/>
+<text x="1546" y="714" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FRAME 2</text>
+</g>
+</svg>

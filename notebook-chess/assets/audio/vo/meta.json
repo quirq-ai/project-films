@@ -1,0 +1,1042 @@
+{
+  "10": {
+    "text": "Every move is tried on the board and kept only if its own king is safe. None left means mate, or stalemate.",
+    "said": "Every move is tried on the board and kept only if its own king is safe. None left means mate, or stalemate.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.759,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "move",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "tried",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "on",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "board",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "and",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "kept",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "only",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "if",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "its",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "own",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "king",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "is",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "safe.",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "text": "None",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "left",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "means",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "mate,",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "or",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "stalemate.",
+        "start": 6.88,
+        "end": 7.68
+      }
+    ],
+    "heard": "Every move is tried on the board, and kept only if its own king is safe. None left means mate or stalemate."
+  },
+  "11": {
+    "text": "Every line is nudged off true, and each outline is drawn twice. Its own seed keeps the wobble the same, frame after frame.",
+    "said": "Every line is nudged off true, and each outline is drawn twice. Its own seed keeps the wobble the same, frame after frame.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 9.385,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "line",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "nudged",
+        "start": 0.72,
+        "end": 1.36
+      },
+      {
+        "text": "off",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "true,",
+        "start": 1.68,
+        "end": 2.32
+      },
+      {
+        "text": "and",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "each",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "outline",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "is",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "drawn",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "twice.",
+        "start": 4,
+        "end": 4.96
+      },
+      {
+        "text": "Its",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "own",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "seed",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "keeps",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "the",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "wobble",
+        "start": 6.48,
+        "end": 7.12
+      },
+      {
+        "text": "the",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "same,",
+        "start": 7.28,
+        "end": 7.92
+      },
+      {
+        "text": "frame",
+        "start": 7.92,
+        "end": 8.4
+      },
+      {
+        "text": "after",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "frame.",
+        "start": 8.72,
+        "end": 9.12
+      }
+    ],
+    "heard": "Every line is nudged off true, and each outline is drawn twice. Its own seed keeps the wobble the same, frame after frame."
+  },
+  "12": {
+    "text": "Your move. Notebook Chess: chess played on the back page of a maths book.",
+    "said": "Your move. Notebook Chess: chess played on the back page of a maths book.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 5.055,
+    "words": [
+      {
+        "text": "Your",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "move.",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "Notebook",
+        "start": 1.04,
+        "end": 1.76
+      },
+      {
+        "text": "Chess:",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "chess",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "played",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "on",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "the",
+        "start": 3.28,
+        "end": 3.36
+      },
+      {
+        "text": "back",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "page",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "of",
+        "start": 3.84,
+        "end": 3.92
+      },
+      {
+        "text": "a",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "maths",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "book.",
+        "start": 4.48,
+        "end": 4.64
+      }
+    ],
+    "heard": "Your move Notebook chess chess played on the back page of a maths book"
+  },
+  "01": {
+    "text": "A chessboard in blue biro on lined paper. Make a move, and the page plays back.",
+    "said": "A chessboard in blue biro on lined paper. Make a move, and the page plays back.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.862,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "chessboard",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "text": "in",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "text": "blue",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "biro",
+        "start": 1.12,
+        "end": 1.68
+      },
+      {
+        "text": "on",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "lined",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "paper.",
+        "start": 2.48,
+        "end": 3.2
+      },
+      {
+        "text": "Make",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "a",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "move,",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "and",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "the",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "page",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "plays",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "back.",
+        "start": 5.52,
+        "end": 5.76
+      }
+    ],
+    "heard": "A chess board in blue biro on lined paper. Make a move, and the page plays back."
+  },
+  "02": {
+    "text": "This is Notebook Chess: a complete chess engine and a doodled board, in three plain JavaScript files.",
+    "said": "This is Notebook Chess: a complete chess engine and a doodled board, in three plain JavaScript files.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.357,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "Notebook",
+        "start": 0.4,
+        "end": 1.12
+      },
+      {
+        "text": "Chess:",
+        "start": 1.12,
+        "end": 1.84
+      },
+      {
+        "text": "a",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "complete",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "chess",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "engine",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "and",
+        "start": 3.2,
+        "end": 3.28
+      },
+      {
+        "text": "a",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "doodled",
+        "start": 3.44,
+        "end": 4.16
+      },
+      {
+        "text": "board,",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "in",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "three",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "plain",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "JavaScript",
+        "start": 5.76,
+        "end": 6.72
+      },
+      {
+        "text": "files.",
+        "start": 6.72,
+        "end": 7.2
+      }
+    ],
+    "heard": "This is notebook chess, a complete chess engine and a doodled board in three plain JavaScript files."
+  },
+  "04": {
+    "text": "Pick your opponent: the doodler, the classmate, the club player, or the one who shows off.",
+    "said": "Pick your opponent: the doodler, the classmate, the club player, or the one who shows off.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 5.525,
+    "words": [
+      {
+        "text": "Pick",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "your",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "opponent:",
+        "start": 0.56,
+        "end": 1.36
+      },
+      {
+        "text": "the",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "doodler,",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "the",
+        "start": 2.4,
+        "end": 2.48
+      },
+      {
+        "text": "classmate,",
+        "start": 2.48,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.28
+      },
+      {
+        "text": "club",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "player,",
+        "start": 3.6,
+        "end": 4.08
+      },
+      {
+        "text": "or",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.32
+      },
+      {
+        "text": "one",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "who",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "shows",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "off.",
+        "start": 5.04,
+        "end": 5.36
+      }
+    ],
+    "heard": "Pick your opponent. The doodler, the classmate, the club player, or the one who shows off."
+  },
+  "06": {
+    "text": "Take a move back, flip the board, or play black, and the opponent moves first.",
+    "said": "Take a move back, flip the board, or play black, and the opponent moves first.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 5.013,
+    "words": [
+      {
+        "text": "Take",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "move",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "back,",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "flip",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.76
+      },
+      {
+        "text": "board,",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "or",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "play",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "black,",
+        "start": 2.64,
+        "end": 3.2
+      },
+      {
+        "text": "and",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "the",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "opponent",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "moves",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "first.",
+        "start": 4.48,
+        "end": 4.88
+      }
+    ],
+    "heard": "Take a move back, flip the board or play black, and the opponent moves first."
+  },
+  "05": {
+    "text": "Touch a piece: dots show where it can go, red rings what it can take. Every move goes on the scoresheet.",
+    "said": "Touch a piece: dots show where it can go, red rings what it can take. Every move goes on the scoresheet.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.169,
+    "words": [
+      {
+        "text": "Touch",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "piece:",
+        "start": 0.56,
+        "end": 1.2
+      },
+      {
+        "text": "dots",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "show",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "where",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "it",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "can",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "go,",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "red",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "rings",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "what",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "it",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "can",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "take.",
+        "start": 4.32,
+        "end": 4.96
+      },
+      {
+        "text": "Every",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "move",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "goes",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "on",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.24
+      },
+      {
+        "text": "scoresheet.",
+        "start": 6.24,
+        "end": 7.04
+      }
+    ],
+    "heard": "Touch a piece. Dots show where it can go, red rings what it can take. Every move goes on the score sheet."
+  },
+  "08": {
+    "text": "Each opponent searches one to four turns deep, then adds random noise to each move's score, so the easy ones blunder like people.",
+    "said": "Each opponent searches one to four turns deep, then adds random noise to each move's score, so the easy ones blunder like people.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.98,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "opponent",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "searches",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "text": "one",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "to",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "four",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "turns",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "deep,",
+        "start": 2.64,
+        "end": 3.28
+      },
+      {
+        "text": "then",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "adds",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "random",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "noise",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "to",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "each",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "move's",
+        "start": 5.28,
+        "end": 5.84
+      },
+      {
+        "text": "score,",
+        "start": 5.84,
+        "end": 6.56
+      },
+      {
+        "text": "so",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "the",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "easy",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "ones",
+        "start": 7.36,
+        "end": 7.68
+      },
+      {
+        "text": "blunder",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "like",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "people.",
+        "start": 8.48,
+        "end": 8.88
+      }
+    ],
+    "heard": "Each opponent searches one to four turns deep, then adds random noise to each move's score, so the easy ones blunder like people."
+  },
+  "09": {
+    "text": "It scores a position by material, a pawn a hundred, a queen nine hundred, plus a table that rewards good squares.",
+    "said": "It scores a position by material, a pawn a hundred, a queen nine hundred, plus a table that rewards good squares.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.08,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "scores",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "a",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "position",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "by",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "material,",
+        "start": 1.44,
+        "end": 2.16
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "pawn",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "a",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "hundred,",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "a",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "queen",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "nine",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "hundred,",
+        "start": 4.8,
+        "end": 5.52
+      },
+      {
+        "text": "plus",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "a",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "table",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "that",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "rewards",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "good",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "squares.",
+        "start": 7.28,
+        "end": 7.92
+      }
+    ],
+    "heard": "It scores a position by material, a pawn a hundred, a queen nine hundred, plus a table that rewards good squares."
+  }
+}
