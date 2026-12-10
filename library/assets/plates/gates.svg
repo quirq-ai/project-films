@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="gates" aria-label="Copy or pointer: an open license and under 50 MB make an exact copy; otherwise a pointer README">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70" y1="840" x2="1540" y2="840"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="124" cy="400" r="22"/>
+<path d="M146,400L214,400"/>
+<circle cx="222" cy="400" r="9"/>
+<path d="M320,400L454,400M441.8,404.5L454,400L441.8,395.5"/>
+<path d="M464,400L560,304L656,400L560,496Z"/>
+<path d="M662,400L824,400M811.8,404.5L824,400L811.8,395.5"/>
+<path d="M834,400L930,304L1026,400L930,496Z"/>
+<path d="M1032,400L1166,400M1153.8,404.5L1166,400L1153.8,395.5"/>
+<rect x="1170" y="330" width="350" height="140" rx="10"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="124" cy="400" r="8"/>
+<path d="M231,400L262,352"/>
+<path d="M266,332L288.2,332L296,339.8L296,372L266,372ZM288.2,332L288.2,339.8L296,339.8"/>
+<path d="M231,400L262,400"/>
+<path d="M266,380L288.2,380L296,387.8L296,420L266,420ZM288.2,380L288.2,387.8L296,387.8"/>
+<path d="M231,400L262,448"/>
+<path d="M266,428L288.2,428L296,435.8L296,468L266,468ZM288.2,428L288.2,435.8L296,435.8"/>
+<path d="M478,400L560,318L642,400L560,482Z"/>
+<path d="M848,400L930,318L1012,400L930,482Z"/>
+<rect x="1182" y="342" width="326" height="116" rx="6"/>
+<path d="M940,560Q1040,640 1164,668"/>
+<rect x="1170" y="600" width="350" height="150" rx="10"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="80" y="292" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">UPSTREAM</text>
+<text x="80" y="324" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one commit, depth 1</text>
+<text x="560" y="394" text-anchor="middle" font-size="19" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPEN</text>
+<text x="560" y="424" text-anchor="middle" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LICENSE?</text>
+<text x="560" y="254" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">15 known, by their own wording,</text>
+<text x="560" y="282" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">or an account under owners</text>
+<text x="745" y="386" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">yes</text>
+<text x="930" y="394" text-anchor="middle" font-size="19" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">UNDER</text>
+<text x="930" y="424" text-anchor="middle" font-size="19" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">50 MB?</text>
+<text x="930" y="254" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and no file over</text>
+<text x="930" y="282" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">GitHub's 100 MB</text>
+<text x="1096" y="386" text-anchor="middle" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">yes</text>
+<text x="1345" y="392" text-anchor="middle" font-size="23" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXACT COPY</text>
+<text x="1345" y="430" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the upstream tree, unchanged</text>
+<text x="1345" y="652" text-anchor="middle" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">--mode lean</text>
+<text x="1345" y="690" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">leaves out files over 10 MB</text>
+<text x="1345" y="718" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and lists them in the commit</text>
+</g>
+<g class="K K-pointer" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="480" y="590" width="560" height="200" rx="10"/>
+<path d="M510,656L557.4,656L574,672.6L574,748L510,748ZM557.4,656L557.4,672.6L574,672.6"/>
+<path d="M522,694L555.3,694M522,708L557.4,708M522,722L557.2,722M522,736L547.3,736"/>
+<text x="510" y="634" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor" stroke="none">POINTER · README.md ONLY</text>
+</g>
+<g class="K K-no1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M560,502L560,582M550,570L560,582L570,570"/>
+<text x="574" y="548" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor" stroke="none">no</text>
+</g>
+<g class="K K-no2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M930,502L930,582M920,570L930,582L940,570"/>
+<text x="896" y="548" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor" stroke="none">no</text>
+</g>
+<g class="K K-addr" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M588,676L598,676"/>
+<text x="604" y="682" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor" stroke="none">Upstream</text>
+<text x="722" y="682" font-size="21" letter-spacing="0" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor" stroke="none">github.com/owner/repo</text>
+</g>
+<g class="K K-commit" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M588,716L598,716"/>
+<text x="604" y="722" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor" stroke="none">Commit</text>
+<text x="722" y="722" font-size="21" letter-spacing="0" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor" stroke="none">the upstream commit</text>
+</g>
+<g class="K K-tree" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M588,756L598,756"/>
+<text x="604" y="762" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor" stroke="none">Tree</text>
+<text x="722" y="762" font-size="21" letter-spacing="0" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor" stroke="none">its tree id</text>
+</g>
+</svg>

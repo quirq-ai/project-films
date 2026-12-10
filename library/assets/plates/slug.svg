@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="slug" aria-label="Branch name = GitHub slug: google-research/timesfm on GitHub is the google-research/timesfm branch">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110,560L136,560M142,560L146,560M152,560L178,560M184,560L188,560M194,560L220,560M226,560L230,560M236,560L262,560M268,560L272,560M278,560L304,560M310,560L314,560M320,560L346,560M352,560L356,560M362,560L388,560M394,560L398,560M404,560L430,560M436,560L440,560M446,560L472,560M478,560L482,560M488,560L514,560M520,560L524,560M530,560L556,560M562,560L566,560M572,560L598,560M604,560L608,560M614,560L640,560M646,560L650,560M656,560L682,560M688,560L692,560M698,560L724,560M730,560L734,560M740,560L766,560M772,560L776,560M782,560L808,560M814,560L818,560M824,560L850,560M856,560L860,560M866,560L892,560M898,560L902,560M908,560L934,560M940,560L944,560M950,560L976,560M982,560L986,560M992,560L1018,560M1024,560L1028,560M1034,560L1060,560M1066,560L1070,560M1076,560L1102,560M1108,560L1112,560M1118,560L1144,560M1150,560L1154,560M1160,560L1186,560M1192,560L1196,560M1202,560L1228,560M1234,560L1238,560M1244,560L1270,560M1276,560L1280,560M1286,560L1312,560M1318,560L1322,560M1328,560L1354,560M1360,560L1364,560M1370,560L1396,560M1402,560L1406,560M1412,560L1438,560M1444,560L1448,560M1454,560L1480,560M1486,560L1490,560M1496,560L1500,560"/>
+<line x1="110" y1="150" x2="680" y2="150"/>
+<line x1="900" y1="150" x2="1500" y2="150"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="110" y="178" width="570" height="226" rx="16"/>
+<path d="M926,186L926,512"/>
+<path d="M926,204L954,204"/>
+<path d="M954,204L974,180L1074,180L1074,228L974,228Z"/><circle cx="976" cy="204" r="4"/>
+<path d="M926,272L954,272"/>
+<path d="M954,272L974,248L1086,248L1086,296L974,296Z"/><circle cx="976" cy="272" r="4"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M144,212L144,258L184,258L184,212ZM152,212L152,258M158,226L176,226"/>
+<path d="M146,352L544.6,352M146,368L540.8,368M146,384L424.7,384"/>
+<path d="M926,440L954,440"/>
+<path d="M954,440L974,416L1176,416L1176,464L974,464Z"/><circle cx="976" cy="440" r="4"/>
+<path d="M926,500L954,500"/>
+<path d="M954,500L974,476L1176,476L1176,524L974,524Z"/><circle cx="976" cy="500" r="4"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M926,356L954,356"/>
+<path d="M954,356L974,332L1410,332L1410,380L974,380Z"/><circle cx="976" cy="356" r="4"/>
+<path d="M684,300Q820,300 942,352M928,351.3L942,352L931.8,342.4"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="110" y="132" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">UPSTREAM · ON GITHUB</text>
+<text x="204" y="246" text-anchor="start" font-size="26" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">github.com/</text>
+<text x="144" y="318" text-anchor="start" font-size="34" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">google-research/timesfm</text>
+<text x="110" y="448" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the README's own example</text>
+<text x="900" y="132" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE LIBRARY · A BRANCH EACH</text>
+<text x="926" y="548" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">refs/heads/</text>
+<text x="994" y="212" text-anchor="start" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">main</text>
+<text x="1096" y="212" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the tool and the index</text>
+<text x="994" y="280" text-anchor="start" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">attic</text>
+<text x="1108" y="280" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the retired</text>
+<text x="994" y="364" text-anchor="start" font-size="25" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">google-research/timesfm</text>
+<text x="1432" y="364" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">for example</text>
+<text x="994" y="448" text-anchor="start" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">owner/repo</text>
+<text x="994" y="508" text-anchor="start" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">owner/repo</text>
+<text x="1254" y="512" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and so on, one per project</text>
+</g>
+<g class="K K-same" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="720" y="274" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the same name</text>
+</g>
+</svg>

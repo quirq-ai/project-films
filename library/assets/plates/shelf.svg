@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="shelf" aria-label="One repository: a branch per GitHub project, main for the tool and the index, attic for the retired">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="60" y1="832" x2="1540" y2="832"/>
+<path d="M360,842L360,853.4M380,842L380,848M400,842L400,848M420,842L420,848M440,842L440,848M460,842L460,853.4M480,842L480,848M500,842L500,848M520,842L520,848M540,842L540,848M560,842L560,853.4M580,842L580,848M600,842L600,848M620,842L620,848M640,842L640,848M660,842L660,853.4M680,842L680,848M700,842L700,848M720,842L720,848M740,842L740,848M760,842L760,853.4M780,842L780,848M800,842L800,848M820,842L820,848M840,842L840,848M860,842L860,853.4M880,842L880,848M900,842L900,848M920,842L920,848M940,842L940,848M960,842L960,853.4M980,842L980,848M1000,842L1000,848M1020,842L1020,848M1040,842L1040,848M1060,842L1060,853.4M1080,842L1080,848M1100,842L1100,848M1120,842L1120,848M1140,842L1140,848M1160,842L1160,853.4M1180,842L1180,848M1200,842L1200,848M1220,842L1220,848M1240,842L1240,848M1260,842L1260,853.4"/>
+<path d="M810,70L810,96M810,102L810,106M810,112L810,138M810,144L810,148M810,154L810,180M810,186L810,190M810,196L810,222M810,228L810,232M810,238L810,264M810,270L810,274M810,280L810,306M810,312L810,316M810,322L810,348M810,354L810,358M810,364L810,390M810,396L810,400M810,406L810,432M810,438L810,442M810,448L810,474M810,480L810,484M810,490L810,516M810,522L810,526M810,532L810,558M810,564L810,568M810,574L810,600M810,606L810,610M810,616L810,642M810,648L810,652M810,658L810,684M810,690L810,694M810,700L810,726M810,732L810,736M810,742L810,768M810,774L810,778M810,784L810,810M810,816L810,820"/>
+<path d="M360,150L378,150M384,150L387,150M393,150L411,150M417,150L420,150M426,150L444,150M450,150L453,150M459,150L477,150M483,150L486,150M492,150L510,150M516,150L519,150M525,150L543,150M549,150L552,150M558,150L576,150M582,150L585,150M591,150L609,150M615,150L618,150M624,150L642,150M648,150L651,150M657,150L675,150M681,150L684,150M690,150L708,150M714,150L717,150M723,150L741,150M747,150L750,150M756,150L774,150M780,150L783,150M789,150L807,150M813,150L816,150M822,150L840,150M846,150L849,150M855,150L873,150M879,150L882,150M888,150L906,150M912,150L915,150M921,150L939,150M945,150L948,150M954,150L972,150M978,150L981,150M987,150L1005,150M1011,150L1014,150M1020,150L1038,150M1044,150L1047,150M1053,150L1071,150M1077,150L1080,150M1086,150L1104,150M1110,150L1113,150M1119,150L1137,150M1143,150L1146,150M1152,150L1170,150M1176,150L1179,150M1185,150L1203,150M1209,150L1212,150M1218,150L1236,150M1242,150L1245,150M1251,150L1260,150"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="360" y="160" width="900" height="638"/>
+<path d="M338,160L338,140L1282,140L1282,160Z"/>
+<path d="M348,798L348,832L1272,832L1272,798"/>
+<rect x="360" y="472" width="900" height="14"/>
+<rect x="390" y="236" width="50" height="236" rx="3"/>
+<rect x="446" y="262" width="44" height="210" rx="3"/>
+<rect x="496" y="210" width="58" height="262" rx="3"/>
+<rect x="560" y="274" width="40" height="198" rx="3"/>
+<rect x="606" y="244" width="52" height="228" rx="3"/>
+<rect x="664" y="222" width="46" height="250" rx="3"/>
+<rect x="716" y="202" width="62" height="270" rx="3"/>
+<rect x="784" y="258" width="42" height="214" rx="3"/>
+<rect x="832" y="234" width="54" height="238" rx="3"/>
+<rect x="892" y="252" width="48" height="220" rx="3"/>
+<rect x="946" y="240" width="44" height="232" rx="3"/>
+<rect x="996" y="266" width="50" height="206" rx="3"/>
+<rect x="1052" y="248" width="42" height="224" rx="3"/>
+<rect x="390" y="576" width="46" height="222" rx="3"/>
+<rect x="442" y="548" width="56" height="250" rx="3"/>
+<rect x="504" y="590" width="42" height="208" rx="3"/>
+<rect x="552" y="562" width="50" height="236" rx="3"/>
+<rect x="608" y="530" width="60" height="268" rx="3"/>
+<rect x="674" y="584" width="44" height="214" rx="3"/>
+<rect x="724" y="556" width="52" height="242" rx="3"/>
+<rect x="782" y="598" width="40" height="200" rx="3"/>
+<rect x="828" y="542" width="58" height="256" rx="3"/>
+<rect x="892" y="572" width="46" height="226" rx="3"/>
+<rect x="944" y="550" width="54" height="248" rx="3"/>
+<rect x="1004" y="586" width="42" height="212" rx="3"/>
+<rect x="96" y="590" width="196" height="242" rx="4"/>
+<line x1="86" y1="590" x2="302" y2="590"/>
+<rect x="1040" y="66" width="180" height="74" rx="3"/>
+<path d="M1032,66L1032,52L1228,52L1228,66"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="376" y1="160" x2="376" y2="798"/>
+<line x1="1244" y1="160" x2="1244" y2="798"/>
+<line x1="338" y1="148" x2="1282" y2="148"/>
+<line x1="348" y1="810" x2="1272" y2="810"/>
+<path d="M394,254L436,254M394,262L436,262M394,456L436,456"/>
+<path d="M450,280L486,280M450,288L486,288M450,456L486,456"/>
+<path d="M500,228L550,228M500,236L550,236M500,456L550,456"/>
+<path d="M564,292L596,292M564,300L596,300M564,456L596,456"/>
+<rect x="568.8" y="345.3" width="22.4" height="39.6" rx="2"/>
+<path d="M610,262L654,262M610,270L654,270M610,456L654,456"/>
+<path d="M668,240L706,240M668,248L706,248M668,456L706,456"/>
+<path d="M720,220L774,220M720,228L774,228M720,456L774,456"/>
+<path d="M788,276L822,276M788,284L822,284M788,456L822,456"/>
+<path d="M836,252L882,252M836,260L882,260M836,456L882,456"/>
+<path d="M896,270L936,270M896,278L936,278M896,456L936,456"/>
+<rect x="902.6" y="331.2" width="26.9" height="44" rx="2"/>
+<path d="M950,258L986,258M950,266L986,266M950,456L986,456"/>
+<rect x="955.7" y="323.5" width="24.6" height="46.4" rx="2"/>
+<path d="M1000,284L1042,284M1000,292L1042,292M1000,456L1042,456"/>
+<path d="M1056,266L1090,266M1056,274L1090,274M1056,456L1090,456"/>
+<rect x="1061.2" y="328.6" width="23.5" height="44.8" rx="2"/>
+<path d="M394,594L432,594M394,602L432,602M394,782L432,782"/>
+<path d="M446,566L494,566M446,574L494,574M446,782L494,782"/>
+<path d="M508,608L542,608M508,616L542,616M508,782L542,782"/>
+<rect x="513.2" y="664.9" width="23.5" height="41.6" rx="2"/>
+<path d="M556,580L598,580M556,588L598,588M556,782L598,782"/>
+<path d="M612,548L664,548M612,556L664,556M612,782L664,782"/>
+<rect x="621.2" y="626.5" width="33.6" height="53.6" rx="2"/>
+<path d="M678,602L714,602M678,610L714,610M678,782L714,782"/>
+<path d="M728,574L772,574M728,582L772,582M728,782L772,782"/>
+<rect x="735.4" y="643.1" width="29.1" height="48.4" rx="2"/>
+<path d="M786,616L818,616M786,624L818,624M786,782L818,782"/>
+<path d="M832,560L882,560M832,568L882,568M832,782L882,782"/>
+<rect x="840.8" y="634.2" width="32.5" height="51.2" rx="2"/>
+<path d="M896,590L934,590M896,598L934,598M896,782L934,782"/>
+<rect x="902.1" y="653.4" width="25.8" height="45.2" rx="2"/>
+<path d="M948,568L994,568M948,576L994,576M948,782L994,782"/>
+<rect x="955.9" y="639.3" width="30.2" height="49.6" rx="2"/>
+<path d="M1008,604L1042,604M1008,612L1042,612M1008,782L1042,782"/>
+<path d="M1056,798L1056,678L1068,678L1068,786L1122,786L1122,798"/>
+<rect x="112" y="606" width="72" height="40" rx="3"/>
+<rect x="138" y="615" width="20" height="9" rx="1.5"/>
+<line x1="142" y1="634" x2="154" y2="634"/>
+<rect x="198" y="606" width="72" height="40" rx="3"/>
+<rect x="224" y="615" width="20" height="9" rx="1.5"/>
+<line x1="228" y1="634" x2="240" y2="634"/>
+<rect x="112" y="660" width="72" height="40" rx="3"/>
+<rect x="138" y="669" width="20" height="9" rx="1.5"/>
+<line x1="142" y1="688" x2="154" y2="688"/>
+<rect x="198" y="660" width="72" height="40" rx="3"/>
+<rect x="224" y="669" width="20" height="9" rx="1.5"/>
+<line x1="228" y1="688" x2="240" y2="688"/>
+<rect x="112" y="714" width="72" height="40" rx="3"/>
+<rect x="138" y="723" width="20" height="9" rx="1.5"/>
+<line x1="142" y1="742" x2="154" y2="742"/>
+<rect x="198" y="714" width="72" height="40" rx="3"/>
+<rect x="224" y="723" width="20" height="9" rx="1.5"/>
+<line x1="228" y1="742" x2="240" y2="742"/>
+<rect x="112" y="768" width="72" height="40" rx="3"/>
+<rect x="138" y="777" width="20" height="9" rx="1.5"/>
+<line x1="142" y1="796" x2="154" y2="796"/>
+<rect x="198" y="768" width="72" height="40" rx="3"/>
+<rect x="224" y="777" width="20" height="9" rx="1.5"/>
+<line x1="228" y1="796" x2="240" y2="796"/>
+<path d="M150,590L158,532L226,532L236,546L232,590"/>
+<path d="M166,550L218,550M164,562L214,562M162,574L200,574"/>
+<rect x="1098" y="88" width="64" height="30" rx="2"/>
+<line x1="1108" y1="103" x2="1152" y2="103"/>
+<line x1="1054" y1="74" x2="1054" y2="132"/>
+<line x1="1206" y1="74" x2="1206" y2="132"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1100" y="172" width="66" height="300" rx="3"/>
+<path d="M1104,190L1162,190M1104,198L1162,198M1104,456L1162,456"/>
+<path d="M1170,242L1320,242L1320,304L1356,304"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text transform="translate(421,446) rotate(-90)" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">acme/tool</text>
+<text transform="translate(531,446) rotate(-90)" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">stranger/code</text>
+<text transform="translate(638,446) rotate(-90)" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">acme/docs</text>
+<text transform="translate(753,446) rotate(-90)" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">acme/lean</text>
+<text transform="translate(865,446) rotate(-90)" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">acme/big</text>
+<text transform="translate(1027,446) rotate(-90)" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">acme/ci</text>
+<text transform="translate(1139,448) rotate(-90)" font-size="17" letter-spacing="0.4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">google-research/timesfm</text>
+<text transform="translate(476,772) rotate(-90)" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">acme/leaky</text>
+<text transform="translate(583,772) rotate(-90)" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">acme/core</text>
+<text transform="translate(702,772) rotate(-90)" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">acme/fsl</text>
+<text x="194" y="478" text-anchor="middle" font-size="26" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">main</text>
+<text x="194" y="510" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the tool and the index</text>
+<text x="1250" y="96" text-anchor="start" font-size="26" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">attic</text>
+<text x="1250" y="128" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the retired</text>
+<text x="80" y="196" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE REPOSITORY</text>
+<text x="80" y="236" text-anchor="start" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">quirq-ai/library</text>
+<text x="80" y="318" text-anchor="start" font-size="16" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXAMPLE NAMES</text>
+<text x="80" y="346" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the README's and the tests'</text>
+</g>
+<g class="K K-one" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="1366" y="300" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE BRANCH</text>
+<text stroke="none" x="1366" y="334" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">per GitHub project,</text>
+<text stroke="none" x="1366" y="362" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">named owner/repo</text>
+</g>
+</svg>

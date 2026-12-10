@@ -1,0 +1,20 @@
+{
+  "file": "innernet.mp3",
+  "title": "The Innernet field guide score",
+  "about": "One 2:49 cinematic ambient underscore, instrumental only: felt piano, warm pads and strings, D major moving to B minor for the night and back, about 68 BPM. Composed with ElevenLabs music_v2_5 (song 52SN5hvnyRFn33KrVXru) for the Innernet field guide film from references/examples/innernet/music-plan.mjs, raw render before any carve. Every section is one chunk of that plan, so sections join cleanly in any order: same key family, same instruments, same tempo.",
+  "source": "quirq-ai/innernet film/assets/audio/music/bed-raw.mp3 at e4f57ea681350a4167024873d5c8c3ddd545992b",
+  "sections": {
+    "open": { "start": 0, "end": 15.282, "gain": 10, "align": "start", "loop": true, "use": "the open: felt piano, warm analog pads, dawn light, hopeful, calm, sparse (arrives about 15 dB under the body, so it carries +10 dB)" },
+    "rise": { "start": 15.282, "end": 19.682, "gain": 0, "align": "end", "loop": false, "use": "a turn into a chapter: a slow rising swell, legato strings bloom in, then settle" },
+    "pulse": { "start": 19.682, "end": 51.197, "gain": 0, "align": "start", "loop": true, "use": "a chapter body: gentle forward pulse, soft low felt piano arpeggio, a sense of wonder, room for a narrator" },
+    "shelter": { "start": 51.197, "end": 62.481, "gain": 0, "align": "start", "loop": true, "use": "an intimate beat (Innernet's privacy beat): just felt piano and a warm low pad, quiet, close, reassuring" },
+    "pulse-2": { "start": 62.481, "end": 81.567, "gain": 0, "align": "start", "loop": true, "use": "a chapter body, after the intimate beat: the pulse returns, curious wonder, strings and felt piano" },
+    "lift": { "start": 81.567, "end": 85.967, "gain": 0, "align": "end", "loop": false, "use": "a lighter turn: a gentle swell, plucked strings bloom in, lifting, then settle" },
+    "pluck": { "start": 85.967, "end": 120.235, "gain": 0, "align": "start", "loop": true, "use": "a lighter chapter body: plucked textures, soft pizzicato, airy pads, playful but calm (how-to and hands-on chapters)" },
+    "dusk": { "start": 120.235, "end": 124.635, "gain": 0, "align": "end", "loop": false, "use": "a turn into a darker chapter: a slow swell sinking, low cello enters, moving to B minor" },
+    "night": { "start": 124.635, "end": 144.643, "gain": 0, "align": "start", "loop": true, "use": "a reflective chapter body: deep warm pads, low solo cello, slow and still (internals, limits, what is next)" },
+    "predawn": { "start": 144.643, "end": 156.017, "gain": 0, "align": "end", "loop": false, "use": "a build toward the close: cello and pads rising, anticipation, gradual crescendo" },
+    "dawn": { "start": 156.017, "end": 165.137, "gain": 0, "align": "end", "loop": false, "use": "the close: the opening theme returns, full warm swell, strings and felt piano together" },
+    "resolve": { "start": 165.137, "end": 168.837, "gain": 6, "align": "end", "loop": false, "use": "the last seconds: a final sustained D major chord that rings out (dies early in the raw render, so it carries +6 dB)" }
+  }
+}
