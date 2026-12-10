@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="elements" aria-label="Two numbers per planet: its longitude at J2000.0 and how far it moves a day">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M210,480L236,480M242,480L246,480M252,480L278,480M284,480L288,480M294,480L320,480M326,480L330,480M336,480L362,480M368,480L372,480M378,480L404,480M410,480L414,480M420,480L446,480M452,480L456,480M462,480L488,480M494,480L498,480M504,480L530,480M536,480L540,480M546,480L572,480M578,480L582,480M588,480L614,480M620,480L624,480M630,480L656,480M662,480L666,480M672,480L698,480M704,480L708,480M714,480L740,480M746,480L750,480M756,480L782,480M788,480L792,480M798,480L824,480M830,480L834,480M840,480L866,480M872,480L876,480M882,480L908,480M914,480L918,480M924,480L950,480M956,480L960,480M966,480L992,480M998,480L1002,480M1008,480L1020,480"/>
+<path d="M610,80L610,106M610,112L610,116M610,122L610,148M610,154L610,158M610,164L610,190M610,196L610,200M610,206L610,232M610,238L610,242M610,248L610,274M610,280L610,284M610,290L610,316M610,322L610,326M610,332L610,358M610,364L610,368M610,374L610,400M610,406L610,410M610,416L610,442M610,448L610,452M610,458L610,484M610,490L610,494M610,500L610,526M610,532L610,536M610,542L610,568M610,574L610,578M610,584L610,610M610,616L610,620M610,626L610,652M610,658L610,662M610,668L610,694M610,700L610,704M610,710L610,736M610,742L610,746M610,752L610,778M610,784L610,788M610,794L610,820M610,826L610,830M610,836L610,862M610,868L610,872M610,878L610,880"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="610" cy="480" r="13"/>
+<circle cx="610" cy="480" r="53.6"/>
+<circle cx="610" cy="480" r="71"/>
+<circle cx="610" cy="480" r="82.2"/>
+<circle cx="610" cy="480" r="99.3"/>
+<circle cx="610" cy="480" r="172.6"/>
+<circle cx="610" cy="480" r="226.7"/>
+<circle cx="610" cy="480" r="310.5"/>
+<circle cx="610" cy="480" r="380"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="610" cy="480" r="5"/>
+<line x1="990" y1="480" x2="1002" y2="480"/>
+<line x1="939.1" y1="290" x2="949.5" y2="284"/>
+<line x1="800" y1="150.9" x2="806" y2="140.5"/>
+<line x1="610" y1="100" x2="610" y2="88"/>
+<line x1="420" y1="150.9" x2="414" y2="140.5"/>
+<line x1="280.9" y1="290" x2="270.5" y2="284"/>
+<line x1="230" y1="480" x2="218" y2="480"/>
+<line x1="280.9" y1="670" x2="270.5" y2="676"/>
+<line x1="420" y1="809.1" x2="414" y2="819.5"/>
+<line x1="610" y1="860" x2="610" y2="872"/>
+<line x1="800" y1="809.1" x2="806" y2="819.5"/>
+<line x1="939.1" y1="670" x2="949.5" y2="676"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M756.2,286.3L751.1,282.6L745.9,278.9L740.5,275.5L735.1,272.1L729.7,268.9L724.1,265.8L718.4,262.9L712.7,260.2L706.9,257.5L701.1,255.1L695.2,252.8L689.2,250.6L683.2,248.6L677.1,246.8L670.9,245.1L664.8,243.6L658.6,242.3L652.3,241.1L646.1,240L639.8,239.2L633.5,238.5L627.1,237.9L620.8,237.6L614.4,237.4L608.1,237.4L601.7,237.5L595.4,237.8L589,238.3L582.7,238.9L576.4,239.7L570.1,240.6L563.9,241.8L557.7,243.1L551.5,244.5L545.3,246.1L539.2,247.9L533.2,249.8L527.2,251.9L521.2,254.2L515.4,256.6L509.5,259.1L503.8,261.8L498.1,264.7L492.5,267.7L487,270.8L481.6,274.1L476.2,277.5L471,281.1L465.8,284.8L460.8,288.7L455.8,292.6L451,296.7L446.2,301L441.6,305.3L437.1,309.8L432.7,314.4L428.4,319.1L424.2,323.9L420.2,328.8L416.3,333.8L412.6,338.9L408.9,344.1L405.5,349.5L402.1,354.9L398.9,360.3L395.8,365.9L392.9,371.6L390.2,377.3L387.5,383.1L385.1,388.9L382.8,394.8L380.6,400.8L378.6,406.8L376.8,412.9L375.1,419.1L373.6,425.2L372.3,431.4L371.1,437.7L370,443.9L369.2,450.2L368.5,456.5L367.9,462.9L367.6,469.2L367.4,475.6L367.4,481.9L367.5,488.3L367.8,494.6L368.3,501L368.9,507.3L369.7,513.6L370.6,519.9L371.8,526.1L373.1,532.3L374.5,538.5L376.1,544.7L377.9,550.8L379.8,556.8L381.9,562.8L384.2,568.8L386.6,574.6L389.1,580.5L391.8,586.2L394.7,591.9L397.7,597.5L400.8,603L404.1,608.4L407.5,613.8L411.1,619L414.8,624.2L418.7,629.2L422.6,634.2L426.7,639L431,643.8L435.3,648.4L439.8,652.9L444.4,657.3L449.1,661.6L453.9,665.8L458.8,669.8L463.8,673.7L468.9,677.4L474.1,681.1L479.5,684.5L484.9,687.9L490.3,691.1L495.9,694.2L501.6,697.1L507.3,699.8L513.1,702.5L518.9,704.9L524.8,707.2L530.8,709.4L536.8,711.4L542.9,713.2L549.1,714.9L555.2,716.4L561.4,717.7L567.7,718.9L573.9,720L580.2,720.8L586.5,721.5L592.9,722.1L599.2,722.4L605.6,722.6L611.9,722.6L618.3,722.5L624.6,722.2L631,721.7L637.3,721.1L643.6,720.3L649.9,719.4L656.1,718.2L662.3,716.9L668.5,715.5L674.7,713.9L680.8,712.1L686.8,710.2L692.8,708.1L698.8,705.8L704.6,703.4L710.5,700.9L716.2,698.2L721.9,695.3L727.5,692.3L733,689.2L738.4,685.9L743.8,682.5L749,678.9L754.2,675.2L759.2,671.3L764.2,667.4L769,663.3L773.8,659L778.4,654.7L782.9,650.2L787.3,645.6L791.6,640.9L795.8,636.1L799.8,631.2L803.7,626.2L807.4,621.1L811.1,615.9L814.5,610.5L817.9,605.1L821.1,599.7L824.2,594.1L827.1,588.4L829.8,582.7L832.5,576.9L834.9,571.1L837.2,565.2L839.4,559.2L841.4,553.2L843.2,547.1L844.9,540.9L846.4,534.8L847.7,528.6L848.9,522.3L850,516.1L850.8,509.8L851.5,503.5L852.1,497.1L852.4,490.8L852.6,484.4L852.6,478.1L852.5,471.7L852.2,465.4L851.7,459L851.1,452.7L850.3,446.4L849.4,440.1L848.2,433.9L846.9,427.7L845.5,421.5L843.9,415.3L842.1,409.2"/>
+<path d="M842,408.9M849.7,419.4L842,408.9L841.2,421.9"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="1014" y="510" text-anchor="end" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0°</text>
+<text x="610" y="288" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SATURN</text>
+<text x="610" y="684" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">n · t = 329.1°</text>
+<text x="1062" y="812" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Saturn since J2000: 0.91 of a lap</text>
+</g>
+<g class="K K-epoch t-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="593.7" cy="531" r="7"/>
+<circle cx="539" cy="482.5" r="7"/>
+<circle cx="595.2" cy="399.2" r="7"/>
+<circle cx="709" cy="487.9" r="7"/>
+<circle cx="752.4" cy="382.5" r="7"/>
+<circle cx="755.8" cy="306.5" r="7"/>
+<circle cx="822.7" cy="706.2" r="7"/>
+<circle cx="827.3" cy="791.7" r="7"/>
+<circle cx="1072" cy="124" r="7"/>
+<g class="K-lbl" stroke="none"><text x="1092" y="131" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">J2000.0 · 1 JAN 2000 · 12:00 UTC</text></g>
+</g>
+<g class="K K-table t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1062" y1="246" x2="1530" y2="246"/>
+<line x1="1062" y1="297" x2="1530" y2="297"/>
+<line x1="1062" y1="341" x2="1530" y2="341"/>
+<line x1="1062" y1="385" x2="1530" y2="385"/>
+<line x1="1062" y1="429" x2="1530" y2="429"/>
+<line x1="1062" y1="473" x2="1530" y2="473"/>
+<line x1="1062" y1="517" x2="1530" y2="517"/>
+<line x1="1062" y1="561" x2="1530" y2="561"/>
+<g class="K-lbl" stroke="none"><text x="1062" y="232" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PLANET</text><text x="1330" y="232" text-anchor="end" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">L0</text><text x="1530" y="232" text-anchor="end" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">n / DAY</text><text x="1062" y="282" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MERCURY</text><text x="1330" y="282" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">252.2503°</text><text x="1530" y="282" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4.0923388°</text><text x="1062" y="326" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VENUS</text><text x="1330" y="326" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">181.9798°</text><text x="1530" y="326" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1.6021305°</text><text x="1062" y="370" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EARTH</text><text x="1330" y="370" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100.4644°</text><text x="1530" y="370" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.9856091°</text><text x="1062" y="414" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MARS</text><text x="1330" y="414" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">355.4533°</text><text x="1530" y="414" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.5240207°</text><text x="1062" y="458" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">JUPITER</text><text x="1330" y="458" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">34.3964°</text><text x="1530" y="458" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.0830853°</text><text x="1062" y="502" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SATURN</text><text x="1330" y="502" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">49.9542°</text><text x="1530" y="502" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.0334441°</text><text x="1062" y="546" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">URANUS</text><text x="1330" y="546" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">313.2381°</text><text x="1530" y="546" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.0117313°</text><text x="1062" y="590" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NEPTUNE</text><text x="1330" y="590" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">304.8800°</text><text x="1530" y="590" text-anchor="end" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.0059811°</text><text x="1062" y="636" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Earth: the Sun's longitude + 180°</text><text x="1062" y="726" text-anchor="start" font-size="60" class="display" font-family="Instrument Serif, serif" fill="currentColor">L = L0 + n · t</text><text x="1062" y="770" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">t = days since J2000.0</text></g>
+</g>
+<g class="K K-l0 t-acc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="610" y1="480" x2="755.8" y2="306.5"/>
+<path d="M868,480L867.9,473.2L867.6,466.5L867.2,459.8L866.6,453L865.8,446.3L864.8,439.6L863.7,433L862.4,426.4L860.9,419.8L859.2,413.2L857.4,406.7L855.4,400.3L853.2,393.9L850.9,387.5L848.4,381.3L845.7,375.1L842.9,368.9L839.9,362.9L836.7,356.9L833.4,351L830,345.2L826.4,339.5L822.6,333.9L818.7,328.4L814.7,322.9L810.5,317.6L806.2,312.4L801.7,307.4L797.1,302.4L792.4,297.6L787.6,292.9L782.6,288.3L777.6,283.8"/>
+<g class="K-lbl" stroke="none"><text x="849.1" y="337.6" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">L0</text></g>
+</g>
+<g class="K K-today t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="559.5" cy="497.9" r="6.5"/>
+<path d="M553.1,496.9L558.4,491.5M553.3,500L561.6,491.8M554.6,502.2L563.7,493M556.4,503.7L565.2,494.9M559.1,504.4L566,497.5"/>
+<circle cx="589.9" cy="411.9" r="6.5"/>
+<path d="M583.5,410.8L588.8,405.5M583.8,414L592,405.7M585,416.1L594.1,407M586.9,417.6L595.7,408.9M589.5,418.4L596.4,411.5"/>
+<circle cx="626.9" cy="399.6" r="6.5"/>
+<path d="M620.5,398.5L625.8,393.2M620.8,401.7L629,393.4M622,403.8L631.2,394.7M623.9,405.3L632.7,396.6M626.5,406.1L633.4,399.2"/>
+<circle cx="573.4" cy="387.7" r="6.5"/>
+<path d="M567,386.6L572.3,381.3M567.2,389.8L575.4,381.5M568.4,391.9L577.6,382.8M570.3,393.4L579.1,384.6M573,394.2L579.9,387.3"/>
+<circle cx="494.7" cy="351.6" r="6.5"/>
+<path d="M488.3,350.5L493.6,345.2M488.5,353.7L496.8,345.5M489.8,355.8L498.9,346.7M491.6,357.4L500.4,348.6M494.3,358.1L501.2,351.2"/>
+<circle cx="824.3" cy="406.1" r="6.5"/>
+<path d="M817.9,405L823.2,399.7M818.1,408.1L826.3,399.9M819.3,410.3L828.5,401.1M821.2,411.8L830,403M823.9,412.6L830.8,405.7"/>
+<circle cx="722.9" cy="190.8" r="6.5"/>
+<path d="M716.5,189.7L721.8,184.4M716.8,192.9L725,184.6M718,195L727.2,185.9M719.9,196.5L728.7,187.7M722.5,197.3L729.4,190.4"/>
+<circle cx="989.2" cy="455.3" r="6.5"/>
+<path d="M982.8,454.2L988.1,448.9M983,457.3L991.3,449.1M984.3,459.5L993.4,450.3M986.1,461L994.9,452.2M988.8,461.8L995.7,454.9"/>
+<circle cx="1072" cy="164" r="6.5"/>
+<path d="M1065.6,162.9L1070.9,157.6M1065.8,166.1L1074.1,157.8M1067.1,168.2L1076.2,159.1M1068.9,169.7L1077.7,160.9M1071.6,170.5L1078.5,163.6"/>
+<g class="K-lbl" stroke="none"><text x="1092" y="171" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">10 DEC 2026 · DAY 9,839</text></g>
+</g>
+</svg>
