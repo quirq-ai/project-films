@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="keys" aria-label="Why not a token: a long-lived token is refused at Remote Control; the container runs a full sign-in instead and takes the code back">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60,240L86,240M92,240L96,240M102,240L128,240M134,240L138,240M144,240L170,240M176,240L180,240M186,240L212,240M218,240L222,240M228,240L254,240M260,240L264,240M270,240L296,240M302,240L306,240M312,240L338,240M344,240L348,240M354,240L380,240M386,240L390,240M396,240L422,240M428,240L432,240M438,240L464,240M470,240L474,240M480,240L506,240M512,240L516,240M522,240L548,240M554,240L558,240M564,240L590,240M596,240L600,240M606,240L632,240M638,240L642,240M648,240L674,240M680,240L684,240M690,240L716,240M722,240L726,240M732,240L758,240M764,240L768,240M774,240L800,240M806,240L810,240M816,240L842,240M848,240L852,240M858,240L884,240M890,240L894,240M900,240L926,240M932,240L936,240M942,240L968,240M974,240L978,240M984,240L1010,240M1016,240L1020,240M1026,240L1052,240M1058,240L1062,240M1068,240L1094,240M1100,240L1104,240M1110,240L1136,240M1142,240L1146,240M1152,240L1178,240M1184,240L1188,240M1194,240L1220,240M1226,240L1230,240M1236,240L1262,240M1268,240L1272,240M1278,240L1304,240M1310,240L1314,240M1320,240L1346,240M1352,240L1356,240M1362,240L1388,240M1394,240L1398,240M1404,240L1430,240M1436,240L1440,240M1446,240L1472,240M1478,240L1482,240M1488,240L1514,240M1520,240L1524,240M1530,240L1556,240"/>
+<path d="M60,690L86,690M92,690L96,690M102,690L128,690M134,690L138,690M144,690L170,690M176,690L180,690M186,690L212,690M218,690L222,690M228,690L254,690M260,690L264,690M270,690L296,690M302,690L306,690M312,690L338,690M344,690L348,690M354,690L380,690M386,690L390,690M396,690L422,690M428,690L432,690M438,690L464,690M470,690L474,690M480,690L506,690M512,690L516,690M522,690L548,690M554,690L558,690M564,690L590,690M596,690L600,690M606,690L632,690M638,690L642,690M648,690L674,690M680,690L684,690M690,690L716,690M722,690L726,690M732,690L758,690M764,690L768,690M774,690L800,690M806,690L810,690M816,690L842,690M848,690L852,690M858,690L884,690M890,690L894,690M900,690L926,690M932,690L936,690M942,690L968,690M974,690L978,690M984,690L1010,690M1016,690L1020,690M1026,690L1052,690M1058,690L1062,690M1068,690L1094,690M1100,690L1104,690M1110,690L1136,690M1142,690L1146,690M1152,690L1178,690M1184,690L1188,690M1194,690L1220,690M1226,690L1230,690M1236,690L1262,690M1268,690L1272,690M1278,690L1304,690M1310,690L1314,690M1320,690L1346,690M1352,690L1356,690M1362,690L1388,690M1394,690L1398,690M1404,690L1430,690M1436,690L1440,690M1446,690L1472,690M1478,690L1482,690M1488,690L1514,690M1520,690L1524,690M1530,690L1556,690"/>
+<path d="M1265,142L1265,168M1265,174L1265,178M1265,184L1265,210M1265,216L1265,220M1265,226L1265,252M1265,258L1265,262M1265,268L1265,294M1265,300L1265,304M1265,310L1265,336M1265,342L1265,346M1265,352L1265,378M1265,384L1265,388M1265,394L1265,420M1265,426L1265,430M1265,436L1265,462M1265,468L1265,472M1265,478L1265,504M1265,510L1265,514M1265,520L1265,546M1265,552L1265,556M1265,562L1265,588M1265,594L1265,598M1265,604L1265,630M1265,636L1265,640M1265,646L1265,672M1265,678L1265,682M1265,688L1265,714M1265,720L1265,724M1265,730L1265,756M1265,762L1265,766M1265,772L1265,798M1265,804L1265,808M1265,814L1265,830"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1265" y1="150" x2="1265" y2="642"/>
+<line x1="1265" y1="738" x2="1265" y2="810"/>
+<line x1="1239" y1="150" x2="1291" y2="150"/>
+<line x1="1239" y1="810" x2="1291" y2="810"/>
+<rect x="90" y="590" width="250" height="190" rx="4"/>
+<line x1="90" y1="610" x2="340" y2="610"/>
+<line x1="90" y1="760" x2="340" y2="760"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1249,199.7L1252.7,196M1249,209.6L1262.6,196M1249,219.5L1272.5,196M1249,229.4L1281,197.4M1249,239.3L1281,207.3M1249,249.2L1281,217.2M1249,259.1L1281,227.1M1249,269L1281,237M1249,278.9L1281,246.9M1253.8,284L1281,256.8M1263.7,284L1281,266.7M1273.6,284L1281,276.6"/>
+<line x1="1249" y1="196" x2="1249" y2="284"/>
+<line x1="1281" y1="196" x2="1281" y2="284"/>
+<line x1="114" y1="618" x2="114" y2="752"/>
+<line x1="132" y1="618" x2="132" y2="752"/>
+<line x1="150" y1="618" x2="150" y2="752"/>
+<line x1="168" y1="618" x2="168" y2="752"/>
+<line x1="186" y1="618" x2="186" y2="752"/>
+<line x1="204" y1="618" x2="204" y2="752"/>
+<line x1="222" y1="618" x2="222" y2="752"/>
+<line x1="240" y1="618" x2="240" y2="752"/>
+<line x1="258" y1="618" x2="258" y2="752"/>
+<line x1="276" y1="618" x2="276" y2="752"/>
+<line x1="294" y1="618" x2="294" y2="752"/>
+<line x1="312" y1="618" x2="312" y2="752"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="1265" y="124" text-anchor="middle" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REMOTE CONTROL</text>
+<text x="215" y="570" text-anchor="middle" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE CONTAINER</text>
+<text x="215" y="820" text-anchor="middle" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">claude auth login</text>
+</g>
+<g class="K K-tk" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="150" cy="240" r="34"/>
+<circle cx="150" cy="240" r="11"/>
+<path d="M184,240L330,240M296,240L296,266M316,240L316,260"/>
+<text x="160" y="312" text-anchor="middle" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">claude setup-token</text>
+<path d="M350,240L392,240M381.7,243.8L392,240L381.7,236.2"/>
+<rect x="400" y="210" width="480" height="60" rx="30"/>
+<text x="640" y="248" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLAUDE_CODE_OAUTH_TOKEN</text>
+<text x="640" y="312" text-anchor="middle" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">inference-only</text>
+<path d="M888,240L1241,240M1229.7,244.1L1241,240L1229.7,235.9"/>
+</g>
+<g class="K K-rf" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1299,210L1347,258M1347,210L1299,258"/>
+<text x="1369" y="242" text-anchor="start" font-size="24" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REFUSED</text>
+</g>
+<g class="K K-si" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="520" y="410" width="360" height="170" rx="10"/>
+<line x1="520" y1="448" x2="880" y2="448"/>
+<circle cx="540" cy="429" r="4.5"/>
+<circle cx="556" cy="429" r="4.5"/>
+<circle cx="572" cy="429" r="4.5"/>
+<rect x="610" y="492" width="180" height="48" rx="24"/>
+<text x="700" y="523" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SIGN IN</text>
+<text x="700" y="390" text-anchor="middle" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">your Claude subscription</text>
+</g>
+<g class="K K-lg" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M346,620Q430,480 510,480M498.5,483.5L510,480L498.9,475.3"/>
+</g>
+<g class="K K-cd" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M640,588Q560,642 350,640M360.9,635L350,640L361.6,643.2"/>
+<text x="670" y="654" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the code, back</text>
+</g>
+<g class="K K-go" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M346,720L1291,720M1278.8,724.5L1291,720L1278.8,715.5"/>
+</g>
+<g class="K K-fs" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="774" text-anchor="middle" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a full sign-in</text>
+</g>
+<g class="K K-ok" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1303" y="668" width="252" height="104" rx="12"/>
+<text x="1429" y="710" text-anchor="middle" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">claude</text>
+<text x="1429" y="740" text-anchor="middle" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">remote-control</text>
+</g>
+</svg>

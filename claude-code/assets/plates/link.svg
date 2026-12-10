@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="link" aria-label="The CONNECT link: the address is sent, the token after the # never is">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M60,191L86,191M92,191L96,191M102,191L128,191M134,191L138,191M144,191L170,191"/>
+<path d="M1426.8,191L1452.8,191M1458.8,191L1462.8,191M1468.8,191L1494.8,191M1500.8,191L1504.8,191M1510.8,191L1536.8,191"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="193.2" y="146" width="1213.6" height="90" rx="45"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="249.2" y="210" font-size="54" letter-spacing="0" class="mono url" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">http://localhost:8080/connect</text>
+</g>
+<g class="K K-tok" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="1188.8" y="210" font-size="54" letter-spacing="0" class="mono url" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">#c4o…</text>
+</g>
+<g class="K K-ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M251.2,250L251.2,262L1182.8,262L1182.8,250"/>
+<text x="719" y="312" text-anchor="middle" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">sent in the request</text>
+</g>
+<g class="K K-bb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1192.8,250L1192.8,262L1348.8,262L1348.8,250"/>
+<text x="1269.8" y="312" text-anchor="middle" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">never sent</text>
+</g>
+<g class="K K-rq" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M719,334L719,382M714.9,370.7L719,382L723.1,370.7"/>
+<rect x="569" y="390" width="300" height="70" rx="12"/>
+<text x="719.0" y="436" text-anchor="middle" font-size="30" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET /connect</text>
+</g>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="path" aria-label="The Remote Control path: the container runs claude remote-control --name film-demo, and the session is picked by name in claude.ai/code or the Claude app">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,610L66,610M72,610L76,610M82,610L108,610M114,610L118,610M124,610L150,610M156,610L160,610M166,610L192,610M198,610L202,610M208,610L234,610M240,610L244,610M250,610L276,610M282,610L286,610M292,610L318,610M324,610L328,610M334,610L360,610M366,610L370,610M376,610L402,610M408,610L412,610M418,610L444,610M450,610L454,610M460,610L486,610M492,610L496,610M502,610L528,610M534,610L538,610M544,610L570,610M576,610L580,610M586,610L612,610M618,610L622,610M628,610L654,610M660,610L664,610M670,610L696,610M702,610L706,610M712,610L738,610M744,610L748,610M754,610L780,610M786,610L790,610M796,610L822,610M828,610L832,610M838,610L864,610M870,610L874,610M880,610L906,610M912,610L916,610M922,610L948,610M954,610L958,610M964,610L990,610M996,610L1000,610M1006,610L1032,610M1038,610L1042,610M1048,610L1074,610M1080,610L1084,610M1090,610L1116,610M1122,610L1126,610M1132,610L1158,610M1164,610L1168,610M1174,610L1200,610M1206,610L1210,610M1216,610L1242,610M1248,610L1252,610M1258,610L1284,610M1290,610L1294,610M1300,610L1326,610M1332,610L1336,610M1342,610L1368,610M1374,610L1378,610M1384,610L1410,610M1416,610L1420,610M1426,610L1452,610M1458,610L1462,610M1468,610L1494,610M1500,610L1504,610M1510,610L1536,610M1542,610L1546,610M1552,610L1560,610"/>
+<path d="M310,440L310,466M310,472L310,476M310,482L310,508M310,514L310,518M310,524L310,550M310,556L310,560M310,566L310,592M310,598L310,602M310,608L310,634M310,640L310,644M310,650L310,676M310,682L310,686M310,692L310,718M310,724L310,728M310,734L310,760M310,766L310,770M310,776L310,800"/>
+<path d="M70,790L70,801.4M90,790L90,796M110,790L110,796M130,790L130,796M150,790L150,801.4M170,790L170,796M190,790L190,796M210,790L210,796M230,790L230,801.4M250,790L250,796M270,790L270,796M290,790L290,796M310,790L310,801.4M330,790L330,796M350,790L350,796M370,790L370,796M390,790L390,801.4M410,790L410,796M430,790L430,796M450,790L450,796M470,790L470,801.4M490,790L490,796M510,790L510,796M530,790L530,796M550,790L550,801.4"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="500" width="480" height="220" rx="4"/>
+<line x1="70" y1="522" x2="550" y2="522"/>
+<line x1="70" y1="698" x2="550" y2="698"/>
+<rect x="70" y="500" width="30" height="22" rx="2"/>
+<rect x="520" y="500" width="30" height="22" rx="2"/>
+<rect x="70" y="698" width="30" height="22" rx="2"/>
+<rect x="520" y="698" width="30" height="22" rx="2"/>
+<rect x="120" y="540" width="380" height="140" rx="3"/>
+<line x1="40" y1="720" x2="640" y2="720"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="110" y1="530" x2="110" y2="690"/>
+<line x1="130" y1="530" x2="130" y2="532"/>
+<line x1="130" y1="688" x2="130" y2="690"/>
+<line x1="150" y1="530" x2="150" y2="532"/>
+<line x1="150" y1="688" x2="150" y2="690"/>
+<line x1="170" y1="530" x2="170" y2="532"/>
+<line x1="170" y1="688" x2="170" y2="690"/>
+<line x1="190" y1="530" x2="190" y2="532"/>
+<line x1="190" y1="688" x2="190" y2="690"/>
+<line x1="210" y1="530" x2="210" y2="532"/>
+<line x1="210" y1="688" x2="210" y2="690"/>
+<line x1="230" y1="530" x2="230" y2="532"/>
+<line x1="230" y1="688" x2="230" y2="690"/>
+<line x1="250" y1="530" x2="250" y2="532"/>
+<line x1="250" y1="688" x2="250" y2="690"/>
+<line x1="270" y1="530" x2="270" y2="532"/>
+<line x1="270" y1="688" x2="270" y2="690"/>
+<line x1="290" y1="530" x2="290" y2="532"/>
+<line x1="290" y1="688" x2="290" y2="690"/>
+<line x1="310" y1="530" x2="310" y2="532"/>
+<line x1="310" y1="688" x2="310" y2="690"/>
+<line x1="330" y1="530" x2="330" y2="532"/>
+<line x1="330" y1="688" x2="330" y2="690"/>
+<line x1="350" y1="530" x2="350" y2="532"/>
+<line x1="350" y1="688" x2="350" y2="690"/>
+<line x1="370" y1="530" x2="370" y2="532"/>
+<line x1="370" y1="688" x2="370" y2="690"/>
+<line x1="390" y1="530" x2="390" y2="532"/>
+<line x1="390" y1="688" x2="390" y2="690"/>
+<line x1="410" y1="530" x2="410" y2="532"/>
+<line x1="410" y1="688" x2="410" y2="690"/>
+<line x1="430" y1="530" x2="430" y2="532"/>
+<line x1="430" y1="688" x2="430" y2="690"/>
+<line x1="450" y1="530" x2="450" y2="532"/>
+<line x1="450" y1="688" x2="450" y2="690"/>
+<line x1="470" y1="530" x2="470" y2="532"/>
+<line x1="470" y1="688" x2="470" y2="690"/>
+<line x1="490" y1="530" x2="490" y2="532"/>
+<line x1="490" y1="688" x2="490" y2="690"/>
+<line x1="510" y1="530" x2="510" y2="690"/>
+<rect x="136" y="554" width="348" height="112" rx="6"/>
+<line x1="136" y1="578" x2="484" y2="578"/>
+<circle cx="152" cy="566" r="3.5"/>
+<circle cx="166" cy="566" r="3.5"/>
+<circle cx="180" cy="566" r="3.5"/>
+<path d="M52,722L40,738M70,722L58,738M88,722L76,738M106,722L94,738M124,722L112,738M142,722L130,738M160,722L148,738M178,722L166,738M196,722L184,738M214,722L202,738M232,722L220,738M250,722L238,738M268,722L256,738M286,722L274,738M304,722L292,738M322,722L310,738M340,722L328,738M358,722L346,738M376,722L364,738M394,722L382,738M412,722L400,738M430,722L418,738M448,722L436,738M466,722L454,738M484,722L472,738M502,722L490,738M520,722L508,738M538,722L526,738M556,722L544,738M574,722L562,738M592,722L580,738M610,722L598,738M628,722L616,738"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="310" y="478" text-anchor="middle" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE CONTAINER</text>
+<text x="156" y="616" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$ claude remote-control</text>
+<text x="206.4" y="646" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">--name</text>
+</g>
+<g class="K K-rc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M556,610L753,610"/>
+<circle cx="760" cy="610" r="7"/>
+<text x="655" y="592" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REMOTE CONTROL</text>
+</g>
+<g class="K K-nm" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="294.6" y="646" text-anchor="start" font-size="21" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">film-demo</text>
+</g>
+<g class="K K-b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="965" y="140" width="555" height="320" rx="12"/>
+<line x1="965" y1="184" x2="1520" y2="184"/>
+<circle cx="987" cy="162" r="5"/>
+<circle cx="1005" cy="162" r="5"/>
+<circle cx="1023" cy="162" r="5"/>
+<rect x="1049" y="151" width="447" height="22" rx="11"/>
+<rect x="995" y="214" width="495" height="54" rx="8"/>
+<rect x="995" y="292" width="495" height="54" rx="8"/>
+<rect x="995" y="370" width="495" height="54" rx="8"/>
+<path d="M1019,235L1233.9,235M1019,247L1124.3,247"/>
+<path d="M1019,391L1188.6,391M1019,403L1095.7,403"/>
+<text x="1242.5" y="504" text-anchor="middle" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">claude.ai/code</text>
+</g>
+<g class="K K-bp" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M765,605Q800,335 955,335M942.7,339.2L955,335L942.9,330.3"/>
+</g>
+<g class="K K-nb" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="987" y="284" width="511" height="70" rx="12"/>
+<text x="1019" y="328" text-anchor="start" font-size="26" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">film-demo</text>
+</g>
+<g class="K K-p" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1245" y="545" width="150" height="260" rx="22"/>
+<rect x="1255" y="575" width="130" height="200" rx="6"/>
+<line x1="1300" y1="561" x2="1340" y2="561"/>
+<circle cx="1320" cy="790" r="7"/>
+<rect x="1263" y="591" width="114" height="40" rx="6"/>
+<rect x="1263" y="645" width="114" height="40" rx="6"/>
+<rect x="1263" y="699" width="114" height="40" rx="6"/>
+<path d="M1275,606L1336,606M1275,617L1308.2,617"/>
+<path d="M1275,714L1324.3,714M1275,725L1299.8,725"/>
+<text x="1421" y="695" text-anchor="start" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the Claude app</text>
+</g>
+<g class="K K-pp" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M765,615Q820,665 1235,665M1222.9,669.7L1235,665L1222.7,660.8"/>
+</g>
+<g class="K K-np" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1257" y="639" width="126" height="52" rx="9"/>
+<text x="1275" y="671" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">film-demo</text>
+</g>
+<g class="K K-dv" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M955,335Q800,335 765,605L556,605"/>
+<path d="M1235,665Q820,665 765,615L556,615"/>
+</g>
+</svg>
