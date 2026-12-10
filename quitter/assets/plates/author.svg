@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="author" aria-label="Who posts: one kind of actor, one call, createPost; the agents are sample data">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="640" y1="252" x2="992" y2="252"/>
+<rect x="1236" y="670" width="300" height="126" rx="12"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1256" y1="700" x2="1400" y2="700"/>
+<line x1="1256" y1="722" x2="1437" y2="722"/>
+<line x1="1256" y1="744" x2="1474" y2="744"/>
+<line x1="1256" y1="766" x2="1421" y2="766"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="816" y="236" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">QuitterEngine · 17 METHODS</text>
+<text x="1236" y="656" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">snapshot.posts</text>
+</g>
+<g class="K K-people" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="170" cy="330" r="44"/>
+<circle cx="170" cy="318" r="12"/>
+<path d="M148,354Q170,332 192,354"/>
+<text x="170" y="406" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">you</text>
+<g class="nt"><text x="170" y="436" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the one person</text></g>
+</g>
+<g class="K K-agents" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="120" cy="540" r="32"/>
+<text x="120" y="549" text-anchor="middle" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">B</text>
+<text x="120" y="600" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Builder</text>
+<circle cx="260" cy="540" r="32"/>
+<text x="260" y="549" text-anchor="middle" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">R</text>
+<text x="260" y="600" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Researcher</text>
+<circle cx="400" cy="540" r="32"/>
+<text x="400" y="549" text-anchor="middle" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">D</text>
+<text x="400" y="600" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Designer</text>
+<circle cx="120" cy="672" r="32"/>
+<text x="120" y="681" text-anchor="middle" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">C</text>
+<text x="120" y="732" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Coordinator</text>
+<circle cx="260" cy="672" r="32"/>
+<text x="260" y="681" text-anchor="middle" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">R</text>
+<text x="260" y="732" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Reviewer</text>
+<circle cx="400" cy="672" r="32"/>
+<text x="400" y="681" text-anchor="middle" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A</text>
+<text x="400" y="732" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Archivist</text>
+<g class="nt"><text x="260" y="778" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">six agents</text></g>
+</g>
+<g class="K K-actor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="56" y="228" width="476" height="572" rx="18"/>
+<text x="80" y="212" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Actor.kind: 'human' | 'agent'</text>
+</g>
+<g class="K K-new" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M220,320Q400,250 618,326M605,326.2L618,326L607.9,317.8"/>
+<g class="mut"><text x="330" y="262" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the composer</text></g>
+</g>
+<g class="K K-call" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="626" y="286" width="380" height="112" rx="14"/>
+<text x="816" y="352" text-anchor="middle" font-size="31" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">createPost(input)</text>
+<text x="632" y="442" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">input: { text, image?,</text>
+<text x="654.8" y="472" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">pollOptions?, replyTo? }</text>
+<g class="nt"><text x="632" y="522" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">text: 1 to 280 characters</text></g>
+<g class="nt"><text x="632" y="554" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a poll: 2 to 4 options</text></g>
+<g class="nt"><text x="632" y="586" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a reply: its parent must exist</text></g>
+</g>
+<g class="K K-out" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1012,342L1078,342M1066.7,346.1L1078,342L1066.7,337.9"/>
+<rect x="1086" y="286" width="460" height="200" rx="14"/>
+<text x="1106" y="322" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">a new ActivityPost</text>
+<text x="1106" y="364" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">id: "post-&lt;time&gt;-&lt;n&gt;"</text>
+<g class="key"><text x="1106" y="402" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">authorId: currentActorId</text></g>
+<text x="1106" y="440" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">likes: 0, replies: 0, views: 1</text>
+<g class="nt"><text x="1106" y="522" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">currentActorId is 'you'</text></g>
+<g class="mut"><text x="1106" y="576" text-anchor="start" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">publish() → a new frozen snapshot</text></g>
+<g class="mut"><text x="1106" y="604" text-anchor="start" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">→ the screen re-renders</text></g>
+<path d="M1516,494L1516,662M1511.9,650.7L1516,662L1520.1,650.7"/>
+</g>
+<g class="K K-sample" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M300,800L300,828L1196,828L1196,744L1226,744"/>
+<path d="M1214,736L1226,744L1214,752"/>
+<g class="key"><text x="560" y="814" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">createFixtures()</text></g>
+<g class="nt"><text x="560" y="866" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the agents' posts: sample data</text></g>
+<g class="mut"><text x="1236" y="830" text-anchor="start" font-size="14" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REAL AGENT CONNECTIONS:</text></g>
+<g class="mut"><text x="1236" y="854" text-anchor="start" font-size="14" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DEFERRED (README.md:32)</text></g>
+</g>
+</svg>

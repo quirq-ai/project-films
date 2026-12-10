@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="saved" aria-label="Saved: lifting the pen writes the whole notebook to IndexedDB in this browser; nothing is sent out">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="80" y="120" width="1070" height="760" rx="18"/>
+<polyline points="150,336 190,324 232,318 276,320 318,314"/>
+<path d="M346,288L377.8,271.7L459.8,189.7L444.3,174.2L362.3,256.2Z"/>
+<rect x="1300" y="300" width="200" height="40" rx="8"/>
+<rect x="1300" y="352" width="200" height="40" rx="8"/>
+<rect x="1300" y="404" width="200" height="40" rx="8"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="80" y1="172" x2="1150" y2="172"/>
+<circle cx="112" cy="146" r="6"/>
+<circle cx="136" cy="146" r="6"/>
+<circle cx="160" cy="146" r="6"/>
+<rect x="196" y="132" width="560" height="28" rx="14"/>
+<path d="M377.8,271.7L362.3,256.2M442.9,206.7L427.3,191.1"/>
+<path d="M398.3,283.8L430.9,251.2M427.1,259.4L430.9,251.2L422.7,255"/>
+<rect x="140" y="436" width="400" height="62" rx="10"/>
+<path d="M240,394L240,430M236.9,421.5L240,430L243.1,421.5"/>
+<rect x="140" y="544" width="400" height="62" rx="10"/>
+<path d="M240,500L240,538M236.9,529.5L240,538L243.1,529.5"/>
+<rect x="140" y="652" width="400" height="62" rx="10"/>
+<path d="M240,608L240,646M236.9,637.5L240,646L243.1,637.5"/>
+<path d="M678,373A172 38 0 0 0 1022,373"/>
+<path d="M678,456A172 38 0 0 0 1022,456"/>
+<circle cx="1322" cy="320" r="5"/>
+<line x1="1350" y1="320" x2="1470" y2="320"/>
+<circle cx="1322" cy="372" r="5"/>
+<line x1="1350" y1="372" x2="1470" y2="372"/>
+<circle cx="1322" cy="424" r="5"/>
+<line x1="1350" y1="424" x2="1470" y2="424"/>
+<path d="M1290,376L1160,376M1171.3,371.9L1160,376L1171.3,380.1"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="850" cy="290" rx="172" ry="38"/>
+<path d="M678,290L678,540A172 38 0 0 0 1022,540L1022,290"/>
+<path d="M540,683Q640,650 670,470M672.6,483.8L670,470L663.1,482.2"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="216" y="152" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">paper-xo-xxmewqe.dev.apps.hello-xo.nl</text>
+<text x="1150" y="102" text-anchor="end" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THIS BROWSER, ON THIS DEVICE</text>
+<text x="150" y="380" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LIFT THE PEN: pointerup</text>
+<text x="162" y="475" text-anchor="start" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">commitElements()</text>
+<text x="522" y="474" text-anchor="end" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app.js:157</text>
+<text x="162" y="583" text-anchor="start" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">persist()</text>
+<text x="522" y="582" text-anchor="end" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app.js:71</text>
+<text x="162" y="691" text-anchor="start" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">saveNotebook()</text>
+<text x="522" y="690" text-anchor="end" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">storage.js:278</text>
+<text x="566" y="722" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">put(record, "main")</text>
+<text x="850" y="618" text-anchor="middle" font-size="54" class="display" font-family="Instrument Serif, serif" fill="currentColor">IndexedDB</text>
+<text x="850" y="654" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">paper-notes  ›  notebooks  ›  main</text>
+<text x="640" y="760" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{ format: "paper-notes-record-v1",</text>
+<text x="662.8" y="790" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">savedAt: 1796883409973,</text>
+<text x="662.8" y="820" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">notebook: { version: 1, notes: [ … ] } }</text>
+<text x="640" y="856" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the whole notebook, on every save</text>
+<text x="1400" y="278" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE APP'S HOST</text>
+<text x="1222" y="360" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET</text>
+<text x="1300" y="496" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">index.html</text>
+<text x="1300" y="524" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">styles.css</text>
+<text x="1300" y="552" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app.js</text>
+<text x="1300" y="580" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">storage.js</text>
+<text x="1300" y="474" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the page itself</text>
+</g>
+<g class="K K-wall" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="80" y="120" width="1070" height="760" rx="18"/>
+</g>
+<g class="K K-none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1156,706L1236,706M1244,684L1244,728"/>
+<text x="1270" y="662" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SENT OUT</text>
+<text x="1270" y="698" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">fetch</text>
+<text x="1548" y="698" text-anchor="end" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1270" y="728" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XMLHttpRequest</text>
+<text x="1548" y="728" text-anchor="end" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1270" y="758" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WebSocket</text>
+<text x="1548" y="758" text-anchor="end" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1270" y="788" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sendBeacon</text>
+<text x="1548" y="788" text-anchor="end" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1270" y="832" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">in app.js and storage.js</text>
+<text x="1270" y="862" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">12 requests, all GET, no body</text>
+</g>
+</svg>

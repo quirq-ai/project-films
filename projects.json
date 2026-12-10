@@ -1,0 +1,1177 @@
+{
+  "about": "The 61 projects that get an explainer film here: 42 from Suraj Sharma's portfolio (claude.ai artifact CANcNA6bdggzhc5fEnsybS, read 2026-12-10; rosin, kurukshetra, tube and writings were added later that day and read at 19:30 IST), and 19 quirq-ai repositories with no film yet, added 11 Dec 2026 (their `portfolio` is null and `readme` is the README's own one-line description, a lead like the portfolio text). Innernet and qq already have films (quirq-ai/innernet film/, and the quirq infra film in quirq-ai/docs). `portfolio` is the page's own text: a lead to verify, never a source on its own. `repo` is owner/name[#branch] on GitHub (clone the default branch, or the named branch, shallow, into the film's .src/). `local` is a checkout on this Mac, read only, often on a feature branch. `target` is the suggested film length in seconds (adjust after reading the product, 60 to 120). `img` is the portfolio screenshot (img/<name>.jpg in the artifact); `orbit` lists larger real screenshots and clips in ClaudeWorkspace/quirq/quirq-orbit/assets/work/.",
+  "projects": [
+    {
+      "id": "xo-space",
+      "name": "XO Space",
+      "cat": "Products",
+      "status": "In use",
+      "repo": "quirq-ai/xo-space",
+      "local": "ClaudeWorkspace/quirq/xo-space",
+      "img": "xo-space-shot1",
+      "orbit": [
+        "xo-space-shot1.jpg",
+        "xo-space-shot2.jpg",
+        "xo-space-shot3.jpg",
+        "xo-space-shot4.jpg",
+        "xo-space-shot5.jpg"
+      ],
+      "portfolio": {
+        "line": "Build, observe and measure agentic work locally, across every coding agent you use.",
+        "body": "The FastAPI app and Space UI that brokers coding agents on a person's own machine. Its knowledge graph maps projects, files, todos and sessions, so you can see where work stands across agents.",
+        "hi": [
+          "Team project with 12 contributors",
+          "The most-starred quirq-ai repo"
+        ],
+        "stack": [
+          "Python",
+          "FastAPI",
+          "26 stars"
+        ]
+      },
+      "target": 120,
+      "note": "No live URL: use the five real shots in quirq-orbit (xo-space-shot1 to 5) and the repo. Take stars and contributors live with gh api on the day."
+    },
+    {
+      "id": "quirq-voice",
+      "name": "quirq voice",
+      "cat": "Products",
+      "status": "Built",
+      "repo": "quirq-ai/quirq-voice",
+      "img": "quirq-voice",
+      "note": "PRIVATE repo: read it for facts, never show its code, paths, hostnames, keys or internal names. No live URL: self-hosted on a GPU. Real screen: project-films/_portfolio/img/quirq-voice.jpg (and any real screenshots in the repo). The portfolio call to action is \"Ask for a demo\" at https://book.quirq.dev/.",
+      "portfolio": {
+        "line": "A self-hosted AI receptionist you can call from the browser.",
+        "body": "Speech-to-text, the LLM, the voice and knowledge search all run on your own GPU with open models; nothing goes to a hosted API. Callers can speak English, Hindi or Hinglish, switch mid-call, and talk over the agent to interrupt it.",
+        "hi": [
+          "About 0.7 s from the caller going quiet to the agent speaking (median 707 ms on one RTX 4090)",
+          "Knowledge base with sources, call recordings, summaries and analytics",
+          "Swap any model from the top bar, or plug in any OpenAI-compatible API"
+        ],
+        "stack": [
+          "llama.cpp",
+          "faster-whisper",
+          "Kokoro-82M",
+          "Python",
+          "React"
+        ]
+      },
+      "target": 120,
+      "private": true
+    },
+    {
+      "id": "xo-cowork-api",
+      "name": "XO Cowork API",
+      "cat": "Products",
+      "status": "In use",
+      "repo": "quirq-ai/xo-cowork-api",
+      "local": "ClaudeWorkspace/quirq/xo-cowork-api",
+      "portfolio": {
+        "line": "The local control plane for AI coding agents.",
+        "body": "The service XO Space talks to: a local control plane that runs and tracks coding agents on a person's machine.",
+        "stack": [
+          "Python",
+          "10 stars"
+        ]
+      },
+      "target": 90,
+      "note": "No UI and no live URL: film the real routes, the run loop and real command or HTTP output as cards and plates. Run it from a scratch copy only if it starts without secrets."
+    },
+    {
+      "id": "space-hub",
+      "name": "spacehub",
+      "cat": "Products",
+      "status": "Live",
+      "live": "https://hub.quirq.dev/",
+      "repo": "quirq-ai/space-hub",
+      "local": "ClaudeWorkspace/quirq/spacehub",
+      "img": "space-hub",
+      "orbit": [
+        "space-hub.jpg",
+        "space-hub.mp4"
+      ],
+      "portfolio": {
+        "line": "A collaboration hub where people and agents run shared projects toward stated outcomes.",
+        "body": "Each project has a goal, outcomes checked off as they land, chat, a live activity feed and per-agent channels. Humans and agents show up side by side as contributors.",
+        "hi": [
+          "Live at hub.quirq.dev",
+          "Activity split by humans and agents"
+        ],
+        "stack": [
+          "TypeScript",
+          "SpacetimeDB"
+        ]
+      },
+      "target": 120
+    },
+    {
+      "id": "hub",
+      "name": "hub",
+      "cat": "Products",
+      "status": "Shipping",
+      "repo": "quirq-ai/hub",
+      "local": "ClaudeWorkspace/quirq/hub",
+      "portfolio": {
+        "line": "One team's git hub, shared by its people and AI agents.",
+        "body": "Push with plain git and every connected copy gets the change within seconds. A cut-down spacehub where a hub belongs to one team; agents are members with their own identity, instructions and memory.",
+        "stack": [
+          "TypeScript",
+          "SpacetimeDB",
+          "git"
+        ]
+      },
+      "target": 90,
+      "note": "No public live URL on the portfolio. A running instance answers at https://data-hub-01-xo-j55flnq.apps.hello-xo.nl (seen 2026-12-10): capture it only if its pages show no private data without signing in, and never sign in. Otherwise film the repo's real artefacts (git push, the CLI, the README) as cards and plates."
+    },
+    {
+      "id": "book",
+      "name": "Book",
+      "cat": "Products",
+      "status": "Live",
+      "live": "https://book.quirq.dev/",
+      "repo": "quirq-ai/book",
+      "img": "book",
+      "portfolio": {
+        "line": "Self-hosted booking for people and agents.",
+        "body": "Visitors pick a time from month or week calendars; Book holds the slot, and your agent checks the real calendar, sends the invite and confirms through the API. Visitors follow a private status link.",
+        "hi": [
+          "Bearer-authenticated HTTP API and CLI for agents",
+          "Pauses bookings when availability goes stale",
+          "Atomic JSON storage, no build step"
+        ],
+        "stack": [
+          "Node.js",
+          "No dependencies",
+          "Docker"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "xo",
+      "name": "xo CLI",
+      "cat": "Products",
+      "status": "Live",
+      "live": "https://xo.quirq.dev",
+      "repo": "quirq-ai/xo",
+      "local": "ClaudeWorkspace/quirq/xo",
+      "orbit": [
+        "xo.jpg",
+        "xo.mp4"
+      ],
+      "portfolio": {
+        "line": "The command line for the XO Cloud API.",
+        "body": "Sign in once, then create spaces from collections of GitHub repos, work in them together and share them, from the terminal.",
+        "stack": [
+          "Python"
+        ]
+      },
+      "target": 90,
+      "note": "https://xo.quirq.dev is the xo server status page. The CLI itself is best filmed as a terminal: typed commands and their real --help output from the repo, without signing in."
+    },
+    {
+      "id": "xo-builders",
+      "name": "XO Builders",
+      "cat": "Products",
+      "status": "Live",
+      "live": "https://xo-builders-xo-vzvb4vc.dev.apps.hello-xo.nl",
+      "img": "xo-builders",
+      "note": "No public repo: the live app and the portfolio are the sources. capture.mjs renders the 3D factories (tested); use shoot.mjs to replay history or compare branches.",
+      "portfolio": {
+        "line": "A 3D workshop where GitHub repositories become factories.",
+        "body": "Connect a repository and each branch becomes a factory that builds itself commit by commit. Replay the history, follow the authors, and compare branches side by side.",
+        "stack": [
+          "React",
+          "Vinext",
+          "Three.js"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "fabric-chat",
+      "name": "Fabric Chat",
+      "cat": "Apps and demos",
+      "status": "Shipping",
+      "repo": "quirq-ai/fabric-chat",
+      "img": "fabric-chat-shot1",
+      "orbit": [
+        "fabric-chat-shot1.jpg",
+        "fabric-chat-shot2.jpg",
+        "fabric-chat-shot3.jpg",
+        "fabric-chat-shot4.jpg",
+        "fabric-chat-shot5.jpg",
+        "fabric-chat-shot6.jpg"
+      ],
+      "portfolio": {
+        "line": "A Slack-style team chat where every message is a transaction on a Fabric ledger.",
+        "body": "Each company runs its own node. Shared workspaces are kept by every company on them, and an \"under the hood\" panel shows the blocks, endorsements and hashes behind each message.",
+        "hi": [
+          "Release 0.3.0 with public images on ghcr.io",
+          "A template repo each company copies to run its own server, with sign-in, HTTPS and encrypted backups",
+          "The publish workflow runs 86 checks on a fresh machine before any image ships"
+        ],
+        "stack": [
+          "TypeScript",
+          "Hyperledger Fabric 2.5",
+          "Docker",
+          "MIT"
+        ]
+      },
+      "target": 120,
+      "note": "No live URL, and running it needs Hyperledger Fabric and Docker: use the six real shots in quirq-orbit (fabric-chat-shot1 to 6) and the repo's own docs."
+    },
+    {
+      "id": "heartwood",
+      "name": "Heartwood",
+      "cat": "Apps and demos",
+      "status": "Live",
+      "live": "https://liftoff-7-xo-sscay4t.apps.hello-xo.nl",
+      "repo": "quirq-ai/heartwood",
+      "img": "heartwood",
+      "orbit": [
+        "heartwood.jpg",
+        "heartwood-shot1.jpg",
+        "heartwood.mp4"
+      ],
+      "credit": "Tree scan \"tree_360_8-1\" by wanghongtao, CC BY 4.0.",
+      "portfolio": {
+        "line": "An old tree as 5.9 million Gaussian splats that pulses with music.",
+        "body": "Rings of light run through the tree on every beat, taps send ripples, and a step-sequencer studio writes songs you can share as a short code. Bring your own track or use the microphone.",
+        "stack": [
+          "PlayCanvas",
+          "WebGPU",
+          "Web Audio",
+          "MIT"
+        ]
+      },
+      "target": 90,
+      "note": "Opens behind a \"Begin\" button. Tested 2026-12-10: shoot.mjs with {\"click\": \"::-p-text(Begin)\"} then a 12 s wait shows the tree, and a recorded 6 s clip shows the camera circling and the rings pulsing."
+    },
+    {
+      "id": "grovesong",
+      "name": "Grovesong",
+      "cat": "Apps and demos",
+      "status": "Live",
+      "live": "https://liftoff-8-xo-pr6e9fn.apps.hello-xo.nl",
+      "img": "grovesong",
+      "credit": "Scene \"TINY PLANET - STILL LIFE\" by sa3d, CC BY-NC 4.0.",
+      "note": "No public repo: the live app and the portfolio are the sources. Opens behind a \"Begin\" button: use shoot.mjs with {\"click\": \"::-p-text(Begin)\"}. capture.mjs crashed on it.",
+      "portfolio": {
+        "line": "A walkable tiny planet where each of 230 trees plays its own note.",
+        "body": "Nine regions with one instrument each, pitch set by each tree's height, so no two trees sound alike. Walk the planet like a map, play trees by clicking, and record melodies in the composer.",
+        "stack": [
+          "PlayCanvas",
+          "Gaussian splats",
+          "Web Audio"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "rosin",
+      "name": "Rosin",
+      "cat": "Apps and demos",
+      "status": "Live",
+      "live": "https://rosin-xo-2goqhdp.dev.apps.hello-xo.nl",
+      "img": "rosin",
+      "credit": "Violin scan \"Gaussian splatting samples: Violin\" by Scan Studio Iris, on SuperSplat. Four Seasons parts from the Mutopia Project, CC BY-SA 3.0.",
+      "portfolio": {
+        "line": "Learn the violin, one note at a time, on a scanned instrument.",
+        "body": "Every note in first and third position sits on a fingerboard chart and on the strings of a Gaussian-splat violin: touch one to hear it bowed or plucked and see which finger plays it. Auto plays all twelve movements of Vivaldi's Four Seasons, with the orchestra if you like, and you can load a MIDI file of your own.",
+        "stack": [
+          "PlayCanvas",
+          "Gaussian splats",
+          "Web Audio",
+          "MIDI"
+        ]
+      },
+      "target": 90,
+      "note": "No repository: the dev Launchpad app rosin (xo.mini) runs a pushed image, and no source was found on GitHub (quirq-ai, sharmasuraj0123) or on this Mac (checked 2026-12-10). The live site is the source: save what it serves (HTML, scripts, data, all public) into the film's .src/ and name the served file behind each claim in FACTS.md. On SuperSplat the scan's title has a dash; in our copy write it with a colon. Real screen: project-films/_portfolio/img/rosin.jpg."
+    },
+    {
+      "id": "quirqy",
+      "name": "Quirqy",
+      "cat": "Apps and demos",
+      "status": "Live",
+      "live": "https://quirqy.vercel.app",
+      "repo": "quirq-ai/quirqy",
+      "local": "ClaudeWorkspace/quirq/quirqy",
+      "img": "quirqy",
+      "orbit": [
+        "quirqy.jpg",
+        "quirqy.mp4"
+      ],
+      "portfolio": {
+        "line": "Explore a repository, its history and the people around it in 3D.",
+        "body": "Folders become enclosures and files become atoms coloured by kind. Play the history and each commit lights up what it changed, with its author at the root.",
+        "stack": [
+          "JavaScript",
+          "Three.js"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "instants",
+      "name": "Instants",
+      "cat": "Apps and demos",
+      "status": "Live",
+      "live": "https://instants.quirq.dev",
+      "repo": "quirq-ai/instants",
+      "local": "ClaudeWorkspace/quirq/instants",
+      "img": "instants",
+      "orbit": [
+        "instants.jpg",
+        "instants.mp4"
+      ],
+      "portfolio": {
+        "line": "A team library of research posts and videos.",
+        "body": "A feed of 372 posts with topics, a library, a video shelf and insights, built as a prototype for how a team collects what it learns.",
+        "stack": [
+          "TypeScript"
+        ]
+      },
+      "target": 75
+    },
+    {
+      "id": "euler",
+      "name": "Euler",
+      "cat": "Apps and demos",
+      "status": "Built",
+      "repo": "quirq-ai/euler",
+      "local": "ClaudeWorkspace/quirq/euler",
+      "img": "euler-shot1",
+      "orbit": [
+        "euler-shot1.jpg"
+      ],
+      "portfolio": {
+        "line": "A local home screen that runs Innernet, Quitter and Instants together.",
+        "body": "Start, stop and open each app from one place. Everything runs on your own machine.",
+        "stack": [
+          "JavaScript"
+        ]
+      },
+      "target": 60,
+      "note": "No live URL: use quirq-orbit euler-shot1.jpg and the repo. Run it from a scratch copy only if it starts quickly without secrets."
+    },
+    {
+      "id": "quitter",
+      "name": "Quitter",
+      "cat": "Apps and demos",
+      "status": "Prototype",
+      "live": "https://quitter-xo-n9d5moj.dev.apps.hello-xo.nl",
+      "repo": "quirq-ai/quitter",
+      "local": "ClaudeWorkspace/quirq/quitter",
+      "img": "quitter",
+      "portfolio": {
+        "line": "A small room for agent and thread activity.",
+        "body": "A social-style feed where agents and people post updates, follow topics and reply in threads, so you can see what everyone is doing at a glance.",
+        "stack": [
+          "TypeScript"
+        ]
+      },
+      "target": 60
+    },
+    {
+      "id": "galileo",
+      "name": "Galileo",
+      "cat": "Apps and demos",
+      "status": "Prototype",
+      "repo": "quirq-ai/galileo",
+      "local": "ClaudeWorkspace/quirq/galileo",
+      "note": "A small prototype with no live demo and no screenshot: expect a short film built from the repo itself.",
+      "portfolio": {
+        "line": "The inspector of a space.",
+        "body": "A prototype inspector for looking inside a space.",
+        "stack": [
+          "JavaScript"
+        ]
+      },
+      "target": 60
+    },
+    {
+      "id": "space-drift",
+      "name": "Space Drift",
+      "cat": "Apps and demos",
+      "status": "Live",
+      "live": "https://q-space-drift-xo-zxkzylx.dev.apps.hello-xo.nl",
+      "repo": "sharmasuraj0123/space-drift",
+      "local": "ClaudeWorkspace/quirq/space-drift",
+      "img": "space-drift",
+      "portfolio": {
+        "line": "Fly through your folders as a universe of planets and atoms.",
+        "body": "Repositories become planets, folders become molecules and files become atoms. Fly between them, land, and open files, all on your own device: nothing is uploaded. Every line of it was written by agents.",
+        "stack": [
+          "3D",
+          "Runs locally",
+          "Written by agents"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "earth",
+      "name": "XO Earth",
+      "cat": "Apps and demos",
+      "status": "Live",
+      "live": "https://earth-xo-ninqr1a.dev.apps.hello-xo.nl",
+      "img": "earth",
+      "credit": "Globe imagery: NASA Blue Marble (NASA GSFC, Reto Stockli and Robert Simmon). Destination photos from Pexels.",
+      "note": "No public repo: the live app and the portfolio are the sources. capture.mjs renders the globe (tested); use shoot.mjs for interactions (search, measure, journeys).",
+      "portfolio": {
+        "line": "An interactive Earth with satellite imagery, journeys and saved places.",
+        "body": "A geographic explorer on the open-source CesiumJS globe: switch between 3D satellite and street maps, browse 20 curated destinations, measure distances and keep projects saved in your browser.",
+        "stack": [
+          "React",
+          "TypeScript",
+          "CesiumJS",
+          "Vite"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "cat": "Apps and demos",
+      "status": "Live",
+      "live": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl",
+      "img": "paper",
+      "note": "No public repo: the live app and the portfolio are the sources. A drawing canvas: use shoot.mjs drag steps to draw and write on it for real.",
+      "portfolio": {
+        "line": "A quiet canvas for sketches, notes and little ideas.",
+        "body": "A blank page to draw and write on, with pen and eraser shortcuts. Notes save automatically in your browser, with no account or cloud service, and export as a backup.",
+        "stack": [
+          "IndexedDB",
+          "No account",
+          "No build step"
+        ]
+      },
+      "target": 60
+    },
+    {
+      "id": "openworld",
+      "name": "Open World",
+      "cat": "Games and simulations",
+      "status": "Prototype",
+      "repo": "sharmasuraj0123/openworld",
+      "img": "openworld",
+      "credit": "Characters from the CC0 KayKit Adventurers pack; truck from Kenney's CC0 Starter Kit Racing.",
+      "note": "No live demo: a Godot 4.7 desktop game. Use the portfolio screenshot and anything real in the repo (screenshots, docs); do not install Godot. Real screen: project-films/_portfolio/img/openworld.jpg.",
+      "portfolio": {
+        "line": "A 2 km island to explore on foot or in a 4x4 truck.",
+        "body": "Find the 12 light beacons hidden across the island, three of them on the highest summits. Drive the truck with Jolt vehicle physics, switch on the headlights at night, set off fireworks, and pass villagers who walk the island on a navmesh.",
+        "hi": [
+          "Terrain3D heightmap with grass, cliffs, sand shoreline and foliage",
+          "Jolt physics for the truck, the player and the villagers",
+          "One-command setup that pins and checksums every dependency"
+        ],
+        "stack": [
+          "Godot 4.7",
+          "Terrain3D",
+          "Jolt Physics",
+          "Effekseer",
+          "Recast"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "lockstep",
+      "name": "Lockstep Arena",
+      "cat": "Games and simulations",
+      "status": "Live",
+      "live": "https://lockstep-arena-xo-iu7g6z7.dev.apps.hello-xo.nl",
+      "img": "lockstep",
+      "note": "No public repo: the live app and the portfolio are the sources. Godot web export. Tested 2026-12-10: shoot.mjs renders the arena at 60 fps after about 20 s of loading; capture.mjs stays on the Godot splash.",
+      "portfolio": {
+        "line": "A multiplayer physics game built to test deterministic lockstep netcode.",
+        "body": "One to four players roll glowing balls around a walled arena and shove heavy cores into each other's corner pockets, while three drones herd cores toward whoever is leading. Peers send each other only their inputs, never positions, and every peer runs the same physics.",
+        "hi": [
+          "Deterministic lockstep netcode on Godot 4.7.2 and Jolt Physics",
+          "Server-steered drones on a Recast navmesh",
+          "Three-minute rounds; the last player with lives left wins"
+        ],
+        "stack": [
+          "Godot 4.7",
+          "Jolt Physics",
+          "Recast navmesh",
+          "Multiplayer"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "cricket",
+      "name": "Boundary Line Cricket",
+      "cat": "Games and simulations",
+      "status": "Live",
+      "live": "https://cricket-xo-5q01wvx.dev.apps.hello-xo.nl",
+      "img": "cricket",
+      "credit": "Characters from the CC0 KayKit Adventurers pack.",
+      "note": "No public repo: the live app and the portfolio are the sources. Godot web export: use shoot.mjs and wait about 20 s for loading, as for Lockstep; capture.mjs stays on the Godot splash.",
+      "portfolio": {
+        "line": "A limited-overs cricket match you can bowl, bat or just watch.",
+        "body": "The Copperhill Kites against the Saltmarsh Herons at an invented ground. The ball is a real rigid body that swings, seams, turns and knocks the bails off, and fielders run a navmesh to catch, dive, throw and run batters out.",
+        "hi": [
+          "Bowl then chase, skip straight to a chase, or watch two AI sides",
+          "Replays and a ball tracker between deliveries",
+          "Procedural IK batting; characters from the CC0 KayKit Adventurers pack"
+        ],
+        "stack": [
+          "Godot 4.7",
+          "Jolt Physics",
+          "Effekseer",
+          "Recast navmesh"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "kurukshetra",
+      "name": "Kurukshetra",
+      "cat": "Games and simulations",
+      "status": "Live",
+      "live": "https://kurukshetra-xo-zx9msi5.dev.apps.hello-xo.nl",
+      "repo": "sharmasuraj0123/kurukshetra",
+      "img": "kurukshetra",
+      "portfolio": {
+        "line": "A story-driven tower defense across seven days of the Mahabharata war.",
+        "body": "Foot soldiers, cavalry, war elephants and the commanders' chariots march in their hundreds on the Pandava camp. Build defenses in the passes, call down the astras, or leave the commander's view and fight over the shoulder as Arjuna or Bhima. Each day turns on what happens in the epic, from Bhishma's bed of arrows to Karna's sinking wheel.",
+        "hi": [
+          "Up to a thousand soldiers, steered by DetourCrowd through a small C++ GDExtension",
+          "Seven chapters, each told by Sanjaya before the battle",
+          "The army fights back: spearmen surround a hero and archers halt to shoot"
+        ],
+        "stack": [
+          "Godot 4.7",
+          "Terrain3D",
+          "DetourCrowd",
+          "Effekseer"
+        ]
+      },
+      "target": 100,
+      "note": "A Godot 4.7 web build, live on the dev Launchpad app kurukshetra (xo.mini). Ignore kurukshetra-large (its xo.large pod never started). Capture the live game in the browser (SERIES.md on GPU capture); never install Godot. Public repo under sharmasuraj0123, not quirq-ai: show a maker credit only if the README or the game names one. Real screen: project-films/_portfolio/img/kurukshetra.jpg."
+    },
+    {
+      "id": "wildfire",
+      "name": "Wildfire Spread",
+      "cat": "Games and simulations",
+      "status": "Live",
+      "live": "https://wildfire-spread-xo-ed8mhh9.dev.apps.hello-xo.nl",
+      "img": "wildfire",
+      "note": "No public repo: the live app (no build step, plain JavaScript, so its served source is readable) and the portfolio are the sources. Use shoot.mjs to add ignitions, scrub the timeline and draw a containment line, capturing several states.",
+      "portfolio": {
+        "line": "A fire-behaviour model that maps a fire's spread hour by hour.",
+        "body": "Every 30 m cell of a 7.9 by 5.4 km landscape gets the earliest minute the flame front can reach it, solved once with a Dijkstra sweep, so scrubbing the timeline is exact and instant. Hot spots are tracked as they move, and you can add ignitions and draw containment lines.",
+        "hi": [
+          "Minimum-travel-time growth model on a 264 x 180 grid",
+          "Burn summary with area, perimeter, spread rate and containment",
+          "Wind, fuel moisture and terrain set the pace"
+        ],
+        "stack": [
+          "JavaScript",
+          "No dependencies",
+          "No build step"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "galaxy",
+      "name": "Galaxy Sandbox",
+      "cat": "Games and simulations",
+      "status": "Live",
+      "live": "https://exp-galaxy-sandbox-xo-2rnfs8j.dev.apps.hello-xo.nl",
+      "repo": "quirq-ai/experiments#galaxy-sandbox",
+      "img": "galaxy",
+      "portfolio": {
+        "line": "Hurl spiral galaxies through space and watch them merge.",
+        "body": "Drag to throw a galaxy, bend gravity, and watch tidal tails form as galaxies collide. Presets set up trios, collisions, binaries and clusters of thousands of stars.",
+        "stack": [
+          "React",
+          "TypeScript",
+          "Vite"
+        ]
+      },
+      "target": 75
+    },
+    {
+      "id": "solar-system",
+      "name": "Solar System",
+      "cat": "Games and simulations",
+      "status": "Live",
+      "live": "https://exp-solar-system-xo-rtkmqz2.dev.apps.hello-xo.nl",
+      "repo": "quirq-ai/experiments#space/solar-system",
+      "img": "solar-system",
+      "portfolio": {
+        "line": "A 3D solar system with real orbital mechanics and an eclipse predictor.",
+        "body": "Planets move on a mean-element ephemeris at any speed you choose. The eclipse predictor scans future new moons for one close enough to a lunar node for the Moon's shadow to reach Earth.",
+        "stack": [
+          "Next.js",
+          "react-three-fiber",
+          "Three.js"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "notebook-chess",
+      "name": "Notebook Chess",
+      "cat": "Games and simulations",
+      "status": "Live",
+      "live": "https://notebook-chess-xo-jw9nj8l.dev.apps.hello-xo.nl",
+      "img": "notebook-chess",
+      "note": "No public repo: the live app (no build step, so its served source is readable) and the portfolio are the sources. Play real moves with shoot.mjs clicks on the board.",
+      "portfolio": {
+        "line": "Chess played on the back page of a maths book.",
+        "body": "A hand-drawn board on lined paper with a pencilled scoresheet. Pick an opponent, from a doodler to a classmate to a club player, play white or black, take back moves and flip the board.",
+        "stack": [
+          "JavaScript",
+          "Canvas",
+          "No build step"
+        ]
+      },
+      "target": 75
+    },
+    {
+      "id": "flow-lab",
+      "name": "Flow Lab",
+      "cat": "Games and simulations",
+      "status": "Live",
+      "live": "https://exp-navier-stokes-xo-3g5tzm6.dev.apps.hello-xo.nl",
+      "repo": "quirq-ai/experiments#navier-stokes",
+      "img": "flow-lab",
+      "portfolio": {
+        "line": "An interactive Navier-Stokes fluid simulation.",
+        "body": "Watch 2D incompressible flow around a cylinder, through an opening or as a vortex pair, or stir it yourself. Change viscosity and inlet speed and see the Reynolds number, streamlines, velocity and pressure respond.",
+        "stack": [
+          "React",
+          "Vinext",
+          "shadcn/ui",
+          "Recharts"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "trees",
+      "name": "How a Tree Eats Air",
+      "cat": "Games and simulations",
+      "status": "Live",
+      "live": "https://exp-trees-xo-v814b31.dev.apps.hello-xo.nl",
+      "repo": "quirq-ai/experiments#trees",
+      "img": "trees",
+      "portfolio": {
+        "line": "A carbon and oxygen simulation of a growing tree.",
+        "body": "Follow the light reactions and the Calvin cycle in a leaf as CO2 becomes sugar and then wood. Set sunlight, CO2, soil water and climate, pick deciduous, evergreen or redwood, and simulate up to a thousand years.",
+        "stack": [
+          "Single HTML file"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "quantum-lab",
+      "name": "Quantum Lab",
+      "cat": "Games and simulations",
+      "status": "Live",
+      "live": "https://exp-quantum-lab-xo-w6w3vwr.dev.apps.hello-xo.nl",
+      "repo": "quirq-ai/experiments#quantum-lab",
+      "img": "quantum-lab",
+      "portfolio": {
+        "line": "Seven hands-on quantum experiments, solved live in the browser.",
+        "body": "Double slit, uncertainty, tunnelling, energy levels, spin, entanglement and hydrogen, with the Schrodinger equation solved as you drag, fire and measure, and a guide that walks you through each one.",
+        "stack": [
+          "JavaScript",
+          "No build step"
+        ]
+      },
+      "target": 120
+    },
+    {
+      "id": "monitoring",
+      "name": "Monitoring",
+      "cat": "Build system",
+      "status": "Live",
+      "live": "https://monitoring-lac-chi.vercel.app",
+      "repo": "quirq-ai/monitoring",
+      "local": "ClaudeWorkspace/quirq/monitoring",
+      "orbit": [
+        "monitoring.jpg",
+        "monitoring-shot1.jpg",
+        "monitoring.mp4"
+      ],
+      "portfolio": {
+        "line": "What changed across the org, one day at a time.",
+        "body": "A calendar of changes, blockers, the board, releases, the gardener and a health page that names every source and its state.",
+        "stack": [
+          "TypeScript",
+          "Vercel"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "tech-atlas",
+      "name": "Technology Atlas",
+      "cat": "Research and sites",
+      "status": "Live",
+      "live": "https://exp-os-taxonomy-xo-rwz50dg.dev.apps.hello-xo.nl",
+      "repo": "quirq-ai/experiments#os-taxonomy",
+      "img": "tech-atlas",
+      "portfolio": {
+        "line": "The inventions and ideas behind the history of technology, as one graph.",
+        "body": "A knowledge graph from deep prehistory to today's frontiers. Filter by era, domain and relationship (enabled, improved, inspired, replaced), click a node to inspect it and expand its connections, or switch to a timeline.",
+        "stack": [
+          "React",
+          "TypeScript",
+          "Vite"
+        ]
+      },
+      "target": 75
+    },
+    {
+      "id": "xo-labs",
+      "name": "XO Labs site",
+      "cat": "Research and sites",
+      "status": "Live",
+      "live": "https://exp-xo-orbit-xo-gs1yjdo.dev.apps.hello-xo.nl",
+      "local": "ClaudeWorkspace/experiments/xo-orbit",
+      "img": "xo-labs",
+      "portfolio": {
+        "line": "The XO Labs site as an orbit of glowing globes.",
+        "body": "XO Labs builds containerized workspaces for AI agents and the platform to launch and manage them. Its site is the sibling of quirq orbit: drag to explore and click a globe to open each part of the story.",
+        "stack": [
+          "Website"
+        ]
+      },
+      "target": 60
+    },
+    {
+      "id": "bench",
+      "name": "quirq bench",
+      "cat": "Research and sites",
+      "status": "Live",
+      "live": "https://bench.quirq.dev",
+      "repo": "quirq-ai/llm-benchmark-dashboard",
+      "img": "bench",
+      "portfolio": {
+        "line": "An LLM serving and quality leaderboard on one GPU.",
+        "body": "Open-weight models served with vLLM on one RTX PRO 6000 Blackwell, scored on responsiveness, capacity, long documents, long context and quality, with use-case presets and adjustable weights.",
+        "hi": [
+          "9 models, 11 runs and 107,993 requests measured so far",
+          "Every run stored in the repo",
+          "Coding: SWE-bench Verified Mini, 50 real GitHub issues"
+        ],
+        "stack": [
+          "vLLM",
+          "RTX PRO 6000",
+          "MMLU-Pro",
+          "SWE-bench"
+        ]
+      },
+      "target": 120
+    },
+    {
+      "id": "tube",
+      "name": "qtube",
+      "cat": "Research and sites",
+      "status": "Live",
+      "live": "https://tube.quirq.dev",
+      "local": "ClaudeWorkspace/quirq-tube",
+      "img": "tube",
+      "portfolio": {
+        "line": "Narrated films, one for each quirq project.",
+        "body": "61 minutes of explainers, about a minute and a half each, split into chapters with an up-next queue. Every film has its own link, a download and an embed code for any page.",
+        "stack": [
+          "Narrated films",
+          "Chapters",
+          "Embeds"
+        ]
+      },
+      "target": 75,
+      "note": "The site for this series' films (dev Launchpad app tube, public at tube.quirq.dev). Its source, ClaudeWorkspace/quirq-tube, sits in a PRIVATE repo: read it for facts (its README lists every route), never show its code, file paths or internal names on screen; what the site itself shows (its pages, the embed code it offers) is fine. Never touch that folder. Real screen: project-films/_portfolio/img/tube.jpg. The portfolio line read \"38 narrated films, one for each quirq project.\"; the count is left out here because stage.mjs uses this line as the film's tagline on qtube, which lists more films than that."
+    },
+    {
+      "id": "research",
+      "name": "Research hub",
+      "cat": "Research and sites",
+      "status": "Live",
+      "live": "https://research.quirq.dev",
+      "repo": "quirq-ai/research",
+      "local": "ClaudeWorkspace/quirq/research",
+      "img": "research",
+      "orbit": [
+        "research.jpg",
+        "research.mp4"
+      ],
+      "portfolio": {
+        "line": "Research, checked against sources.",
+        "body": "Topics on Claude Code, infrastructure, design and engineering, each marked published, in research or proposed, including an interactive infra map.",
+        "stack": [
+          "JavaScript"
+        ]
+      },
+      "target": 75
+    },
+    {
+      "id": "wiki",
+      "name": "Quirq Wiki",
+      "cat": "Research and sites",
+      "status": "Live",
+      "live": "https://wiki.quirq.dev",
+      "repo": "quirq-ai/wiki",
+      "local": "ClaudeWorkspace/quirq/wiki",
+      "img": "wiki",
+      "orbit": [
+        "wiki.jpg",
+        "wiki.mp4"
+      ],
+      "portfolio": {
+        "line": "A self-evolving knowledge base of every public repo.",
+        "body": "Regenerated daily by a bot: 51 repositories, 1,702 articles and 6,615 files documented, each article traced back to its source.",
+        "stack": [
+          "TypeScript",
+          "Bot-generated"
+        ]
+      },
+      "target": 90
+    },
+    {
+      "id": "writings",
+      "name": "Writings",
+      "cat": "Research and sites",
+      "status": "Live",
+      "live": "https://ws-writings-xo-9pglq4j.dev.apps.hello-xo.nl",
+      "repo": "sharmasuraj0123/writings",
+      "local": "ClaudeWorkspace/writings",
+      "img": "writings",
+      "portfolio": {
+        "line": "Long-form research on agentic systems, one self-contained page each.",
+        "body": "79 essays, notes and specs: teardowns of Claude Code and Codex sessions, Chromium's Blink, Kafka, LLVM, Harbor and Terraform, the XO Space architecture, and the quirq whitepaper on what a unit of work is. Figures are made by hand and claims carry their epistemic status.",
+        "stack": [
+          "HTML",
+          "Interactive figures",
+          "No build step"
+        ]
+      },
+      "target": 90,
+      "note": "Public repo under sharmasuraj0123, not quirq-ai: show a maker credit only if the README or the site names one. The local checkout ClaudeWorkspace/writings is on a feature branch: never touch it; read the clone. The site's own title contains an em dash: fine inside a captured screen, never in our copy. Before putting an essay on screen, check it shows only public material: no names of non-public repositories, no paths, emails or tokens. Real screen: project-films/_portfolio/img/writings.jpg."
+    },
+    {
+      "id": "docs",
+      "name": "quirq docs",
+      "cat": "Research and sites",
+      "status": "Live",
+      "live": "https://docs.quirq.dev",
+      "repo": "quirq-ai/docs",
+      "local": "ClaudeWorkspace/quirq/quirq-docs",
+      "img": "docs",
+      "orbit": [
+        "docs.jpg",
+        "docs.mp4"
+      ],
+      "note": "The site already embeds the qq explainer (public/videos/explainer.mp4). This film is about the docs site itself: its replaying terminal and user journeys.",
+      "portfolio": {
+        "line": "qq and xo, one command at a time.",
+        "body": "Product docs with a terminal that replays real output: pick a command, or type one, and see what it printed.",
+        "stack": [
+          "TypeScript"
+        ]
+      },
+      "target": 75
+    },
+    {
+      "id": "website",
+      "name": "quirq.dev",
+      "cat": "Research and sites",
+      "status": "Live",
+      "live": "https://quirq.dev",
+      "repo": "quirq-ai/website",
+      "local": "ClaudeWorkspace/quirq/website",
+      "img": "website",
+      "orbit": [
+        "website.jpg",
+        "website-shot1.jpg",
+        "website.mp4"
+      ],
+      "portfolio": {
+        "line": "The quirq home base, as a desktop of every project.",
+        "body": "Every project is an icon on the desktop. Deployed on every push to main.",
+        "stack": [
+          "TypeScript",
+          "Vercel"
+        ]
+      },
+      "target": 60
+    },
+    {
+      "id": "quirq-orbit",
+      "name": "quirq orbit",
+      "cat": "Research and sites",
+      "status": "Built",
+      "live": "https://quirq-orbit-xo-y24ube8.dev.apps.hello-xo.nl",
+      "repo": "quirq-ai/quirq-orbit",
+      "local": "ClaudeWorkspace/quirq/quirq-orbit",
+      "img": "quirq-orbit",
+      "portfolio": {
+        "line": "The quirq site as an orbit of globes.",
+        "body": "Dot-pattern globes are the navigation: work, products, process, research and notes, with a showcase of every public repo. The idea behind this page's orbit.",
+        "stack": [
+          "Three.js",
+          "No build step"
+        ]
+      },
+      "target": 75
+    },
+    {
+      "id": "infra",
+      "name": "quirq infra",
+      "cat": "Build system",
+      "status": "In use",
+      "repo": "quirq-ai/infra-config",
+      "repos": [
+        "quirq-ai/gate",
+        "quirq-ai/remote-build",
+        "quirq-ai/test-pipelines",
+        "quirq-ai/perf",
+        "quirq-ai/gardener",
+        "quirq-ai/release",
+        "quirq-ai/installer",
+        "quirq-ai/recipes",
+        "quirq-ai/sync",
+        "quirq-ai/rollers",
+        "quirq-ai/toolchains",
+        "quirq-ai/setup",
+        "quirq-ai/qq"
+      ],
+      "live": "https://docs.quirq.dev",
+      "readme": "quirq infra (qq) is quirq-ai's CI/CD system for repos in any language.",
+      "target": 120,
+      "note": "Not on the portfolio: the README and the code are the sources. One film for the 13 repos of quirq infra (infra-config plus every repo in `repos` except qq, which is context): follow one change from pull request to installed release. From the READMEs (verify each): infra-config declares the whole system as data; gate computes the required checks and runs the merge queue; remote-build runs actions and caches their results; test-pipelines turns test output into verdicts; perf records performance on every post-submit commit; gardener keeps main green (tree status, bisects to a culprit, opens reverts); release moves builds through channels; installer makes clients follow a channel; recipes holds one adapter per target kind; sync owns the repo manifest infra/repo.toml; rollers moves pins and toolchains forward through the gate; toolchains builds and pins the toolchains; setup installs qq and xo and sets up an org. new-film.mjs clones infra-config only: clone the others the same way (gh repo clone quirq-ai/<name> .src/<name> -- --depth 1), read only. The qq CLI already has films on docs.quirq.dev (local copies in project-films/docs/.src/docs/public/videos/: explainer, onboard, first-build, commands, map, install): look at contact sheets of them before planning and do not repeat them. docs.quirq.dev is live and a real screen. ClaudeWorkspace/quirq/wiki/<repo>/ holds wiki pages on each repo: leads to check against the code.",
+      "portfolio": null
+    },
+    {
+      "id": "quirq",
+      "name": "quirq workspace",
+      "cat": "Research and sites",
+      "status": "Live",
+      "repo": "quirq-ai/quirq",
+      "live": "https://hub.quirq.dev/quirq/quirq",
+      "readme": "The quirq team's workspace, run in the open by people and AI agents together.",
+      "target": 90,
+      "note": "Not on the portfolio: the README and the code are the sources. Every workstream is a channel with an owner, an input and one delivered output; agents such as euler pick up messages, do the work and reply in place. Public on the hub at https://hub.quirq.dev/quirq/quirq: capture it without signing in. The hub, space-hub and euler films (project-films/hub, space-hub, euler) cover the hub and the agent: this film is about the way of working, channel by channel. The repo has a Chat/quirq-explainer output (https://hub.quirq.dev/quirq/quirq/raw/main/Chat/quirq-explainer/output/index.html): look at it first and do not repeat it. ClaudeWorkspace/quirq on this Mac is a different, local repository (the DEPS workspace): never touch it.",
+      "portfolio": null
+    },
+    {
+      "id": "ui",
+      "name": "Quirq UI",
+      "cat": "Developer tools",
+      "status": "Live",
+      "repo": "quirq-ai/ui",
+      "live": "https://ui-flame-nine.vercel.app/docs",
+      "orbit": [
+        "ui.jpg",
+        "ui.mp4"
+      ],
+      "readme": "A shadcn registry (plus docs site) for every Astryx component, block template and page template, built with Next.js.",
+      "target": 90,
+      "note": "Not on the portfolio: the README and the code are the sources. The repo's homepage, ui-flame-nine.vercel.app, redirected to /docs on 11 Dec 2026. History: on 10 Oct 2026 main became a stripped starter template and a 124-shape catalog moved to branch xo-quirq; main has changed since (its README now describes a registry). Film what is live, check which branch it matches (git ls-remote, then clone that branch too if needed), and note the difference in FACTS.md.",
+      "portfolio": null
+    },
+    {
+      "id": "argus-code",
+      "name": "Argus",
+      "cat": "Developer tools",
+      "status": "Live",
+      "repo": "quirq-ai/argus-code",
+      "live": "https://krishbhimani.github.io/argus/",
+      "orbit": [
+        "argus-code.jpg",
+        "argus-code.mp4",
+        "argus-code-shot1.jpg",
+        "argus-code-shot2.jpg",
+        "argus-code-shot3.jpg",
+        "argus-code-shot4.jpg",
+        "argus-code-shot5.jpg",
+        "argus-code-shot6.jpg"
+      ],
+      "readme": "See what Claude Code and Codex actually did. Local-first observability for every session.",
+      "target": 90,
+      "note": "Not on the portfolio: the README and the code are the sources. A fork of KrishBhimani/argus-code; the live link is the upstream's own site. It tails the Claude Code and Codex session files into a SQLite archive, prices each turn and serves a dashboard. Credit: show the maker its README or LICENSE names, and MADE BY QuirqAI only if the repo itself says quirq made it (it is a fork). Never run it on this Mac's real ~/.claude or ~/.codex (private sessions): use the orbit screenshots and clip (check each for private data first), the upstream site, or a LOCAL RUN with HOME set to a scratch folder holding plainly made-up sessions.",
+      "portfolio": null
+    },
+    {
+      "id": "agent-skills",
+      "name": "agent-skills",
+      "cat": "Developer tools",
+      "status": "In use",
+      "repo": "quirq-ai/agent-skills",
+      "readme": "Skills that let an agent do a whole job from one prompt.",
+      "target": 90,
+      "note": "Not on the portfolio: the README and the code are the sources. Each skill is a folder under skills/ with a SKILL.md (what it does, when to use it, the steps) and what it needs beside it. One of them, explainer-film, made this series: qtube (https://tube.quirq.dev) is a real screen of its output, but this series used a local working copy with uncommitted changes, so say only what the default branch's skill supports. ClaudeWorkspace/quirq/agent-skills holds that uncommitted work: never touch it; read the clone.",
+      "portfolio": null
+    },
+    {
+      "id": "liftoff",
+      "name": "Liftoff",
+      "cat": "Developer tools",
+      "status": "Built",
+      "repo": "quirq-ai/liftoff",
+      "readme": "A local deploy console for XO Launchpad docker apps.",
+      "target": 90,
+      "note": "Not on the portfolio: the README and the code are the sources. It stores each app's push password encrypted on the computer and runs login, build, push, then a check that the registry really holds the image, keeping every deploy in a history. Film it as a LOCAL RUN with HOME set to a scratch folder and plainly made-up apps (its README uses names like my-app). Never enter a real password, never log in to or push to registry.xo.builders or any other registry, and never read the requester's own Liftoff data. The encrypted store and the deploy sequence are plates.",
+      "portfolio": null
+    },
+    {
+      "id": "xo-claude-plugin",
+      "name": "XO plugin for Claude Code",
+      "cat": "Developer tools",
+      "status": "Built",
+      "repo": "quirq-ai/xo-claude-plugin",
+      "readme": "Create, deploy and run apps on XO Launchpad from Claude Code.",
+      "target": 90,
+      "note": "Not on the portfolio: the README and the code are the sources. Ask Claude to deploy this to XO and it writes a Dockerfile if needed, creates the app, builds for linux/amd64, pushes to registry.xo.builders, waits for the release and gives the URL. Its sibling xo-plugins (the xo marketplace) has its own film in project-films/xo-plugins (same batch): if project-films/xo-plugins/STORYBOARD.md exists, read it and do not repeat it. This film is the deploy flow. app.xo.builders needs a sign-in: never sign in, and never run the plugin. Plates, and code cards from its own files.",
+      "portfolio": null
+    },
+    {
+      "id": "github-activity",
+      "name": "GitHub activity",
+      "cat": "Research and sites",
+      "status": "Built",
+      "repo": "quirq-ai/github-activity",
+      "readme": "Public activity dashboard for quirq-ai's public GitHub repos.",
+      "target": 75,
+      "note": "Not on the portfolio: the README and the code are the sources. Commits per week, a live event feed and a card per repo (language, CI status, open PRs and issues, latest release, a 12-week sparkline). No live deployment found on 11 Dec 2026 (github-activity.vercel.app is someone else's site). Film a LOCAL RUN of the clone: it reads only public GitHub data, so give it no token (mind the unauthenticated rate limit) and never the requester's gh login; date the counts on screen. Its sibling vercel-activity has its own film in project-films/vercel-activity (same batch): if project-films/vercel-activity/STORYBOARD.md exists, read it and do not repeat it. ",
+      "portfolio": null
+    },
+    {
+      "id": "lan",
+      "name": "lan",
+      "cat": "Developer tools",
+      "status": "Built",
+      "repo": "quirq-ai/lan",
+      "readme": "Private networks for developers. Share a local port or a folder (read-only) with teammates, peer-to-peer.",
+      "target": 90,
+      "note": "Not on the portfolio: the README and the code are the sources. Go. Create a network, invite teammates, share a local port or a read-only folder peer-to-peer; nothing is exposed to the internet and every connection is identity-checked. No live site. ClaudeWorkspace/quirq/wiki/lan/ holds wiki pages on it (cli, server, deploy, deploy__headscale, e2e): leads to check against the code. Film the CLI as a terminal and the path between peers as plates. A LOCAL RUN of a server and two peers on this Mac is fine if it needs no outside account; never join or create a real network, and never use anyone's identity or keys.",
+      "portfolio": null
+    },
+    {
+      "id": "cli-console",
+      "name": "cli console",
+      "cat": "Developer tools",
+      "status": "Built",
+      "repo": "quirq-ai/cli-console",
+      "readme": "Your command-line tools, in one local workspace.",
+      "target": 75,
+      "note": "Not on the portfolio: the README and the code are the sources. A local app: film it as a LOCAL RUN with HOME set to a scratch folder, so it never shows the requester's real tools, history, environment or tokens; use plainly made-up data. ClaudeWorkspace/quirq/wiki/cli-console/ holds wiki pages on it: leads to check against the code.",
+      "portfolio": null
+    },
+    {
+      "id": "quirq-ai",
+      "name": "quirq_ai",
+      "cat": "Research and sites",
+      "status": "Built",
+      "repo": "quirq-ai/quirq_ai",
+      "orbit": [
+        "quirq_ai.jpg",
+        "quirq_ai-shot1.jpg",
+        "quirq_ai.mp4"
+      ],
+      "readme": "A cinematic, data-driven Next.js site for the unit of verified agent work.",
+      "target": 75,
+      "note": "Not on the portfolio: the README and the code are the sources. Its README: tokens meter what agents consume; quirqs meter what they deliver. The repo's homepage field says quirq.ai, but on 11 Dec 2026 quirq.ai served a different site titled 'quirq \u00b7 work at light speed' (the website film, project-films/website, covers that one): check which repo quirq.ai serves before saying anything about it on screen. Film this repo as a LOCAL RUN of the clone, or from the orbit screenshots and clip.",
+      "portfolio": null
+    },
+    {
+      "id": "launchpad",
+      "name": "XO Launchpad CLI",
+      "cat": "Developer tools",
+      "status": "Built",
+      "repo": "quirq-ai/launchpad",
+      "readme": "Create apps, get Docker commands, and manage deployments from your terminal.",
+      "target": 75,
+      "note": "Not on the portfolio: the README and the code are the sources. A Python CLI over the Launchpad API, using the same sign-in as xo. Film it as the xo film did (project-films/xo): typed commands and their real --help output, without signing in. Never run a command that reads or changes the requester's real apps (it would show their private app list); never create, deploy or delete anything. Output the code defines but you did not run goes on a card labelled EXAMPLE. ClaudeWorkspace/quirq/launchpad may be on a feature branch: read the clone.",
+      "portfolio": null
+    },
+    {
+      "id": "control",
+      "name": "control",
+      "cat": "Developer tools",
+      "status": "Built",
+      "repo": "quirq-ai/control",
+      "readme": "Run commands on a remote machine without opening a port on it.",
+      "target": 75,
+      "note": "Not on the portfolio: the README and the code are the sources. No live site. Film how a command reaches a machine that opens no port as plates, with a terminal from a LOCAL RUN on this Mac (both ends on localhost, made-up commands) if it needs no outside account. Never connect to a real remote machine or use anyone's keys.",
+      "portfolio": null
+    },
+    {
+      "id": "xo-plugins",
+      "name": "XO plugins",
+      "cat": "Developer tools",
+      "status": "Built",
+      "repo": "quirq-ai/xo-plugins",
+      "readme": "Claude Code plugin: XO Launchpad MCP and Agents Hub skills.",
+      "target": 75,
+      "note": "Not on the portfolio: the README and the code are the sources. A Claude Code marketplace named xo holding XO's plugins. Its sibling xo-claude-plugin covers the deploy flow and has its own film in project-films/xo-claude-plugin (same batch): if project-films/xo-claude-plugin/STORYBOARD.md exists, read it and do not repeat it. This film is the marketplace: what each plugin adds (the Launchpad MCP tools, the Agents Hub skills) and how a user installs them. Never sign in to app.xo.builders or dev.xo.builders and never call Launchpad tools. Plates, and code cards from its own files.",
+      "portfolio": null
+    },
+    {
+      "id": "vercel-activity",
+      "name": "vercel-activity",
+      "cat": "Research and sites",
+      "status": "Built",
+      "repo": "quirq-ai/vercel-activity",
+      "readme": "Public dashboard of Vercel deployment activity for the projects deployed from our workspace.",
+      "target": 60,
+      "note": "Not on the portfolio: the README and the code are the sources. No live deployment found on 11 Dec 2026 (vercel-activity.vercel.app is someone else's site). It needs a Vercel token: never use the requester's Vercel login, token or connectors. If the code can run on plainly made-up data, film that as a LOCAL RUN; otherwise its data path is plates and its code is cards. Never show an /account page with a real account. Its sibling github-activity has its own film in project-films/github-activity (same batch): if project-films/github-activity/STORYBOARD.md exists, read it and do not repeat it. ",
+      "portfolio": null
+    },
+    {
+      "id": "fabric-chat-node",
+      "name": "Fabric Chat node",
+      "cat": "Apps and demos",
+      "status": "Built",
+      "repo": "quirq-ai/fabric-chat-node",
+      "readme": "The template a company copies to run its own Fabric Chat server.",
+      "target": 60,
+      "note": "Not on the portfolio: the README and the code are the sources. A GitHub template: three files and Docker run one company's team chat on its own Hyperledger Fabric node and let it share a workspace with other companies. The Fabric Chat film (project-films/fabric-chat) covers the chat app and the ledger: read its STORYBOARD.md and do not repeat it; this film is a company standing up its own node. Never start anything that joins another party's network. A LOCAL RUN may be heavy: plates and the template's own files are enough.",
+      "portfolio": null
+    },
+    {
+      "id": "executor",
+      "name": "Executor",
+      "cat": "Developer tools",
+      "status": "Built",
+      "repo": "quirq-ai/executor",
+      "readme": "The sandbox an AI coding agent works in.",
+      "target": 60,
+      "note": "Not on the portfolio: the README and the code are the sources. A small repo (about 7 KB). One executor runs for one chat: a container that connects out to an OpenAI Agents API session (a self_hosted environment) and runs the shell commands the agent asks for, in a workspace folder, as an unprivileged user. Name what uses it only as this repo does, and never cite a private repository. Never use an API key or open a real session. Plates, and code cards from the repo.",
+      "portfolio": null
+    },
+    {
+      "id": "claude-code",
+      "name": "claude-code container",
+      "cat": "Developer tools",
+      "status": "Built",
+      "repo": "quirq-ai/claude-code",
+      "readme": "One container that runs Claude Code with Remote Control on.",
+      "target": 60,
+      "note": "Not on the portfolio: the README and the code are the sources. A small repo (about 7 KB): sign in once with your own Claude subscription, then drive the session from claude.ai/code or the Claude app; no API key. Never sign in, never start a session, never show anyone's account. Film its Dockerfile and entry script as code cards and the remote-control path as a plate. Claude and Claude Code are Anthropic's names: use them only as the README does, and show no Anthropic logo.",
+      "portfolio": null
+    },
+    {
+      "id": "library",
+      "name": "library",
+      "cat": "Developer tools",
+      "status": "Built",
+      "repo": "quirq-ai/library",
+      "readme": "One repo, one branch per GitHub project.",
+      "target": 60,
+      "note": "Not on the portfolio: the README and the code are the sources. main is the index and the tool; attic keeps the retired projects. For branch counts git ls-remote is enough; date any count on screen. Terminal and plates.",
+      "portfolio": null
+    }
+  ]
+}

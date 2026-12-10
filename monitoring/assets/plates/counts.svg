@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="counts" aria-label="What feeds the three Blockers counts, and how a count that could not finish reads">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="150" y1="668" x2="1450" y2="668"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M358,470L358,424M361.4,433.4L358,424L354.6,433.4"/>
+<path d="M800,470L800,424M803.4,433.4L800,424L796.6,433.4"/>
+<path d="M1242,470L1242,424M1245.4,433.4L1242,424L1238.6,433.4"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="178" y1="478" x2="538" y2="478"/>
+<line x1="620" y1="478" x2="980" y2="478"/>
+<line x1="1062" y1="478" x2="1422" y2="478"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-wait" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="192" cy="510" r="3"/>
+<text x="206" y="516" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">review requested</text>
+<circle cx="192" cy="542" r="3"/>
+<text x="206" y="548" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">assigned to you</text>
+<circle cx="192" cy="574" r="3"/>
+<text x="206" y="580" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">approved, then the head moved</text>
+<circle cx="192" cy="606" r="3"/>
+<text x="206" y="612" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">a canary held</text>
+<circle cx="192" cy="638" r="3"/>
+<text x="206" y="644" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">an open qq-failure issue</text>
+</g>
+<g class="K K-rest" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="634" cy="510" r="3"/>
+<text x="648" y="516" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CI on main</text>
+<circle cx="634" cy="542" r="3"/>
+<text x="648" y="548" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the tree</text>
+<circle cx="634" cy="574" r="3"/>
+<text x="648" y="580" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the canary</text>
+<circle cx="634" cy="606" r="3"/>
+<text x="648" y="612" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the deploy</text>
+<text x="634" y="650" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">each cell red or held</text>
+<circle cx="1076" cy="510" r="3"/>
+<text x="1090" y="516" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">each source not read</text>
+<circle cx="1076" cy="542" r="3"/>
+<text x="1090" y="548" text-anchor="start" font-size="17" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">each writer stale or red</text>
+<text x="1076" y="586" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Health lists every one</text>
+</g>
+<g class="K K-floor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="330" y="686" width="280" height="92" rx="14"/>
+<text x="470" y="750" text-anchor="middle" font-size="46" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3+</text>
+<text x="470" y="810" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">some sources unread:</text>
+<text x="470" y="834" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a floor</text>
+</g>
+<g class="K K-q" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="660" y="686" width="280" height="92" rx="14"/>
+<text x="800" y="750" text-anchor="middle" font-size="46" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">?</text>
+<text x="800" y="810" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">some unread,</text>
+<text x="800" y="834" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and none found</text>
+</g>
+<g class="K K-zero" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="990" y="686" width="280" height="92" rx="14"/>
+<text x="1130" y="750" text-anchor="middle" font-size="46" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1130" y="810" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">never a green zero</text>
+<text x="1130" y="834" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor"></text>
+<path d="M1106,760L1154,712"/>
+</g>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="server" aria-label="One server, one port: every app under its own path in one Node process">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50,410L76,410M82,410L86,410M92,410L118,410M124,410L128,410M134,410L160,410M166,410L170,410M176,410L202,410M208,410L212,410M218,410L244,410M250,410L254,410M260,410L286,410M292,410L296,410M302,410L328,410M334,410L338,410M344,410L370,410M376,410L380,410M386,410L412,410M418,410L422,410M428,410L454,410M460,410L464,410M470,410L496,410M502,410L506,410M512,410L538,410M544,410L548,410M554,410L580,410M586,410L590,410M596,410L622,410M628,410L632,410M638,410L664,410M670,410L674,410M680,410L706,410M712,410L716,410M722,410L748,410M754,410L758,410M764,410L790,410M796,410L800,410M806,410L832,410M838,410L842,410M848,410L874,410M880,410L884,410M890,410L916,410M922,410L926,410M932,410L958,410M964,410L968,410M974,410L1000,410M1006,410L1010,410M1016,410L1042,410M1048,410L1052,410M1058,410L1084,410M1090,410L1094,410M1100,410L1126,410M1132,410L1136,410M1142,410L1168,410M1174,410L1178,410M1184,410L1210,410M1216,410L1220,410M1226,410L1252,410M1258,410L1262,410M1268,410L1294,410M1300,410L1304,410M1310,410L1336,410M1342,410L1346,410M1352,410L1378,410M1384,410L1388,410M1394,410L1420,410M1426,410L1430,410M1436,410L1462,410M1468,410L1472,410M1478,410L1504,410M1510,410L1514,410M1520,410L1546,410"/>
+<path d="M822,250L822,268M822,276L822,279M822,287L822,305M822,313L822,316M822,324L822,342M822,350L822,353M822,361L822,379M822,387L822,390M822,398L822,416M822,424L822,427M822,435L822,453M822,461L822,464M822,472L822,490M822,498L822,501M822,509L822,527M822,535L822,538M822,546L822,564"/>
+<path d="M520,152L520,142.5M540,152L540,147M560,152L560,147M580,152L580,147M600,152L600,147M620,152L620,142.5M640,152L640,147M660,152L660,147M680,152L680,147M700,152L700,147M720,152L720,142.5M740,152L740,147M760,152L760,147M780,152L780,147M800,152L800,147M820,152L820,142.5M840,152L840,147M860,152L860,147M880,152L880,147M900,152L900,147M920,152L920,142.5M940,152L940,147M960,152L960,147M980,152L980,147M1000,152L1000,147M1020,152L1020,142.5M1040,152L1040,147M1060,152L1060,147M1080,152L1080,147M1100,152L1100,147M1120,152L1120,142.5M1140,152L1140,147M1160,152L1160,147M1180,152L1180,147M1200,152L1200,147M1220,152L1220,142.5M1240,152L1240,147M1260,152L1260,147M1280,152L1280,147M1300,152L1300,147M1320,152L1320,142.5M1340,152L1340,147M1360,152L1360,147M1380,152L1380,147M1400,152L1400,147M1420,152L1420,142.5M1440,152L1440,147M1460,152L1460,147M1480,152L1480,147M1500,152L1500,147M1520,152L1520,142.5"/>
+<line x1="520" y1="152" x2="1520" y2="152"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="298" width="320" height="224" rx="12"/>
+<path d="M402,410L498,410M486.7,414.1L498,410L486.7,405.9"/>
+<rect x="520" y="180" width="1000" height="460" rx="18"/>
+<circle cx="520" cy="410" r="17"/>
+<rect x="566" y="362" width="196" height="96" rx="10"/>
+<rect x="1104" y="263" width="384" height="54" rx="9"/>
+<rect x="1104" y="343" width="384" height="54" rx="9"/>
+<rect x="1104" y="423" width="384" height="54" rx="9"/>
+<rect x="1104" y="503" width="384" height="54" rx="9"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70" y1="328" x2="390" y2="328"/>
+<circle cx="88" cy="313" r="4.2"/>
+<circle cx="102" cy="313" r="4.2"/>
+<circle cx="116" cy="313" r="4.2"/>
+<rect x="86" y="340" width="288" height="30" rx="8"/>
+<path d="M96,412L323.3,412M96,436L321.1,436M96,460L354.8,460M96,484L205.8,484"/>
+<circle cx="520" cy="410" r="7"/>
+<line x1="537" y1="410" x2="566" y2="410"/>
+<path d="M1040,290L1092,290M1083.5,293.1L1092,290L1083.5,286.9"/>
+<path d="M1040,370L1092,370M1083.5,373.1L1092,370L1083.5,366.9"/>
+<path d="M1040,450L1092,450M1083.5,453.1L1092,450L1083.5,446.9"/>
+<path d="M1040,530L1092,530M1083.5,533.1L1092,530L1083.5,526.9"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="98" y="358" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">localhost:2713/app/…</text>
+<text x="230" y="560" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR BROWSER</text>
+<text x="552" y="222" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE NODE PROCESS</text>
+<text x="552" y="250" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">node bin/euler.mjs</text>
+<text x="664" y="402" text-anchor="middle" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HTTP server</text>
+<text x="664" y="430" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">127.0.0.1:2713</text>
+<text x="836" y="297" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/</text>
+<text x="1124" y="296" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Euler Home</text>
+<text x="1470" y="296" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app/home</text>
+<text x="836" y="377" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/app/innernet/</text>
+<text x="1124" y="376" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Next.js handler</text>
+<text x="1470" y="376" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.next-euler/</text>
+<text x="836" y="457" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/app/quitter/</text>
+<text x="1124" y="456" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">static files</text>
+<text x="1470" y="456" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dist-euler/</text>
+<text x="836" y="537" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/app/instants/</text>
+<text x="1124" y="536" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Next.js handler</text>
+<text x="1470" y="536" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.next-euler/</text>
+<text x="1496" y="616" text-anchor="end" font-size="13" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/server.mjs · src/compiled.mjs</text>
+</g>
+<g class="K K-port" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="520" cy="410" r="31"/>
+<text stroke="none" x="454" y="388" text-anchor="middle" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2713</text>
+</g>
+<g class="K K-serve" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M762,410C796,410 780,290 814,290M805.5,293.1L814,290L805.5,286.9"/>
+<path d="M762,410C796,410 780,370 814,370M805.5,373.1L814,370L805.5,366.9"/>
+<path d="M762,410C796,410 780,450 814,450M805.5,453.1L814,450L805.5,446.9"/>
+<path d="M762,410C796,410 780,530 814,530M805.5,533.1L814,530L805.5,526.9"/>
+</g>
+<g class="K K-path" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="836" y1="308" x2="848" y2="308"/>
+<line x1="836" y1="388" x2="1004" y2="388"/>
+<line x1="836" y1="468" x2="992" y2="468"/>
+<line x1="836" y1="548" x2="1004" y2="548"/>
+</g>
+<g class="K K-proxy" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M765,648L765,688M761.6,678.6L765,688L768.4,678.6"/>
+<rect x="640" y="700" width="250" height="70" rx="10"/>
+<circle cx="890" cy="735" r="11"/>
+<text stroke="none" x="662" y="743" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app's own server</text>
+<text stroke="none" x="765" y="820" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a proxy to each app's own port</text>
+</g>
+<g class="K K-xproxy" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="620" y1="684" x2="924" y2="786"/>
+<line x1="924" y1="684" x2="620" y2="786"/>
+</g>
+<g class="K K-iframe" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1150" y="680" width="260" height="104" rx="10"/>
+<line x1="1150" y1="702" x2="1410" y2="702"/>
+<rect x="1180" y="716" width="200" height="54" rx="6"/>
+<text stroke="none" x="1280" y="754" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&lt;iframe&gt;</text>
+<text stroke="none" x="1280" y="820" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">an app framed inside a page</text>
+</g>
+<g class="K K-xiframe" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1130" y1="668" x2="1430" y2="796"/>
+<line x1="1430" y1="668" x2="1130" y2="796"/>
+</g>
+</svg>

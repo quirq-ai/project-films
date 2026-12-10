@@ -1,0 +1,882 @@
+{
+  "10": {
+    "text": "Bookmark a place, and it joins your saved list. Add it to a project, like Places to go.",
+    "said": "Bookmark a place, and it joins your saved list. Add it to a project, like Places to go.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 6.562,
+    "words": [
+      {
+        "text": "Bookmark",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "place,",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "and",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "it",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "joins",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "your",
+        "start": 2.08,
+        "end": 2.16
+      },
+      {
+        "text": "saved",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "list.",
+        "start": 2.88,
+        "end": 3.68
+      },
+      {
+        "text": "Add",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "it",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "to",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "a",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "project,",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "like",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "Places",
+        "start": 5.28,
+        "end": 5.84
+      },
+      {
+        "text": "to",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "go.",
+        "start": 6,
+        "end": 6.24
+      }
+    ],
+    "heard": "Bookmark a place and it joins your saved list. Add it to a project like Places to Go."
+  },
+  "11": {
+    "text": "It all stays in this browser, under one storage key, with no account. A GeoJSON export takes it with you.",
+    "said": "It all stays in this browser, under one storage key, with no account. A Geo Jason export takes it with you.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.93,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "all",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "stays",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "in",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "this",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "browser,",
+        "start": 1.2,
+        "end": 2.08
+      },
+      {
+        "text": "under",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "one",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "storage",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "key,",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "with",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "no",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "account.",
+        "start": 4.32,
+        "end": 5.2
+      },
+      {
+        "text": "A",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "GeoJSON",
+        "start": 5.36,
+        "end": 6.48
+      },
+      {
+        "text": "export",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "takes",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "it",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "with",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "you.",
+        "start": 7.6,
+        "end": 7.84
+      }
+    ],
+    "heard": "It all stays in this browser, under one storage key, with no account. A GeoJSON export takes it with you."
+  },
+  "12": {
+    "text": "That's XO Earth: a real place, a new perspective.",
+    "said": "That's Ex Oh Earth: a real place, a new perspective.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 3.584,
+    "words": [
+      {
+        "text": "That's",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "XO",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "Earth:",
+        "start": 0.88,
+        "end": 1.52
+      },
+      {
+        "text": "a",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "real",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "place,",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "new",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "perspective.",
+        "start": 2.8,
+        "end": 3.44
+      }
+    ],
+    "heard": "That's X O Earth, a real place a new perspective."
+  },
+  "01": {
+    "text": "This is XO Earth: the whole planet as a 3D globe, in your browser. Spin it, search it, fly anywhere.",
+    "said": "This is Ex Oh Earth: the whole planet as a 3D globe, in your browser. Spin it, search it, fly anywhere.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.723,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "XO",
+        "start": 0.32,
+        "end": 0.96
+      },
+      {
+        "text": "Earth:",
+        "start": 0.96,
+        "end": 1.6
+      },
+      {
+        "text": "the",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "whole",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "planet",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "as",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "a",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "3D",
+        "start": 2.8,
+        "end": 3.44
+      },
+      {
+        "text": "globe,",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "in",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "your",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "browser.",
+        "start": 4.16,
+        "end": 5.2
+      },
+      {
+        "text": "Spin",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "it,",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "search",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "it,",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "fly",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "anywhere.",
+        "start": 7.04,
+        "end": 7.6
+      }
+    ],
+    "heard": "This is XO Earth, the whole planet as a 3D globe in your browser. Spin it, search it, fly anywhere."
+  },
+  "03": {
+    "text": "One switch trades Esri's satellite imagery for its street map, here over Kyoto.",
+    "said": "One switch trades Ezree's satellite imagery for its street map, here over Kyohtoh.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/03.mp3",
+    "duration": 5.861,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "switch",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "trades",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "Esri's",
+        "start": 1.04,
+        "end": 1.92
+      },
+      {
+        "text": "satellite",
+        "start": 1.92,
+        "end": 2.48
+      },
+      {
+        "text": "imagery",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "for",
+        "start": 2.96,
+        "end": 3.04
+      },
+      {
+        "text": "its",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "street",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "map,",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "here",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "over",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "Kyoto.",
+        "start": 4.88,
+        "end": 5.76
+      }
+    ],
+    "heard": "One switch trades Ezri's satellite imagery for its street map, here over Kyoto."
+  },
+  "04": {
+    "text": "It comes with twenty curated places on six continents: five cities, seven of culture, and eight of nature.",
+    "said": "It comes with twenty curated places on six continents: five cities, seven of culture, and eight of nature.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.978,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "comes",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "with",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "twenty",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "curated",
+        "start": 1.04,
+        "end": 1.68
+      },
+      {
+        "text": "places",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "on",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "six",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "continents:",
+        "start": 2.72,
+        "end": 3.76
+      },
+      {
+        "text": "five",
+        "start": 3.76,
+        "end": 4.32
+      },
+      {
+        "text": "cities,",
+        "start": 4.32,
+        "end": 5.2
+      },
+      {
+        "text": "seven",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "of",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "culture,",
+        "start": 5.84,
+        "end": 6.56
+      },
+      {
+        "text": "and",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "eight",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "of",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "nature.",
+        "start": 7.28,
+        "end": 7.68
+      }
+    ],
+    "heard": "It comes with twenty curated places on six continents, five cities, seven of culture, and eight of nature."
+  },
+  "05": {
+    "text": "Pick one, and the camera flies there in 2.4 seconds, straight down onto Santorini.",
+    "said": "Pick one, and the camera flies there in two point four seconds, straight down onto Santorini.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.455,
+    "words": [
+      {
+        "text": "Pick",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "one,",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "and",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "camera",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "flies",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "there",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "in",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "2.4",
+        "start": 2.56,
+        "end": 3.52
+      },
+      {
+        "text": "seconds,",
+        "start": 3.52,
+        "end": 4.4
+      },
+      {
+        "text": "straight",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "down",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "onto",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "Santorini.",
+        "start": 5.36,
+        "end": 6.4
+      }
+    ],
+    "heard": "Pick one, and the camera flies there in two point four seconds, straight down onto Santorini."
+  },
+  "06": {
+    "text": "Four guided journeys link them. Cities by the water runs six stops, New York to Venice.",
+    "said": "Four guided journeys link them. Cities by the water runs six stops, New York to Venice.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.401,
+    "words": [
+      {
+        "text": "Four",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "guided",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "journeys",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "link",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "them.",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "Cities",
+        "start": 2.32,
+        "end": 2.96
+      },
+      {
+        "text": "by",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.28
+      },
+      {
+        "text": "water",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "runs",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "six",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "stops,",
+        "start": 4.4,
+        "end": 5.12
+      },
+      {
+        "text": "New",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "York",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "to",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "Venice.",
+        "start": 5.84,
+        "end": 6.24
+      }
+    ],
+    "heard": "Four guided journeys link them. Cities by the water run six stops, New York to Venice."
+  },
+  "08": {
+    "text": "Click the globe to measure. Reykjavík to Cape Town: 11,463.6 kilometres.",
+    "said": "Click the globe to measure. Reykjavík to Cape Town: eleven thousand, four hundred and sixty-three point six kilometres.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.696,
+    "words": [
+      {
+        "text": "Click",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "the",
+        "start": 0.4,
+        "end": 0.48
+      },
+      {
+        "text": "globe",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "to",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "measure.",
+        "start": 1.04,
+        "end": 1.84
+      },
+      {
+        "text": "Reykjavík",
+        "start": 1.84,
+        "end": 3.04
+      },
+      {
+        "text": "to",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "Cape",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "Town:",
+        "start": 3.52,
+        "end": 4.24
+      },
+      {
+        "text": "11,463.6",
+        "start": 4.24,
+        "end": 7.52
+      },
+      {
+        "text": "kilometres.",
+        "start": 7.52,
+        "end": 8.48
+      }
+    ],
+    "heard": "Click the globe to measure. Rakejevik to Cape Town, 11,463.6 kilometers."
+  },
+  "09": {
+    "text": "It follows the Earth's curve: an arc of 103 degrees, on a mean radius of 6,371 kilometres.",
+    "said": "It follows the Earth's curve: an arc of a hundred and three degrees, on a mean radius of six thousand, three hundred and seventy-one kilometres.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 9.887,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "follows",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "the",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "Earth's",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "text": "curve:",
+        "start": 1.36,
+        "end": 2.08
+      },
+      {
+        "text": "an",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "arc",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "of",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "103",
+        "start": 2.8,
+        "end": 3.76
+      },
+      {
+        "text": "degrees,",
+        "start": 3.76,
+        "end": 4.4
+      },
+      {
+        "text": "on",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "a",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "mean",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "radius",
+        "start": 5.36,
+        "end": 5.92
+      },
+      {
+        "text": "of",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "6,371",
+        "start": 6.08,
+        "end": 9.04
+      },
+      {
+        "text": "kilometres.",
+        "start": 9.04,
+        "end": 9.76
+      }
+    ],
+    "heard": "It follows the Earth's curve, an arc of one hundred and three degrees on a mean radius of six thousand, three hundred and seventy one kilometers."
+  }
+}

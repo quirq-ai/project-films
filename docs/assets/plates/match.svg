@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="match" aria-label="How a typed command is matched: norm(), the accepts Map, found and not found">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="90" y1="168" x2="1510" y2="168"/>
+<path d="M90,168L90,158.5M110,168L110,163M130,168L130,163M150,168L150,163M170,168L170,163M190,168L190,158.5M210,168L210,163M230,168L230,163M250,168L250,163M270,168L270,163M290,168L290,158.5M310,168L310,163M330,168L330,163M350,168L350,163M370,168L370,163M390,168L390,158.5M410,168L410,163M430,168L430,163M450,168L450,163M470,168L470,163M490,168L490,158.5M510,168L510,163M530,168L530,163M550,168L550,163M570,168L570,163M590,168L590,158.5M610,168L610,163M630,168L630,163M650,168L650,163M670,168L670,163M690,168L690,158.5M710,168L710,163M730,168L730,163M750,168L750,163M770,168L770,163M790,168L790,158.5M810,168L810,163M830,168L830,163M850,168L850,163M870,168L870,163M890,168L890,158.5M910,168L910,163M930,168L930,163M950,168L950,163M970,168L970,163M990,168L990,158.5M1010,168L1010,163M1030,168L1030,163M1050,168L1050,163M1070,168L1070,163M1090,168L1090,158.5M1110,168L1110,163M1130,168L1130,163M1150,168L1150,163M1170,168L1170,163M1190,168L1190,158.5M1210,168L1210,163M1230,168L1230,163M1250,168L1250,163M1270,168L1270,163M1290,168L1290,158.5M1310,168L1310,163M1330,168L1330,163M1350,168L1350,163M1370,168L1370,163M1390,168L1390,158.5M1410,168L1410,163M1430,168L1430,163M1450,168L1450,163M1470,168L1470,163M1490,168L1490,158.5M1510,168L1510,163"/>
+<line x1="255" y1="172" x2="255" y2="188"/>
+<line x1="790" y1="172" x2="790" y2="188"/>
+<line x1="1320" y1="172" x2="1320" y2="188"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="110" y="210" width="290" height="76" rx="10"/>
+<path d="M255,296L255,352M250.9,340.7L255,352L259.1,340.7"/>
+<rect x="110" y="362" width="290" height="150" rx="10"/>
+<rect x="520" y="200" width="540" height="520" rx="12"/>
+<path d="M1060,276L1130,276M1118.7,280.1L1130,276L1118.7,271.9"/>
+<rect x="1140" y="200" width="360" height="150" rx="12"/>
+<rect x="1140" y="400" width="360" height="320" rx="12"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="540" y1="258" x2="1040" y2="258"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1160" y1="584" x2="1328" y2="584"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="255" y="140" text-anchor="middle" font-size="22" letter-spacing="5" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHAT YOU TYPE</text>
+<text x="255" y="258" text-anchor="middle" font-size="26" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"  xo   ops "</text>
+<text x="255" y="402" text-anchor="middle" font-size="24" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">norm()</text>
+<text x="790" y="140" text-anchor="middle" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">accepts</text>
+<text x="544" y="240" text-anchor="start" font-size="18" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Map: form → command</text>
+<text x="1320" y="140" text-anchor="middle" font-size="22" letter-spacing="5" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THEN</text>
+<text x="1162" y="238" text-anchor="start" font-size="18" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">found</text>
+<text x="1162" y="284" text-anchor="start" font-size="24" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">run(id)</text>
+<text x="1162" y="326" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">plays its recording back</text>
+<text x="1162" y="438" text-anchor="start" font-size="18" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">not found</text>
+</g>
+<g class="K K-1 t-main" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="255" y="448" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">trim, then one space</text>
+<text stroke="none" x="255" y="484" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">s.trim().replace(/\s+/g, " ")</text>
+<path d="M255,522L255,578M250.9,566.7L255,578L259.1,566.7"/>
+<rect x="150" y="588" width="210" height="72" rx="10"/>
+<text stroke="none" x="255" y="634" text-anchor="middle" font-size="26" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"xo ops"</text>
+</g>
+<g class="K K-2 t-main" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M366,624L510,624M498.7,628.1L510,624L498.7,619.9"/>
+<text stroke="none" x="544" y="294" text-anchor="start" font-size="19" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">qq test</text>
+<text stroke="none" x="560" y="324" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">→ qq-test</text>
+<text stroke="none" x="1036" y="324" text-anchor="end" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">from c.cmd</text>
+<line x1="540" y1="342" x2="1040" y2="342"/>
+<text stroke="none" x="544" y="376" text-anchor="start" font-size="15" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">qq test --toolchain node=~/toolchains/node</text>
+<text stroke="none" x="560" y="406" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">→ qq-test</text>
+<text stroke="none" x="1036" y="406" text-anchor="end" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">from r.recorded</text>
+<line x1="540" y1="424" x2="1040" y2="424"/>
+<text stroke="none" x="544" y="458" text-anchor="start" font-size="19" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo --version</text>
+<text stroke="none" x="560" y="488" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">→ xo-version</text>
+<text stroke="none" x="1036" y="488" text-anchor="end" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">from c.cmd</text>
+<line x1="540" y1="506" x2="1040" y2="506"/>
+<text stroke="none" x="544" y="540" text-anchor="start" font-size="19" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo login</text>
+<text stroke="none" x="560" y="570" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">→ xo-login</text>
+<text stroke="none" x="1036" y="570" text-anchor="end" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">from c.accept</text>
+<line x1="540" y1="588" x2="1040" y2="588"/>
+<text stroke="none" x="544" y="642" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">…</text>
+<text stroke="none" x="790" y="694" text-anchor="middle" font-size="21" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">60 forms → 46 commands</text>
+</g>
+<g class="K K-3 t-main" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1060,470L1130,470M1118.7,474.1L1130,470L1118.7,465.9"/>
+<text stroke="none" x="1162" y="478" text-anchor="start" font-size="17" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">clear · help · pwd</text>
+<text stroke="none" x="1162" y="506" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">answered here; else a note:</text>
+<text stroke="none" x="1162" y="548" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo ops: not in this replay.</text>
+<text stroke="none" x="1162" y="604" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">or type help.</text>
+</g>
+<g class="K K-4 t-main" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="1162" y="704" text-anchor="start" font-size="19" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">run(id)</text>
+<line x1="1156" y1="698" x2="1252" y2="698"/>
+<text stroke="none" x="1268" y="704" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">nothing runs</text>
+</g>
+<g class="K K-2a t-acc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="648" y1="706" x2="932" y2="706"/>
+</g>
+<g class="K K-acc t-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="1162" y="576" text-anchor="start" font-size="16" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Try xo --version,</text>
+<text stroke="none" x="1162" y="640" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the first command that</text>
+<text stroke="none" x="1162" y="664" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">starts with the same word</text>
+</g>
+</svg>

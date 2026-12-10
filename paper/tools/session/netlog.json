@@ -1,0 +1,86 @@
+[
+ {
+  "t": 111,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/",
+  "type": "document",
+  "body": 0
+ },
+ {
+  "t": 1601,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/styles.css",
+  "type": "stylesheet",
+  "body": 0
+ },
+ {
+  "t": 1601,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/app.js",
+  "type": "script",
+  "body": 0
+ },
+ {
+  "t": 2185,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/storage.js",
+  "type": "script",
+  "body": 0
+ },
+ {
+  "t": 39459,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/",
+  "type": "document",
+  "body": 0
+ },
+ {
+  "t": 39463,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/styles.css",
+  "type": "stylesheet",
+  "body": 0
+ },
+ {
+  "t": 39463,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/app.js",
+  "type": "script",
+  "body": 0
+ },
+ {
+  "t": 39475,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/storage.js",
+  "type": "script",
+  "body": 0
+ },
+ {
+  "t": 43242,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/",
+  "type": "document",
+  "body": 0
+ },
+ {
+  "t": 44761,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/styles.css",
+  "type": "stylesheet",
+  "body": 0
+ },
+ {
+  "t": 44762,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/app.js",
+  "type": "script",
+  "body": 0
+ },
+ {
+  "t": 44764,
+  "method": "GET",
+  "url": "https://paper-xo-xxmewqe.dev.apps.hello-xo.nl/storage.js",
+  "type": "script",
+  "body": 0
+ }
+]

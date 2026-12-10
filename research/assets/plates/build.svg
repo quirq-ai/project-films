@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="build" aria-label="Check, build, read: CI, present, build-hub, Vercel">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110,440L136,440M142,440L146,440M152,440L178,440M184,440L188,440M194,440L220,440M226,440L230,440M236,440L262,440M268,440L272,440M278,440L304,440M310,440L314,440M320,440L346,440M352,440L356,440M362,440L388,440M394,440L398,440M404,440L430,440M436,440L440,440M446,440L472,440M478,440L482,440M488,440L514,440M520,440L524,440M530,440L556,440M562,440L566,440M572,440L598,440M604,440L608,440M614,440L640,440M646,440L650,440M656,440L682,440M688,440L692,440M698,440L724,440M730,440L734,440M740,440L766,440M772,440L776,440M782,440L808,440M814,440L818,440M824,440L850,440M856,440L860,440M866,440L892,440M898,440L902,440M908,440L934,440M940,440L944,440M950,440L976,440M982,440L986,440M992,440L1018,440M1024,440L1028,440M1034,440L1060,440M1066,440L1070,440M1076,440L1102,440M1108,440L1112,440M1118,440L1144,440M1150,440L1154,440M1160,440L1186,440M1192,440L1196,440M1202,440L1228,440M1234,440L1238,440M1244,440L1270,440M1276,440L1280,440M1286,440L1312,440M1318,440L1322,440M1328,440L1354,440M1360,440L1364,440M1370,440L1396,440M1402,440L1406,440M1412,440L1438,440M1444,440L1448,440M1454,440L1480,440M1486,440L1490,440"/>
+<path d="M110,860L110,850.5M130,860L130,855M150,860L150,855M170,860L170,855M190,860L190,855M210,860L210,850.5M230,860L230,855M250,860L250,855M270,860L270,855M290,860L290,855M310,860L310,850.5M330,860L330,855M350,860L350,855M370,860L370,855M390,860L390,855M410,860L410,850.5M430,860L430,855M450,860L450,855M470,860L470,855M490,860L490,855M510,860L510,850.5M530,860L530,855M550,860L550,855M570,860L570,855M590,860L590,855M610,860L610,850.5M630,860L630,855M650,860L650,855M670,860L670,855M690,860L690,855M710,860L710,850.5M730,860L730,855M750,860L750,855M770,860L770,855M790,860L790,855M810,860L810,850.5M830,860L830,855M850,860L850,855M870,860L870,855M890,860L890,855M910,860L910,850.5M930,860L930,855M950,860L950,855M970,860L970,855M990,860L990,855M1010,860L1010,850.5M1030,860L1030,855M1050,860L1050,855M1070,860L1070,855M1090,860L1090,855M1110,860L1110,850.5M1130,860L1130,855M1150,860L1150,855M1170,860L1170,855M1190,860L1190,855M1210,860L1210,850.5M1230,860L1230,855M1250,860L1250,855M1270,860L1270,855M1290,860L1290,855M1310,860L1310,850.5M1330,860L1330,855M1350,860L1350,855M1370,860L1370,855M1390,860L1390,855M1410,860L1410,850.5M1430,860L1430,855M1450,860L1450,855M1470,860L1470,855M1490,860L1490,855"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="1490" y="428" text-anchor="end" font-size="15" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ON EVERY PULL REQUEST</text>
+<text x="1490" y="466" text-anchor="end" font-size="15" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE BUILD</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="150" cy="160" r="11"/>
+<circle cx="150" cy="300" r="11"/>
+<circle cx="236" cy="196" r="11"/>
+<path d="M150,171L150,289"/>
+<path d="M236,207Q236,262 161,296"/>
+<text x="110" y="352" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PULL REQUEST</text>
+<text x="110" y="384" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">or a push to main</text>
+<path d="M290,236L388,236M376.7,240.1L388,236L376.7,231.9"/>
+<rect x="400" y="126" width="440" height="270" rx="10"/>
+<text x="424" y="164" text-anchor="start" font-size="18" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.github/workflows/ci.yml</text>
+<line x1="400" y1="182" x2="840" y2="182"/>
+<rect x="426" y="202" width="22" height="22" rx="4"/>
+<path d="M431,213L436,218L444,207"/>
+<text x="464" y="220" text-anchor="start" font-size="22" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">npm ci</text>
+<rect x="426" y="246" width="22" height="22" rx="4"/>
+<path d="M431,257L436,262L444,251"/>
+<text x="464" y="264" text-anchor="start" font-size="22" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">npm run check</text>
+<rect x="426" y="290" width="22" height="22" rx="4"/>
+<path d="M431,301L436,306L444,295"/>
+<text x="464" y="308" text-anchor="start" font-size="22" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">npm test</text>
+<rect x="426" y="334" width="22" height="22" rx="4"/>
+<path d="M431,345L436,350L444,339"/>
+<text x="464" y="352" text-anchor="start" font-size="22" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">npm run build</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M700,264L926,264M914.7,268.1L926,264L914.7,259.9"/>
+<text x="940" y="156" text-anchor="start" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">scripts/check.mjs</text>
+<circle cx="948" cy="186" r="3.5"/>
+<text x="966" y="194" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">each topic has README, GOAL, AGENTS, output/</text>
+<circle cx="948" cy="220" r="3.5"/>
+<text x="966" y="228" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">its Status is one of the five</text>
+<circle cx="948" cy="254" r="3.5"/>
+<text x="966" y="262" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">outputs named YYYY-MM-DD-&lt;short-name&gt;</text>
+<circle cx="948" cy="288" r="3.5"/>
+<text x="966" y="296" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">only the ticked formats hold files</text>
+<circle cx="948" cy="322" r="3.5"/>
+<text x="966" y="330" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every output listed in its README</text>
+<text x="940" y="384" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">check: 1 topic(s) follow the rules: llm-serving</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110,515.8L110,632L286,632L286,515.8L196.2,515.8L180.4,500L118,500Q110,500 110,508Z"/>
+<path d="M132,556L155.7,556L164,564.3L164,600L132,600ZM155.7,556L155.7,564.3L164,564.3"/>
+<path d="M178,556L201.7,556L210,564.3L210,600L178,600ZM201.7,556L201.7,564.3L210,564.3"/>
+<path d="M224,556L247.7,556L256,564.3L256,600L224,600ZM247.7,556L247.7,564.3L256,564.3"/>
+<text x="110" y="668" text-anchor="start" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">llm-serving/</text>
+<path d="M296,566L382,566M370.7,570.1L382,566L370.7,561.9"/>
+<path d="M620,396L620,466M615.9,454.7L620,466L624.1,454.7"/>
+<text x="636" y="426" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">turbo run build</text>
+<rect x="394" y="478" width="400" height="236" rx="10"/>
+<text x="418" y="516" text-anchor="start" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">present build</text>
+<line x1="394" y1="534" x2="794" y2="534"/>
+<text x="418" y="574" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">README.md: the overview</text>
+<text x="418" y="610" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">GOAL.md, outputs: reading pages</text>
+<text x="418" y="646" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the app: built, then copied in</text>
+<text x="418" y="692" text-anchor="start" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dist/llm-serving/</text>
+<text x="394" y="744" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">present: wrote 6 page(s), 1 file(s)</text>
+<text x="394" y="766" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">and 1 app(s) to dist/</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M800,596L844,596M832.7,600.1L844,596L832.7,591.9"/>
+<rect x="856" y="478" width="440" height="236" rx="10"/>
+<text x="880" y="516" text-anchor="start" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">scripts/build-hub.mjs</text>
+<line x1="856" y1="534" x2="1296" y2="534"/>
+<text x="880" y="574" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">writes the index:</text>
+<text x="880" y="610" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">contents, legend, topic map</text>
+<text x="880" y="692" text-anchor="start" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dist/index.html</text>
+<circle cx="1222" cy="640" r="52"/>
+<circle cx="1222" cy="640" r="18"/>
+<path d="M1222,622L1222,596"/>
+<circle cx="1222" cy="588" r="8"/>
+<path d="M1215,587.9L1221.9,581M1216.4,592.2L1226.2,582.4M1219.6,594.6L1228.6,585.6"/>
+<text x="856" y="744" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">build-hub: wrote 1 topic(s) to dist/:</text>
+<text x="856" y="766" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">llm-serving</text>
+</g>
+<g class="K K-5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M198,690L198,814L1250,814L1250,726M1254.5,738.2L1250,726L1245.5,738.2"/>
+<text x="240" y="806" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">README.md: title, first paragraph, Status</text>
+</g>
+<g class="K K-6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1302,596L1340,596M1328.7,600.1L1340,596L1328.7,591.9"/>
+<text x="1352" y="516" text-anchor="start" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">vercel.json</text>
+<text x="1352" y="548" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">npm run build</text>
+<text x="1352" y="572" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">serves dist/</text>
+<circle cx="1430" cy="646" r="40"/>
+<ellipse cx="1430" cy="646" rx="17" ry="40"/>
+<path d="M1390,646L1470,646M1396,626L1464,626M1396,666L1464,666"/>
+<text x="1352" y="716" text-anchor="start" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">research.quirq.dev</text>
+</g>
+</svg>

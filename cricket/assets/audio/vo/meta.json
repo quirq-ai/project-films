@@ -1,0 +1,1037 @@
+{
+  "10": {
+    "text": "Swing bends it through the air until it pitches; then spin grips the pitch, and it turns.",
+    "said": "Swing bends it through the air until it pitches; then spin grips the pitch, and it turns.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 5.568,
+    "words": [
+      {
+        "text": "Swing",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "bends",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "it",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "through",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "air",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "until",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "it",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "pitches;",
+        "start": 2,
+        "end": 2.88
+      },
+      {
+        "text": "then",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "spin",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "grips",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "the",
+        "start": 4.16,
+        "end": 4.24
+      },
+      {
+        "text": "pitch,",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "and",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "it",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "turns.",
+        "start": 4.96,
+        "end": 5.44
+      }
+    ],
+    "heard": "Swing bends it through the air until it pitches, then spin grips the pitch and it turns."
+  },
+  "11": {
+    "text": "Stumps and bails are rigid bodies too, and a bail that shifts three centimetres breaks the wicket.",
+    "said": "Stumps and bails are rigid bodies too, and a bail that shifts three centimetres breaks the wicket.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.634,
+    "words": [
+      {
+        "text": "Stumps",
+        "start": 0,
+        "end": 0.46
+      },
+      {
+        "text": "and",
+        "start": 0.46,
+        "end": 0.54
+      },
+      {
+        "text": "bails",
+        "start": 0.54,
+        "end": 1.18
+      },
+      {
+        "text": "are",
+        "start": 1.18,
+        "end": 1.34
+      },
+      {
+        "text": "rigid",
+        "start": 1.34,
+        "end": 1.82
+      },
+      {
+        "text": "bodies",
+        "start": 1.82,
+        "end": 2.22
+      },
+      {
+        "text": "too,",
+        "start": 2.3,
+        "end": 2.78
+      },
+      {
+        "text": "and",
+        "start": 2.78,
+        "end": 2.94
+      },
+      {
+        "text": "a",
+        "start": 2.94,
+        "end": 3.02
+      },
+      {
+        "text": "bail",
+        "start": 3.02,
+        "end": 3.76
+      },
+      {
+        "text": "that",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "shifts",
+        "start": 3.92,
+        "end": 4.48
+      },
+      {
+        "text": "three",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "centimetres",
+        "start": 4.8,
+        "end": 5.52
+      },
+      {
+        "text": "breaks",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "the",
+        "start": 5.84,
+        "end": 5.92
+      },
+      {
+        "text": "wicket.",
+        "start": 5.92,
+        "end": 6.56
+      }
+    ],
+    "heard": "Stumps and bales are rigid bodies too, and a bales And a bale that shifts three centimeters breaks the wicket."
+  },
+  "12": {
+    "text": "Fielders predict the ball's path, and whoever can reach it first runs there across a navmesh.",
+    "said": "Fielders predict the ball's path, and whoever can reach it first runs there across a navmesh.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 5.962,
+    "words": [
+      {
+        "text": "Fielders",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "text": "predict",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.12
+      },
+      {
+        "text": "ball's",
+        "start": 1.12,
+        "end": 1.76
+      },
+      {
+        "text": "path,",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "and",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "whoever",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "can",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "reach",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "it",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "first",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "runs",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "there",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "across",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "a",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "navmesh.",
+        "start": 5.04,
+        "end": 5.92
+      }
+    ],
+    "heard": "Fielders predict the ball's path, and whoever can reach it first runs there across a navmesh."
+  },
+  "13": {
+    "text": "Those stumps at the start were knocked down by the ball itself. Boundary Line Cricket: bowl, bat, or just watch.",
+    "said": "Those stumps at the start were knocked down by the ball itself. Boundary Line Cricket: bowl, bat, or just watch.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 8.149,
+    "words": [
+      {
+        "text": "Those",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "stumps",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "at",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "start",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "were",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "knocked",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "down",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "by",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "the",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "ball",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "itself.",
+        "start": 2.88,
+        "end": 3.84
+      },
+      {
+        "text": "Boundary",
+        "start": 3.84,
+        "end": 4.56
+      },
+      {
+        "text": "Line",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "Cricket:",
+        "start": 4.96,
+        "end": 5.76
+      },
+      {
+        "text": "bowl,",
+        "start": 5.76,
+        "end": 6.48
+      },
+      {
+        "text": "bat,",
+        "start": 6.48,
+        "end": 6.96
+      },
+      {
+        "text": "or",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "just",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "watch.",
+        "start": 7.44,
+        "end": 7.84
+      }
+    ],
+    "heard": "Those stumps at the start were knocked down by the ball itself. Boundary line cricket, bowl, bat, or just watch."
+  },
+  "01": {
+    "text": "A ball hits the stumps, and every stump and bail flies off as its own rigid body.",
+    "said": "A ball hits the stumps, and every stump and bail flies off as its own rigid body.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.662,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "ball",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "hits",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "the",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "stumps,",
+        "start": 0.96,
+        "end": 1.68
+      },
+      {
+        "text": "and",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "every",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "stump",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "and",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "bail",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "text": "flies",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "off",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "as",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "its",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "own",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "rigid",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "body.",
+        "start": 5.04,
+        "end": 5.52
+      }
+    ],
+    "heard": "A ball hits the stumps, and every stump and bale flies off as its own rigid body."
+  },
+  "02": {
+    "text": "This is Boundary Line Cricket: a limited-overs match you can bowl, bat or just watch.",
+    "said": "This is Boundary Line Cricket: a limited-overs match you can bowl, bat or just watch.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.22,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "Boundary",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "Line",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "Cricket:",
+        "start": 1.36,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "limited-overs",
+        "start": 2.32,
+        "end": 3.2
+      },
+      {
+        "text": "match",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "you",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "can",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "bowl,",
+        "start": 4,
+        "end": 4.64
+      },
+      {
+        "text": "bat",
+        "start": 4.64,
+        "end": 5.2
+      },
+      {
+        "text": "or",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "just",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "watch.",
+        "start": 5.6,
+        "end": 6.08
+      }
+    ],
+    "heard": "This is boundary line cricket. A limited overs match you can bowl, bat, or just watch."
+  },
+  "04": {
+    "text": "To bowl, steer the target spot, pick one of five deliveries, and press Space.",
+    "said": "To bowl, steer the target spot, pick one of five deliveries, and press Space.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 4.94,
+    "words": [
+      {
+        "text": "To",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "bowl,",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "steer",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.36
+      },
+      {
+        "text": "target",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "spot,",
+        "start": 1.76,
+        "end": 2.32
+      },
+      {
+        "text": "pick",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "one",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "of",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "five",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "deliveries,",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "and",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "press",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "Space.",
+        "start": 4.32,
+        "end": 4.88
+      }
+    ],
+    "heard": "To bowl, steer the target spot, pick one of five deliveries and press space."
+  },
+  "05": {
+    "text": "To bat, press Space as the ball arrives, and the game tells you how early or late you were.",
+    "said": "To bat, press Space as the ball arrives, and the game tells you how early or late you were.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.045,
+    "words": [
+      {
+        "text": "To",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "bat,",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "press",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "Space",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "as",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "the",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "ball",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "arrives,",
+        "start": 2.4,
+        "end": 3.2
+      },
+      {
+        "text": "and",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "the",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "game",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "tells",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "you",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "how",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "early",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "or",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "late",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "you",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "were.",
+        "start": 5.68,
+        "end": 5.92
+      }
+    ],
+    "heard": "To bat, press space as the ball arrives, and the game tells you how early or late you were."
+  },
+  "06": {
+    "text": "Between balls, the ball tracker shows where it pitched, where it was going, and how far it swung.",
+    "said": "Between balls, the ball tracker shows where it pitched, where it was going, and how far it swung.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.345,
+    "words": [
+      {
+        "text": "Between",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "balls,",
+        "start": 0.48,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "ball",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "tracker",
+        "start": 1.76,
+        "end": 2.24
+      },
+      {
+        "text": "shows",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "where",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "it",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "pitched,",
+        "start": 2.96,
+        "end": 3.68
+      },
+      {
+        "text": "where",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "it",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "was",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "going,",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "how",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "far",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "it",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "swung.",
+        "start": 5.68,
+        "end": 6.24
+      }
+    ],
+    "heard": "Between balls, the ball tracker shows where it pitched, where it was going, and how far it swung."
+  },
+  "07": {
+    "text": "Sixes and wickets replay on their own, from a recording of the last twelve seconds.",
+    "said": "Sixes and wickets replay on their own, from a recording of the last twelve seconds.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 5.355,
+    "words": [
+      {
+        "text": "Sixes",
+        "start": 0.08,
+        "end": 0.56
+      },
+      {
+        "text": "and",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "wickets",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "replay",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "text": "on",
+        "start": 2.08,
+        "end": 2.16
+      },
+      {
+        "text": "their",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "own,",
+        "start": 2.32,
+        "end": 2.88
+      },
+      {
+        "text": "from",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "a",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "recording",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "of",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "last",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "twelve",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "text": "seconds.",
+        "start": 4.72,
+        "end": 5.2
+      }
+    ],
+    "heard": "Sixes and wickets replay on their own, from a recording of the last twelve seconds."
+  },
+  "09": {
+    "text": "The ball is a rigid body, stepped 120 times a second through gravity, drag, swing and spin.",
+    "said": "The ball is a rigid body, stepped 120 times a second through gravity, drag, swing and spin.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.52,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "ball",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.64
+      },
+      {
+        "text": "a",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "rigid",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "body,",
+        "start": 1.28,
+        "end": 2
+      },
+      {
+        "text": "stepped",
+        "start": 2,
+        "end": 2.56
+      },
+      {
+        "text": "120",
+        "start": 2.56,
+        "end": 3.36
+      },
+      {
+        "text": "times",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "a",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "second",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "through",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "gravity,",
+        "start": 4.4,
+        "end": 5.28
+      },
+      {
+        "text": "drag,",
+        "start": 5.28,
+        "end": 6.16
+      },
+      {
+        "text": "swing",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "spin.",
+        "start": 6.88,
+        "end": 7.36
+      }
+    ],
+    "heard": "The ball is a rigid body, stepped one hundred twenty times a second through gravity, drag, swing, and spin."
+  }
+}

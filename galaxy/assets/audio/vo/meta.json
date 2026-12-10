@@ -1,0 +1,882 @@
+{
+  "10": {
+    "text": "When two cores meet close and slow, they merge into one, momentum is kept, and every star stays in play.",
+    "said": "When two cores meet close and slow, they merge into one, momentum is kept, and every star stays in play.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.348,
+    "words": [
+      {
+        "text": "When",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "two",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "cores",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "meet",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "close",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "and",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "slow,",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "they",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "merge",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "into",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "one,",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "momentum",
+        "start": 3.84,
+        "end": 4.48
+      },
+      {
+        "text": "is",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "kept,",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "and",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "every",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "star",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "stays",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "in",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "play.",
+        "start": 6.8,
+        "end": 7.2
+      }
+    ],
+    "heard": "When two cores meet close and slow, they merge into one, momentum is kept, and every star stays in play."
+  },
+  "11": {
+    "text": "Galaxy Sandbox: throw, collide, merge, and let gravity do the rest.",
+    "said": "Galaxy Sandbox: throw, collide, merge, and let gravity do the rest.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 5.301,
+    "words": [
+      {
+        "text": "Galaxy",
+        "start": 0.08,
+        "end": 0.72
+      },
+      {
+        "text": "Sandbox:",
+        "start": 0.72,
+        "end": 1.6
+      },
+      {
+        "text": "throw,",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "collide,",
+        "start": 2.48,
+        "end": 3.12
+      },
+      {
+        "text": "merge,",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "and",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "let",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "gravity",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "do",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "the",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "rest.",
+        "start": 4.88,
+        "end": 5.2
+      }
+    ],
+    "heard": "Galaxy sandbox throw, collide, merge, and let gravity do the rest."
+  },
+  "01": {
+    "text": "Two galaxies swing past each other, and gravity tears their stars into long tails.",
+    "said": "Two galaxies swing past each other, and gravity tears their stars into long tails.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.123,
+    "words": [
+      {
+        "text": "Two",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "galaxies",
+        "start": 0.32,
+        "end": 1.12
+      },
+      {
+        "text": "swing",
+        "start": 1.12,
+        "end": 1.68
+      },
+      {
+        "text": "past",
+        "start": 1.68,
+        "end": 2
+      },
+      {
+        "text": "each",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "other,",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "and",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "gravity",
+        "start": 2.96,
+        "end": 3.6
+      },
+      {
+        "text": "tears",
+        "start": 3.6,
+        "end": 4.08
+      },
+      {
+        "text": "their",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "stars",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "text": "into",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "long",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "tails.",
+        "start": 5.44,
+        "end": 6
+      }
+    ],
+    "heard": "Two galaxies swing past each other, and gravity tears their stars into long tails."
+  },
+  "02": {
+    "text": "This is Galaxy Sandbox: hurl spiral galaxies through space, and watch them merge.",
+    "said": "This is Galaxy Sandbox: hurl spiral galaxies through space, and watch them merge.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.326,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "Galaxy",
+        "start": 0.4,
+        "end": 1.04
+      },
+      {
+        "text": "Sandbox:",
+        "start": 1.04,
+        "end": 2.08
+      },
+      {
+        "text": "hurl",
+        "start": 2.08,
+        "end": 2.72
+      },
+      {
+        "text": "spiral",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "text": "galaxies",
+        "start": 3.28,
+        "end": 4
+      },
+      {
+        "text": "through",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "space,",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "watch",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "them",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "merge.",
+        "start": 5.68,
+        "end": 6.24
+      }
+    ],
+    "heard": "This is galaxy sandbox. Hurl spiral galaxies through space and watch them merge."
+  },
+  "04": {
+    "text": "Drag anywhere to aim, let go, and a new galaxy flies the way you threw it.",
+    "said": "Drag anywhere to aim, let go, and a new galaxy flies the way you threw it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 5.504,
+    "words": [
+      {
+        "text": "Drag",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "anywhere",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "to",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "aim,",
+        "start": 1.04,
+        "end": 1.68
+      },
+      {
+        "text": "let",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "go,",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "and",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "a",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "new",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "galaxy",
+        "start": 3.2,
+        "end": 3.92
+      },
+      {
+        "text": "flies",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "way",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "you",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "threw",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "it.",
+        "start": 5.2,
+        "end": 5.44
+      }
+    ],
+    "heard": "Drag anywhere to aim, let go, and a new galaxy flies the way you threw it."
+  },
+  "05": {
+    "text": "Presets set up a binary pair, a cluster of six, or one big galaxy, and sliders set speed, gravity and trails.",
+    "said": "Presets set up a binary pair, a cluster of six, or one big galaxy, and sliders set speed, gravity and trails.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.461,
+    "words": [
+      {
+        "text": "Presets",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "set",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "up",
+        "start": 0.8,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "binary",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "pair,",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "a",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "cluster",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "of",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "six,",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "or",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "one",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "big",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "galaxy,",
+        "start": 4,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "sliders",
+        "start": 5.28,
+        "end": 6
+      },
+      {
+        "text": "set",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "speed,",
+        "start": 6.32,
+        "end": 6.96
+      },
+      {
+        "text": "gravity",
+        "start": 6.96,
+        "end": 7.52
+      },
+      {
+        "text": "and",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "trails.",
+        "start": 7.68,
+        "end": 8.32
+      }
+    ],
+    "heard": "Presets set up a binary pair, a cluster of six, or one big galaxy, and sliders set speed, gravity, and trails."
+  },
+  "07": {
+    "text": "Each galaxy starts as a disk with two or three spiral arms, every star moving just fast enough to circle its core.",
+    "said": "Each galaxy starts as a disk with two or three spiral arms, every star moving just fast enough to circle its core.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 8.019,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "galaxy",
+        "start": 0.32,
+        "end": 1.04
+      },
+      {
+        "text": "starts",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "as",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "a",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "disk",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "with",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "two",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "or",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "three",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "spiral",
+        "start": 3.12,
+        "end": 3.84
+      },
+      {
+        "text": "arms,",
+        "start": 3.84,
+        "end": 4.64
+      },
+      {
+        "text": "every",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "star",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "moving",
+        "start": 5.44,
+        "end": 5.92
+      },
+      {
+        "text": "just",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "fast",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "enough",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "to",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "circle",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "text": "its",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "core.",
+        "start": 7.52,
+        "end": 8
+      }
+    ],
+    "heard": "Each galaxy starts as a disc with two or three spiral arms, every star moving just fast enough to circle its core."
+  },
+  "08": {
+    "text": "Stars feel only the cores, never each other, so the trio needs fourteen thousand pairs a step, not eleven million.",
+    "said": "Stars feel only the cores, never each other, so the trio needs fourteen thousand pairs a step, not eleven million.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.299,
+    "words": [
+      {
+        "text": "Stars",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "feel",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "only",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "cores,",
+        "start": 1.36,
+        "end": 2.16
+      },
+      {
+        "text": "never",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "each",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "other,",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "so",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "the",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "trio",
+        "start": 3.84,
+        "end": 4.4
+      },
+      {
+        "text": "needs",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "fourteen",
+        "start": 4.72,
+        "end": 5.16
+      },
+      {
+        "text": "thousand",
+        "start": 5.16,
+        "end": 5.6
+      },
+      {
+        "text": "pairs",
+        "start": 5.6,
+        "end": 6.16
+      },
+      {
+        "text": "a",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "step,",
+        "start": 6.4,
+        "end": 6.96
+      },
+      {
+        "text": "not",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "eleven",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "million.",
+        "start": 7.68,
+        "end": 8.08
+      }
+    ],
+    "heard": "Stars feel only the cores, never each other. So the trio needs 14,000 pairs a step, not 11 million."
+  },
+  "09": {
+    "text": "Softening keeps each pull finite near a core, and every frame takes up to four small steps: velocity first, then position.",
+    "said": "Softening keeps each pull finite near a core, and every frame takes up to four small steps: velocity first, then position.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 9.264,
+    "words": [
+      {
+        "text": "Softening",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "text": "keeps",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "each",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "pull",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "finite",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "near",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "core,",
+        "start": 2.48,
+        "end": 3.12
+      },
+      {
+        "text": "and",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "every",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "frame",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "takes",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "up",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "to",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "four",
+        "start": 4.88,
+        "end": 5.28
+      },
+      {
+        "text": "small",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "steps:",
+        "start": 5.76,
+        "end": 6.64
+      },
+      {
+        "text": "velocity",
+        "start": 6.64,
+        "end": 7.6
+      },
+      {
+        "text": "first,",
+        "start": 7.6,
+        "end": 8.16
+      },
+      {
+        "text": "then",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "position.",
+        "start": 8.48,
+        "end": 9.12
+      }
+    ],
+    "heard": "Softening keeps each pull finite near a core, and every frame takes up to four small steps. Velocity first, then position."
+  }
+}

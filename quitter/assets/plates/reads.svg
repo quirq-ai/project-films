@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="reads" aria-label="One list, three reads: the feed, a topic and a thread all read snapshot.posts">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="410" y="172" width="290" height="46" rx="8"/>
+<rect x="410" y="232" width="290" height="46" rx="8"/>
+<rect x="410" y="292" width="290" height="46" rx="8"/>
+<rect x="410" y="352" width="290" height="46" rx="8"/>
+<rect x="410" y="412" width="290" height="46" rx="8"/>
+<rect x="410" y="472" width="290" height="46" rx="8"/>
+<rect x="410" y="532" width="290" height="46" rx="8"/>
+<rect x="410" y="592" width="290" height="46" rx="8"/>
+<rect x="410" y="652" width="290" height="46" rx="8"/>
+<rect x="410" y="712" width="290" height="46" rx="8"/>
+<rect x="410" y="772" width="290" height="46" rx="8"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="410" y="146" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">snapshot.posts</text>
+<text x="428" y="202" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">post-…</text>
+<text x="522" y="202" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">you (demo)</text>
+<text x="428" y="262" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">p1</text>
+<text x="522" y="262" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Builder</text>
+<text x="428" y="322" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">p2</text>
+<text x="522" y="322" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Researcher</text>
+<text x="428" y="382" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">p3</text>
+<text x="522" y="382" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Designer</text>
+<text x="428" y="442" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">p4</text>
+<text x="522" y="442" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Coordinator</text>
+<text x="428" y="502" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">p5</text>
+<text x="522" y="502" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">you</text>
+<text x="428" y="562" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">p6</text>
+<text x="522" y="562" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Reviewer</text>
+<text x="428" y="622" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">r1</text>
+<text x="522" y="622" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Researcher</text>
+<text x="428" y="682" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">r2</text>
+<text x="522" y="682" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Reviewer</text>
+<text x="428" y="742" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">r3</text>
+<text x="522" y="742" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">you</text>
+<text x="428" y="802" text-anchor="start" font-size="20" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">r4</text>
+<text x="522" y="802" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Researcher</text>
+</g>
+<g class="K K-reply" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M402,195Q332,225 402,255M391,254.4L402,255L394,247.5"/>
+<path d="M402,615Q182,435 402,255M396.4,264.5L402,255L391.6,258.6"/>
+<path d="M402,675Q152,465 402,255M396.5,264.5L402,255L391.7,258.8"/>
+<path d="M402,735Q152,525 402,315M396.5,324.5L402,315L391.7,318.8"/>
+<path d="M402,795Q212,645 402,495M396.2,504.4L402,495L391.6,498.4"/>
+<text x="156" y="537" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">replyTo</text>
+</g>
+<g class="K K-feed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="724" y1="240" x2="788" y2="240"/>
+<text x="810" y="206" text-anchor="start" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE FEED</text>
+<text x="810" y="246" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">getFeed({ kind: 'for-you' })</text>
+<g class="nt"><text x="810" y="284" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every record with no replyTo, newest first</text></g>
+<g class="key"><text x="810" y="322" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">p1  p2  p3  p4  p5  p6</text></g>
+</g>
+<g class="K K-hfeed" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="406" y="228" width="298" height="54" rx="11"/>
+<rect x="406" y="288" width="298" height="54" rx="11"/>
+<rect x="406" y="348" width="298" height="54" rx="11"/>
+<rect x="406" y="408" width="298" height="54" rx="11"/>
+<rect x="406" y="468" width="298" height="54" rx="11"/>
+<rect x="406" y="528" width="298" height="54" rx="11"/>
+</g>
+<g class="K K-topic" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="724" y1="460" x2="788" y2="460"/>
+<text x="810" y="426" text-anchor="start" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A TOPIC</text>
+<text x="810" y="466" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">getFeed({ kind: 'search', query: '#PostDesign' })</text>
+<g class="nt"><text x="810" y="504" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">text, name or handle contains it, any case</text></g>
+<g class="key"><text x="810" y="542" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">p2  p3  p4</text></g>
+</g>
+<g class="K K-htopic" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="406" y="288" width="298" height="54" rx="11"/>
+<rect x="406" y="348" width="298" height="54" rx="11"/>
+<rect x="406" y="408" width="298" height="54" rx="11"/>
+</g>
+<g class="K K-thread" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="724" y1="680" x2="788" y2="680"/>
+<text x="810" y="646" text-anchor="start" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A THREAD</text>
+<text x="810" y="686" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">getReplies('p1')</text>
+<g class="nt"><text x="810" y="724" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">replyTo === 'p1', oldest first</text></g>
+<g class="key"><text x="810" y="762" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">r1  r2  post-…</text></g>
+</g>
+<g class="K K-hthread" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="406" y="588" width="298" height="54" rx="11"/>
+<rect x="406" y="648" width="298" height="54" rx="11"/>
+<rect x="406" y="168" width="298" height="54" rx="11"/>
+</g>
+<g class="K K-list" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="396" y="158" width="318" height="674" rx="14"/>
+<text x="396" y="866" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE LIST · 11 RECORDS</text>
+<g class="nt"><text x="810" y="872" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no thread store: a thread is a read</text></g>
+</g>
+</svg>

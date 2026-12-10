@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="gardener" aria-label="What the gardener does: a run every 5 minutes, the tree's state, the commits no post-submit run covered">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<line x1="60" y1="440" x2="990" y2="440"/>
+<path d="M60,440L60,449.5M80.2,440L80.2,445M100.4,440L100.4,445M120.7,440L120.7,445M140.9,440L140.9,445M161.1,440L161.1,449.5M181.3,440L181.3,445M201.5,440L201.5,445M221.7,440L221.7,445M242,440L242,445M262.2,440L262.2,449.5M282.4,440L282.4,445M302.6,440L302.6,445M322.8,440L322.8,445M343,440L343,445M363.3,440L363.3,449.5M383.5,440L383.5,445M403.7,440L403.7,445M423.9,440L423.9,445M444.1,440L444.1,445M464.3,440L464.3,449.5M484.6,440L484.6,445M504.8,440L504.8,445M525,440L525,445M545.2,440L545.2,445M565.4,440L565.4,449.5M585.7,440L585.7,445M605.9,440L605.9,445M626.1,440L626.1,445M646.3,440L646.3,445M666.5,440L666.5,449.5M686.7,440L686.7,445M707,440L707,445M727.2,440L727.2,445M747.4,440L747.4,445M767.6,440L767.6,449.5M787.8,440L787.8,445M808,440L808,445M828.3,440L828.3,445M848.5,440L848.5,445M868.7,440L868.7,449.5M888.9,440L888.9,445M909.1,440L909.1,445M929.3,440L929.3,445M949.6,440L949.6,445M969.8,440L969.8,449.5M990,440L990,445"/>
+<path d="M180,110L180,136M180,142L180,146M180,152L180,178M180,184L180,188M180,194L180,220M180,226L180,230M180,236L180,262M180,268L180,272M180,278L180,304M180,310L180,314M180,320L180,346M180,352L180,356M180,362L180,388M180,394L180,398M180,404L180,420"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="180" cy="250" r="82"/>
+<path d="M332,168L386.8,168L406,187.2L406,264L332,264ZM386.8,168L386.8,187.2L406,187.2"/>
+<path d="M70,560L990,560"/>
+<circle cx="110" cy="560" r="11"/>
+<circle cx="210" cy="560" r="11"/>
+<circle cx="310" cy="560" r="11"/>
+<circle cx="410" cy="560" r="11"/>
+<circle cx="510" cy="560" r="11"/>
+<circle cx="610" cy="560" r="11"/>
+<circle cx="710" cy="560" r="11"/>
+<circle cx="810" cy="560" r="11"/>
+<circle cx="910" cy="560" r="11"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="180" cy="250" r="62"/>
+<line x1="246" y1="250" x2="256" y2="250"/>
+<line x1="237.2" y1="283" x2="242.4" y2="286"/>
+<line x1="213" y1="307.2" x2="216" y2="312.4"/>
+<line x1="180" y1="316" x2="180" y2="326"/>
+<line x1="147" y1="307.2" x2="144" y2="312.4"/>
+<line x1="122.8" y1="283" x2="117.6" y2="286"/>
+<line x1="114" y1="250" x2="104" y2="250"/>
+<line x1="122.8" y1="217" x2="117.6" y2="214"/>
+<line x1="147" y1="192.8" x2="144" y2="187.6"/>
+<line x1="180" y1="184" x2="180" y2="174"/>
+<line x1="213" y1="192.8" x2="216" y2="187.6"/>
+<line x1="237.2" y1="217" x2="242.4" y2="214"/>
+<path d="M348,206L390,206M348,222L390,222M348,238L378,238"/>
+<path d="M268,216L322,216M313.5,219.1L322,216L313.5,212.9"/>
+<path d="M470,150L470,400"/>
+<circle cx="496" cy="172" r="3"/>
+<circle cx="496" cy="232" r="3"/>
+<circle cx="496" cy="292" r="3"/>
+<circle cx="496" cy="352" r="3"/>
+<rect x="100" y="498" width="20" height="20" rx="4"/>
+<path d="M105,508L109,512L115,503"/>
+<line x1="110" y1="520" x2="110" y2="548"/>
+<rect x="200" y="498" width="20" height="20" rx="4"/>
+<path d="M205,508L209,512L215,503"/>
+<line x1="210" y1="520" x2="210" y2="548"/>
+<rect x="300" y="498" width="20" height="20" rx="4"/>
+<path d="M305,508L309,512L315,503"/>
+<line x1="310" y1="520" x2="310" y2="548"/>
+<rect x="400" y="498" width="20" height="20" rx="4"/>
+<path d="M405,508L409,512L415,503"/>
+<line x1="410" y1="520" x2="410" y2="548"/>
+<rect x="500" y="498" width="20" height="20" rx="4"/>
+<path d="M505,508L509,512L515,503"/>
+<line x1="510" y1="520" x2="510" y2="548"/>
+<rect x="600" y="498" width="20" height="20" rx="4"/>
+<path d="M605,508L609,512L615,503"/>
+<line x1="610" y1="520" x2="610" y2="548"/>
+<rect x="800" y="498" width="20" height="20" rx="4"/>
+<path d="M805,508L809,512L815,503"/>
+<line x1="810" y1="520" x2="810" y2="548"/>
+<rect x="900" y="498" width="20" height="20" rx="4"/>
+<path d="M905,508L909,512L915,503"/>
+<line x1="910" y1="520" x2="910" y2="548"/>
+<line x1="60" y1="700" x2="990" y2="700"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="180" y="248" text-anchor="middle" font-size="44" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5</text>
+<text x="180" y="278" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MIN</text>
+<text x="180" y="372" text-anchor="middle" font-size="17" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tree-status.yml</text>
+<text x="180" y="402" text-anchor="middle" font-size="18" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the chain, one run after another</text>
+<text x="369" y="296" text-anchor="middle" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">status/&lt;repo&gt;.json</text>
+<text x="369" y="322" text-anchor="middle" font-size="18" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">on its tree-status branch</text>
+<text x="512" y="178" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">state</text>
+<text x="636" y="178" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">open, closed or unknown</text>
+<text x="512" y="238" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">builders</text>
+<text x="636" y="238" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">each one's newest verdict</text>
+<text x="512" y="298" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">red</text>
+<text x="636" y="298" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">ranges, suspects by sha only</text>
+<text x="512" y="358" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">coverage</text>
+<text x="636" y="358" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">commits checked, and missing</text>
+<text x="70" y="476" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MAIN, OLDEST LEFT</text>
+<text x="990" y="476" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a post-submit result over each commit</text>
+<text x="60" y="742" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHY IT ONLY REPORTS</text>
+<text x="60" y="784" text-anchor="start" font-size="18" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">auto_land_repos = [ ]</text>
+<text x="340" y="784" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every revert is proposed, an owner lands it</text>
+<text x="60" y="820" text-anchor="start" font-size="18" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">daily_cap = 10</text>
+<text x="340" y="820" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">reverts a day, from infra-config at the pinned commit</text>
+</g>
+<g class="K K-loop" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M123.5,172.4A96 96 0 1 1 97.7,299.5M107.1,307L97.7,299.5L100,311.3"/>
+</g>
+<g class="K K-tree" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="624" y="150" width="268" height="40" rx="20"/>
+</g>
+<g class="K K-hole" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="700" y="498" width="20" height="20" rx="4"/>
+<circle cx="710" cy="560" r="24"/>
+<path d="M710,586L710,618"/>
+<text x="710" y="648" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no post-submit result:</text>
+<text x="710" y="676" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a culprit can hide there</text>
+</g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="browser" aria-label="In this browser: one localStorage key holds every saved place and project">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="360" y="150" width="880" height="640" rx="18"/>
+<line x1="360" y1="204" x2="1240" y2="204"/>
+<path d="M262,385L350,385M338.7,389.1L350,385L338.7,380.9"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="390" cy="177" r="7"/>
+<circle cx="414" cy="177" r="7"/>
+<circle cx="438" cy="177" r="7"/>
+<rect x="480" y="163" width="560" height="28" rx="14"/>
+<rect x="80" y="300" width="170" height="170" rx="6"/>
+<path d="M122.5,300L122.5,470M80,342.5L250,342.5M165,300L165,470M80,385L250,385M207.5,300L207.5,470M80,427.5L250,427.5"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="500" y="183" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">earth-xo-ninqr1a.dev.apps.hello-xo.nl</text>
+<text x="165" y="510" text-anchor="middle" font-size="18" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ESRI MAP TILES</text>
+<text x="165" y="538" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">IN, AS GETS</text>
+<text x="400" y="254" text-anchor="start" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LOCAL STORAGE · THIS BROWSER ONLY</text>
+</g>
+<g class="K K-key" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect pathLength="100" x="400" y="280" width="800" height="440" rx="10"/>
+<text x="428" y="330" text-anchor="start" font-size="28" letter-spacing="1" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">quirq-earth-v1</text>
+<line pathLength="100" x1="428" y1="350" x2="1172" y2="350" stroke-width="1.2"/>
+<text style="white-space:pre" x="428" y="390" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{</text>
+<text style="white-space:pre" x="428" y="420" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">  "saved": ["lauterbrunnen", "sigiriya",</text>
+<text style="white-space:pre" x="428" y="450" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">            "kyoto", "santorini"],</text>
+<text style="white-space:pre" x="428" y="480" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">  "projects": [{ "name": "Places to go", ...,</text>
+<text style="white-space:pre" x="428" y="510" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">    "placeIds": ["lauterbrunnen", "sigiriya",</text>
+<text style="white-space:pre" x="428" y="540" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">                 "santorini"] }],</text>
+<text style="white-space:pre" x="428" y="570" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">  "customPlaces": [],</text>
+<text style="white-space:pre" x="428" y="600" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">  "units": "metric",</text>
+<text style="white-space:pre" x="428" y="630" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">  "basemap": "satellite"</text>
+<text style="white-space:pre" x="428" y="660" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">}</text>
+</g>
+<g class="K K-account" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="836" text-anchor="middle" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">“Saved on this device. No account needed.”</text>
+</g>
+<g class="K K-export" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path pathLength="100" d="M1252,640L1388,640M1376.7,644.1L1388,640L1376.7,635.9"/>
+<path pathLength="100" d="M1400,560L1488.8,560L1520,591.2L1520,716L1400,716ZM1488.8,560L1488.8,591.2L1520,591.2"/>
+<text x="1460" y="750" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">places-to-go</text>
+<text x="1460" y="772" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.geojson</text>
+<text x="1460" y="520" text-anchor="middle" font-size="18" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GEOJSON EXPORT</text>
+</g>
+</svg>

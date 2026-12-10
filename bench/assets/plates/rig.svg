@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="rig" aria-label="How one run is served">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M60,420L86,420M92,420L96,420M102,420L128,420M134,420L138,420M144,420L170,420M176,420L180,420M186,420L212,420M218,420L222,420M228,420L254,420M260,420L264,420M270,420L296,420M302,420L306,420M312,420L338,420M344,420L348,420M354,420L380,420M386,420L390,420M396,420L422,420M428,420L432,420M438,420L464,420M470,420L474,420M480,420L506,420M512,420L516,420M522,420L548,420M554,420L558,420M564,420L590,420M596,420L600,420M606,420L632,420M638,420L642,420M648,420L674,420M680,420L684,420M690,420L716,420M722,420L726,420M732,420L758,420M764,420L768,420M774,420L800,420M806,420L810,420M816,420L842,420M848,420L852,420M858,420L884,420M890,420L894,420M900,420L926,420M932,420L936,420M942,420L968,420M974,420L978,420M984,420L1010,420M1016,420L1020,420M1026,420L1052,420M1058,420L1062,420M1068,420L1094,420"/>
+<line x1="60" y1="610" x2="1100" y2="610"/>
+<path d="M60,610L60,600.5M80,610L80,605M100,610L100,605M120,610L120,605M140,610L140,600.5M160,610L160,605M180,610L180,605M200,610L200,605M220,610L220,600.5M240,610L240,605M260,610L260,605M280,610L280,605M300,610L300,600.5M320,610L320,605M340,610L340,605M360,610L360,605M380,610L380,600.5M400,610L400,605M420,610L420,605M440,610L440,605M460,610L460,600.5M480,610L480,605M500,610L500,605M520,610L520,605M540,610L540,600.5M560,610L560,605M580,610L580,605M600,610L600,605M620,610L620,600.5M640,610L640,605M660,610L660,605M680,610L680,605M700,610L700,600.5M720,610L720,605M740,610L740,605M760,610L760,605M780,610L780,600.5M800,610L800,605M820,610L820,605M840,610L840,605M860,610L860,600.5M880,610L880,605M900,610L900,605M920,610L920,605M940,610L940,600.5M960,610L960,605M980,610L980,605M1000,610L1000,605M1020,610L1020,600.5M1040,610L1040,605M1060,610L1060,605M1080,610L1080,605M1100,610L1100,600.5"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="600" y="160" width="420" height="400" rx="14"/>
+<rect x="626" y="310" width="368" height="70" rx="6"/>
+<line x1="826" y1="310" x2="826" y2="380"/>
+<rect x="626" y="410" width="368" height="120" rx="6"/>
+<path d="M1190,222L1219.6,222L1230,232.4L1230,272L1190,272ZM1219.6,222L1219.6,232.4L1230,232.4"/>
+<path d="M1190,288L1219.6,288L1230,298.4L1230,338L1190,338ZM1219.6,288L1219.6,298.4L1230,298.4"/>
+<path d="M1190,354L1219.6,354L1230,364.4L1230,404L1190,404ZM1219.6,354L1219.6,364.4L1230,364.4"/>
+<path d="M1190,420L1219.6,420L1230,430.4L1230,470L1190,470ZM1219.6,420L1219.6,430.4L1230,430.4"/>
+<path d="M1190,486L1219.6,486L1230,496.4L1230,536L1190,536ZM1219.6,486L1219.6,496.4L1230,496.4"/>
+<path d="M1034,360L1170,360M1160.6,363.4L1170,360L1160.6,356.6"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M836,317.3L837.3,316M836,328.6L848.6,316M836,339.9L859.9,316M836,351.2L871.2,316M836,362.5L882.5,316M836,373.8L893.8,316M847.2,374L905.2,316M858.5,374L916.5,316M869.8,374L927.8,316M881.1,374L939.1,316M892.4,374L950.4,316M903.7,374L961.7,316M915,374L973,316M926.4,374L984.4,316M937.7,374L988,323.7M949,374L988,335M960.3,374L988,346.3M971.6,374L988,357.6M982.9,374L988,368.9"/>
+<rect x="640" y="442" width="30" height="18" rx="2"/>
+<rect x="678" y="442" width="30" height="18" rx="2"/>
+<rect x="716" y="442" width="30" height="18" rx="2"/>
+<rect x="754" y="442" width="30" height="18" rx="2"/>
+<rect x="792" y="442" width="30" height="18" rx="2"/>
+<rect x="830" y="442" width="30" height="18" rx="2"/>
+<rect x="868" y="442" width="30" height="18" rx="2"/>
+<rect x="906" y="442" width="30" height="18" rx="2"/>
+<rect x="944" y="442" width="30" height="18" rx="2"/>
+<rect x="640" y="468" width="30" height="18" rx="2"/>
+<rect x="678" y="468" width="30" height="18" rx="2"/>
+<rect x="716" y="468" width="30" height="18" rx="2"/>
+<rect x="754" y="468" width="30" height="18" rx="2"/>
+<rect x="792" y="468" width="30" height="18" rx="2"/>
+<rect x="830" y="468" width="30" height="18" rx="2"/>
+<rect x="868" y="468" width="30" height="18" rx="2"/>
+<rect x="906" y="468" width="30" height="18" rx="2"/>
+<rect x="944" y="468" width="30" height="18" rx="2"/>
+<rect x="640" y="494" width="30" height="18" rx="2"/>
+<rect x="678" y="494" width="30" height="18" rx="2"/>
+<rect x="716" y="494" width="30" height="18" rx="2"/>
+<rect x="754" y="494" width="30" height="18" rx="2"/>
+<rect x="792" y="494" width="30" height="18" rx="2"/>
+<rect x="830" y="494" width="30" height="18" rx="2"/>
+<rect x="868" y="494" width="30" height="18" rx="2"/>
+<rect x="906" y="494" width="30" height="18" rx="2"/>
+<rect x="944" y="494" width="30" height="18" rx="2"/>
+<path d="M661.8,444L668,450.2M654.7,444L668,457.3M647.7,444L661.7,458M642,445.4L654.6,458M642,452.5L647.5,458"/>
+<path d="M699.8,444L706,450.2M692.7,444L706,457.3M685.7,444L699.7,458M680,445.4L692.6,458M680,452.5L685.5,458"/>
+<path d="M737.8,444L744,450.2M730.7,444L744,457.3M723.7,444L737.7,458M718,445.4L730.6,458M718,452.5L723.5,458"/>
+<path d="M775.8,444L782,450.2M768.7,444L782,457.3M761.7,444L775.7,458M756,445.4L768.6,458M756,452.5L761.5,458"/>
+<path d="M813.8,444L820,450.2M806.7,444L820,457.3M799.7,444L813.7,458M794,445.4L806.6,458M794,452.5L799.5,458"/>
+<path d="M851.8,444L858,450.2M844.7,444L858,457.3M837.7,444L851.7,458M832,445.4L844.6,458M832,452.5L837.5,458"/>
+<path d="M889.8,444L896,450.2M882.7,444L896,457.3M875.7,444L889.7,458M870,445.4L882.6,458M870,452.5L875.5,458"/>
+<path d="M661.8,470L668,476.2M654.7,470L668,483.3M647.7,470L661.7,484M642,471.4L654.6,484M642,478.5L647.5,484"/>
+<path d="M699.8,470L706,476.2M692.7,470L706,483.3M685.7,470L699.7,484M680,471.4L692.6,484M680,478.5L685.5,484"/>
+<path d="M737.8,470L744,476.2M730.7,470L744,483.3M723.7,470L737.7,484M718,471.4L730.6,484M718,478.5L723.5,484"/>
+<path d="M775.8,470L782,476.2M768.7,470L782,483.3M761.7,470L775.7,484M756,471.4L768.6,484M756,478.5L761.5,484"/>
+<path d="M813.8,470L820,476.2M806.7,470L820,483.3M799.7,470L813.7,484M794,471.4L806.6,484M794,478.5L799.5,484"/>
+<path d="M661.8,496L668,502.2M654.7,496L668,509.3M647.7,496L661.7,510M642,497.4L654.6,510M642,504.5L647.5,510"/>
+<path d="M699.8,496L706,502.2M692.7,496L706,509.3M685.7,496L699.7,510M680,497.4L692.6,510M680,504.5L685.5,510"/>
+<path d="M737.8,496L744,502.2M730.7,496L744,509.3M723.7,496L737.7,510M718,497.4L730.6,510M718,504.5L723.5,510"/>
+<path d="M1198,244L1220,244M1198,253L1220,253M1198,262L1212,262"/>
+<path d="M1198,310L1220,310M1198,319L1220,319M1198,328L1212,328"/>
+<path d="M1198,376L1220,376M1198,385L1220,385M1198,394L1212,394"/>
+<path d="M1198,442L1220,442M1198,451L1220,451M1198,460L1212,460"/>
+<path d="M1198,508L1220,508M1198,517L1220,517M1198,526L1212,526"/>
+<path d="M1190,616L1190,760"/>
+</g>
+<g class="X-card" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M710,560L710,640M910,560L910,640"/>
+<rect x="590" y="640" width="440" height="96" rx="8"/>
+<rect x="774" y="656" width="72" height="64" rx="3"/>
+<path d="M780,671.8L789.8,662M780,681.7L799.7,662M780,691.6L809.6,662M780,701.5L819.5,662M780,711.4L829.4,662M787.3,714L839.3,662M797.2,714L840,671.2M807.1,714L840,681.1M817,714L840,691M826.9,714L840,700.9M836.8,714L840,710.8"/>
+<rect x="630" y="670" width="34" height="36" rx="2"/>
+<rect x="956" y="670" width="34" height="36" rx="2"/>
+<rect x="674" y="670" width="34" height="36" rx="2"/>
+<rect x="912" y="670" width="34" height="36" rx="2"/>
+<rect x="718" y="670" width="34" height="36" rx="2"/>
+<rect x="868" y="670" width="34" height="36" rx="2"/>
+<path d="M660,736L660,754L960,754L960,736"/>
+<text stroke="none" x="810" y="788" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1× RTX PRO 6000 BLACKWELL · 96 GB</text>
+</g>
+<g class="X-client" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="60" y="160" width="400" height="400" rx="14"/>
+<text stroke="none" x="84" y="204" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BENCHMARK CLIENT</text>
+<text stroke="none" x="84" y="246" text-anchor="start" font-size="22" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$ vllm bench serve</text>
+<circle cx="260" cy="396" r="92"/>
+<rect x="246" y="282" width="28" height="16" rx="3"/>
+<path d="M260,298L260,304"/>
+<path d="M260,320L260,307M268.7,313.5L269.3,307.5M277.3,314.8L278.5,308.9M285.6,317.1L287.5,311.4M293.8,320.2L296.2,314.7M298,330.2L304.5,318.9M308.8,328.9L312.3,324M315.5,334.3L319.6,329.9M321.7,340.5L326.1,336.4M327.1,347.2L332,343.7M325.8,358L337.1,351.5M335.8,362.2L341.3,359.8M338.9,370.4L344.6,368.5M341.2,378.7L347.1,377.5M342.5,387.3L348.5,386.7M336,396L349,396M342.5,404.7L348.5,405.3M341.2,413.3L347.1,414.5M338.9,421.6L344.6,423.5M335.8,429.8L341.3,432.2M325.8,434L337.1,440.5M327.1,444.8L332,448.3M321.7,451.5L326.1,455.6M315.5,457.7L319.6,462.1M308.8,463.1L312.3,468M298,461.8L304.5,473.1M293.8,471.8L296.2,477.3M285.6,474.9L287.5,480.6M277.3,477.2L278.5,483.1M268.7,478.5L269.3,484.5M260,472L260,485M251.3,478.5L250.7,484.5M242.7,477.2L241.5,483.1M234.4,474.9L232.5,480.6M226.2,471.8L223.8,477.3M222,461.8L215.5,473.1M211.2,463.1L207.7,468M204.5,457.7L200.4,462.1M198.3,451.5L193.9,455.6M192.9,444.8L188,448.3M194.2,434L182.9,440.5M184.2,429.8L178.7,432.2M181.1,421.6L175.4,423.5M178.8,413.3L172.9,414.5M177.5,404.7L171.5,405.3M184,396L171,396M177.5,387.3L171.5,386.7M178.8,378.7L172.9,377.5M181.1,370.4L175.4,368.5M184.2,362.2L178.7,359.8M194.2,358L182.9,351.5M192.9,347.2L188,343.7M198.3,340.5L193.9,336.4M204.5,334.3L200.4,329.9M211.2,328.9L207.7,324M222,330.2L215.5,318.9M226.2,320.2L223.8,314.7M234.4,317.1L232.5,311.4M242.7,314.8L241.5,308.9M251.3,313.5L250.7,307.5"/>
+<text stroke="none" x="260" y="528" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TIMES EVERY REQUEST</text>
+</g>
+<g class="X-flow" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M474,254L586,254M577.5,257.1L586,254L577.5,250.9"/>
+<path d="M474,284L586,284M577.5,287.1L586,284L577.5,280.9"/>
+<path d="M474,314L586,314M577.5,317.1L586,314L577.5,310.9"/>
+<path d="M474,344L586,344M577.5,347.1L586,344L577.5,340.9"/>
+<path d="M586,404L574,404M564,404L552,404M542,404L530,404M520,404L508,404M498,404L490,404M482.5,400.9L474,404L482.5,407.1"/>
+<path d="M586,434L574,434M564,434L552,434M542,434L530,434M520,434L508,434M498,434L490,434M482.5,430.9L474,434L482.5,437.1"/>
+<path d="M586,464L574,464M564,464L552,464M542,464L530,464M520,464L508,464M498,464L490,464M482.5,460.9L474,464L482.5,467.1"/>
+<path d="M586,494L574,494M564,494L552,494M542,494L530,494M520,494L508,494M498,494L490,494M482.5,490.9L474,494L482.5,497.1"/>
+<text stroke="none" x="530" y="238" text-anchor="middle" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REQUESTS</text>
+<text stroke="none" x="530" y="530" text-anchor="middle" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOKENS BACK</text>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="260" cy="396" r="6"/>
+<path d="M260,396L325,421.9"/>
+<path d="M260,330A66 66 0 0 1 321.3,420.4"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="628" y="242" text-anchor="start" font-size="74" class="display" font-family="Instrument Serif, serif" fill="currentColor">vLLM</text>
+<text x="630" y="280" text-anchor="start" font-size="14" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">vllm/vllm-openai · ONE MODEL AT A TIME</text>
+<text x="644" y="340" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE MODEL'S</text>
+<text x="644" y="364" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WEIGHTS</text>
+<text x="640" y="432" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">KV CACHE</text>
+<text x="980" y="432" text-anchor="end" font-size="13" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">peak_kv_cache_pct</text>
+<text x="810" y="544" text-anchor="middle" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">UP TO 2,048 REQUESTS AT ONCE</text>
+<text x="1190" y="190" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EACH RUN KEEPS</text>
+<text x="1250" y="255" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">meta.json</text>
+<text x="1250" y="321" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">users.csv</text>
+<text x="1250" y="387" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">context.csv</text>
+<text x="1250" y="453" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">longdocs.csv</text>
+<text x="1250" y="519" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">timeline.csv</text>
+<text x="1190" y="600" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">users.csv, AMONG ITS COLUMNS</text>
+<text x="1210" y="636" text-anchor="start" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ttft_s_p50</text>
+<text x="1210" y="666" text-anchor="start" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">per_user_tok_s_p50</text>
+<text x="1210" y="696" text-anchor="start" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">total_output_tok_s</text>
+<text x="1210" y="726" text-anchor="start" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">peak_kv_cache_pct</text>
+<text x="1210" y="756" text-anchor="start" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">peak_gpu_power_w</text>
+<text x="1099" y="340" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every step,</text>
+<text x="1099" y="394" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">summed up</text>
+</g>
+</svg>

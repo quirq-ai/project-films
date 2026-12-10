@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="beat" aria-label="From beat to light: the audio clock, a ring from the foot of the trunk, a shader that lifts, swells and lights each splat">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M800,680L800,654M800,648L800,644M800,638L800,612M800,606L800,602M800,596L800,570M800,564L800,560M800,554L800,528M800,522L800,518M800,512L800,486M800,480L800,476M800,470L800,444M800,438L800,434M800,428L800,402M800,396L800,392M800,386L800,360M800,354L800,350M800,344L800,318M800,312L800,308M800,302L800,292"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="80" y1="470" x2="500" y2="470"/>
+<line x1="170" y1="430" x2="170" y2="510"/>
+<path d="M785,598C790,540 786,480 792,430"/>
+<path d="M815,598C810,540 813,480 808,430"/>
+<path d="M792,432Q760,400 705,382"/>
+<path d="M808,432Q845,395 900,372"/>
+<path d="M800,430L804,330"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80,470L80,456.7M108,470L108,463M136,470L136,463M164,470L164,463M192,470L192,463M220,470L220,456.7M248,470L248,463M276,470L276,463M304,470L304,463M332,470L332,463M360,470L360,456.7M388,470L388,463M416,470L416,463M444,470L444,463M472,470L472,463M500,470L500,456.7"/>
+<circle cx="230" cy="470" r="10"/>
+<path d="M223,468.7L228.7,463M223,474.3L234.3,463M226,477L237,466M231.6,477L237,471.6"/>
+<circle cx="290" cy="470" r="10"/>
+<path d="M283,468.7L288.7,463M283,474.3L294.3,463M286,477L297,466M291.6,477L297,471.6"/>
+<circle cx="350" cy="470" r="10"/>
+<path d="M343,468.7L348.7,463M343,474.3L354.3,463M346,477L357,466M351.6,477L357,471.6"/>
+<circle cx="410" cy="470" r="10"/>
+<path d="M403,468.7L408.7,463M403,474.3L414.3,463M406,477L417,466M411.6,477L417,471.6"/>
+<ellipse cx="800" cy="600" rx="232" ry="65"/>
+<path d="M967.2,378L967.5,381.3L967.2,384.5L966.7,387.8L966.1,391.1L965.6,394.4L965,397.7L963.8,401L961.6,404.1L958.2,407L953.5,409.6L948,411.9L942.1,414L936.5,416L931.9,418.2L928.7,420.7L926.8,423.8L926,427.4L925.6,431.3L924.8,435.3L922.8,439L919.4,442.2L914.3,444.5L907.8,445.9L900.4,446.7L892.7,446.9L885.1,447.1L878.2,447.4L871.9,448.2L866.2,449.4L860.9,451L855.5,452.8L850,454.5L844.3,456L838.3,457.2L832,458.1L825.8,458.8L819.4,459.6L813.1,460.5L806.6,461.6L800,462.6L793.3,463.4L786.4,463.6L779.8,463L773.4,461.6L767.4,459.4L762,456.7L756.9,453.9L752,451.4L746.8,449.7L741,448.8L734.5,448.7L727.1,449.1L719.2,449.7L711.3,450L703.8,449.6L697.2,448.3L691.9,446.2L687.8,443.3L684.6,440L682.1,436.6L679.6,433.3L676.8,430.3L673.5,427.5L669.9,425L666,422.5L662.2,420L658.9,417.3L656,414.5L653.5,411.6L651,408.7L648.2,405.8L644.7,403.1L640.6,400.3L636.1,397.6L631.7,394.6L628.3,391.5L626.4,388.2L626.6,384.8L628.8,381.3L632.8,378L637.6,374.8L642.4,371.8L646.2,369L648.3,366.1L648.6,363L647.3,359.8L645.1,356.3L642.8,352.6L641.3,348.9L641.2,345.3L642.9,342L646.2,339L650.6,336.4L655.8,334.1L661,331.9L666.1,329.6L670.8,327.4L675.3,325.1L679.8,322.8L684.6,320.6L689.8,318.7L695.3,317.1L701.1,315.6L706.7,314.2L711.9,312.5L716.7,310.4L720.9,307.8L725,304.9L729.2,301.7L733.9,298.7L739.3,296.3L745.6,294.8L752.6,294.4L759.9,295.1L767.4,296.5L774.6,298.3L781.4,300L787.8,301.1L793.9,301.4L800,300.8L806.2,299.6L812.7,298L819.4,296.6L826.3,295.6L833.1,295.2L839.8,295.6L846.2,296.6L852.4,297.9L858.3,299.4L864.2,300.9L870.1,302.4L876,303.9L881.6,305.6L886.9,307.5L891.6,309.8L895.7,312.5L899.3,315.4L902.6,318.3L906.2,320.9L910.5,323.1L915.9,324.8L922.3,326.1L929.6,327.2L937.2,328.5L944.3,330.1L950.1,332.3L954,335.2L955.8,338.6L955.7,342.3L954.3,346.2L952.4,350.1L950.9,353.6L950.6,356.9L951.6,359.9L954,362.8L957.2,365.6L960.7,368.5L963.8,371.6L966,374.8L967.2,378"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="170" y="418" text-anchor="middle" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NOW</text>
+<text x="800" y="268" text-anchor="middle" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the tree, on its ground</text>
+</g>
+<g class="K K-beat" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="230" cy="470" r="19"/>
+<text stroke="none" x="256" y="425" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A BEAT</text>
+</g>
+<g class="K K-clock" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170,508L410,508M401.5,511.1L410,508L401.5,504.9M178.5,504.9L170,508L178.5,511.1"/>
+<text stroke="none" x="190" y="546" text-anchor="start" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SCHEDULED 0.14 S AHEAD</text>
+<text stroke="none" x="80" y="362" text-anchor="start" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE AUDIO CLOCK</text>
+</g>
+<g class="K K-hear" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170,522L170,626"/>
+<path d="M128,650L140,650L156,636L156,684L140,670L128,670Z"/>
+<path d="M170,646Q180,660 170,674"/>
+<path d="M182,634Q200,660 182,686"/>
+<text stroke="none" x="220" y="668" text-anchor="start" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HEARD</text>
+</g>
+<g class="K K-ring" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M326,656Q480,700 612,610M604.4,620.6L612,610L599.4,613.2"/>
+<ellipse cx="800" cy="600" rx="178" ry="49.8"/>
+<ellipse cx="800" cy="600" rx="100" ry="28"/>
+<path d="M984,600L1018,600M1008.6,603.4L1018,600L1008.6,596.6"/>
+<path d="M616,592L588,586M597.9,584.6L588,586L596.5,591.3"/>
+<path d="M800,654.8L800,679.8M796.6,670.4L800,679.8L803.4,670.4"/>
+<text stroke="none" x="800" y="719.8" text-anchor="middle" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A RING SETS OFF</text>
+</g>
+<g class="K K-lift" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse stroke-width="1.5" cx="1180" cy="400" rx="52" ry="22"/>
+<ellipse cx="1180" cy="362" rx="52" ry="22"/>
+<path d="M1098,404L1098,352M1101.8,362.3L1098,352L1094.2,362.3"/>
+<text stroke="none" x="1272" y="372" text-anchor="start" font-size="26" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LIFT</text>
+<text stroke="none" x="1272" y="400" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">modifySplatCenter</text>
+</g>
+<g class="K K-swell" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse stroke-width="1.5" cx="1180" cy="548" rx="38" ry="16"/>
+<ellipse cx="1180" cy="548" rx="62" ry="27"/>
+<path d="M1246,548L1268,548M1259.5,551.1L1268,548L1259.5,544.9"/>
+<path d="M1114,548L1092,548M1100.5,544.9L1092,548L1100.5,551.1"/>
+<text stroke="none" x="1288" y="556" text-anchor="start" font-size="26" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SWELL</text>
+<text stroke="none" x="1288" y="584" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">modifySplatRotationScale</text>
+</g>
+<g class="K K-light" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="1180" cy="720" rx="52" ry="22"/>
+<path d="M1150,712.1L1154.9,708M1150,721.3L1165.8,708M1150,730.4L1176.7,708M1159,732L1187.6,708M1169.9,732L1198.5,708M1180.8,732L1209.4,708M1191.7,732L1210,716.6M1202.6,732L1210,725.8"/>
+<path d="M1244,720L1264,720"/>
+<path d="M1231.8,738.8L1248,745.9"/>
+<path d="M1199.8,750.4L1206,761.8"/>
+<path d="M1160.2,750.4L1154,761.8"/>
+<path d="M1128.2,738.8L1112,745.9"/>
+<path d="M1116,720L1096,720"/>
+<path d="M1128.2,701.2L1112,694.1"/>
+<path d="M1160.2,689.6L1154,678.2"/>
+<path d="M1199.8,689.6L1206,678.2"/>
+<path d="M1231.8,701.2L1248,694.1"/>
+<text stroke="none" x="1288" y="728" text-anchor="start" font-size="26" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LIGHT</text>
+<text stroke="none" x="1288" y="756" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">modifySplatColor</text>
+</g>
+<g class="K K-shader" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1028,580Q1040,520 1068,470M1066.1,481.8L1068,470L1058.9,477.8"/>
+<path d="M1080,316L1072,316L1072,800L1080,800"/>
+<text stroke="none" x="1090" y="300" text-anchor="start" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE SHADER</text>
+</g>
+<g class="K K-every" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="1336" y="862" text-anchor="middle" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">once for every splat, every frame</text>
+</g>
+</svg>

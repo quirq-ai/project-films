@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="nobuild" aria-label="No build step: files as written, Caddy serving them, the browser turning the ring once a frame">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70" y1="593" x2="590" y2="593"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70,245L81.2,245L86,249.8L86,266L70,266ZM81.2,245L81.2,249.8L86,249.8"/>
+<path d="M70,356L81.2,356L86,360.8L86,377L70,377ZM81.2,356L81.2,360.8L86,360.8"/>
+<path d="M70,393L81.2,393L86,397.8L86,414L70,414ZM81.2,393L81.2,397.8L86,397.8"/>
+<path d="M70,430L81.2,430L86,434.8L86,451L70,451ZM81.2,430L81.2,434.8L86,434.8"/>
+<path d="M70,467L81.2,467L86,471.8L86,488L70,488ZM81.2,467L81.2,471.8L86,471.8"/>
+<path d="M70,504L81.2,504L86,508.8L86,525L70,525ZM81.2,504L81.2,508.8L86,508.8"/>
+<path d="M70,541L81.2,541L86,545.8L86,562L70,562ZM81.2,541L81.2,545.8L86,545.8"/>
+<rect x="700" y="440" width="300" height="132" rx="12"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M78,269L78,293L96,293"/>
+<path d="M78,306L78,330L96,330"/>
+<path d="M650,506L692,506M681.7,509.8L692,506L681.7,502.2"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="686" y1="354" x2="1014" y2="238"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="70" y="214" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 · AS WRITTEN</text>
+<text x="104" y="262" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">index.html</text>
+<text x="104" y="299" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">  importmap</text>
+<text x="370" y="299" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">three: three@0.160.0, jsDelivr</text>
+<text x="104" y="336" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">  &lt;script type="module"&gt;</text>
+<text x="370" y="336" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">js/main.js</text>
+<text x="104" y="373" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">js/main.js</text>
+<text x="370" y="373" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">route(), panels</text>
+<text x="104" y="410" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">js/scene.js</text>
+<text x="370" y="410" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">globes, orbit, tick()</text>
+<text x="104" y="447" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">js/content.js</text>
+<text x="370" y="447" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">five sections</text>
+<text x="104" y="484" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">js/icons.js</text>
+<text x="370" y="484" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the icon masks</text>
+<text x="104" y="521" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">js/repos.js</text>
+<text x="370" y="521" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">generated from GitHub</text>
+<text x="104" y="558" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">css/  assets/  products/xo/</text>
+<text x="70" y="629" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">route(): WHAT A GLOBE OPENS</text>
+<text x="70" y="667" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">#work</text>
+<text x="300" y="667" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a panel, 51 showcase pages</text>
+<text x="70" y="700" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">#xo</text>
+<text x="300" y="700" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">products/xo/, full screen</text>
+<text x="70" y="733" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">#process</text>
+<text x="300" y="733" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a panel of 5 tiles</text>
+<text x="70" y="766" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">#research  #notes</text>
+<text x="300" y="766" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">panels of 17 and 38</text>
+<text x="700" y="214" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 · SERVED</text>
+<text x="850" y="388" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">none: files go as written</text>
+<text x="722" y="478" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">caddy:2.11.9</text>
+<text x="722" y="512" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">:3000 file_server</text>
+<text x="722" y="546" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">no-cache</text>
+<text x="642" y="426" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">COPY to /srv</text>
+<text x="1110" y="214" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 · EVERY FRAME</text>
+</g>
+<g class="K K-build t-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M700,250L710,250M700,342L710,342M718,250L728,250M718,342L728,342M736,250L746,250M736,342L746,342M754,250L764,250M754,342L764,342M772,250L782,250M772,342L782,342M790,250L800,250M790,342L800,342M808,250L818,250M808,342L818,342M826,250L836,250M826,342L836,342M844,250L854,250M844,342L854,342M862,250L872,250M862,342L872,342M880,250L890,250M880,342L890,342M898,250L908,250M898,342L908,342M916,250L926,250M916,342L926,342M934,250L944,250M934,342L944,342M952,250L962,250M952,342L962,342M970,250L980,250M970,342L980,342M988,250L998,250M988,342L998,342M700,250L700,260M1000,250L1000,260M700,268L700,278M1000,268L1000,278M700,286L700,296M1000,286L1000,296M700,304L700,314M1000,304L1000,314M700,322L700,332M1000,322L1000,332M700,340L700,342M1000,340L1000,342"/>
+<g class="K-lbl" stroke="none"><text x="850" y="304" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BUILD STEP</text></g>
+</g>
+<g class="K K-serve t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M850,580L850,662M845.9,650.7L850,662L854.1,650.7"/>
+<rect x="700" y="672" width="300" height="92" rx="12"/>
+<line x1="700" y1="702" x2="1000" y2="702"/>
+<path d="M718,687L726,687M736,687L744,687M754,687L762,687"/>
+<g class="K-lbl" stroke="none"><text x="850" y="742" text-anchor="middle" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE BROWSER</text><text x="850" y="804" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">runs the modules as they are</text></g>
+</g>
+<g class="K K-loop t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1321.3,288.7A86 86 0 0 1 1321.3,455.3M1331.2,448.6L1321.3,455.3L1333.2,456.5"/>
+<path d="M1278.7,455.3A86 86 0 0 1 1278.7,288.7M1268.8,295.4L1278.7,288.7L1266.8,287.5"/>
+<path d="M1300,472L1300,534M1296.2,523.7L1300,534L1303.8,523.7"/>
+<g class="K-lbl" stroke="none"><text x="1300" y="380" text-anchor="middle" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tick()</text></g>
+</g>
+<g class="K K-frm t-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+<g class="K-lbl" stroke="none"><text x="1300" y="260" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">requestAnimationFrame</text><text x="1412" y="380" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">once a frame</text></g>
+</g>
+<g class="K K-ring t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="1300" cy="596" rx="200" ry="48"/>
+<circle cx="1487.9" cy="612.5" r="15"/>
+<circle cx="1292.2" cy="644" r="13"/>
+<circle cx="1107.9" cy="609.3" r="12"/>
+<circle cx="1188.3" cy="556.2" r="11"/>
+<circle cx="1423.8" cy="558.3" r="10"/>
+<path d="M1180,670Q1300,688 1420,670M1410.3,675.3L1420,670L1409.2,667.8"/>
+<g class="K-lbl" stroke="none"><text x="1300" y="726" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">yaw += 0.0016 × dt × 60 + yawVel</text><text x="1300" y="757" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">drag: yawVel = dx × 0.0042</text><text x="1300" y="788" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">let go: yawVel × 0.04 ^ dt</text><text x="1300" y="826" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">XO open: pause(), no frames at all</text></g>
+</g>
+</svg>

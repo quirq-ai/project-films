@@ -1,0 +1,448 @@
+[
+ {
+  "wait": 10000
+ },
+ {
+  "listen": true
+ },
+ {
+  "dpr": 2
+ },
+ {
+  "shot": "intro"
+ },
+ {
+  "dpr": 1
+ },
+ {
+  "wait": 1000
+ },
+ {
+  "record": "intro",
+  "ms": 9500,
+  "during": [
+   {
+    "wait": 1600
+   },
+   {
+    "click": "::-p-text(Begin)"
+   }
+  ]
+ },
+ {
+  "wait": 1500
+ },
+ {
+  "shot": "landed"
+ },
+ {
+  "key": "KeyV"
+ },
+ {
+  "wait": 2600
+ },
+ {
+  "wheel": 150,
+  "at": [
+   640,
+   400
+  ]
+ },
+ {
+  "wait": 1800
+ },
+ {
+  "key": "KeyH"
+ },
+ {
+  "wait": 700
+ },
+ {
+  "record": "hook",
+  "ms": 8000,
+  "during": [
+   {
+    "wait": 750
+   },
+   {
+    "pickTree": {
+     "ids": [
+      108,
+      142,
+      107
+     ]
+    }
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "pickTree": {
+     "ids": [
+      16,
+      15,
+      133
+     ]
+    }
+   },
+   {
+    "wait": 1500
+   },
+   {
+    "pickTree": {
+     "ids": [
+      117,
+      114,
+      118,
+      113
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "key": "KeyH"
+ },
+ {
+  "wait": 600
+ },
+ {
+  "shot": "space-heard"
+ },
+ {
+  "key": "KeyM"
+ },
+ {
+  "wait": 1500
+ },
+ {
+  "dpr": 2,
+  "settle": 2500
+ },
+ {
+  "shot": "map-heard"
+ },
+ {
+  "dpr": 1,
+  "settle": 1500
+ },
+ {
+  "key": "Escape"
+ },
+ {
+  "wait": 800
+ },
+ {
+  "key": "KeyV"
+ },
+ {
+  "wait": 4200
+ },
+ {
+  "key": "KeyE",
+  "hold": 690
+ },
+ {
+  "wait": 1500
+ },
+ {
+  "shot": "walk-start"
+ },
+ {
+  "record": "walk",
+  "ms": 10000,
+  "during": [
+   {
+    "wait": 600
+   },
+   {
+    "keyDown": "KeyW"
+   },
+   {
+    "wait": 6400
+   },
+   {
+    "keyUp": "KeyW"
+   }
+  ]
+ },
+ {
+  "shot": "walk-end"
+ },
+ {
+  "dump": "after-walk"
+ },
+ {
+  "key": "KeyS",
+  "hold": 6400
+ },
+ {
+  "wait": 800
+ },
+ {
+  "key": "KeyQ",
+  "hold": 690
+ },
+ {
+  "wait": 1200
+ },
+ {
+  "dump": "back"
+ },
+ {
+  "key": "KeyN"
+ },
+ {
+  "wait": 3500
+ },
+ {
+  "key": "KeyH"
+ },
+ {
+  "wait": 700
+ },
+ {
+  "shot": "night-walk"
+ },
+ {
+  "record": "trees",
+  "ms": 9000,
+  "during": [
+   {
+    "wait": 700
+   },
+   {
+    "pickTree": {
+     "ids": [
+      5,
+      9,
+      12,
+      13
+     ]
+    }
+   },
+   {
+    "wait": 3300
+   },
+   {
+    "pickTree": {
+     "ids": [
+      42,
+      43,
+      45,
+      53
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "key": "KeyH"
+ },
+ {
+  "wait": 600
+ },
+ {
+  "key": "KeyV"
+ },
+ {
+  "wait": 2600
+ },
+ {
+  "wheel": 150,
+  "at": [
+   640,
+   400
+  ]
+ },
+ {
+  "wait": 1500
+ },
+ {
+  "key": "KeyC"
+ },
+ {
+  "wait": 1000
+ },
+ {
+  "shot": "composer-open"
+ },
+ {
+  "dump": "compose-view"
+ },
+ {
+  "record": "compose",
+  "ms": 15000,
+  "during": [
+   {
+    "wait": 700
+   },
+   {
+    "pickTree": {
+     "notes": [
+      "D4",
+      "A3"
+     ],
+     "excludePicked": true
+    }
+   },
+   {
+    "wait": 1100
+   },
+   {
+    "pickTree": {
+     "notes": [
+      "F♯4",
+      "E4"
+     ],
+     "excludePicked": true
+    }
+   },
+   {
+    "wait": 1100
+   },
+   {
+    "pickTree": {
+     "notes": [
+      "A4",
+      "B4"
+     ],
+     "excludePicked": true
+    }
+   },
+   {
+    "wait": 1100
+   },
+   {
+    "pickTree": {
+     "notes": [
+      "E4",
+      "F♯4",
+      "D4"
+     ],
+     "excludePicked": true
+    }
+   },
+   {
+    "wait": 1100
+   },
+   {
+    "pickTree": {
+     "notes": [
+      "D5",
+      "E5",
+      "A4"
+     ],
+     "excludePicked": true
+    }
+   },
+   {
+    "wait": 1100
+   },
+   {
+    "key": "KeyP"
+   }
+  ]
+ },
+ {
+  "dpr": 2,
+  "settle": 1200
+ },
+ {
+  "shot": "composer"
+ },
+ {
+  "dpr": 1,
+  "settle": 1200
+ },
+ {
+  "key": "KeyM"
+ },
+ {
+  "wait": 1500
+ },
+ {
+  "dpr": 2,
+  "settle": 2500
+ },
+ {
+  "shot": "map-melody"
+ },
+ {
+  "dpr": 1,
+  "settle": 1500
+ },
+ {
+  "key": "Escape"
+ },
+ {
+  "wait": 600
+ },
+ {
+  "key": "KeyN"
+ },
+ {
+  "wait": 3000
+ },
+ {
+  "key": "KeyH"
+ },
+ {
+  "wait": 700
+ },
+ {
+  "record": "close",
+  "ms": 11000,
+  "during": [
+   {
+    "wait": 300
+   },
+   {
+    "drag": [
+     [
+      460,
+      420
+     ],
+     [
+      760,
+      400
+     ]
+    ],
+    "ms": 10000,
+    "steps": 200
+   }
+  ]
+ },
+ {
+  "key": "KeyP"
+ },
+ {
+  "wait": 500
+ },
+ {
+  "eval": "[window.grovesong.heard.size, window.grovesong.song.steps.map(s => s.id + ':' + s.note.name + ':' + s.voice.id), window.grovesong.song.bpm]"
+ },
+ {
+  "key": "KeyH"
+ },
+ {
+  "wait": 600
+ },
+ {
+  "click": "#infoBtn"
+ },
+ {
+  "wait": 1200
+ },
+ {
+  "dpr": 2,
+  "settle": 2000
+ },
+ {
+  "shot": "info"
+ },
+ {
+  "dpr": 1,
+  "settle": 800
+ }
+]

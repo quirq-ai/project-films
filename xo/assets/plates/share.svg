@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="share" aria-label="An invite: xo share, the xo server, Clerk and the recipient's shared list">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200,292L200,318M200,324L200,328M200,334L200,360M200,366L200,370M200,376L200,402M200,408L200,412M200,418L200,444M200,450L200,454M200,460L200,486M200,492L200,496M200,502L200,528M200,534L200,538M200,544L200,570M200,576L200,580M200,586L200,612M200,618L200,622M200,628L200,654M200,660L200,664M200,670L200,696M200,702L200,706M200,712L200,738M200,744L200,748M200,754L200,780M200,786L200,790M200,796L200,820"/>
+<path d="M640,292L640,318M640,324L640,328M640,334L640,360M640,366L640,370M640,376L640,402M640,408L640,412M640,418L640,444M640,450L640,454M640,460L640,486M640,492L640,496M640,502L640,528M640,534L640,538M640,544L640,570M640,576L640,580M640,586L640,612M640,618L640,622M640,628L640,654M640,660L640,664M640,670L640,696M640,702L640,706M640,712L640,738M640,744L640,748M640,754L640,780M640,786L640,790M640,796L640,820"/>
+<path d="M1030,292L1030,318M1030,324L1030,328M1030,334L1030,360M1030,366L1030,370M1030,376L1030,402M1030,408L1030,412M1030,418L1030,444M1030,450L1030,454M1030,460L1030,486M1030,492L1030,496M1030,502L1030,528M1030,534L1030,538M1030,544L1030,570M1030,576L1030,580M1030,586L1030,612M1030,618L1030,622M1030,628L1030,654M1030,660L1030,664M1030,670L1030,696M1030,702L1030,706M1030,712L1030,738M1030,744L1030,748M1030,754L1030,780M1030,786L1030,790M1030,796L1030,820"/>
+<path d="M1410,292L1410,318M1410,324L1410,328M1410,334L1410,360M1410,366L1410,370M1410,376L1410,402M1410,408L1410,412M1410,418L1410,444M1410,450L1410,454M1410,460L1410,486M1410,492L1410,496"/>
+<line x1="110" y1="286" x2="1490" y2="286"/>
+<path d="M110,286L110,295.5M140,286L140,291M170,286L170,291M200,286L200,291M230,286L230,291M260,286L260,295.5M290,286L290,291M320,286L320,291M350,286L350,291M380,286L380,291M410,286L410,295.5M440,286L440,291M470,286L470,291M500,286L500,291M530,286L530,291M560,286L560,295.5M590,286L590,291M620,286L620,291M650,286L650,291M680,286L680,291M710,286L710,295.5M740,286L740,291M770,286L770,291M800,286L800,291M830,286L830,291M860,286L860,295.5M890,286L890,291M920,286L920,291M950,286L950,291M980,286L980,291M1010,286L1010,295.5M1040,286L1040,291M1070,286L1070,291M1100,286L1100,291M1130,286L1130,291M1160,286L1160,295.5M1190,286L1190,291M1220,286L1220,291M1250,286L1250,291M1280,286L1280,291M1310,286L1310,295.5M1340,286L1340,291M1370,286L1370,291M1400,286L1400,291M1430,286L1430,291M1460,286L1460,295.5M1490,286L1490,291"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="124" y="104" width="152" height="100" rx="9"/>
+<line x1="124" y1="128" x2="276" y2="128"/>
+<rect x="568" y="104" width="144" height="44" rx="7"/>
+<rect x="568" y="158" width="144" height="44" rx="7"/>
+<rect x="960" y="104" width="140" height="100" rx="10"/>
+<path d="M1336,150L1336,204L1484,204L1484,150"/>
+<path d="M1336,150L1380,150L1388,166L1432,166L1440,150L1484,150"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="138" cy="116" r="3.6"/>
+<circle cx="150" cy="116" r="3.6"/>
+<circle cx="162" cy="116" r="3.6"/>
+<path d="M146,148L160,160L146,172"/>
+<line x1="170" y1="174" x2="194" y2="174"/>
+<circle cx="590" cy="126" r="4.5"/>
+<line x1="610" y1="126" x2="690" y2="126"/>
+<circle cx="590" cy="180" r="4.5"/>
+<line x1="610" y1="180" x2="690" y2="180"/>
+<circle cx="988" cy="128" r="8"/>
+<line x1="1006" y1="128" x2="1078" y2="128"/>
+<circle cx="988" cy="154" r="8"/>
+<line x1="1006" y1="154" x2="1060" y2="154"/>
+<circle cx="988" cy="180" r="8"/>
+<line x1="1006" y1="180" x2="1078" y2="180"/>
+<rect x="1358" y="108" width="104" height="30" rx="4"/>
+<path d="M1370,123L1417.6,123"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="200" y="240" text-anchor="middle" font-size="22" letter-spacing="1" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo share</text>
+<text x="640" y="240" text-anchor="middle" font-size="22" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO SERVER</text>
+<text x="1030" y="240" text-anchor="middle" font-size="22" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLERK</text>
+<text x="1410" y="240" text-anchor="middle" font-size="22" letter-spacing="1" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">bob's shared</text>
+<text x="200" y="268" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">ada's terminal</text>
+<text x="640" y="268" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">xo.quirq.dev</text>
+<text x="1030" y="268" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">users, by name</text>
+<text x="1410" y="268" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">his xo list shared</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="200" cy="330" r="17"/>
+<path d="M230,330L630,330M617.8,334.5L630,330L617.8,325.5"/>
+<text x="200" y="336.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="420" y="315" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST /me/share</text>
+<text x="420" y="362" text-anchor="middle" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{"item": "space:dev", "to": "bob"}</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="640" cy="410" r="17"/>
+<path d="M670,410L1020,410M1007.8,414.5L1020,410L1007.8,405.5"/>
+<text x="640" y="416.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="835" y="395" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHO IS bob?</text>
+<text x="835" y="442" text-anchor="middle" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">exactly one user, or 404</text>
+</g>
+<g class="K K-3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="640" cy="500" r="17"/>
+<path d="M670,500L1400,500M1387.8,504.5L1400,500L1387.8,495.5"/>
+<text x="640" y="506.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text x="860" y="485" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AN INVITE, IN HIS LIST ONLY</text>
+<rect x="1240" y="532" width="340" height="214" rx="10"/>
+<text x="1260" y="572" text-anchor="start" font-size="17" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">from</text>
+<text x="1260" y="608" text-anchor="start" font-size="17" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">item</text>
+<text x="1260" y="644" text-anchor="start" font-size="17" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">projects</text>
+<text x="1260" y="680" text-anchor="start" font-size="17" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor"></text>
+<text x="1260" y="716" text-anchor="start" font-size="17" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor"></text>
+<text x="1364" y="572" text-anchor="start" font-size="17" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ada</text>
+<text x="1364" y="608" text-anchor="start" font-size="17" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">space:dev</text>
+<text x="1364" y="644" text-anchor="start" font-size="17" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ada/app main</text>
+<text x="1364" y="680" text-anchor="start" font-size="17" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ada/api v2.1</text>
+<text x="1364" y="716" text-anchor="start" font-size="17" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ada/docs 4f9c2e1</text>
+<text x="1410" y="780" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">id: 16 hex characters</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="1196" y="590" text-anchor="end" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NOT IN IT</text>
+<text x="1196" y="634" text-anchor="end" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the space's XO id</text>
+<text x="1196" y="674" text-anchor="end" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">local projects</text>
+<line x1="980" y1="627" x2="1198" y2="627"/>
+<line x1="1024" y1="667" x2="1198" y2="667"/>
+</g>
+<g class="K K-5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="640" cy="800" r="17"/>
+<path d="M610,800L210,800M222.2,795.5L210,800L222.2,804.5"/>
+<text x="640" y="806.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="420" y="785" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE ANSWER: 1.5 S AT LEAST</text>
+<text x="420" y="832" text-anchor="middle" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the same 404 for anything about bob</text>
+<text x="1410" y="822" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">20 invites at most, 5 from one sender</text>
+</g>
+</svg>

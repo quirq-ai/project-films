@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="small" aria-label="The whole thing: one Node process, JSON files written atomically, one Docker container">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="120" y1="806" x2="1480" y2="806"/>
+<path d="M120,806L120,815.5M154,806L154,811M188,806L188,811M222,806L222,811M256,806L256,811M290,806L290,815.5M324,806L324,811M358,806L358,811M392,806L392,811M426,806L426,811M460,806L460,815.5M494,806L494,811M528,806L528,811M562,806L562,811M596,806L596,811M630,806L630,815.5M664,806L664,811M698,806L698,811M732,806L732,811M766,806L766,811M800,806L800,815.5M834,806L834,811M868,806L868,811M902,806L902,811M936,806L936,811M970,806L970,815.5M1004,806L1004,811M1038,806L1038,811M1072,806L1072,811M1106,806L1106,811M1140,806L1140,815.5M1174,806L1174,811M1208,806L1208,811M1242,806L1242,811M1276,806L1276,811M1310,806L1310,815.5M1344,806L1344,811M1378,806L1378,811M1412,806L1412,811M1446,806L1446,811M1480,806L1480,815.5"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="120" y="170" width="1360" height="610" rx="16"/>
+<rect x="200" y="250" width="640" height="450" rx="12"/>
+<path d="M262,360L330.1,360L354,383.9L354,472L262,472ZM330.1,360L330.1,383.9L354,383.9"/>
+<path d="M452,360L520.1,360L544,383.9L544,472L452,472ZM520.1,360L520.1,383.9L544,383.9"/>
+<path d="M642,360L710.1,360L734,383.9L734,472L642,472ZM710.1,360L710.1,383.9L734,383.9"/>
+<path d="M262,530L330.1,530L354,553.9L354,642L262,642ZM330.1,530L330.1,553.9L354,553.9"/>
+<path d="M452,530L520.1,530L544,553.9L544,642L452,642ZM520.1,530L520.1,553.9L544,553.9"/>
+<path d="M642,530L710.1,530L734,553.9L734,642L642,642ZM710.1,530L710.1,553.9L734,553.9"/>
+<ellipse cx="1180" cy="262" rx="190" ry="32"/>
+<path d="M990,262L990,682A190 32 0 0 0 1370,682L1370,262"/>
+<path d="M1040,360L1100.7,360L1122,381.3L1122,460L1040,460ZM1100.7,360L1100.7,381.3L1122,381.3"/>
+<path d="M1226,360L1286.7,360L1308,381.3L1308,460L1226,460ZM1286.7,360L1286.7,381.3L1308,381.3"/>
+<path d="M1234,548L1282.8,548L1300,565.2L1300,630L1234,630ZM1282.8,548L1282.8,565.2L1300,565.2"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150,176L150,196M150,754L150,774M176,176L176,196M176,754L176,774M202,176L202,196M202,754L202,774M228,176L228,196M228,754L228,774M254,176L254,196M254,754L254,774M280,176L280,196M280,754L280,774M306,176L306,196M306,754L306,774M332,176L332,196M332,754L332,774M358,176L358,196M358,754L358,774M384,176L384,196M384,754L384,774M410,176L410,196M410,754L410,774M436,176L436,196M436,754L436,774M462,176L462,196M462,754L462,774M488,176L488,196M488,754L488,774M514,176L514,196M514,754L514,774M540,176L540,196M540,754L540,774M566,176L566,196M566,754L566,774M592,176L592,196M592,754L592,774M618,176L618,196M618,754L618,774M644,176L644,196M644,754L644,774M670,176L670,196M670,754L670,774M696,176L696,196M696,754L696,774M722,176L722,196M722,754L722,774M748,176L748,196M748,754L748,774M774,176L774,196M774,754L774,774M800,176L800,196M800,754L800,774M826,176L826,196M826,754L826,774M852,176L852,196M852,754L852,774M878,176L878,196M878,754L878,774M904,176L904,196M904,754L904,774M930,176L930,196M930,754L930,774M956,176L956,196M956,754L956,774M982,176L982,196M982,754L982,774M1008,176L1008,196M1008,754L1008,774M1034,176L1034,196M1034,754L1034,774M1060,176L1060,196M1060,754L1060,774M1086,176L1086,196M1086,754L1086,774M1112,176L1112,196M1112,754L1112,774M1138,176L1138,196M1138,754L1138,774M1164,176L1164,196M1164,754L1164,774M1190,176L1190,196M1190,754L1190,774M1216,176L1216,196M1216,754L1216,774M1242,176L1242,196M1242,754L1242,774M1268,176L1268,196M1268,754L1268,774M1294,176L1294,196M1294,754L1294,774M1320,176L1320,196M1320,754L1320,774M1346,176L1346,196M1346,754L1346,774M1372,176L1372,196M1372,754L1372,774M1398,176L1398,196M1398,754L1398,774M1424,176L1424,196M1424,754L1424,774M1450,176L1450,196M1450,754L1450,774"/>
+<path d="M278,400L326.3,400M278,415L329.4,415M278,430L329.1,430M278,445L314.7,445"/>
+<path d="M468,400L519.9,400M468,415L518.7,415M468,430L525,430M468,445L499,445"/>
+<path d="M658,400L714.2,400M658,415L711.2,415M658,430L705.9,430M658,445L680.2,445"/>
+<path d="M278,570L327.2,570M278,585L326.7,585M278,600L334,600M278,615L301.8,615"/>
+<path d="M468,570L524.1,570M468,585L515.9,585M468,600L515.8,600M468,615L502.6,615"/>
+<path d="M658,570L706.7,570M658,585L715,585M658,600L711.2,600M658,615L692.1,615"/>
+<ellipse cx="1180" cy="262" rx="164" ry="23"/>
+<path d="M1054,396L1101.8,396M1054,411L1101.2,411M1054,426L1087,426"/>
+<path d="M1240,396L1286.4,396M1240,411L1286.4,411M1240,426L1263.6,426"/>
+<path d="M1048,548L1054,548M1059,548L1065,548M1070,548L1076,548M1081,548L1087,548M1092,548L1098,548M1103,548L1109,548M1114,548L1114,554M1114,559L1114,565M1114,570L1114,576M1114,581L1114,587M1114,592L1114,598M1114,603L1114,609M1114,614L1114,620M1114,625L1114,630M1114,630L1108,630M1103,630L1097,630M1092,630L1086,630M1081,630L1075,630M1070,630L1064,630M1059,630L1053,630M1048,630L1048,624M1048,619L1048,613M1048,608L1048,602M1048,597L1048,591M1048,586L1048,580M1048,575L1048,569M1048,564L1048,558M1048,553L1048,548"/>
+<path d="M846,470L978,470M967.7,473.8L978,470L967.7,466.2"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1128,589L1222,589M1209.8,593.5L1222,589L1209.8,584.5"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="230" y="324" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">node src/server.js</text>
+<text x="812" y="292" text-anchor="end" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">714 LINES</text>
+<text x="308" y="498" text-anchor="middle" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">server.js</text>
+<text x="498" y="498" text-anchor="middle" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">booking.js</text>
+<text x="688" y="498" text-anchor="middle" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">slots.js</text>
+<text x="308" y="668" text-anchor="middle" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tz.js</text>
+<text x="498" y="668" text-anchor="middle" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">store.js</text>
+<text x="688" y="668" text-anchor="middle" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">config.js</text>
+<text x="1081" y="488" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">requests.json</text>
+<text x="1267" y="488" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">availability.json</text>
+<text x="1081" y="656" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.tmp</text>
+<text x="912" y="456" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">writes</text>
+</g>
+<g class="K K-process" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="230" y="294" text-anchor="start" font-size="21" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE NODE PROCESS</text>
+</g>
+<g class="K K-deps" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="230" y="742" text-anchor="start" font-size="20" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0 DEPENDENCIES</text>
+</g>
+<g class="K K-build" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="560" y="742" text-anchor="start" font-size="20" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NO BUILD STEP</text>
+</g>
+<g class="K K-json" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="1180" y="330" text-anchor="middle" font-size="21" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/app/data</text>
+</g>
+<g class="K K-atomic" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="1176" y="570" text-anchor="middle" font-size="15" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RENAME</text>
+</g>
+<g class="K K-docker" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="120" y="122" width="520" height="48" rx="8"/>
+<text x="142" y="154" text-anchor="start" font-size="21" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DOCKER</text>
+<text x="278" y="153" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">node:22-alpine · port 3000</text>
+</g>
+</svg>

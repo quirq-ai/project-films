@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="state" aria-label="One row, three states: proposed, researching, published">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110,470L136,470M142,470L146,470M152,470L178,470M184,470L188,470M194,470L220,470M226,470L230,470M236,470L262,470M268,470L272,470M278,470L304,470M310,470L314,470M320,470L346,470M352,470L356,470M362,470L388,470M394,470L398,470M404,470L430,470M436,470L440,470M446,470L472,470M478,470L482,470M488,470L514,470M520,470L524,470M530,470L556,470M562,470L566,470M572,470L598,470M604,470L608,470M614,470L640,470M646,470L650,470M656,470L682,470M688,470L692,470M698,470L724,470M730,470L734,470M740,470L766,470M772,470L776,470M782,470L808,470M814,470L818,470M824,470L850,470M856,470L860,470M866,470L892,470M898,470L902,470M908,470L934,470M940,470L944,470M950,470L976,470M982,470L986,470M992,470L1018,470M1024,470L1028,470M1034,470L1060,470M1066,470L1070,470M1076,470L1102,470M1108,470L1112,470M1118,470L1144,470M1150,470L1154,470M1160,470L1186,470M1192,470L1196,470M1202,470L1228,470M1234,470L1238,470M1244,470L1270,470M1276,470L1280,470M1286,470L1312,470M1318,470L1322,470M1328,470L1354,470M1360,470L1364,470M1370,470L1396,470M1402,470L1406,470M1412,470L1438,470M1444,470L1448,470M1454,470L1480,470M1486,470L1490,470"/>
+<path d="M270,350L270,376M270,382L270,386M270,392L270,418M270,424L270,428M270,434L270,460M270,466L270,470M270,476L270,502M270,508L270,512M270,518L270,544M270,550L270,554M270,560L270,586M270,592L270,596M270,602L270,628M270,634L270,638M270,644L270,670"/>
+<path d="M800,350L800,376M800,382L800,386M800,392L800,418M800,424L800,428M800,434L800,460M800,466L800,470M800,476L800,502M800,508L800,512M800,518L800,544M800,550L800,554M800,560L800,586M800,592L800,596M800,602L800,628M800,634L800,638M800,644L800,670"/>
+<path d="M1330,350L1330,376M1330,382L1330,386M1330,392L1330,418M1330,424L1330,428M1330,434L1330,460M1330,466L1330,470M1330,476L1330,502M1330,508L1330,512M1330,518L1330,544M1330,550L1330,554M1330,560L1330,586M1330,592L1330,596M1330,602L1330,628M1330,634L1330,638M1330,644L1330,670"/>
+<path d="M110,696L110,705.5M130,696L130,701M150,696L150,701M170,696L170,701M190,696L190,701M210,696L210,705.5M230,696L230,701M250,696L250,701M270,696L270,701M290,696L290,701M310,696L310,705.5M330,696L330,701M350,696L350,701M370,696L370,701M390,696L390,701M410,696L410,705.5M430,696L430,701M450,696L450,701M470,696L470,701M490,696L490,701M510,696L510,705.5M530,696L530,701M550,696L550,701M570,696L570,701M590,696L590,701M610,696L610,705.5M630,696L630,701M650,696L650,701M670,696L670,701M690,696L690,701M710,696L710,705.5M730,696L730,701M750,696L750,701M770,696L770,701M790,696L790,701M810,696L810,705.5M830,696L830,701M850,696L850,701M870,696L870,701M890,696L890,701M910,696L910,705.5M930,696L930,701M950,696L950,701M970,696L970,701M990,696L990,701M1010,696L1010,705.5M1030,696L1030,701M1050,696L1050,701M1070,696L1070,701M1090,696L1090,701M1110,696L1110,705.5M1130,696L1130,701M1150,696L1150,701M1170,696L1170,701M1190,696L1190,701M1210,696L1210,705.5M1230,696L1230,701M1250,696L1250,701M1270,696L1270,701M1290,696L1290,701M1310,696L1310,705.5M1330,696L1330,701M1350,696L1350,701M1370,696L1370,701M1390,696L1390,701M1410,696L1410,705.5M1430,696L1430,701M1450,696L1450,701M1470,696L1470,701M1490,696L1490,701"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="270" cy="784" r="12"/>
+<circle cx="800" cy="784" r="12"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="296" y="791" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PAUSED</text>
+<text x="296" y="824" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Work stopped for now; findings so far still stand.</text>
+<text x="826" y="791" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ARCHIVED</text>
+<text x="826" y="824" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">No further work planned.</text>
+<text x="110" y="740" text-anchor="start" font-size="16" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ALSO ALLOWED</text>
+<text x="1490" y="740" text-anchor="end" font-size="16" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE HUB'S MAP</text>
+<text x="1490" y="791" text-anchor="end" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">filled when published, ringed and pulsing</text>
+<text x="1490" y="824" text-anchor="end" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">while in research, hollow otherwise</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M470,116L510,116L524,130L524,186L470,186ZM510,116L510,130L524,130"/>
+<path d="M480,146L509,146M480,160L490.8,160"/>
+<rect x="548" y="128" width="520" height="56" rx="6"/>
+<line x1="760" y1="128" x2="760" y2="184"/>
+<text x="574" y="165" text-anchor="start" font-size="26" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Status</text>
+<text x="786" y="165" text-anchor="start" font-size="26" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Published</text>
+<text x="548" y="222" text-anchor="start" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">llm-serving/README.md, line 12</text>
+<path d="M1068,156Q1330,156 1330,400M1325.9,388.7L1330,400L1334.1,388.7"/>
+<text x="548" y="262" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one row; the template starts it at Proposed</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="270" cy="470" r="40"/>
+<text x="270" y="562" text-anchor="middle" font-size="26" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PROPOSED</text>
+<text x="270" y="602" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Folder created;</text>
+<text x="270" y="632" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">goal being defined.</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M328,470L730,470M717.8,474.5L730,470L717.8,465.5"/>
+<text x="535" y="448" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GOAL AGREED</text>
+<circle cx="800" cy="470" r="40"/>
+<circle cx="800" cy="470" r="54"/>
+<circle cx="800" cy="470" r="68"/>
+<text x="800" y="562" text-anchor="middle" font-size="26" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RESEARCHING</text>
+<text x="800" y="602" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Goal agreed;</text>
+<text x="800" y="632" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">research under way.</text>
+</g>
+<g class="K K-4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M886,470L1272,470M1259.8,474.5L1272,470L1259.8,465.5"/>
+<text x="1079" y="448" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OUTPUT VERIFIED</text>
+<circle cx="1330" cy="470" r="40"/>
+<path d="M1296.1,458L1318,436.1M1294,469.9L1329.9,434M1295.1,478.8L1338.8,435.1M1297.7,486L1346,437.7M1301.6,492.1L1352.1,441.6M1306.4,497.2L1357.2,446.4M1312.2,501.3L1361.3,452.2M1319,504.3L1364.3,459M1327.3,505.9L1365.9,467.3M1338,505.1L1365.1,478"/>
+<text x="1330" y="562" text-anchor="middle" font-size="26" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PUBLISHED</text>
+<text x="1330" y="602" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">At least one requested output</text>
+<text x="1330" y="632" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">is published and verified.</text>
+</g>
+</svg>

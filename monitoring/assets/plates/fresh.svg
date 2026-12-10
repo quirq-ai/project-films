@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="fresh" aria-label="Writers on time: nine scheduled writers, each judged on its newest finished run">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M800,100L800,126M800,132L800,136M800,142L800,168M800,174L800,178M800,184L800,210M800,216L800,220M800,226L800,252M800,258L800,262M800,268L800,294M800,300L800,304M800,310L800,336M800,342L800,346M800,352L800,378M800,384L800,388M800,394L800,420M800,426L800,430M800,436L800,462M800,468L800,472M800,478L800,504M800,510L800,514M800,520L800,546M800,552L800,556M800,562L800,588M800,594L800,598M800,604L800,630M800,636L800,640M800,646L800,672M800,678L800,682M800,688L800,714M800,720L800,724M800,730L800,756M800,762L800,766M800,772L800,798M800,804L800,808M800,814L800,840M800,846L800,850"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="40" y1="146" x2="760" y2="146"/>
+<line x1="40" y1="776" x2="760" y2="776"/>
+<rect x="880" y="130" width="540" height="92" rx="14"/>
+<path d="M1150,300L1300,360L1150,420L1000,360Z"/>
+<path d="M1150,500L1300,560L1150,620L1000,560Z"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="40" y1="222" x2="760" y2="222"/>
+<line x1="40" y1="288" x2="760" y2="288"/>
+<line x1="40" y1="354" x2="760" y2="354"/>
+<line x1="40" y1="420" x2="760" y2="420"/>
+<line x1="40" y1="486" x2="760" y2="486"/>
+<line x1="40" y1="552" x2="760" y2="552"/>
+<line x1="40" y1="618" x2="760" y2="618"/>
+<line x1="40" y1="684" x2="760" y2="684"/>
+<path d="M1150,222L1150,296M1146.9,287.5L1150,296L1153.1,287.5"/>
+<path d="M1150,420L1150,496M1146.9,487.5L1150,496L1153.1,487.5"/>
+<line x1="880" y1="770" x2="1560" y2="770"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="40" y="128" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE NINE WRITERS</text>
+<text x="470" y="128" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RUNS</text>
+<text x="760" y="128" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WINDOW</text>
+<text x="40" y="196" text-anchor="start" font-size="18" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">gardener/tree-status</text>
+<text x="470" y="196" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every 5 min</text>
+<text x="760" y="196" text-anchor="end" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">20 min</text>
+<text x="40" y="262" text-anchor="start" font-size="18" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">release/lkgr</text>
+<text x="470" y="262" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every 10 min</text>
+<text x="760" y="262" text-anchor="end" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">30 min</text>
+<text x="40" y="328" text-anchor="start" font-size="18" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">perf/perf</text>
+<text x="470" y="328" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">:17 and :47</text>
+<text x="760" y="328" text-anchor="end" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">90 min</text>
+<text x="40" y="394" text-anchor="start" font-size="18" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">test-pipelines/scorecard</text>
+<text x="470" y="394" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every 6 h</text>
+<text x="760" y="394" text-anchor="end" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">13 h</text>
+<text x="40" y="460" text-anchor="start" font-size="18" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">release/canary</text>
+<text x="470" y="460" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">daily</text>
+<text x="760" y="460" text-anchor="end" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">26 h</text>
+<text x="40" y="526" text-anchor="start" font-size="18" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">release/canary-watchdog</text>
+<text x="470" y="526" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">09:43, 13:43 UTC</text>
+<text x="760" y="526" text-anchor="end" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">26 h</text>
+<text x="40" y="592" text-anchor="start" font-size="18" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">rollers/roll-toolchains</text>
+<text x="470" y="592" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">weekly</text>
+<text x="760" y="592" text-anchor="end" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">8 days</text>
+<text x="40" y="658" text-anchor="start" font-size="18" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">qq/e2e-sync</text>
+<text x="470" y="658" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">daily, 06:17 UTC</text>
+<text x="760" y="658" text-anchor="end" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">26 h</text>
+<text x="40" y="724" text-anchor="start" font-size="18" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">installer/live-manifest</text>
+<text x="470" y="724" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every 6 h</text>
+<text x="760" y="724" text-anchor="end" font-size="19" letter-spacing="0.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">13 h</text>
+<text x="40" y="818" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a window is about two intervals, plus slack</text>
+<text x="1150" y="366" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">IN ITS WINDOW?</text>
+<text x="1150" y="566" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SUCCESS?</text>
+<text x="1170" y="466" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">yes</text>
+<text x="880" y="808" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RUNS UNREADABLE</text>
+<text x="1090" y="808" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">unknown, with the reason</text>
+</g>
+<g class="K K-run" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="888" y="138" width="524" height="76" rx="10"/>
+<text x="1150" y="172" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE NEWEST FINISHED RUN</text>
+<text x="1150" y="200" text-anchor="middle" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cancelled and skipped set aside</text>
+</g>
+<g class="K K-green" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1150,620L1150,676M1146.9,667.5L1150,676L1153.1,667.5"/>
+<rect x="1040" y="680" width="220" height="62" rx="31"/>
+<text x="1150" y="719" text-anchor="middle" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">green</text>
+<text x="1170" y="656" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">yes</text>
+</g>
+<g class="K K-red" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1300,560L1352,560M1343.5,563.1L1352,560L1343.5,556.9"/>
+<rect x="1356" y="530" width="196" height="62" rx="31"/>
+<text x="1454" y="569" text-anchor="middle" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">red</text>
+<text x="1316" y="548" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">no</text>
+<text x="1454" y="622" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the data may</text>
+<text x="1454" y="646" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">still be current</text>
+</g>
+<g class="K K-stale" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1300,360L1352,360M1343.5,363.1L1352,360L1343.5,356.9"/>
+<rect x="1356" y="330" width="196" height="62" rx="31"/>
+<text x="1454" y="369" text-anchor="middle" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">stale</text>
+<text x="1316" y="348" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">no</text>
+<text x="1454" y="422" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">nothing inside</text>
+<text x="1454" y="446" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the window</text>
+</g>
+</svg>

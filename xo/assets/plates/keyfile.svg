@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="keyfile" aria-label="One file: the key checked with XO, then saved where only you can read it">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110,180L136,180M142,180L146,180M152,180L178,180M184,180L188,180M194,180L220,180M226,180L230,180M236,180L262,180M268,180L272,180M278,180L304,180M310,180L314,180M320,180L346,180M352,180L356,180M362,180L388,180M394,180L398,180M404,180L430,180M436,180L440,180M446,180L472,180M478,180L482,180M488,180L514,180M520,180L524,180M530,180L556,180M562,180L566,180M572,180L598,180M604,180L608,180M614,180L640,180M646,180L650,180M656,180L682,180M688,180L692,180M698,180L724,180M730,180L734,180M740,180L766,180M772,180L776,180M782,180L808,180M814,180L818,180M824,180L850,180M856,180L860,180M866,180L892,180M898,180L902,180M908,180L934,180M940,180L944,180M950,180L976,180M982,180L986,180M992,180L1018,180M1024,180L1028,180M1034,180L1060,180M1066,180L1070,180M1076,180L1102,180M1108,180L1112,180M1118,180L1144,180M1150,180L1154,180M1160,180L1186,180M1192,180L1196,180M1202,180L1228,180M1234,180L1238,180M1244,180L1270,180M1276,180L1280,180M1286,180L1312,180M1318,180L1322,180M1328,180L1354,180M1360,180L1364,180M1370,180L1396,180M1402,180L1406,180M1412,180L1438,180M1444,180L1448,180M1454,180L1480,180M1486,180L1490,180"/>
+<line x1="110" y1="410" x2="1490" y2="410"/>
+<path d="M110,410L110,400.5M140,410L140,405M170,410L170,405M200,410L200,405M230,410L230,405M260,410L260,400.5M290,410L290,405M320,410L320,405M350,410L350,405M380,410L380,405M410,410L410,400.5M440,410L440,405M470,410L470,405M500,410L500,405M530,410L530,405M560,410L560,400.5M590,410L590,405M620,410L620,405M650,410L650,405M680,410L680,405M710,410L710,400.5M740,410L740,405M770,410L770,405M800,410L800,405M830,410L830,405M860,410L860,400.5M890,410L890,405M920,410L920,405M950,410L950,405M980,410L980,405M1010,410L1010,400.5M1040,410L1040,405M1070,410L1070,405M1100,410L1100,405M1130,410L1130,405M1160,410L1160,400.5M1190,410L1190,405M1220,410L1220,405M1250,410L1250,405M1280,410L1280,405M1310,410L1310,400.5M1340,410L1340,405M1370,410L1370,405M1400,410L1400,405M1430,410L1430,405M1460,410L1460,400.5M1490,410L1490,405"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="152" y="130" width="156" height="100" rx="9"/>
+<line x1="152" y1="154" x2="308" y2="154"/>
+<rect x="728" y="130" width="144" height="44" rx="7"/>
+<rect x="728" y="184" width="144" height="44" rx="7"/>
+<path d="M1292,214A30 30 0 0 1 1314,164A42 42 0 0 1 1388,148A34 34 0 0 1 1440,180A26 26 0 0 1 1448,214Z"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="166" cy="142" r="3.6"/>
+<circle cx="178" cy="142" r="3.6"/>
+<circle cx="190" cy="142" r="3.6"/>
+<path d="M174,174L188,186L174,198"/>
+<line x1="198" y1="200" x2="222" y2="200"/>
+<circle cx="750" cy="152" r="4.5"/>
+<line x1="770" y1="152" x2="850" y2="152"/>
+<circle cx="750" cy="206" r="4.5"/>
+<line x1="770" y1="206" x2="850" y2="206"/>
+<path d="M1330,192L1407.5,192M1330,206L1370.9,206"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="230" y="270" text-anchor="middle" font-size="22" letter-spacing="1" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo login</text>
+<text x="800" y="270" text-anchor="middle" font-size="22" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO SERVER</text>
+<text x="1370" y="270" text-anchor="middle" font-size="22" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO CLOUD API</text>
+<text x="230" y="298" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">this machine</text>
+<text x="800" y="298" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">xo.quirq.dev</text>
+<text x="1370" y="298" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">dev.xo.builders</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M320,164L716,164M704.7,168.1L716,164L704.7,159.9"/>
+<path d="M884,164L1278,164M1266.7,168.1L1278,164L1266.7,159.9"/>
+<text x="518" y="146" text-anchor="middle" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET /api/core/v1/spaces/0000…</text>
+<text x="1088" y="148" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">your key, passed on</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1278,202L884,202M895.3,197.9L884,202L895.3,206.1"/>
+<path d="M716,202L320,202M331.3,197.9L320,202L331.3,206.1"/>
+<text x="518" y="232" text-anchor="middle" font-size="19" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">404 · Space not found</text>
+<text x="800" y="352" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">404 for a space id no space has: the key works. 401: it does not, and nothing is saved.</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M302,312L302,468M297.9,456.7L302,468L306.1,456.7"/>
+<path d="M180,521.4L180,840L740,840L740,521.4L402.6,521.4L359.2,478L188,478Q180,478 180,486Z"/>
+<path d="M236,552L649.6,552L706,608.4L706,814L236,814ZM649.6,552L649.6,608.4L706,608.4"/>
+<text x="202" y="540" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.config/xo/</text>
+<text x="258" y="592" text-anchor="start" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">credentials</text>
+<text x="258" y="652" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{</text>
+<text x="282" y="688" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"url": "https://xo.quirq.dev",</text>
+<text x="282" y="724" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"key": "ak_…"</text>
+<text x="258" y="760" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">}</text>
+<circle cx="710" cy="500" r="4.5"/><path d="M710,500L830,500L870,500"/>
+<text x="890" y="507" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">folder 0700</text>
+</g>
+<g class="K K-4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="700" cy="582" r="4.5"/><path d="M700,582L830,582L870,582"/>
+<rect x="888" y="562" width="30" height="26" rx="4"/>
+<path d="M894,562V552A9 9 0 0 1 912,552V562"/>
+<text x="934" y="584" text-anchor="start" font-size="21" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">file 0600 · only you can read it</text>
+</g>
+<g class="K K-5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="640" cy="682" r="4.5"/><path d="M640,682L830,700L870,700"/>
+<text x="890" y="707" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the key is only ever sent to this url</text>
+<text x="890" y="758" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">never on a redirect;</text>
+<text x="890" y="792" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a symlink, or a file others can read: refused</text>
+</g>
+</svg>

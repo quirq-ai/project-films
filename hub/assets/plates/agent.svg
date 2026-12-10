@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="agent" aria-label="Making an agent: a fresh identity, its token kept for owners, a member of the team">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M800,110L800,136M800,142L800,146M800,152L800,178M800,184L800,188M800,194L800,220M800,226L800,230M800,236L800,262M800,268L800,272M800,278L800,304M800,310L800,314M800,320L800,346M800,352L800,356M800,362L800,388M800,394L800,398M800,404L800,430M800,436L800,440M800,446L800,472M800,478L800,482M800,488L800,514M800,520L800,524M800,530L800,556M800,562L800,566M800,572L800,598M800,604L800,608M800,614L800,640M800,646L800,650M800,656L800,682M800,688L800,692M800,698L800,724M800,730L800,734M800,740L800,766M800,772L800,776M800,782L800,790"/>
+<line x1="110" y1="800" x2="1490" y2="800"/>
+<path d="M110,800L110,809.5M140,800L140,805M170,800L170,805M200,800L200,805M230,800L230,805M260,800L260,809.5M290,800L290,805M320,800L320,805M350,800L350,805M380,800L380,805M410,800L410,809.5M440,800L440,805M470,800L470,805M500,800L500,805M530,800L530,805M560,800L560,809.5M590,800L590,805M620,800L620,805M650,800L650,805M680,800L680,805M710,800L710,809.5M740,800L740,805M770,800L770,805M800,800L800,805M830,800L830,805M860,800L860,809.5M890,800L890,805M920,800L920,805M950,800L950,805M980,800L980,805M1010,800L1010,809.5M1040,800L1040,805M1070,800L1070,805M1100,800L1100,805M1130,800L1130,805M1160,800L1160,809.5M1190,800L1190,805M1220,800L1220,805M1250,800L1250,805M1280,800L1280,805M1310,800L1310,809.5M1340,800L1340,805M1370,800L1370,805M1400,800L1400,805M1430,800L1430,805M1460,800L1460,809.5M1490,800L1490,805"/>
+<path d="M110,400L120,400M128,400L138,400M146,400L156,400M164,400L174,400M182,400L192,400M200,400L210,400M218,400L228,400M236,400L246,400M254,400L264,400M272,400L282,400M290,400L300,400M308,400L318,400M326,400L336,400M344,400L354,400M362,400L372,400M380,400L390,400M398,400L408,400M416,400L426,400M434,400L444,400M452,400L462,400M470,400L480,400M488,400L498,400M506,400L516,400M524,400L534,400M542,400L552,400M560,400L570,400M578,400L588,400M596,400L606,400M614,400L624,400M632,400L642,400M650,400L660,400M668,400L678,400M686,400L696,400M704,400L714,400M722,400L732,400M740,400L750,400M758,400L768,400M776,400L786,400M794,400L804,400M812,400L822,400M830,400L840,400M848,400L858,400M866,400L876,400M884,400L894,400M902,400L912,400M920,400L930,400M938,400L948,400M956,400L966,400M974,400L984,400M992,400L1002,400M1010,400L1020,400M1028,400L1038,400M1046,400L1056,400M1064,400L1074,400M1082,400L1092,400M1100,400L1110,400M1118,400L1128,400M1136,400L1146,400M1154,400L1164,400M1172,400L1182,400M1190,400L1200,400M1208,400L1218,400M1226,400L1236,400M1244,400L1254,400M1262,400L1272,400M1280,400L1290,400M1298,400L1308,400M1316,400L1326,400M1334,400L1344,400M1352,400L1362,400M1370,400L1380,400M1388,400L1398,400M1406,400L1416,400M1424,400L1434,400M1442,400L1452,400M1460,400L1470,400M1478,400L1488,400"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="110" y="330" width="300" height="140" rx="10"/>
+<path d="M550,330L551,326.5L553.8,323.1L558.5,319.6L565.1,316.3L573.4,313.1L583.5,310L595.2,307.1L608.5,304.3L623.2,301.7L639.3,299.4L656.6,297.2L675,295.4L694.3,293.7L714.5,292.4L735.3,291.4L756.6,290.6L778.2,290.2L800,290L821.8,290.2L843.4,290.6L864.7,291.4L885.5,292.4L905.7,293.7L925,295.4L943.4,297.2L960.7,299.4L976.8,301.7L991.5,304.3L1004.8,307.1L1016.5,310L1026.6,313.1L1034.9,316.3L1041.5,319.6L1046.2,323.1L1049,326.5L1050,330"/>
+<path d="M1050,330L1049,333.5L1046.2,336.9L1041.5,340.4L1034.9,343.7L1026.6,346.9L1016.5,350L1004.8,352.9L991.5,355.7L976.8,358.3L960.7,360.6L943.4,362.8L925,364.6L905.7,366.3L885.5,367.6L864.7,368.6L843.4,369.4L821.8,369.8L800,370L778.2,369.8L756.6,369.4L735.3,368.6L714.5,367.6L694.3,366.3L675,364.6L656.6,362.8L639.3,360.6L623.2,358.3L608.5,355.7L595.2,352.9L583.5,350L573.4,346.9L565.1,343.7L558.5,340.4L553.8,336.9L551,333.5L550,330"/>
+<line x1="550" y1="330" x2="550" y2="712"/>
+<line x1="1050" y1="330" x2="1050" y2="712"/>
+<path d="M1050,712L1049,715.5L1046.2,718.9L1041.5,722.4L1034.9,725.7L1026.6,728.9L1016.5,732L1004.8,734.9L991.5,737.7L976.8,740.3L960.7,742.6L943.4,744.8L925,746.6L905.7,748.3L885.5,749.6L864.7,750.6L843.4,751.4L821.8,751.8L800,752L778.2,751.8L756.6,751.4L735.3,750.6L714.5,749.6L694.3,748.3L675,746.6L656.6,744.8L639.3,742.6L623.2,740.3L608.5,737.7L595.2,734.9L583.5,732L573.4,728.9L565.1,725.7L558.5,722.4L553.8,718.9L551,715.5L550,712"/>
+<rect x="585" y="404" width="430" height="74" rx="8"/>
+<rect x="585" y="500" width="430" height="74" rx="8"/>
+<rect x="585" y="596" width="430" height="74" rx="8"/>
+<line x1="1165" y1="368" x2="1490" y2="368"/>
+<circle cx="1185" cy="408" r="15"/>
+<circle cx="1185" cy="464" r="15"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="110" y1="356" x2="410" y2="356"/>
+<circle cx="126" cy="343" r="4"/>
+<circle cx="140" cy="343" r="4"/>
+<circle cx="154" cy="343" r="4"/>
+<path d="M1024,401.3L1030.5,390M1024,415.3L1038.6,390M1024,429.3L1046,391.2M1024,443.3L1046,405.2M1024,457.3L1046,419.2M1024,471.3L1046,433.2M1024,485.3L1046,447.2M1024,499.3L1046,461.2M1024,513.3L1046,475.2M1024,527.3L1046,489.2M1024,541.3L1046,503.2M1024,555.3L1046,517.2M1024,569.3L1046,531.2M1024,583.3L1046,545.2M1024,597.3L1046,559.2M1024,611.3L1046,573.2M1024,625.3L1046,587.2M1024,639.3L1046,601.2M1024,653.3L1046,615.2M1024,667.3L1046,629.2M1024,681.3L1046,643.2M1024,695.3L1046,657.2M1024,709.3L1046,671.2M1030.5,712L1046,685.2M1038.6,712L1046,699.2"/>
+<line x1="585" y1="434" x2="1015" y2="434"/>
+<line x1="585" y1="530" x2="1015" y2="530"/>
+<line x1="585" y1="626" x2="1015" y2="626"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="260" y="312" text-anchor="middle" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ADA · OWNER</text>
+<text x="128" y="396" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$ hub agent create euler</text>
+<text x="128" y="426" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">  -d "answers questions"</text>
+<text x="800" y="337" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE HUB</text>
+<text x="599" y="426" text-anchor="start" font-size="17" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">agent</text>
+<text x="1001" y="426" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PUBLIC</text>
+<text x="599" y="522" text-anchor="start" font-size="17" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">agent_secret</text>
+<text x="1001" y="522" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PRIVATE</text>
+<text x="599" y="618" text-anchor="start" font-size="17" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">member</text>
+<text x="1001" y="618" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PUBLIC</text>
+<text x="599" y="652" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ada owner · bo member</text>
+<text x="1327.5" y="352" text-anchor="middle" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE TEAM</text>
+<text x="1211" y="414" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ada</text>
+<text x="1490" y="414" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OWNER</text>
+<text x="1211" y="470" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">bo</text>
+<text x="1490" y="470" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MEMBER</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M380,326Q560,190 722,196M709.6,200L722,196L710,191.1"/>
+<circle cx="800" cy="196" r="56"/>
+<circle cx="800" cy="196" r="40"/>
+<path d="M862,196L872,196M861.2,205.7L866.2,206.5M859,215.2L863.7,216.7M855.2,224.1L859.7,226.4M850.2,232.4L854.2,235.4M843.8,239.8L850.9,246.9M836.4,246.2L839.4,250.2M828.1,251.2L830.4,255.7M819.2,255L820.7,259.7M809.7,257.2L810.5,262.2M800,258L800,268M790.3,257.2L789.5,262.2M780.8,255L779.3,259.7M771.9,251.2L769.6,255.7M763.6,246.2L760.6,250.2M756.2,239.8L749.1,246.9M749.8,232.4L745.8,235.4M744.8,224.1L740.3,226.4M741,215.2L736.3,216.7M738.8,205.7L733.8,206.5M738,196L728,196M738.8,186.3L733.8,185.5M741,176.8L736.3,175.3M744.8,167.9L740.3,165.6M749.8,159.6L745.8,156.6M756.2,152.2L749.1,145.1M763.6,145.8L760.6,141.8M771.9,140.8L769.6,136.3M780.8,137L779.3,132.3M790.3,134.8L789.5,129.8M800,134L800,124M809.7,134.8L810.5,129.8M819.2,137L820.7,132.3M828.1,140.8L830.4,136.3M836.4,145.8L839.4,141.8M843.8,152.2L850.9,145.1M850.2,159.6L854.2,156.6M855.2,167.9L859.7,165.6M859,176.8L863.7,175.3M861.2,186.3L866.2,185.5"/>
+<path d="M850,230L886,266"/>
+<path d="M878,258L968,258L968,290L878,290Z"/>
+<circle cx="890" cy="274" r="4.5"/>
+<text x="932" y="280" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOKEN</text>
+<text x="894" y="182" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A FRESH IDENTITY</text>
+<text x="894" y="212" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">made by the owner's CLI</text>
+<text x="599" y="460" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">euler · answers questions</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M968,274L1080,274L1080,537L1023,537M1034.3,532.9L1023,537L1034.3,541.1"/>
+<path d="M866,516L884,516L884,531L866,531ZM869.5,516L869.5,511Q869.5,505 875,505Q880.5,505 880.5,511L880.5,516"/>
+<text x="599" y="556" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">euler · its token</text>
+</g>
+<g class="K K-3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M579,548L260,548L260,478M264.1,489.3L260,478L255.9,489.3"/>
+<text x="124" y="590" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">hub agent token euler</text>
+<text x="124" y="622" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">owners only</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="1490" y="572" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OWNER</text>
+<path d="M1412,567L1496,567"/>
+<text x="1211" y="612" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">agents are members,</text>
+<text x="1211" y="640" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">not owners</text>
+</g>
+<g class="K K-5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1023,648L1120,648L1120,520L1157,520M1145.7,524.1L1157,520L1145.7,515.9"/>
+<circle cx="1185" cy="520" r="15"/>
+<text x="1211" y="526" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">euler</text>
+<text x="1490" y="526" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MEMBER</text>
+<text x="811" y="652" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">· euler member</text>
+</g>
+</svg>

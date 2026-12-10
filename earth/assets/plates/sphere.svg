@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="sphere" aria-label="On a sphere: the arc from Reykjavík to Cape Town is the angle at the centre times the radius">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150,470L176,470M182,470L186,470M192,470L218,470M224,470L228,470M234,470L260,470M266,470L270,470M276,470L302,470M308,470L312,470M318,470L344,470M350,470L354,470M360,470L386,470M392,470L396,470M402,470L428,470M434,470L438,470M444,470L470,470M476,470L480,470M486,470L512,470M518,470L522,470M528,470L554,470M560,470L564,470M570,470L596,470M602,470L606,470M612,470L638,470M644,470L648,470M654,470L680,470M686,470L690,470M696,470L722,470M728,470L732,470M738,470L764,470M770,470L774,470M780,470L806,470M812,470L816,470M822,470L848,470M854,470L858,470M864,470L890,470"/>
+<path d="M520,104L520,130M520,136L520,140M520,146L520,172M520,178L520,182M520,188L520,214M520,220L520,224M520,230L520,256M520,262L520,266M520,272L520,298M520,304L520,308M520,314L520,340M520,346L520,350M520,356L520,382M520,388L520,392M520,398L520,424M520,430L520,434M520,440L520,466M520,472L520,476M520,482L520,508M520,514L520,518M520,524L520,550M520,556L520,560M520,566L520,592M520,598L520,602M520,608L520,634M520,640L520,644M520,650L520,676M520,682L520,686M520,692L520,718M520,724L520,728M520,734L520,760M520,766L520,770M520,776L520,802M520,808L520,812M520,818L520,836"/>
+<circle cx="520" cy="470" r="356"/>
+<path d="M876,470L890,470M874.6,439L881.6,438.4M870.6,408.2L877.5,407M863.9,377.9L870.6,376M854.5,348.2L861.1,345.8M842.6,319.5L849,316.6M828.3,292L840.4,285M811.6,265.8L817.4,261.8M792.7,241.2L798.1,236.7M771.7,218.3L776.7,213.3M748.8,197.3L753.3,191.9M724.2,178.4L728.2,172.6M698,161.7L705,149.6M670.5,147.4L673.4,141M641.8,135.5L644.2,128.9M612.1,126.1L614,119.4M581.8,119.4L583,112.5M551,115.4L551.6,108.4M520,114L520,100M489,115.4L488.4,108.4M458.2,119.4L457,112.5M427.9,126.1L426,119.4M398.2,135.5L395.8,128.9M369.5,147.4L366.6,141M342,161.7L335,149.6M315.8,178.4L311.8,172.6M291.2,197.3L286.7,191.9M268.3,218.3L263.3,213.3M247.3,241.2L241.9,236.7M228.4,265.8L222.6,261.8M211.7,292L199.6,285M197.4,319.5L191,316.6M185.5,348.2L178.9,345.8M176.1,377.9L169.4,376M169.4,408.2L162.5,407M165.4,439L158.4,438.4M164,470L150,470M165.4,501L158.4,501.6M169.4,531.8L162.5,533M176.1,562.1L169.4,564M185.5,591.8L178.9,594.2M197.4,620.5L191,623.4M211.7,648L199.6,655M228.4,674.2L222.6,678.2M247.3,698.8L241.9,703.3M268.3,721.7L263.3,726.7M291.2,742.7L286.7,748.1M315.8,761.6L311.8,767.4M342,778.3L335,790.4M369.5,792.6L366.6,799M398.2,804.5L395.8,811.1M427.9,813.9L426,820.6M458.2,820.6L457,827.5M489,824.6L488.4,831.6M520,826L520,840M551,824.6L551.6,831.6M581.8,820.6L583,827.5M612.1,813.9L614,820.6M641.8,804.5L644.2,811.1M670.5,792.6L673.4,799M698,778.3L705,790.4M724.2,761.6L728.2,767.4M748.8,742.7L753.3,748.1M771.7,721.7L776.7,726.7M792.7,698.8L798.1,703.3M811.6,674.2L817.4,678.2M828.3,648L840.4,655M842.6,620.5L849,623.4M854.5,591.8L861.1,594.2M863.9,562.1L870.6,564M870.6,531.8L877.5,533M874.6,501L881.6,501.6"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="520" cy="470" r="330"/>
+<line x1="520" y1="470" x2="316.8" y2="210"/>
+<line x1="520" y1="470" x2="819.3" y2="331"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="520" cy="470" r="5"/>
+<circle cx="316.8" cy="210" r="9"/>
+<circle cx="819.3" cy="331" r="9"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M316.8,210A330 330 0 0 1 819.3,331"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="534" y="498" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">O</text>
+<text x="294.8" y="176" text-anchor="end" font-size="19" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REYKJAVÍK</text>
+<text x="294.8" y="202" text-anchor="end" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">64.1466° N · 21.9426° W</text>
+<text x="896" y="361" text-anchor="start" font-size="19" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CAPE TOWN</text>
+<text x="896" y="387" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">33.9249° S · 18.4241° E</text>
+<text x="611.4" y="90.9" text-anchor="middle" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">along the surface</text>
+</g>
+<g class="K K-theta" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path pathLength="100" d="M472,408.5A78 78 0 0 1 590.7,437.2"/>
+<text x="536" y="330" text-anchor="start" font-size="22" letter-spacing="2" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">θ = 103.09°</text>
+</g>
+<g class="K K-radius" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path pathLength="100" d="M512,470L198,470M206.5,466.9L198,470L206.5,473.1M503.5,473.1L512,470L503.5,466.9"/>
+<text x="355" y="452" text-anchor="middle" font-size="19" letter-spacing="1" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">R = 6,371,008.8 m</text>
+<text x="355" y="506" text-anchor="middle" font-size="15" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MEAN RADIUS</text>
+</g>
+<g class="K K-work" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="980" y="450" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE APP'S OWN SUM (HAVERSINE)</text>
+<line pathLength="100" x1="980" y1="466" x2="1560" y2="466" stroke-width="1.2"/>
+<text x="980" y="514" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">a = sin²(Δφ/2) + cos φ₁ cos φ₂ sin²(Δλ/2)</text>
+<text x="980" y="560" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">θ = 2 asin(√a) = 1.79933 rad</text>
+<text x="980" y="606" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">d = R × θ = 6,371.0088 km × 1.79933</text>
+</g>
+<g class="K K-result" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="976" y="738" text-anchor="start" font-size="112" class="display" font-family="Instrument Serif, serif" fill="currentColor">11,463.6</text>
+<text x="1280" y="738" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">KM</text>
+<line pathLength="100" x1="980" y1="768" x2="1560" y2="768" stroke-width="1.2"/>
+<text x="980" y="806" text-anchor="start" font-size="19" letter-spacing="3" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE APP: 11,463.59 KM · 2 POINTS</text>
+</g>
+</svg>

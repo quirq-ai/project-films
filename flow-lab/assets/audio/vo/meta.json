@@ -1,0 +1,1092 @@
+{
+  "10": {
+    "text": "Each step carries the velocity along the flow, lets viscosity smooth it, then corrects it so every cell keeps its volume.",
+    "said": "Each step carries the velocity along the flow, lets viscosity smooth it, then corrects it so every cell keeps its volume.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.683,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "step",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "carries",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "velocity",
+        "start": 1.2,
+        "end": 1.92
+      },
+      {
+        "text": "along",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "the",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "flow,",
+        "start": 2.4,
+        "end": 3.2
+      },
+      {
+        "text": "lets",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "viscosity",
+        "start": 3.52,
+        "end": 4.48
+      },
+      {
+        "text": "smooth",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "it,",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "then",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "corrects",
+        "start": 5.76,
+        "end": 6.32
+      },
+      {
+        "text": "it",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "so",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "every",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "cell",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "keeps",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "its",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "volume.",
+        "start": 8,
+        "end": 8.56
+      }
+    ],
+    "heard": "Each step carries the velocity along the flow, lets viscosity smooth it, then corrects it so every cell keeps its volume."
+  },
+  "11": {
+    "text": "Pressure makes that correction: forty-five sweeps a step, each nudging every cell toward equal inflow and outflow.",
+    "said": "Pressure makes that correction: forty-five sweeps a step, each nudging every cell toward equal inflow and outflow.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 8.204,
+    "words": [
+      {
+        "text": "Pressure",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "makes",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "that",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "correction:",
+        "start": 0.96,
+        "end": 2.08
+      },
+      {
+        "text": "forty-five",
+        "start": 2.08,
+        "end": 2.8
+      },
+      {
+        "text": "sweeps",
+        "start": 3.04,
+        "end": 3.68
+      },
+      {
+        "text": "a",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "step,",
+        "start": 3.84,
+        "end": 4.4
+      },
+      {
+        "text": "each",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "nudging",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "every",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "cell",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "toward",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "equal",
+        "start": 6.32,
+        "end": 6.72
+      },
+      {
+        "text": "inflow",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "and",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "outflow.",
+        "start": 7.36,
+        "end": 8.08
+      }
+    ],
+    "heard": "Pressure makes that correction. 45 sweeps a step, each nudging every cell toward equal inflow and outflow."
+  },
+  "12": {
+    "text": "Fluid enters at a fixed speed, leaves freely, and slides along the walls: a learning model, not an engineering tool.",
+    "said": "Fluid enters at a fixed speed, leaves freely, and slides along the walls: a learning model, not an engineering tool.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 8.506,
+    "words": [
+      {
+        "text": "Fluid",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "enters",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "at",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.2
+      },
+      {
+        "text": "fixed",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "speed,",
+        "start": 1.6,
+        "end": 2.32
+      },
+      {
+        "text": "leaves",
+        "start": 2.32,
+        "end": 2.88
+      },
+      {
+        "text": "freely,",
+        "start": 2.88,
+        "end": 3.52
+      },
+      {
+        "text": "and",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "slides",
+        "start": 3.76,
+        "end": 4.32
+      },
+      {
+        "text": "along",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "the",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "walls:",
+        "start": 4.88,
+        "end": 5.84
+      },
+      {
+        "text": "a",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "learning",
+        "start": 6,
+        "end": 6.56
+      },
+      {
+        "text": "model,",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "not",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "an",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "engineering",
+        "start": 7.36,
+        "end": 8
+      },
+      {
+        "text": "tool.",
+        "start": 8,
+        "end": 8.32
+      }
+    ],
+    "heard": "Fluid enters at a fixed speed, leaves freely, and slides along the walls. A learning model, not an engineering tool."
+  },
+  "13": {
+    "text": "Flow Lab: watch the wake swing, stir it yourself, and tune the flow, live in your browser.",
+    "said": "Flow Lab: watch the wake swing, stir it yourself, and tune the flow, live in your browser.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 6.147,
+    "words": [
+      {
+        "text": "Flow",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "Lab:",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "watch",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "wake",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "swing,",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "stir",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "it",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "yourself,",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "and",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "tune",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.32
+      },
+      {
+        "text": "flow,",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "live",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "in",
+        "start": 5.12,
+        "end": 5.2
+      },
+      {
+        "text": "your",
+        "start": 5.2,
+        "end": 5.28
+      },
+      {
+        "text": "browser.",
+        "start": 5.36,
+        "end": 6
+      }
+    ],
+    "heard": "Flow Lab. Watch the wake swing, stir it yourself, and tune the flow live in your browser."
+  },
+  "01": {
+    "text": "A steady stream meets a cylinder, and its wake swings from side to side, shedding swirls.",
+    "said": "A steady stream meets a cylinder, and its wake swings from side to side, shedding swirls.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.157,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "steady",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "stream",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "meets",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "a",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "cylinder,",
+        "start": 1.28,
+        "end": 2.08
+      },
+      {
+        "text": "and",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "its",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "wake",
+        "start": 2.4,
+        "end": 2.96
+      },
+      {
+        "text": "swings",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "from",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "side",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "to",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "side,",
+        "start": 4.16,
+        "end": 4.8
+      },
+      {
+        "text": "shedding",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "swirls.",
+        "start": 5.36,
+        "end": 5.92
+      }
+    ],
+    "heard": "A steady stream meets a cylinder, and its wake swings from side to side, shedding swirls."
+  },
+  "02": {
+    "text": "This is Flow Lab: the Navier-Stokes equations, solved live in your browser, to watch, stir and tune.",
+    "said": "This is Flow Lab: the Navier-Stokes equations, solved live in your browser, to watch, stir and tune.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.04,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "Flow",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "Lab:",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "Navier-Stokes",
+        "start": 1.44,
+        "end": 2.56
+      },
+      {
+        "text": "equations,",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "solved",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "live",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "in",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "your",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "browser,",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "text": "to",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "watch,",
+        "start": 5.2,
+        "end": 5.76
+      },
+      {
+        "text": "stir",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "and",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "tune.",
+        "start": 6.48,
+        "end": 6.96
+      }
+    ],
+    "heard": "This is Flow Lab, the Navier Stokes equations solved live in your browser to watch, stir and tune."
+  },
+  "04": {
+    "text": "Pick an experiment: around a cylinder, through an opening, a vortex pair, or a closed box to stir.",
+    "said": "Pick an experiment: around a cylinder, through an opening, a vortex pair, or a closed box to stir.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 6.929,
+    "words": [
+      {
+        "text": "Pick",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "an",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "experiment:",
+        "start": 0.48,
+        "end": 1.12
+      },
+      {
+        "text": "around",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "a",
+        "start": 1.92,
+        "end": 2
+      },
+      {
+        "text": "cylinder,",
+        "start": 2,
+        "end": 2.8
+      },
+      {
+        "text": "through",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "an",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "opening,",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "vortex",
+        "start": 3.92,
+        "end": 4.56
+      },
+      {
+        "text": "pair,",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "or",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "a",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "closed",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "box",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "to",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "stir.",
+        "start": 6.24,
+        "end": 6.8
+      }
+    ],
+    "heard": "Pick an experiment around a cylinder, through an opening, a vortex pair, or a closed box to stir."
+  },
+  "05": {
+    "text": "Drag through the fluid, and your stroke pushes it along, leaving dye that curls into eddies.",
+    "said": "Drag through the fluid, and your stroke pushes it along, leaving dye that curls into eddies.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 5.909,
+    "words": [
+      {
+        "text": "Drag",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "through",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "the",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "text": "fluid,",
+        "start": 0.8,
+        "end": 1.44
+      },
+      {
+        "text": "and",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "your",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "stroke",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "pushes",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "it",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "along,",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "leaving",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "text": "dye",
+        "start": 4,
+        "end": 4.4
+      },
+      {
+        "text": "that",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "curls",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "into",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "eddies.",
+        "start": 5.12,
+        "end": 5.76
+      }
+    ],
+    "heard": "Drag through the fluid, and your stroke pushes it along, leaving dye that curls into eddies."
+  },
+  "06": {
+    "text": "More viscosity, a lower Reynolds number, and the wake lies still. More inlet speed, and it swings twice as fast.",
+    "said": "More viscosity, a lower Reynolds number, and the wake lies still. More inlet speed, and it swings twice as fast.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.288,
+    "words": [
+      {
+        "text": "More",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "viscosity,",
+        "start": 0.24,
+        "end": 1.28
+      },
+      {
+        "text": "a",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "lower",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "Reynolds",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "number,",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "and",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "the",
+        "start": 2.96,
+        "end": 3.04
+      },
+      {
+        "text": "wake",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "lies",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "still.",
+        "start": 3.92,
+        "end": 4.72
+      },
+      {
+        "text": "More",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "inlet",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "speed,",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "and",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "it",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "swings",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "twice",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "as",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "fast.",
+        "start": 7.6,
+        "end": 8
+      }
+    ],
+    "heard": "More viscosity, a lower Reynolds number, and the wake lies still. More inlet speed, and it swings twice as fast."
+  },
+  "07": {
+    "text": "Switch to velocity, pressure or vorticity, the local spin, and drop a probe to read any point.",
+    "said": "Switch to velocity, pressure or vorticity, the local spin, and drop a probe to read any point.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.04,
+    "words": [
+      {
+        "text": "Switch",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "to",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "velocity,",
+        "start": 0.72,
+        "end": 1.68
+      },
+      {
+        "text": "pressure",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "or",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "vorticity,",
+        "start": 2.48,
+        "end": 3.6
+      },
+      {
+        "text": "the",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "local",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "spin,",
+        "start": 4.24,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "drop",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "a",
+        "start": 5.44,
+        "end": 5.52
+      },
+      {
+        "text": "probe",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "to",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "read",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "any",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "point.",
+        "start": 6.56,
+        "end": 6.88
+      }
+    ],
+    "heard": "Switch to velocity, pressure or vorticity, the local spin, and drop a probe to read any point."
+  },
+  "09": {
+    "text": "Underneath is a grid of 152 by 80 cells: pressure at each centre, velocity on each face.",
+    "said": "Underneath is a grid of 152 by 80 cells: pressure at each centre, velocity on each face.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.996,
+    "words": [
+      {
+        "text": "Underneath",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "grid",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "of",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "152",
+        "start": 1.6,
+        "end": 2.8
+      },
+      {
+        "text": "by",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "80",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "cells:",
+        "start": 3.52,
+        "end": 4.48
+      },
+      {
+        "text": "pressure",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "at",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "each",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "centre,",
+        "start": 5.52,
+        "end": 6.24
+      },
+      {
+        "text": "velocity",
+        "start": 6.24,
+        "end": 6.96
+      },
+      {
+        "text": "on",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "each",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "face.",
+        "start": 7.36,
+        "end": 7.76
+      }
+    ],
+    "heard": "Underneath is a grid of one hundred fifty two by eighty cells, pressure at each center, velocity on each face."
+  }
+}

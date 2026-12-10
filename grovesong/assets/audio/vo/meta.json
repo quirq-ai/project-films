@@ -1,0 +1,1002 @@
+{
+  "10": {
+    "text": "Open the composer, tap trees in the order you want, up to thirty-two, and play them back.",
+    "said": "Open the composer, tap trees in the order you want, up to thirty-two, and play them back.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 5.97,
+    "words": [
+      {
+        "text": "Open",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "the",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "composer,",
+        "start": 0.56,
+        "end": 1.52
+      },
+      {
+        "text": "tap",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "trees",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "in",
+        "start": 2.48,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "order",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "you",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "want,",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "up",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "to",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "thirty-two,",
+        "start": 4.08,
+        "end": 4.8
+      },
+      {
+        "text": "and",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "play",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "them",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "back.",
+        "start": 5.44,
+        "end": 5.84
+      }
+    ],
+    "heard": "Open the composer. Tap trees in the order you want, up to 32, and play them back."
+  },
+  "11": {
+    "text": "It plays one tree per beat, ninety-six to the minute, booking each note on the audio clock just ahead, then loops.",
+    "said": "It plays one tree per beat, ninety-six to the minute, booking each note on the audio clock just ahead, then loops.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.971,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "plays",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "one",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "tree",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "per",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "beat,",
+        "start": 1.36,
+        "end": 2.08
+      },
+      {
+        "text": "ninety-six",
+        "start": 2.08,
+        "end": 2.96
+      },
+      {
+        "text": "to",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "the",
+        "start": 3.12,
+        "end": 3.2
+      },
+      {
+        "text": "minute,",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "booking",
+        "start": 3.76,
+        "end": 4.4
+      },
+      {
+        "text": "each",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "note",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "on",
+        "start": 4.96,
+        "end": 5.04
+      },
+      {
+        "text": "the",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "audio",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "clock",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "just",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "ahead,",
+        "start": 6.32,
+        "end": 6.96
+      },
+      {
+        "text": "then",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "loops.",
+        "start": 7.28,
+        "end": 7.84
+      }
+    ],
+    "heard": "It plays one tree per beat, ninety six to the minute, booking each note on the audio clock just ahead, then loops."
+  },
+  "12": {
+    "text": "Grovesong: a tiny planet, 230 trees, and a note waiting in every one.",
+    "said": "Grovesong: a tiny planet, 230 trees, and a note waiting in every one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.208,
+    "words": [
+      {
+        "text": "Grovesong:",
+        "start": 0.08,
+        "end": 1.2
+      },
+      {
+        "text": "a",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "tiny",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "planet,",
+        "start": 1.84,
+        "end": 2.56
+      },
+      {
+        "text": "230",
+        "start": 2.56,
+        "end": 3.52
+      },
+      {
+        "text": "trees,",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "text": "and",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "a",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "note",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "waiting",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "in",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "every",
+        "start": 5.52,
+        "end": 5.831
+      },
+      {
+        "text": "one.",
+        "start": 5.831,
+        "end": 6.08
+      }
+    ],
+    "heard": "Grove song a tiny planet, two hundred thirty trees, and a note waiting in everyone."
+  },
+  "01": {
+    "text": "Click a tree, and it sings. Every tree on this tiny planet plays a note of its own.",
+    "said": "Click a tree, and it sings. Every tree on this tiny planet plays a note of its own.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.736,
+    "words": [
+      {
+        "text": "Click",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "tree,",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "and",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "it",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "sings.",
+        "start": 1.44,
+        "end": 2.16
+      },
+      {
+        "text": "Every",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "tree",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "on",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "this",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "tiny",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "planet",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "plays",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "a",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "note",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "of",
+        "start": 4.96,
+        "end": 5.04
+      },
+      {
+        "text": "its",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "own.",
+        "start": 5.2,
+        "end": 5.52
+      }
+    ],
+    "heard": "Click a tree, and it sings. Every tree on this tiny planet plays a note of its own."
+  },
+  "02": {
+    "text": "This is Grovesong: 230 trees on a planet you can walk, and no two of them sound alike.",
+    "said": "This is Grovesong: 230 trees on a planet you can walk, and no two of them sound alike.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.591,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "Grovesong:",
+        "start": 0.48,
+        "end": 1.76
+      },
+      {
+        "text": "230",
+        "start": 1.76,
+        "end": 2.8
+      },
+      {
+        "text": "trees",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "on",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "a",
+        "start": 3.28,
+        "end": 3.36
+      },
+      {
+        "text": "planet",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "you",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "can",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "walk,",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "no",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "two",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "of",
+        "start": 5.44,
+        "end": 5.52
+      },
+      {
+        "text": "them",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "sound",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "alike.",
+        "start": 6.08,
+        "end": 6.48
+      }
+    ],
+    "heard": "This is Grove Song. 230 trees on a planet you can walk, and no two of them sound alike."
+  },
+  "04": {
+    "text": "Nine regions share the planet, twenty-five or twenty-six trees each, and every region plays one instrument.",
+    "said": "Nine regions share the planet, twenty-five or twenty-six trees each, and every region plays one instrument.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.681,
+    "words": [
+      {
+        "text": "Nine",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "regions",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "share",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "planet,",
+        "start": 1.68,
+        "end": 2.48
+      },
+      {
+        "text": "twenty-five",
+        "start": 2.48,
+        "end": 3.28
+      },
+      {
+        "text": "or",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "twenty-six",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "text": "trees",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "each,",
+        "start": 4.64,
+        "end": 5.28
+      },
+      {
+        "text": "and",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "every",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "region",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "plays",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "one",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "instrument.",
+        "start": 6.96,
+        "end": 7.52
+      }
+    ],
+    "heard": "Nine regions share the planet, twenty five or twenty six trees each, and every region plays one instrument."
+  },
+  "05": {
+    "text": "None of these sounds is recorded. Each voice is built as you play, from oscillators, noise and plucked strings.",
+    "said": "None of these sounds is recorded. Each voice is built as you play, from oscillators, noise and plucked strings.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.872,
+    "words": [
+      {
+        "text": "None",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "of",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "these",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "sounds",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "is",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "recorded.",
+        "start": 1.36,
+        "end": 2.4
+      },
+      {
+        "text": "Each",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "voice",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "is",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "built",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "as",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "you",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "play,",
+        "start": 4.08,
+        "end": 4.64
+      },
+      {
+        "text": "from",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "oscillators,",
+        "start": 4.96,
+        "end": 6.08
+      },
+      {
+        "text": "noise",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "plucked",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "text": "strings.",
+        "start": 7.28,
+        "end": 7.84
+      }
+    ],
+    "heard": "None of these sounds is recorded. Each voice is built as you play, from oscillators, noise and plucked strings."
+  },
+  "06": {
+    "text": "Walk around the planet, and as you cross a border, the new region names itself and its instrument.",
+    "said": "Walk around the planet, and as you cross a border, the new region names itself and its instrument.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.333,
+    "words": [
+      {
+        "text": "Walk",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "around",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "the",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "planet,",
+        "start": 0.96,
+        "end": 1.6
+      },
+      {
+        "text": "and",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "as",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "you",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "cross",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "a",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "border,",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "text": "the",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "new",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "region",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "names",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "itself",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "its",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "instrument.",
+        "start": 5.6,
+        "end": 6.24
+      }
+    ],
+    "heard": "Walk around the planet, and as you cross a border, the new region names itself and its instrument."
+  },
+  "08": {
+    "text": "In each region, the tallest tree sings lowest, and every shorter tree climbs one step of D major pentatonic.",
+    "said": "In each region, the tallest tree sings lowest, and every shorter tree climbs one step of D major pentatonic.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 7.955,
+    "words": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "each",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "region,",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "tallest",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "tree",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "sings",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "lowest,",
+        "start": 2.8,
+        "end": 3.68
+      },
+      {
+        "text": "and",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "every",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "shorter",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "tree",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "climbs",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "one",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "step",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "of",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "D",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "major",
+        "start": 6.56,
+        "end": 6.96
+      },
+      {
+        "text": "pentatonic.",
+        "start": 6.96,
+        "end": 7.92
+      }
+    ],
+    "heard": "In each region, the tallest tree sings lowest, and every shorter tree climbs one step of D major pentatonic."
+  },
+  "09": {
+    "text": "Two trees in Bell Hollow: the tall one rings low, the short one high, and each lights up with its note.",
+    "said": "Two trees in Bell Hollow: the tall one rings low, the short one high, and each lights up with its note.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.185,
+    "words": [
+      {
+        "text": "Two",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "trees",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "in",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "Bell",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "Hollow:",
+        "start": 1.28,
+        "end": 1.92
+      },
+      {
+        "text": "the",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "tall",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "one",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "rings",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "low,",
+        "start": 3.36,
+        "end": 3.92
+      },
+      {
+        "text": "the",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "short",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "one",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "high,",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "and",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "each",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "lights",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "up",
+        "start": 6.24,
+        "end": 6.32
+      },
+      {
+        "text": "with",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "its",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "note.",
+        "start": 6.64,
+        "end": 7.04
+      }
+    ],
+    "heard": "Two trees in Bell Hollow The tall one rings low, the short one high, and each lights up with its note."
+  }
+}

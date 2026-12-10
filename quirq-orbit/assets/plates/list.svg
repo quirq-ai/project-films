@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="list" aria-label="The list: repos.py asks GitHub, keeps the public repositories, groups them, reads a phase, writes repos.js">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="970" y1="480" x2="970" y2="840"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="60" y="246" width="280" height="150" rx="12"/>
+<rect x="390" y="246" width="250" height="150" rx="12"/>
+<rect x="690" y="246" width="270" height="150" rx="12"/>
+<rect x="1010" y="246" width="230" height="150" rx="12"/>
+<rect x="1290" y="246" width="270" height="150" rx="12"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M348,321L382,321M371.7,324.8L382,321L371.7,317.2"/>
+<path d="M648,321L682,321M671.7,324.8L682,321L671.7,317.2"/>
+<path d="M968,321L1002,321M991.7,324.8L1002,321L991.7,317.2"/>
+<path d="M1248,321L1282,321M1271.7,324.8L1282,321L1271.7,317.2"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="60" y="206" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tools/import-quirq/repos.py</text>
+<text x="452" y="206" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">needs a signed-in gh CLI</text>
+<text x="78" y="280" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 · ASK</text>
+<text x="408" y="280" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 · KEEP</text>
+<text x="708" y="280" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 · GROUP</text>
+<text x="1028" y="280" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4 · PHASE</text>
+<text x="1308" y="280" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5 · WRITE</text>
+<text x="408" y="322" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">not private</text>
+<text x="408" y="350" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">not archived</text>
+<text x="408" y="378" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">not hidden</text>
+<text x="708" y="322" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">quirq.projects.json</text>
+<text x="708" y="352" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">from quirq-ai/website,</text>
+<text x="708" y="380" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">as quirq.dev groups them</text>
+<text x="1028" y="322" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">from each repo's</text>
+<text x="1028" y="350" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">code, CI, stars</text>
+<text x="1028" y="378" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and people</text>
+<text x="1308" y="322" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">js/repos.js</text>
+<text x="1308" y="350" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">assets/readmes/</text>
+<text x="1308" y="380" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">not edited by hand</text>
+</g>
+<g class="K K-gh t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+<g class="K-lbl" stroke="none"><text x="78" y="320" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">gh api orgs/</text><text x="78" y="346" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">quirq-ai/repos</text><text x="78" y="372" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">?type=public</text></g>
+</g>
+<g class="K K-phase t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="60" y1="538" x2="900" y2="538"/>
+<line x1="60" y1="600" x2="900" y2="600"/>
+<line x1="60" y1="662" x2="900" y2="662"/>
+<line x1="60" y1="724" x2="900" y2="724"/>
+<line x1="60" y1="786" x2="900" y2="786"/>
+<g class="K-lbl" stroke="none"><text x="60" y="468" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE PHASE RULE, FIRST MATCH WINS</text><text x="66" y="526" text-anchor="start" font-size="40" class="display" font-family="Instrument Serif, serif" fill="currentColor">5</text><text x="112" y="518" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">IN USE</text><text x="290" y="519" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">10+ stars or 5+ people</text><text x="66" y="588" text-anchor="start" font-size="40" class="display" font-family="Instrument Serif, serif" fill="currentColor">4</text><text x="112" y="580" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SHIPPING</text><text x="290" y="581" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">CI, plus qq, a deploy config or a live app</text><text x="66" y="650" text-anchor="start" font-size="40" class="display" font-family="Instrument Serif, serif" fill="currentColor">3</text><text x="112" y="642" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BUILT</text><text x="290" y="643" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">CI on GitHub</text><text x="66" y="712" text-anchor="start" font-size="40" class="display" font-family="Instrument Serif, serif" fill="currentColor">2</text><text x="112" y="704" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PROTOTYPE</text><text x="290" y="705" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">code, no CI yet</text><text x="66" y="774" text-anchor="start" font-size="40" class="display" font-family="Instrument Serif, serif" fill="currentColor">1</text><text x="112" y="766" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THOUGHT</text><text x="290" y="767" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">notes or a README only</text></g>
+</g>
+<g class="K K-bars t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M760,511L778,511"/>
+<path d="M760,573L832,573"/>
+<path d="M760,635L844,635"/>
+<path d="M760,697L874,697"/>
+<path d="M760,759L778,759"/>
+<g class="K-lbl" stroke="none"><text x="790" y="517" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text><text x="844" y="579" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">12</text><text x="856" y="641" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">14</text><text x="886" y="703" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">19</text><text x="790" y="765" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text></g>
+</g>
+<g class="K K-run t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+<g class="K-lbl" stroke="none"><text x="1010" y="620" text-anchor="start" font-size="136" class="display" font-family="Instrument Serif, serif" fill="currentColor">51</text><text x="1014" y="680" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ON THE LIST</text><text x="1014" y="714" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">last run, 27 Nov 2026</text></g>
+</g>
+<g class="K K-today t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1178,576L1296,576M1284.7,580.1L1296,576L1284.7,571.9"/>
+<g class="K-lbl" stroke="none"><text x="1310" y="620" text-anchor="start" font-size="136" class="display" font-family="Instrument Serif, serif" fill="currentColor">58</text><text x="1314" y="680" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PUBLIC ON GITHUB</text><text x="1314" y="714" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">10 Dec 2026</text><text x="1010" y="768" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">made since: quirq-orbit, xo-claude-plugin,</text><text x="1010" y="798" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">xo-plugins, book, hub, llm-benchmark-dashboard</text><text x="1010" y="830" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.github STAYS HIDDEN</text></g>
+</g>
+</svg>

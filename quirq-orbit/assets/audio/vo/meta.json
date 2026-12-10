@@ -1,0 +1,862 @@
+{
+  "10": {
+    "text": "A script builds Work from GitHub and reads each repo's phase: fifty-one on its last run, fifty-eight public today.",
+    "said": "A script builds Work from GitHub and reads each repo's phase: fifty-one on its last run, fifty-eight public today.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.377,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "script",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "builds",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "Work",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "from",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "GitHub",
+        "start": 1.36,
+        "end": 2.16
+      },
+      {
+        "text": "and",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "reads",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "each",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "repo's",
+        "start": 2.88,
+        "end": 3.6
+      },
+      {
+        "text": "phase:",
+        "start": 3.6,
+        "end": 4.4
+      },
+      {
+        "text": "fifty-one",
+        "start": 4.4,
+        "end": 5.04
+      },
+      {
+        "text": "on",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "its",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "last",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "run,",
+        "start": 5.92,
+        "end": 6.64
+      },
+      {
+        "text": "fifty-eight",
+        "start": 6.64,
+        "end": 7.2
+      },
+      {
+        "text": "public",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "today.",
+        "start": 7.76,
+        "end": 8.24
+      }
+    ],
+    "heard": "A script builds work from GitHub and reads each repo's phase. Fifty-one on its last run, fifty-eight public today."
+  },
+  "11": {
+    "text": "One blue globe, fifty-one repositories, plain files underneath. quirq orbit, live at this address.",
+    "said": "One blue globe, fifty-one repositories, plain files underneath. kwirk orbit, live at this address.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.741,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "blue",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "globe,",
+        "start": 0.64,
+        "end": 1.36
+      },
+      {
+        "text": "fifty-one",
+        "start": 1.36,
+        "end": 2
+      },
+      {
+        "text": "repositories,",
+        "start": 2,
+        "end": 2.8
+      },
+      {
+        "text": "plain",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "files",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "underneath.",
+        "start": 4.16,
+        "end": 5.04
+      },
+      {
+        "text": "quirq",
+        "start": 5.04,
+        "end": 5.68
+      },
+      {
+        "text": "orbit,",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "live",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "at",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "this",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "address.",
+        "start": 7.12,
+        "end": 7.6
+      }
+    ],
+    "heard": "One blue globe, fifty one repositories plain files underneath. Quirk orbit live at this address."
+  },
+  "03": {
+    "text": "Drag the sky and the ring swings. Rest the pointer on a globe, and it swells.",
+    "said": "Drag the sky and the ring swings. Rest the pointer on a globe, and it swells.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/03.mp3",
+    "duration": 5.204,
+    "words": [
+      {
+        "text": "Drag",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "sky",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "and",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.2
+      },
+      {
+        "text": "ring",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "swings.",
+        "start": 1.6,
+        "end": 2.48
+      },
+      {
+        "text": "Rest",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "the",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "pointer",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "on",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "a",
+        "start": 3.6,
+        "end": 3.68
+      },
+      {
+        "text": "globe,",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "and",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "it",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "swells.",
+        "start": 4.48,
+        "end": 5.12
+      }
+    ],
+    "heard": "Drag the sky and the ring swings, rest the pointer on a globe and it swells."
+  },
+  "01": {
+    "text": "Fifty-one repositories inside one blue globe. This is quirq orbit: quirq's agency site as an orbit of globes, with no build step.",
+    "said": "Fifty-one repositories inside one blue globe. This is kwirk orbit: kwirk's agency site as an orbit of globes, with no build step.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 10.091,
+    "words": [
+      {
+        "text": "Fifty-one",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "text": "repositories",
+        "start": 0.8,
+        "end": 1.68
+      },
+      {
+        "text": "inside",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "one",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "blue",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "globe.",
+        "start": 3.04,
+        "end": 3.84
+      },
+      {
+        "text": "This",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "is",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "quirq",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "orbit:",
+        "start": 4.88,
+        "end": 5.52
+      },
+      {
+        "text": "quirq's",
+        "start": 5.52,
+        "end": 6.24
+      },
+      {
+        "text": "agency",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "site",
+        "start": 6.8,
+        "end": 7.2
+      },
+      {
+        "text": "as",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "an",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "orbit",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "of",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "text": "globes,",
+        "start": 8,
+        "end": 8.48
+      },
+      {
+        "text": "with",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "no",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "build",
+        "start": 9.12,
+        "end": 9.52
+      },
+      {
+        "text": "step.",
+        "start": 9.52,
+        "end": 10.08
+      }
+    ],
+    "heard": "fifty one repositories inside one blue globe. This is Quirk orbit. Quirk's agency site as an orbit of globes with no build step."
+  },
+  "04": {
+    "text": "Process opens five steps, Research seventeen pieces, Notes thirty-eight, each beside its globe.",
+    "said": "Process opens five steps, Research seventeen pieces, Notes thirty-eight, each beside its globe.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.095,
+    "words": [
+      {
+        "text": "Process",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "opens",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "five",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "steps,",
+        "start": 1.52,
+        "end": 2.24
+      },
+      {
+        "text": "Research",
+        "start": 2.24,
+        "end": 2.88
+      },
+      {
+        "text": "seventeen",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "pieces,",
+        "start": 3.44,
+        "end": 4.16
+      },
+      {
+        "text": "Notes",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "thirty-eight,",
+        "start": 4.56,
+        "end": 5.52
+      },
+      {
+        "text": "each",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "beside",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "its",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "globe.",
+        "start": 6.48,
+        "end": 6.88
+      }
+    ],
+    "heard": "Process opens five steps, research seventeen pieces, notes thirty eight, each beside its globe."
+  },
+  "05": {
+    "text": "Work opens on the fourteen apps you can try, and every repository gets a showcase page.",
+    "said": "Work opens on the fourteen apps you can try, and every repository gets a showcase page.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.479,
+    "words": [
+      {
+        "text": "Work",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "opens",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "on",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "fourteen",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "apps",
+        "start": 1.76,
+        "end": 2.24
+      },
+      {
+        "text": "you",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "can",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "try,",
+        "start": 2.72,
+        "end": 3.36
+      },
+      {
+        "text": "and",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "every",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "repository",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "text": "gets",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "a",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "showcase",
+        "start": 5.28,
+        "end": 6
+      },
+      {
+        "text": "page.",
+        "start": 6,
+        "end": 6.4
+      }
+    ],
+    "heard": "Work opens on the fourteen apps you can try, and every repository gets a showcase page."
+  },
+  "06": {
+    "text": "XO opens no panel: its own site fills the screen, and the orbit pauses behind it.",
+    "said": "X O opens no panel: its own site fills the screen, and the orbit pauses behind it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.544,
+    "words": [
+      {
+        "text": "XO",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "text": "opens",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "no",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "panel:",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "its",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "own",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "site",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "fills",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "the",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "screen,",
+        "start": 3.84,
+        "end": 4.4
+      },
+      {
+        "text": "and",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "the",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "orbit",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "pauses",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "behind",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "it.",
+        "start": 6.16,
+        "end": 6.4
+      }
+    ],
+    "heard": "XO opens no panel. Its own sight fills the screen, and the orbit pauses behind it."
+  },
+  "08": {
+    "text": "Each globe starts as an icon on a canvas. Where it covers the sphere, a dot stays: 835 on Work.",
+    "said": "Each globe starts as an icon on a canvas. Where it covers the sphere, a dot stays: 835 on Work.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.609,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "globe",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "starts",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "as",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "an",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "icon",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "on",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "a",
+        "start": 2.16,
+        "end": 2.24
+      },
+      {
+        "text": "canvas.",
+        "start": 2.24,
+        "end": 3.12
+      },
+      {
+        "text": "Where",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "it",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "covers",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "the",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "sphere,",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "a",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "dot",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "stays:",
+        "start": 5.6,
+        "end": 6.4
+      },
+      {
+        "text": "835",
+        "start": 6.4,
+        "end": 7.52
+      },
+      {
+        "text": "on",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "Work.",
+        "start": 8,
+        "end": 8.4
+      }
+    ],
+    "heard": "Each globe starts as an icon on a canvas. Where it covers the sphere, a dot stays. 835 on work."
+  },
+  "09": {
+    "text": "No build step: the browser runs these files as written, and one tick a frame turns the ring.",
+    "said": "No build step: the browser runs these files as written, and one tick a frame turns the ring.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 6.518,
+    "words": [
+      {
+        "text": "No",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "build",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "step:",
+        "start": 0.8,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "browser",
+        "start": 1.68,
+        "end": 2.32
+      },
+      {
+        "text": "runs",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "these",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "files",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "as",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "written,",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "and",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "one",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "tick",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "a",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "frame",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "turns",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "ring.",
+        "start": 6.08,
+        "end": 6.48
+      }
+    ],
+    "heard": "No build step. The browser runs these files as written, and one tick a frame turns the ring."
+  }
+}

@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="day" aria-label="A day's changes: nine kinds, one UTC day newest first, a later green clears an alarm">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="40" y1="140" x2="500" y2="140"/>
+<line x1="600" y1="140" x2="1040" y2="140"/>
+<line x1="1130" y1="140" x2="1560" y2="140"/>
+<path d="M600,140L600,149.5M620,140L620,145M640,140L640,145M660,140L660,145M680,140L680,145M700,140L700,149.5M720,140L720,145M740,140L740,145M760,140L760,145M780,140L780,145M800,140L800,149.5M820,140L820,145M840,140L840,145M860,140L860,145M880,140L880,145M900,140L900,149.5M920,140L920,145M940,140L940,145M960,140L960,145M980,140L980,145M1000,140L1000,149.5M1020,140L1020,145M1040,140L1040,145"/>
+<path d="M560,110L560,136M560,142L560,146M560,152L560,178M560,184L560,188M560,194L560,220M560,226L560,230M560,236L560,262M560,268L560,272M560,278L560,304M560,310L560,314M560,320L560,346M560,352L560,356M560,362L560,388M560,394L560,398M560,404L560,430M560,436L560,440M560,446L560,472M560,478L560,482M560,488L560,514M560,520L560,524M560,530L560,556M560,562L560,566M560,572L560,598M560,604L560,608M560,614L560,640M560,646L560,650M560,656L560,682M560,688L560,692M560,698L560,724M560,730L560,734M560,740L560,766M560,772L560,776M560,782L560,808M560,814L560,818M560,824L560,840"/>
+<path d="M1085,110L1085,136M1085,142L1085,146M1085,152L1085,178M1085,184L1085,188M1085,194L1085,220M1085,226L1085,230M1085,236L1085,262M1085,268L1085,272M1085,278L1085,304M1085,310L1085,314M1085,320L1085,346M1085,352L1085,356M1085,362L1085,388M1085,394L1085,398M1085,404L1085,430M1085,436L1085,440M1085,446L1085,472M1085,478L1085,482M1085,488L1085,514M1085,520L1085,524M1085,530L1085,556M1085,562L1085,566M1085,572L1085,598M1085,604L1085,608M1085,614L1085,640M1085,646L1085,650M1085,656L1085,682M1085,688L1085,692M1085,698L1085,724M1085,730L1085,734M1085,740L1085,766M1085,772L1085,776M1085,782L1085,808M1085,814L1085,818M1085,824L1085,840"/>
+<path d="M584,300L584,720M580.9,711.5L584,720L587.1,711.5"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="40" y="172" width="460" height="54" rx="12"/>
+<rect x="40" y="244" width="460" height="54" rx="12"/>
+<rect x="40" y="316" width="460" height="54" rx="12"/>
+<rect x="40" y="388" width="460" height="54" rx="12"/>
+<rect x="40" y="460" width="460" height="54" rx="12"/>
+<rect x="40" y="532" width="460" height="54" rx="12"/>
+<rect x="40" y="604" width="460" height="54" rx="12"/>
+<rect x="40" y="676" width="460" height="54" rx="12"/>
+<rect x="40" y="748" width="460" height="54" rx="12"/>
+<rect x="600" y="160" width="56" height="70" rx="8"/>
+<rect x="664" y="160" width="56" height="70" rx="8"/>
+<rect x="728" y="160" width="56" height="70" rx="8"/>
+<rect x="792" y="160" width="56" height="70" rx="8"/>
+<rect x="856" y="160" width="56" height="70" rx="8"/>
+<rect x="920" y="160" width="56" height="70" rx="8"/>
+<rect x="984" y="160" width="56" height="70" rx="8"/>
+<rect x="600" y="262" width="440" height="486" rx="14"/>
+<circle cx="688" cy="316" r="7"/>
+<circle cx="688" cy="386" r="7"/>
+<circle cx="688" cy="456" r="7"/>
+<circle cx="688" cy="526" r="7"/>
+<circle cx="688" cy="596" r="7"/>
+<circle cx="688" cy="666" r="7"/>
+<rect x="1150" y="230" width="410" height="88" rx="14"/>
+<rect x="1150" y="382" width="410" height="88" rx="14"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M67,188L67,210M67,195Q67,201 81,202"/><circle cx="67" cy="187" r="3.2"/><circle cx="67" cy="211" r="3.2"/><circle cx="82" cy="202" r="3.2"/>
+<path d="M66,283L66,259L83,265L66,271"/>
+<circle cx="74" cy="343" r="11"/><path d="M69,343L73,347L80,339"/>
+<path d="M63,419L63,427L85,427L85,419M74,421L74,403M76.4,409.6L74,403L71.6,409.6"/>
+<path d="M62,481L86,481M62,493L86,493"/><circle cx="77" cy="481" r="3.4"/>
+<path d="M74,546L85,565L63,565ZM74,565L74,572"/>
+<path d="M65,619L79,619L83,623L83,643L65,643ZM70,628L78,636M78,628L70,636"/>
+<circle cx="74" cy="703" r="11"/><circle cx="74" cy="703" r="2.6"/>
+<circle cx="74" cy="775" r="11"/><path d="M74,768L74,775L80,778"/>
+<line x1="608" y1="216" x2="648" y2="216"/>
+<line x1="608" y1="220" x2="618" y2="220"/>
+<line x1="672" y1="216" x2="712" y2="216"/>
+<line x1="672" y1="220" x2="682" y2="220"/>
+<line x1="736" y1="216" x2="776" y2="216"/>
+<line x1="736" y1="220" x2="760.8" y2="220"/>
+<line x1="800" y1="216" x2="840" y2="216"/>
+<line x1="800" y1="220" x2="812" y2="220"/>
+<line x1="864" y1="216" x2="904" y2="216"/>
+<line x1="864" y1="220" x2="874" y2="220"/>
+<line x1="928" y1="216" x2="968" y2="216"/>
+<line x1="928" y1="220" x2="948" y2="220"/>
+<line x1="992" y1="216" x2="1032" y2="216"/>
+<line x1="992" y1="220" x2="1006" y2="220"/>
+<path d="M756,232L756,258"/>
+<line x1="622" y1="316" x2="662" y2="316"/>
+<path d="M708,316L848.9,316"/>
+<line x1="616" y1="351" x2="1024" y2="351"/>
+<line x1="622" y1="386" x2="662" y2="386"/>
+<path d="M708,386L884.9,386"/>
+<line x1="616" y1="421" x2="1024" y2="421"/>
+<line x1="622" y1="456" x2="662" y2="456"/>
+<path d="M708,456L825.4,456"/>
+<line x1="616" y1="491" x2="1024" y2="491"/>
+<line x1="622" y1="526" x2="662" y2="526"/>
+<path d="M708,526L884,526"/>
+<line x1="616" y1="561" x2="1024" y2="561"/>
+<line x1="622" y1="596" x2="662" y2="596"/>
+<path d="M708,596L821.2,596"/>
+<line x1="616" y1="631" x2="1024" y2="631"/>
+<line x1="622" y1="666" x2="662" y2="666"/>
+<path d="M708,666L898,666"/>
+<circle cx="1186" cy="274" r="8"/>
+<circle cx="1186" cy="426" r="8"/><path d="M1178,423.7L1183.7,418M1178,429.3L1189.3,418M1179,434L1194,419M1184.6,434L1194,424.6M1190.3,434L1194,430.3"/>
+<path d="M1260,322L1260,376M1257.3,368.5L1260,376L1262.7,368.5"/>
+<rect x="1150" y="590" width="196" height="56" rx="10"/>
+<rect x="1364" y="590" width="196" height="56" rx="10"/>
+<path d="M1346,618L1362,618M1355.4,620.4L1362,618L1355.4,615.6"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="104" y="206" text-anchor="start" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MERGED PR</text>
+<text x="484" y="206" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">green</text>
+<text x="104" y="278" text-anchor="start" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LKGR MOVED</text>
+<text x="484" y="278" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">green</text>
+<text x="104" y="350" text-anchor="start" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CANARY RESULT</text>
+<text x="484" y="350" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">its outcome</text>
+<text x="104" y="422" text-anchor="start" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DEPLOY</text>
+<text x="484" y="422" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">its status</text>
+<text x="104" y="494" text-anchor="start" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CHANNEL MOVED</text>
+<text x="484" y="494" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">green</text>
+<text x="104" y="566" text-anchor="start" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TREE</text>
+<text x="484" y="566" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">opened green, closed red</text>
+<text x="104" y="638" text-anchor="start" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FAILURE RECORD</text>
+<text x="484" y="638" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">red</text>
+<text x="104" y="710" text-anchor="start" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">QQ-FAILURE ISSUE</text>
+<text x="484" y="710" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">red</text>
+<text x="104" y="782" text-anchor="start" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WRITER RUN FAILED</text>
+<text x="484" y="782" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">red</text>
+<text x="40" y="122" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NINE KINDS OF CHANGE</text>
+<text x="600" y="122" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE UTC DAY, NEWEST FIRST</text>
+<text x="628" y="191" text-anchor="middle" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TODAY</text>
+<text x="692" y="192" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-1</text>
+<text x="756" y="192" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-2</text>
+<text x="820" y="192" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-3</text>
+<text x="884" y="192" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-4</text>
+<text x="948" y="192" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-5</text>
+<text x="1012" y="192" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">-6</text>
+<text x="820" y="790" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">its changes by time, the newest on top</text>
+<text x="1130" y="122" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A LATER GREEN CLEARS IT</text>
+<text x="1130" y="176" text-anchor="start" font-size="15" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SAME KIND, SAME REPO:</text>
+<text x="1130" y="200" text-anchor="start" font-size="15" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A TREE, A CANARY, A DEPLOY</text>
+<text x="1214" y="266" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LATER · TREE OPEN</text>
+<text x="1214" y="294" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">green</text>
+<text x="1214" y="418" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EARLIER · TREE CLOSED</text>
+<text x="1214" y="446" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">red</text>
+<text x="1276" y="356" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the newest is the current one</text>
+<text x="1248" y="624" text-anchor="middle" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">red</text>
+<text x="1462" y="624" text-anchor="middle" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">red again</text>
+<text x="1355" y="682" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a red after a red is replaced, not cleared</text>
+<text x="1130" y="748" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">markSuperseded</text>
+<text x="1130" y="780" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the newest event per subject is current;</text>
+<text x="1130" y="808" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">older ones are history, not alarms</text>
+</g>
+<g class="K K-merged" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="34" y="166" width="472" height="66" rx="15"/>
+<path d="M506,199Q540,247.5 602,316M593.2,311.3L602,316L598.2,306.7"/>
+</g>
+<g class="K K-canary" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="34" y="310" width="472" height="66" rx="15"/>
+<path d="M506,343Q540,389.5 602,456M593.1,451.5L602,456L598.1,446.8"/>
+</g>
+<g class="K K-deploy" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="34" y="382" width="472" height="66" rx="15"/>
+<path d="M506,415Q540,460.5 602,526M593.1,521.5L602,526L598,516.8"/>
+</g>
+<g class="K K-tree" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="34" y="526" width="472" height="66" rx="15"/>
+<path d="M506,559Q540,602.5 602,666M593,661.7L602,666L597.9,656.9"/>
+</g>
+<g class="K K-day" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="722" y="154" width="68" height="82" rx="11"/>
+<text x="1040" y="253" text-anchor="end" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">itemDate: the UTC date</text>
+</g>
+<g class="K K-clear" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1468,471L1468,486"/>
+<rect x="1380" y="486" width="176" height="54" rx="27"/>
+<text x="1468" y="521" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">since cleared</text>
+</g>
+</svg>

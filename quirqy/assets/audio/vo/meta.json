@@ -1,0 +1,1087 @@
+{
+  "10": {
+    "text": "Each commit's author takes the root, and gold current runs from them, down through the folders, to every file it changed.",
+    "said": "Each commit's author takes the root, and gold current runs from them, down through the folders, to every file it changed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.107,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "commit's",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "author",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "takes",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "root,",
+        "start": 1.68,
+        "end": 2.32
+      },
+      {
+        "text": "and",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "gold",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "current",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "runs",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "from",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "them,",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "text": "down",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "through",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "folders,",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "to",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "every",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "file",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "it",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "changed.",
+        "start": 7.44,
+        "end": 8
+      }
+    ],
+    "heard": "Each commit's author takes the route, and gold current runs from them, down through the folders to every file it changed."
+  },
+  "11": {
+    "text": "Touches add up: each commit that changes a file makes it glow brighter, on one fixed curve.",
+    "said": "Touches add up: each commit that changes a file makes it glow brighter, on one fixed curve.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.482,
+    "words": [
+      {
+        "text": "Touches",
+        "start": 0.08,
+        "end": 0.64
+      },
+      {
+        "text": "add",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "up:",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "each",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "commit",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "that",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "changes",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "a",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "file",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "makes",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "it",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "glow",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "brighter,",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "on",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "one",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "fixed",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "curve.",
+        "start": 5.84,
+        "end": 6.32
+      }
+    ],
+    "heard": "Touches add up. Each commit that changes a file makes it glow brighter, on one fixed curve."
+  },
+  "12": {
+    "text": "Pause on any commit to read its title, the files it changed, and the lines added and removed.",
+    "said": "Pause on any commit to read its title, the files it changed, and the lines added and removed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.455,
+    "words": [
+      {
+        "text": "Pause",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "on",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "any",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "commit",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "to",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "read",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "its",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "title,",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "the",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "files",
+        "start": 2.64,
+        "end": 3.2
+      },
+      {
+        "text": "it",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "changed,",
+        "start": 3.44,
+        "end": 4.24
+      },
+      {
+        "text": "and",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "the",
+        "start": 4.48,
+        "end": 4.56
+      },
+      {
+        "text": "lines",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "added",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "and",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "removed.",
+        "start": 5.76,
+        "end": 6.32
+      }
+    ],
+    "heard": "Pause on any commit to read its title, the files it changed, and the lines added and removed."
+  },
+  "13": {
+    "text": "Fifty commits, one molecule. Quirqy: a repository, its history and the people around it, in 3D.",
+    "said": "Fifty commits, one molecule. Quirky: a repository, its history and the people around it, in three-D.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 7.954,
+    "words": [
+      {
+        "text": "Fifty",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "commits,",
+        "start": 0.48,
+        "end": 1.12
+      },
+      {
+        "text": "one",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "molecule.",
+        "start": 1.36,
+        "end": 2.48
+      },
+      {
+        "text": "Quirqy:",
+        "start": 2.48,
+        "end": 3.44
+      },
+      {
+        "text": "a",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "repository,",
+        "start": 3.84,
+        "end": 4.96
+      },
+      {
+        "text": "its",
+        "start": 4.96,
+        "end": 5.04
+      },
+      {
+        "text": "history",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "and",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "the",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "people",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "around",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "it,",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "in",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "3D.",
+        "start": 7.04,
+        "end": 7.84
+      }
+    ],
+    "heard": "50 commits, one molecule. Quirky, a repository, its history and the people around it in 3D."
+  },
+  "01": {
+    "text": "A real repository, replayed as a molecule: each commit lights up the files it changed.",
+    "said": "A real repository, replayed as a molecule: each commit lights up the files it changed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.735,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "real",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "repository,",
+        "start": 0.64,
+        "end": 1.68
+      },
+      {
+        "text": "replayed",
+        "start": 1.84,
+        "end": 2.56
+      },
+      {
+        "text": "as",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "a",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "molecule:",
+        "start": 2.88,
+        "end": 3.84
+      },
+      {
+        "text": "each",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "commit",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "text": "lights",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "up",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.36
+      },
+      {
+        "text": "files",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "it",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "changed.",
+        "start": 6.08,
+        "end": 6.72
+      }
+    ],
+    "heard": "A real repository replayed as a molecule. Each commit lights up the files it changed."
+  },
+  "02": {
+    "text": "This is Quirqy: explore a repository, its history and the people around it, in 3D.",
+    "said": "This is Quirky: explore a repository, its history and the people around it, in three-D.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.506,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "Quirqy:",
+        "start": 0.32,
+        "end": 1.44
+      },
+      {
+        "text": "explore",
+        "start": 1.44,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "repository,",
+        "start": 2.32,
+        "end": 3.36
+      },
+      {
+        "text": "its",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "history",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "and",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "people",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "around",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "it,",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "in",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "3D.",
+        "start": 5.6,
+        "end": 6.4
+      }
+    ],
+    "heard": "This is quirky. Explore a repository, its history and the people around it, in 3D."
+  },
+  "04": {
+    "text": "Paused, each folder is a grey carbon bonded to its parent, and each file an atom hung below it.",
+    "said": "Paused, each folder is a grey carbon bonded to its parent, and each file an atom hung below it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 6.866,
+    "words": [
+      {
+        "text": "Paused,",
+        "start": 0.08,
+        "end": 0.88
+      },
+      {
+        "text": "each",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "folder",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "is",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "a",
+        "start": 1.84,
+        "end": 1.92
+      },
+      {
+        "text": "grey",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "carbon",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "bonded",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "to",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "its",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "parent,",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "and",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "each",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "file",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "text": "an",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "atom",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "hung",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "below",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "it.",
+        "start": 6.48,
+        "end": 6.72
+      }
+    ],
+    "heard": "Paused, each folder is a gray carbon bonded to its parent, and each file an atom hung below it."
+  },
+  "05": {
+    "text": "A file's name picks its element: code is nitrogen, data oxygen, documents hydrogen, and images, media and fonts sulfur.",
+    "said": "A file's name picks its element: code is nitrogen, data oxygen, documents hydrogen, and images, media and fonts sulfur.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 9.996,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "file's",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "text": "name",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "picks",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "its",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "element:",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "code",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "is",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "nitrogen,",
+        "start": 3.12,
+        "end": 4.16
+      },
+      {
+        "text": "data",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "oxygen,",
+        "start": 4.64,
+        "end": 5.6
+      },
+      {
+        "text": "documents",
+        "start": 5.6,
+        "end": 6.32
+      },
+      {
+        "text": "hydrogen,",
+        "start": 6.32,
+        "end": 7.04
+      },
+      {
+        "text": "and",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "images,",
+        "start": 7.28,
+        "end": 8.08
+      },
+      {
+        "text": "media",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "text": "and",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "fonts",
+        "start": 8.8,
+        "end": 9.28
+      },
+      {
+        "text": "sulfur.",
+        "start": 9.28,
+        "end": 9.84
+      }
+    ],
+    "heard": "A file's name picks its element. Code is nitrogen, data oxygen, documents hydrogen and images, media and fonts sulfur."
+  },
+  "06": {
+    "text": "Press play, and every folder but the root becomes an enclosure around its atoms and the folders nested inside.",
+    "said": "Press play, and every folder but the root becomes an enclosure around its atoms and the folders nested inside.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 7.612,
+    "words": [
+      {
+        "text": "Press",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "play,",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "and",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "every",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "folder",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "but",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "the",
+        "start": 2.32,
+        "end": 2.4
+      },
+      {
+        "text": "root",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "becomes",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "an",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "enclosure",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "around",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "its",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "atoms",
+        "start": 4.56,
+        "end": 5.28
+      },
+      {
+        "text": "and",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "the",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "folders",
+        "start": 5.68,
+        "end": 6.32
+      },
+      {
+        "text": "nested",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "text": "inside.",
+        "start": 6.88,
+        "end": 7.52
+      }
+    ],
+    "heard": "Press play, and every folder but the root becomes an enclosure around its atoms, and the folders nested inside."
+  },
+  "07": {
+    "text": "Children pack onto balanced shelves one tier down, and each shell is the tightest ellipsoid around them.",
+    "said": "Children pack onto balanced shelves one tier down, and each shell is the tightest ellipsoid around them.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 6.741,
+    "words": [
+      {
+        "text": "Children",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "pack",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "onto",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "balanced",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "shelves",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "text": "one",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "tier",
+        "start": 2.32,
+        "end": 2.88
+      },
+      {
+        "text": "down,",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "and",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "each",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "shell",
+        "start": 4,
+        "end": 4.4
+      },
+      {
+        "text": "is",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "tightest",
+        "start": 4.72,
+        "end": 5.36
+      },
+      {
+        "text": "ellipsoid",
+        "start": 5.36,
+        "end": 6.24
+      },
+      {
+        "text": "around",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "them.",
+        "start": 6.48,
+        "end": 6.72
+      }
+    ],
+    "heard": "Children pack onto balanced shelves one tier down, and each shell is the tightest ellipsoid around them."
+  },
+  "09": {
+    "text": "Paste any public GitHub address, no sign-in: Quirqy pins the default branch and walks back up to twenty commits.",
+    "said": "Paste any public GitHub address, no sign-in: Quirky pins the default branch and walks back up to twenty commits.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.787,
+    "words": [
+      {
+        "text": "Paste",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "any",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "public",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "GitHub",
+        "start": 0.88,
+        "end": 1.52
+      },
+      {
+        "text": "address,",
+        "start": 1.52,
+        "end": 2.24
+      },
+      {
+        "text": "no",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "sign-in:",
+        "start": 2.64,
+        "end": 3.68
+      },
+      {
+        "text": "Quirqy",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "pins",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "the",
+        "start": 4.8,
+        "end": 4.88
+      },
+      {
+        "text": "default",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "text": "branch",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "and",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "walks",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "back",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "up",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "to",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "twenty",
+        "start": 6.8,
+        "end": 7.2
+      },
+      {
+        "text": "commits.",
+        "start": 7.2,
+        "end": 7.68
+      }
+    ],
+    "heard": "Paste any public GitHub address. No sign in. Quirky pins the default branch and walks back up to 20 commits."
+  }
+}

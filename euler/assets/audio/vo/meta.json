@@ -1,0 +1,747 @@
+{
+  "01": {
+    "text": "Innernet, Quitter and Instants, all running on your own machine, from one page.",
+    "said": "Inner-net, Quitter and Instants, all running on your own machine, from one page.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.198,
+    "words": [
+      {
+        "text": "Innernet,",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "text": "Quitter",
+        "start": 0.72,
+        "end": 1.36
+      },
+      {
+        "text": "and",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "Instants,",
+        "start": 1.52,
+        "end": 2.4
+      },
+      {
+        "text": "all",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "running",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "on",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "your",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "own",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "machine,",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "from",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "one",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "page.",
+        "start": 4.56,
+        "end": 4.96
+      }
+    ],
+    "heard": "Internet, quitter, and instance all running on your own machine from one page."
+  },
+  "02": {
+    "text": "This is Euler: one local server, and one home for all three apps.",
+    "said": "This is Euler: one local server, and one home for all three apps.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 4.555,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "Euler:",
+        "start": 0.32,
+        "end": 1.28
+      },
+      {
+        "text": "one",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "local",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "server,",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "and",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "one",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "home",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "for",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "all",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "three",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "apps.",
+        "start": 3.92,
+        "end": 4.48
+      }
+    ],
+    "heard": "This is Euler, one local server and one home for all three apps."
+  },
+  "04": {
+    "text": "Euler keeps no copy of the apps. It pins each one to a commit of its own repository, and a manifest says how to build it.",
+    "said": "Euler keeps no copy of the apps. It pins each one to a commit of its own repository, and a manifest says how to build it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 8.674,
+    "words": [
+      {
+        "text": "Euler",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "text": "keeps",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "no",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "copy",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "of",
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "apps.",
+        "start": 1.92,
+        "end": 2.72
+      },
+      {
+        "text": "It",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "pins",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "each",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "one",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "to",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "a",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "commit",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "of",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "its",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "own",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "repository,",
+        "start": 5.2,
+        "end": 6.32
+      },
+      {
+        "text": "and",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "a",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "manifest",
+        "start": 6.72,
+        "end": 7.44
+      },
+      {
+        "text": "says",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "how",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "to",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "build",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "it.",
+        "start": 8.32,
+        "end": 8.56
+      }
+    ],
+    "heard": "Euler keeps no copy of the apps. It pins each one to a commit of its own repository, and a manifest says how to build it."
+  },
+  "05": {
+    "text": "One Node server, on port 2713, serves them all, each under its own path. No proxy, no iframe.",
+    "said": "One Node server, on port twenty-seven thirteen, serves them all, each under its own path. No proxy, no eye-frame.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.655,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "Node",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "server,",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "on",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "port",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "2713,",
+        "start": 1.52,
+        "end": 3.04
+      },
+      {
+        "text": "serves",
+        "start": 3.28,
+        "end": 3.84
+      },
+      {
+        "text": "them",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "all,",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "each",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "under",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "its",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "own",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "path.",
+        "start": 5.68,
+        "end": 6.56
+      },
+      {
+        "text": "No",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "proxy,",
+        "start": 6.88,
+        "end": 7.52
+      },
+      {
+        "text": "no",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "iframe.",
+        "start": 7.76,
+        "end": 8.56
+      }
+    ],
+    "heard": "One node server on port twenty seven thirteen serves them all, each under its own path. No proxy, no iframe."
+  },
+  "06": {
+    "text": "Start mounts a build that already exists. Stop just removes the route, and the app stays ready for a restart.",
+    "said": "Start mounts a build that already exists. Stop just removes the route, and the app stays ready for a restart.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 7.573,
+    "words": [
+      {
+        "text": "Start",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "mounts",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "build",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "that",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "already",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "exists.",
+        "start": 2,
+        "end": 2.96
+      },
+      {
+        "text": "Stop",
+        "start": 2.96,
+        "end": 3.6
+      },
+      {
+        "text": "just",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "removes",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "route,",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "app",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "stays",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "ready",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "for",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "a",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "restart.",
+        "start": 6.8,
+        "end": 7.44
+      }
+    ],
+    "heard": "Start mounts a build that already exists. Stop just removes the route, and the app stays ready for a restart."
+  },
+  "07": {
+    "text": "On a fresh copy with nothing built, Home stays up, and says what each app needs.",
+    "said": "On a fresh copy with nothing built, Home stays up, and says what each app needs.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 5.414,
+    "words": [
+      {
+        "text": "On",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "fresh",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "copy",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "with",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "nothing",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "built,",
+        "start": 1.6,
+        "end": 2.16
+      },
+      {
+        "text": "Home",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "stays",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "up,",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "and",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "says",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "what",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "each",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "app",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "needs.",
+        "start": 4.88,
+        "end": 5.28
+      }
+    ],
+    "heard": "On a fresh copy with nothing built, Home stays up and says what each app needs."
+  },
+  "08": {
+    "text": "Open is a plain link to the app's path, and every page gets the dock, showing only the running apps.",
+    "said": "Open is a plain link to the app's path, and every page gets the dock, showing only the running apps.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 6.993,
+    "words": [
+      {
+        "text": "Open",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "text": "plain",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "link",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "to",
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "app's",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "path,",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "and",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "every",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "page",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "gets",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "dock,",
+        "start": 4.24,
+        "end": 5.12
+      },
+      {
+        "text": "showing",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "only",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "the",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "running",
+        "start": 5.92,
+        "end": 6.4
+      },
+      {
+        "text": "apps.",
+        "start": 6.4,
+        "end": 6.88
+      }
+    ],
+    "heard": "Open is a plain link to the apps path, and every page gets the dock, showing only the running apps."
+  },
+  "09": {
+    "text": "Euler: your apps, one home, one dock.",
+    "said": "Euler: your apps, one home, one dock.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 2.77,
+    "words": [
+      {
+        "text": "Euler:",
+        "start": 0.16,
+        "end": 0.8
+      },
+      {
+        "text": "your",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "apps,",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "one",
+        "start": 1.52,
+        "end": 1.6
+      },
+      {
+        "text": "home,",
+        "start": 1.68,
+        "end": 2
+      },
+      {
+        "text": "one",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "dock.",
+        "start": 2.24,
+        "end": 2.64
+      }
+    ],
+    "heard": "Euler. Your app's one home, one dock."
+  }
+}

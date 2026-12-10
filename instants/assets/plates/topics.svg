@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="topics" aria-label="How a topic is picked: one of ten fixed topics, with tie-breaks written into the prompt">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="520" y1="840" x2="980" y2="840"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="520" y="126" width="460" height="690" rx="8"/>
+<rect x="540" y="146" width="420" height="56" rx="5"/>
+<rect x="540" y="212" width="420" height="56" rx="5"/>
+<rect x="540" y="278" width="420" height="56" rx="5"/>
+<rect x="540" y="344" width="420" height="56" rx="5"/>
+<rect x="540" y="410" width="420" height="56" rx="5"/>
+<rect x="540" y="476" width="420" height="56" rx="5"/>
+<rect x="540" y="542" width="420" height="56" rx="5"/>
+<rect x="540" y="608" width="420" height="56" rx="5"/>
+<rect x="540" y="674" width="420" height="56" rx="5"/>
+<rect x="540" y="740" width="420" height="56" rx="5"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="902" y="166" width="40" height="16" rx="8"/>
+<rect x="554" y="158" width="14" height="32" rx="2"/>
+<rect x="902" y="232" width="40" height="16" rx="8"/>
+<rect x="554" y="224" width="14" height="32" rx="2"/>
+<rect x="902" y="298" width="40" height="16" rx="8"/>
+<rect x="554" y="290" width="14" height="32" rx="2"/>
+<rect x="902" y="364" width="40" height="16" rx="8"/>
+<rect x="554" y="356" width="14" height="32" rx="2"/>
+<rect x="902" y="430" width="40" height="16" rx="8"/>
+<rect x="554" y="422" width="14" height="32" rx="2"/>
+<rect x="902" y="496" width="40" height="16" rx="8"/>
+<rect x="554" y="488" width="14" height="32" rx="2"/>
+<rect x="902" y="562" width="40" height="16" rx="8"/>
+<rect x="554" y="554" width="14" height="32" rx="2"/>
+<rect x="902" y="628" width="40" height="16" rx="8"/>
+<rect x="554" y="620" width="14" height="32" rx="2"/>
+<rect x="902" y="694" width="40" height="16" rx="8"/>
+<rect x="554" y="686" width="14" height="32" rx="2"/>
+<rect x="902" y="760" width="40" height="16" rx="8"/>
+<rect x="554" y="752" width="14" height="32" rx="2"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="582" y="181" text-anchor="start" font-size="17" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AI &amp; AGENTS</text>
+<text x="582" y="247" text-anchor="start" font-size="17" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DEVELOPER TOOLS</text>
+<text x="582" y="313" text-anchor="start" font-size="17" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SIMULATION &amp; SCIENCE</text>
+<text x="582" y="379" text-anchor="start" font-size="17" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GRAPHICS &amp; VISUALIZATION</text>
+<text x="582" y="445" text-anchor="start" font-size="17" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MEDIA &amp; VIDEO</text>
+<text x="582" y="511" text-anchor="start" font-size="17" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PRODUCT &amp; DESIGN</text>
+<text x="582" y="577" text-anchor="start" font-size="17" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">INFRASTRUCTURE</text>
+<text x="582" y="643" text-anchor="start" font-size="17" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DATA &amp; KNOWLEDGE</text>
+<text x="582" y="709" text-anchor="start" font-size="17" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BUSINESS &amp; STRATEGY</text>
+<text x="582" y="775" text-anchor="start" font-size="17" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OTHER</text>
+<text x="520" y="106" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TEN FIXED TOPICS · ONE PER POST</text>
+<text x="500" y="776" text-anchor="end" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the list is written into the prompt</text>
+</g>
+<g class="K K-1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M250,261.4L250,360L420,360L420,261.4L317.8,261.4L304.4,248L258,248Q250,248 250,256Z"/>
+<path d="M270,300L377.5,300M270,318L374.8,318M270,336L344.5,336"/>
+<text x="250" y="234" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SOLAR-CLAUDE/</text>
+<path d="M432,306L532,306M521.7,309.8L532,306L521.7,302.2"/>
+<rect x="534" y="272" width="432" height="68" rx="8"/>
+</g>
+<g class="K K-2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M966,174L1030,174"/>
+<text x="1042" y="168" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">[An agent tool for developers goes here</text>
+<text x="1042" y="196" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">if the agent is the point.]</text>
+<path d="M966,240L1030,240"/>
+<text x="1042" y="234" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">[Not sandboxes, VMs, deploy targets</text>
+<text x="1042" y="262" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">or hosting.]</text>
+<path d="M966,768L1030,768"/>
+<text x="1042" y="762" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Only when nothing above fits;</text>
+<text x="1042" y="790" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">an unknown topic becomes Other</text>
+</g>
+<g class="K K-3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="250" y="530" width="170" height="80" rx="7"/>
+<text x="335" y="566" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A SANDBOX</text>
+<text x="335" y="590" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OR A VM</text>
+<path d="M432,570L532,570M521.7,573.8L532,570L521.7,566.2"/>
+<rect x="534" y="536" width="432" height="68" rx="8"/>
+<path d="M966,570L1030,570"/>
+<text x="1042" y="578" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">[Sandboxes and VMs always go here.]</text>
+</g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="pressure" aria-label="The pressure solve: 45 sweeps, each cell's faces pushed toward in = out">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="300" y1="180" x2="300" y2="484"/>
+<line x1="376" y1="180" x2="376" y2="484"/>
+<line x1="452" y1="180" x2="452" y2="484"/>
+<line x1="528" y1="180" x2="528" y2="484"/>
+<line x1="604" y1="180" x2="604" y2="484"/>
+<line x1="680" y1="180" x2="680" y2="484"/>
+<line x1="300" y1="180" x2="680" y2="180"/>
+<line x1="300" y1="256" x2="680" y2="256"/>
+<line x1="300" y1="332" x2="680" y2="332"/>
+<line x1="300" y1="408" x2="680" y2="408"/>
+<line x1="300" y1="484" x2="680" y2="484"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1052,276L996,276M1006.3,272.2L996,276L1006.3,279.8"/>
+<path d="M1228,276L1284,276M1273.7,279.8L1284,276L1273.7,272.2"/>
+<path d="M1170,218L1170,162M1173.8,172.3L1170,162L1166.2,172.3"/>
+<path d="M1170,394L1170,450M1166.2,439.7L1170,450L1173.8,439.7"/>
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-sweep t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M316,446L668,446M657.7,449.8L668,446L657.7,442.2"/>
+<path d="M316,370L668,370M657.7,373.8L668,370L657.7,366.2"/>
+<path d="M316,294L668,294M657.7,297.8L668,294L657.7,290.2"/>
+<path d="M316,218L668,218M657.7,221.8L668,218L657.7,214.2"/>
+<g class="K-lbl" stroke="none"><text x="300" y="530" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE SWEEP: ROW BY ROW, IN PLACE</text><text x="300" y="564" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">45 A STEP · 100 AT A RESTART</text></g>
+</g>
+<g class="K K-ret t-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M668,440L661.1,438.7M655.2,437.7L648.3,436.4M642.4,435.3L635.5,434.1M629.6,433L622.7,431.8M616.8,430.7L610,429.4M604,428.4L597.2,427.1M591.3,426L584.4,424.8M578.5,423.7L571.6,422.5M565.7,421.4L558.8,420.1M552.9,419.1L546,417.8M540.1,416.7L533.2,415.5M527.3,414.4L520.4,413.2M514.5,412.1L507.6,410.8M501.7,409.8L494.8,408.5M488.9,407.4L482,406.2M476.1,405.1L469.3,403.9M463.4,402.8L456.5,401.5M450.6,400.5L443.7,399.2M437.8,398.1L430.9,396.9M425,395.8L418.1,394.6M412.2,393.5L405.3,392.2M399.4,391.2L392.5,389.9M386.6,388.8L379.7,387.6M373.8,386.5L366.9,385.3M361,384.2L354.1,382.9M348.2,381.9L341.4,380.6M335.5,379.5L328.6,378.3M322.7,377.2L316,376"/>
+<path d="M668,364L661.1,362.7M655.2,361.7L648.3,360.4M642.4,359.3L635.5,358.1M629.6,357L622.7,355.8M616.8,354.7L610,353.4M604,352.4L597.2,351.1M591.3,350L584.4,348.8M578.5,347.7L571.6,346.5M565.7,345.4L558.8,344.1M552.9,343.1L546,341.8M540.1,340.7L533.2,339.5M527.3,338.4L520.4,337.2M514.5,336.1L507.6,334.8M501.7,333.8L494.8,332.5M488.9,331.4L482,330.2M476.1,329.1L469.3,327.9M463.4,326.8L456.5,325.5M450.6,324.5L443.7,323.2M437.8,322.1L430.9,320.9M425,319.8L418.1,318.6M412.2,317.5L405.3,316.2M399.4,315.2L392.5,313.9M386.6,312.8L379.7,311.6M373.8,310.5L366.9,309.3M361,308.2L354.1,306.9M348.2,305.9L341.4,304.6M335.5,303.5L328.6,302.3M322.7,301.2L316,300"/>
+<path d="M668,288L661.1,286.7M655.2,285.7L648.3,284.4M642.4,283.3L635.5,282.1M629.6,281L622.7,279.8M616.8,278.7L610,277.4M604,276.4L597.2,275.1M591.3,274L584.4,272.8M578.5,271.7L571.6,270.5M565.7,269.4L558.8,268.1M552.9,267.1L546,265.8M540.1,264.7L533.2,263.5M527.3,262.4L520.4,261.2M514.5,260.1L507.6,258.8M501.7,257.8L494.8,256.5M488.9,255.4L482,254.2M476.1,253.1L469.3,251.9M463.4,250.8L456.5,249.5M450.6,248.5L443.7,247.2M437.8,246.1L430.9,244.9M425,243.8L418.1,242.6M412.2,241.5L405.3,240.2M399.4,239.2L392.5,237.9M386.6,236.8L379.7,235.6M373.8,234.5L366.9,233.3M361,232.2L354.1,230.9M348.2,229.9L341.4,228.6M335.5,227.5L328.6,226.3M322.7,225.2L316,224"/>
+<g class="K-lbl" stroke="none"></g>
+</g>
+<g class="K K-pick t-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="457" y="337" width="66" height="66"/>
+<line x1="523" y1="337" x2="1022" y2="200"/>
+<line x1="523" y1="403" x2="1022" y2="412"/>
+<line x1="876" y1="494" x2="876" y2="636"/>
+<g class="K-lbl" stroke="none"></g>
+</g>
+<g class="K K-cell t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1030" y="196" width="220" height="220"/>
+<path d="M960,324L1080,324M1067.8,328.5L1080,324L1067.8,319.5"/>
+<path d="M1122,486L1122,366M1126.5,378.2L1122,366L1117.5,378.2"/>
+<path d="M1228,324L1276,324M1265.7,327.8L1276,324L1265.7,320.2"/>
+<path d="M1122,218L1122,170M1125.8,180.3L1122,170L1118.2,180.3"/>
+<g class="K-lbl" stroke="none"><text x="954" y="312" text-anchor="end" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">in</text><text x="1284" y="356" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">out</text><text x="1186" y="184" text-anchor="start" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">c</text><text x="1140" y="316" text-anchor="middle" font-size="34" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">p</text><text x="900" y="520" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">d = (u right − u left) + (v top − v bottom)</text><text x="900" y="556" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">c = −1.75 × d / s,  s = open sides</text><text x="900" y="592" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">each open face moves out by c</text><text x="900" y="628" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">p += (h / dt) × c</text></g>
+</g>
+<g class="K K-bars t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M430,676L878,676L878,704L430,704"/>
+<path d="M430,730L481.2,730L481.2,758L430,758"/>
+<line x1="430" y1="660" x2="430" y2="774"/>
+<g class="K-lbl" stroke="none"><text x="300" y="638" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RMS DIVERGENCE · THE APP, LIVE</text><text x="300" y="697" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BEFORE</text><text x="300" y="751" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AFTER</text><text x="894" y="697" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1.4e-1</text><text x="497.2" y="751" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1.6e-2</text></g>
+</g>
+</svg>

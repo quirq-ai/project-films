@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="light" aria-label="How a commit is lit: the route, the glow and the curve">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M790,170L1486,170"/>
+<path d="M782,320L1486,320"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="250" cy="214" r="34"/>
+<circle cx="196" cy="392" r="17"/>
+<circle cx="300" cy="560" r="17"/>
+<circle cx="232" cy="716" r="15"/>
+<path d="M240.1,246.5L200.9,375.7"/>
+<path d="M204.9,406.5L291.1,545.5"/>
+<path d="M293.2,575.6L238,702.2"/>
+<path d="M790,470L1509.2,470M1499.8,473.4L1509.2,470L1499.8,466.6"/>
+<path d="M790,470L790,146M793.4,155.4L790,146L786.6,155.4"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="250" cy="205" r="10"/>
+<path d="M231,236Q250,212 269,236"/>
+<path d="M182.2,389.5L193.5,378.2M182.6,396.2L200.2,378.6M185.1,400.8L204.8,381.1M188.9,404.1L208.1,384.9M194.1,405.9L209.9,390.1M202.9,404.2L208.2,398.9"/>
+<path d="M286.2,557.5L297.5,546.2M286.6,564.2L304.2,546.6M289.1,568.8L308.8,549.1M292.9,572.1L312.1,552.9M298.1,573.9L313.9,558.1M306.9,572.2L312.2,566.9"/>
+<path d="M790,470L790,483.3M848,470L848,477M906,470L906,477M964,470L964,477M1022,470L1022,483.3M1080,470L1080,477M1138,470L1138,477M1196,470L1196,477M1254,470L1254,483.3M1312,470L1312,477M1370,470L1370,477M1428,470L1428,477M1486,470L1486,483.3"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="96" y="112" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE ROUTE</text>
+<text x="302" y="210" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ROOT</text>
+<text x="302" y="238" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the commit's author</text>
+<text x="230" y="398" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FOLDER</text>
+<text x="334" y="566" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FOLDER</text>
+<text x="276" y="722" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A FILE IT CHANGED</text>
+<text x="96" y="790" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one step every 2 s at 1×; speeds 0.5×, 1×, 2×, 4×</text>
+<text x="96" y="816" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a rename lights both paths, each once a commit</text>
+<text x="700" y="112" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE CURVE · THE SAME FOR EVERY REPOSITORY</text>
+<text x="790" y="506" text-anchor="middle" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1022" y="506" text-anchor="middle" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="1254" y="506" text-anchor="middle" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">8</text>
+<text x="1486" y="506" text-anchor="middle" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">12</text>
+<text x="774" y="176" text-anchor="end" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="774" y="326" text-anchor="end" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.5</text>
+<text x="774" y="476" text-anchor="end" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1486" y="534" text-anchor="end" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">n: loaded commits that changed the file, up to the cursor</text>
+<text x="730" y="290" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LEVEL</text>
+<text x="700" y="628" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHAT THE LEVEL SETS</text>
+</g>
+<g class="K K-route t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M261.4,259.2L227.7,370.3M227.1,359.3L227.7,370.3L234.3,361.5"/>
+<path d="M237.5,413.4L304.6,521.9M296,515.1L304.6,521.9L302.4,511.1"/>
+<path d="M306,606.3L266,698.1M266.7,687.1L266,698.1L273.6,690.1"/>
+<circle cx="232" cy="716" r="26"/>
+<g class="K-lbl" stroke="none"><text x="276" y="752" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">n + 1</text><text x="302" y="323" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">gold current: root,</text><text x="302" y="349" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">folder chain, file</text></g>
+</g>
+<g class="K K-glow t-main" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="790" cy="718" r="30"/>
+<circle cx="940" cy="718" r="30"/>
+<path d="M913.2,714.4L936.4,691.2M915,728.2L950.2,693M921.3,737.5L959.5,699.3M930.9,743.4L965.4,708.9M945.4,744.4L966.4,723.4"/>
+<circle cx="940" cy="718" r="36.2"/>
+<circle cx="1090" cy="718" r="30"/>
+<path d="M1063.5,713L1085,691.5M1064.1,725.7L1097.7,692.1M1068.7,734.6L1106.6,696.7M1075.7,740.9L1112.9,703.7M1085.4,744.6L1116.6,713.4M1100.5,742.9L1114.9,728.5"/>
+<circle cx="1090" cy="718" r="37.9"/>
+<circle cx="1240" cy="718" r="30"/>
+<path d="M1213.9,711.1L1233.1,691.9M1213.3,722L1244,691.3M1215.8,729.9L1251.9,693.8M1219.9,736.1L1258.1,697.9M1225.5,740.8L1262.8,703.5M1232.7,744L1266,710.7M1242.1,744.9L1266.9,720.1"/>
+<circle cx="1240" cy="718" r="40.3"/>
+<circle cx="1390" cy="718" r="30"/>
+<path d="M1364.6,708.9L1380.9,692.6M1363,717.9L1389.9,691M1363.8,724.5L1396.5,691.8M1365.8,729.9L1401.9,693.8M1368.6,734.4L1406.4,696.6M1372.1,738.3L1410.3,700.1M1376.4,741.3L1413.3,704.4M1381.5,743.6L1415.6,709.5M1387.6,744.9L1416.9,715.6M1395.5,744.4L1416.4,723.5"/>
+<circle cx="1390" cy="718" r="42.6"/>
+<g class="K-lbl" stroke="none"><text x="790" y="782" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">n 0</text><text x="790" y="806" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.27</text><text x="940" y="782" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">n 1</text><text x="940" y="806" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.42</text><text x="1090" y="782" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">n 2</text><text x="1090" y="806" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.54</text><text x="1240" y="782" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">n 4</text><text x="1240" y="806" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.70</text><text x="1390" y="782" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">n 8</text><text x="1390" y="806" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.86</text><text x="700" y="664" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">opacity = 0.27 + 0.68 × level · glow = 0.035 + 0.55 × level, + 0.2 in the commit on screen</text><text x="744" y="782" text-anchor="end" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOUCHES</text><text x="744" y="806" text-anchor="end" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPACITY</text></g>
+</g>
+<g class="K K-curve t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="790,470 804.5,451.8 819,434.7 833.5,418.7 848,403.6 862.5,389.5 877,376.2 891.5,363.7 906,352 920.5,340.9 935,330.6 949.5,320.8 964,311.7 978.5,303.1 993,295.1 1007.5,287.5 1022,280.4 1036.5,273.7 1051,267.4 1065.5,261.5 1080,256 1094.5,250.7 1109,245.9 1123.5,241.3 1138,236.9 1152.5,232.9 1167,229.1 1181.5,225.5 1196,222.1 1210.5,219 1225,216 1239.5,213.2 1254,210.6 1268.5,208.1 1283,205.8 1297.5,203.7 1312,201.6 1326.5,199.7 1341,197.9 1355.5,196.2 1370,194.6 1384.5,193.1 1399,191.7 1413.5,190.4 1428,189.2 1442.5,188 1457,186.9 1471.5,185.9 1486,184.9"/>
+<circle cx="848" cy="403.6" r="6"/>
+<circle cx="906" cy="352" r="6"/>
+<circle cx="1022" cy="280.4" r="6"/>
+<circle cx="1254" cy="210.6" r="6"/>
+<g class="K-lbl" stroke="none"><text x="860" y="429.6" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.22</text><text x="918" y="378" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.39</text><text x="1034" y="306.4" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.63</text><text x="1266" y="236.6" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.86</text><text x="1091.6" y="344" text-anchor="start" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">level = 1 − e^(−n/4)</text></g>
+</g>
+</svg>

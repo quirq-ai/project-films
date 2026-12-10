@@ -1,0 +1,737 @@
+{
+  "01": {
+    "text": "A space makes two kinds of things: the apps its agents run, and the files they write.",
+    "said": "A space makes two kinds of things: the apps its agents run, and the files they write.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.846,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "space",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "makes",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "two",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "kinds",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "of",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "things:",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "the",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "apps",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "its",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "agents",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "run,",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "and",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "the",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "files",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "they",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "write.",
+        "start": 5.28,
+        "end": 5.76
+      }
+    ],
+    "heard": "A space makes two kinds of things the apps its agents run and the files they write."
+  },
+  "02": {
+    "text": "This is galileo, the inspector of a space: every app and file on this machine, one at a time, under one bar.",
+    "said": "This is galileo, the inspector of a space: every app and file on this machine, one at a time, under one bar.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.867,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "galileo,",
+        "start": 0.32,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "inspector",
+        "start": 1.68,
+        "end": 2.24
+      },
+      {
+        "text": "of",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "space:",
+        "start": 2.64,
+        "end": 3.28
+      },
+      {
+        "text": "every",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "app",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "and",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "file",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "on",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "this",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "machine,",
+        "start": 5.2,
+        "end": 5.84
+      },
+      {
+        "text": "one",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "at",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "a",
+        "start": 6.4,
+        "end": 6.48
+      },
+      {
+        "text": "time,",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "under",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "one",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "bar.",
+        "start": 7.36,
+        "end": 7.76
+      }
+    ],
+    "heard": "This is Galileo, the inspector of a space every app and file on this machine, one at a time under one bar."
+  },
+  "04": {
+    "text": "Every source gets an address of its own, a name under localhost. Apps are passed through, and files are only read.",
+    "said": "Every source gets an address of its own, a name under local host. Apps are passed through, and files are only read.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.996,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "source",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "gets",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "an",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "address",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "of",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "its",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "own,",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "name",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "under",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "localhost.",
+        "start": 3.2,
+        "end": 4.56
+      },
+      {
+        "text": "Apps",
+        "start": 4.56,
+        "end": 5.12
+      },
+      {
+        "text": "are",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "passed",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "through,",
+        "start": 5.68,
+        "end": 6.24
+      },
+      {
+        "text": "and",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "files",
+        "start": 6.48,
+        "end": 6.96
+      },
+      {
+        "text": "are",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "only",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "read.",
+        "start": 7.36,
+        "end": 7.84
+      }
+    ],
+    "heard": "Every source gets an address of its own, a name under local host. Apps are passed through, and files are only read."
+  },
+  "05": {
+    "text": "Apps that refuse frames still show up, since only galileo may frame them. And every page gets one small script: the bridge.",
+    "said": "Apps that refuse frames still show up, since only galileo may frame them. And every page gets one small script: the bridge.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 9.361,
+    "words": [
+      {
+        "text": "Apps",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "that",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "refuse",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "text": "frames",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "text": "still",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "show",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "up,",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "since",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "only",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "galileo",
+        "start": 3.36,
+        "end": 4.32
+      },
+      {
+        "text": "may",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "frame",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "them.",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "And",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "every",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "page",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "gets",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "one",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "small",
+        "start": 7.12,
+        "end": 7.6
+      },
+      {
+        "text": "script:",
+        "start": 7.6,
+        "end": 8.4
+      },
+      {
+        "text": "the",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "bridge.",
+        "start": 8.56,
+        "end": 9.28
+      }
+    ],
+    "heard": "Apps that refuse frames still show up, since only Galileo may frame them, and every page gets one small script, the bridge."
+  },
+  "06": {
+    "text": "Click a link inside a source, and the bridge tells the bar where you are.",
+    "said": "Click a link inside a source, and the bridge tells the bar where you are.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 4.523,
+    "words": [
+      {
+        "text": "Click",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.48
+      },
+      {
+        "text": "link",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "inside",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "a",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "source,",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "and",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "the",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "bridge",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "tells",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "the",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "bar",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "where",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "you",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "are.",
+        "start": 4.24,
+        "end": 4.48
+      }
+    ],
+    "heard": "Click a link inside a source, and the bridge tells the bar where you are."
+  },
+  "07": {
+    "text": "And galileo starts nothing. If no app answers on a port, its page waits, and tries again every two seconds.",
+    "said": "And galileo starts nothing. If no app answers on a port, its page waits, and tries again every two seconds.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.946,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "galileo",
+        "start": 0.16,
+        "end": 1.04
+      },
+      {
+        "text": "starts",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "nothing.",
+        "start": 1.44,
+        "end": 2.16
+      },
+      {
+        "text": "If",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "no",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "app",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "answers",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "on",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "a",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "port,",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "its",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "page",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "waits,",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "and",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "tries",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "again",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "every",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "two",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "seconds.",
+        "start": 7.2,
+        "end": 7.76
+      }
+    ],
+    "heard": "And Galileo starts nothing. If no app answers on a port, its page waits and tries again every two seconds."
+  },
+  "08": {
+    "text": "Apps and files, one at a time, under one bar. galileo: the inspector of a space.",
+    "said": "Apps and files, one at a time, under one bar. galileo: the inspector of a space.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 6.331,
+    "words": [
+      {
+        "text": "Apps",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "and",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "files,",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "one",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "at",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "a",
+        "start": 1.68,
+        "end": 1.76
+      },
+      {
+        "text": "time,",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "under",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "one",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "bar.",
+        "start": 2.64,
+        "end": 3.36
+      },
+      {
+        "text": "galileo:",
+        "start": 3.36,
+        "end": 4.56
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "inspector",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "of",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "a",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "space.",
+        "start": 5.68,
+        "end": 6.32
+      }
+    ],
+    "heard": "Apps and files one at a time under one bar. Galileo, the inspector of a space."
+  }
+}

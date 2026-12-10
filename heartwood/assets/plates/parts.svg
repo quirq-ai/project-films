@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="parts" aria-label="Six parts, six lights: heart rings, the bass ring, chord swells, sparkles, and the melody on a sheet through the trunk">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70" y1="284" x2="560" y2="284"/>
+<line x1="70" y1="380" x2="560" y2="380"/>
+<line x1="70" y1="466" x2="560" y2="466"/>
+<line x1="70" y1="552" x2="560" y2="552"/>
+<line x1="70" y1="638" x2="560" y2="638"/>
+<line x1="70" y1="724" x2="560" y2="724"/>
+<line x1="70" y1="810" x2="560" y2="810"/>
+<path d="M1110,866L1110,840M1110,834L1110,830M1110,824L1110,798M1110,792L1110,788M1110,782L1110,756M1110,750L1110,746M1110,740L1110,714M1110,708L1110,704M1110,698L1110,672M1110,666L1110,662M1110,656L1110,630M1110,624L1110,620M1110,614L1110,588M1110,582L1110,578M1110,572L1110,546M1110,540L1110,536M1110,530L1110,504M1110,498L1110,494M1110,488L1110,462M1110,456L1110,452M1110,446L1110,420M1110,414L1110,410M1110,404L1110,378M1110,372L1110,368M1110,362L1110,336M1110,330L1110,326M1110,320L1110,294M1110,288L1110,284M1110,278L1110,252M1110,246L1110,242"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1092,806C1098,700 1092,560 1101,470"/>
+<path d="M1128,806C1122,700 1127,560 1119,470"/>
+<path d="M1101,472Q1040,430 920,400"/>
+<path d="M1119,472Q1190,425 1310,392"/>
+<path d="M1110,470L1116,330"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="112" cy="336" rx="34" ry="10"/>
+<ellipse cx="112" cy="336" rx="40" ry="13"/>
+<line x1="82" y1="400" x2="82" y2="442"/>
+<line x1="102" y1="400" x2="102" y2="442"/>
+<line x1="122" y1="400" x2="122" y2="442"/>
+<line x1="142" y1="400" x2="142" y2="442"/>
+<line x1="80" y1="400" x2="144" y2="400"/>
+<line x1="80" y1="442" x2="144" y2="442"/>
+<circle cx="92" cy="428" r="4"/>
+<circle cx="113" cy="414" r="4"/>
+<circle cx="132" cy="420" r="4"/>
+<ellipse cx="112" cy="508" rx="40" ry="12"/>
+<ellipse cx="112" cy="594" rx="18" ry="5"/>
+<ellipse cx="112" cy="594" rx="34" ry="10"/>
+<path d="M120,680L132,680"/>
+<path d="M117.7,685.7L126.1,694.1"/>
+<path d="M112,688L112,700"/>
+<path d="M106.3,685.7L97.9,694.1"/>
+<path d="M104,680L92,680"/>
+<path d="M106.3,674.3L97.9,665.9"/>
+<path d="M112,672L112,660"/>
+<path d="M117.7,674.3L126.1,665.9"/>
+<path d="M88,760L100,760M94,754L94,766"/>
+<path d="M111,774L121,774M116,769L116,779"/>
+<path d="M127,756L141,756M134,749L134,763"/>
+<path d="M1424.2,362L1424.3,366L1423.4,369.9L1422.4,373.9L1421.8,377.8L1421.6,381.8L1421.1,385.9L1419.3,389.9L1415.2,393.6L1408.5,397L1399.6,400.1L1389.6,402.8L1380.1,405.4L1372.6,408.3L1368.3,411.6L1367.1,415.6L1368.3,420.3L1370.1,425.4L1370.7,430.4L1368.4,434.9L1362.5,438.5L1353,441L1340.8,442.5L1327.5,443.4L1314.5,444.1L1302.9,445.1L1293.2,446.7L1285.2,449.1L1278.1,452L1271.1,455.1L1263.5,458.1L1255.1,460.6L1245.8,462.6L1236.1,464.3L1226.3,466L1216.7,467.9L1207.2,470.1L1197.6,472.4L1187.7,474.5L1177.1,476L1165.8,476.4L1154.1,475.5L1142.4,473.5L1131.1,471L1120.3,468.7L1110,467.2L1099.9,467L1089.4,468.2L1078.4,470.6L1066.7,473.4L1054.4,475.8L1042.2,477.2L1030.6,477L1020.1,475.3L1010.7,472.4L1002.3,468.9L994.4,465.3L986.4,462.3L977.8,459.9L968.5,458.2L958.6,456.7L948.6,455.3L939.1,453.6L930.2,451.4L921.8,449L913.6,446.6L904.9,444.3L895.2,442.4L884.5,440.7L873.2,439L862.4,437.1L853.4,434.4L847.2,431L844.4,426.7L844.6,421.9L846.6,416.9L848.5,412.2L848.4,408.1L845.1,404.6L838,401.7L827.8,399.1L816.1,396.5L805.1,393.6L796.4,390.2L791.4,386.5L790.3,382.4L792.2,378.1L795.9,373.9L799.8,369.8L802.7,365.9L804.2,362L804.7,358.1L804.9,354.3L805.8,350.4L807.8,346.7L811,343L814.6,339.3L817.7,335.7L819.2,331.9L818.9,327.8L817,323.5L814.7,318.9L813.7,314.3L815.4,310.1L820.9,306.5L830.2,303.6L842.5,301.6L856.1,300.1L869.1,298.8L879.9,297L887.5,294.6L892.2,291.2L894.9,286.9L896.8,282.3L899.7,277.6L904.4,273.5L911.5,270.2L920.7,267.9L931.4,266.3L942.5,265.2L953.5,264.1L964,262.8L974,261.3L983.9,259.7L994.1,258.3L1004.6,257.4L1015.6,257.1L1026.7,257.1L1037.7,257.2L1048.2,256.9L1058.1,255.8L1067.9,253.7L1077.6,250.8L1087.9,247.6L1098.7,244.8L1110,243.2L1121.5,243.1L1132.7,244.8L1143.2,247.8L1153,251.6L1162.1,255.2L1171.1,258.1L1180.6,259.7L1190.9,260L1202.3,259.4L1214.4,258.4L1226.7,257.6L1238.6,257.6L1249.6,258.6L1259.5,260.4L1268.6,262.8L1277.2,265.3L1285.8,267.9L1294.6,270.2L1303.5,272.5L1312.1,275L1319.8,277.8L1325.9,281.2L1330.5,285.1L1333.9,289.1L1337.4,293.1L1342,296.5L1348.8,299.3L1358.5,301.5L1370.4,303.2L1383.5,304.9L1395.9,307.1L1405.7,309.9L1411.5,313.5L1412.8,317.8L1410.4,322.5L1405.8,327.3L1401,331.8L1398,336.1L1397.9,339.9L1400.9,343.5L1406.2,347L1412.5,350.5L1418.2,354.2L1422.3,358.1L1424.2,362"/>
+<path d="M1167.7,404.1L1180,404.1M1173.8,397.9L1173.8,410.3"/>
+<path d="M954.1,404.4L972.1,404.4M963.1,395.4L963.1,413.4"/>
+<path d="M1121.9,353.7L1138.3,353.7M1130.1,345.5L1130.1,361.9"/>
+<path d="M1154,323.8L1167.7,323.8M1160.9,316.9L1160.9,330.7"/>
+<path d="M861.1,369.3L881,369.3M871.1,359.3L871.1,379.3"/>
+<path d="M901,408.5L920.8,408.5M910.9,398.7L910.9,418.4"/>
+<path d="M879.3,324.6L896.2,324.6M887.7,316.2L887.7,333.1"/>
+<path d="M944.5,416.1L956.2,416.1M950.3,410.3L950.3,422"/>
+<path d="M1307.7,409L1327,409M1317.4,399.4L1317.4,418.6"/>
+<path d="M1030.6,354.4L1046.4,354.4M1038.5,346.5L1038.5,362.3"/>
+<path d="M944.6,320.3L962.9,320.3M953.8,311.1L953.8,329.4"/>
+<path d="M971.2,413L983.3,413M977.3,406.9L977.3,419"/>
+<path d="M939.8,347.8L953.5,347.8M946.7,340.9L946.7,354.6"/>
+<path d="M1119,401.4L1132.4,401.4M1125.7,394.7L1125.7,408.1"/>
+<ellipse cx="1110" cy="806" rx="300" ry="70"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="70" y="262" text-anchor="start" font-size="24" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE PARTS</text>
+<text x="176" y="330" text-anchor="start" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CHORDS</text>
+<text x="176" y="362" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a slow swell, chord by chord</text>
+<text x="176" y="416" text-anchor="start" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MELODY</text>
+<text x="176" y="448" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">points on a sheet through the trunk</text>
+<text x="176" y="502" text-anchor="start" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BASS</text>
+<text x="176" y="534" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">slower, wider rings</text>
+<text x="176" y="588" text-anchor="start" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HEART</text>
+<text x="176" y="620" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">rings along the ground</text>
+<text x="176" y="674" text-anchor="start" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLAP</text>
+<text x="176" y="706" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a flash</text>
+<text x="176" y="760" text-anchor="start" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HATS</text>
+<text x="176" y="792" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a sparkle</text>
+</g>
+<g class="K K-heart" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="1110" cy="806" rx="112" ry="27"/>
+<ellipse cx="1110" cy="806" rx="196" ry="47"/>
+<path d="M176,598L288,598"/>
+</g>
+<g class="K K-chords" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="1110" cy="806" rx="392" ry="90"/>
+<ellipse cx="1110" cy="806" rx="418" ry="98"/>
+<path d="M176,340L308,340"/>
+</g>
+<g class="K K-melody" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M950,690L1270,690L1270,474L950,474Z"/>
+<line x1="1030" y1="474" x2="1030" y2="690"/>
+<line x1="1110" y1="474" x2="1110" y2="690"/>
+<line x1="1190" y1="474" x2="1190" y2="690"/>
+<line x1="950" y1="636" x2="1270" y2="636"/>
+<line x1="950" y1="582" x2="1270" y2="582"/>
+<line x1="950" y1="528" x2="1270" y2="528"/>
+<path d="M176,426L308,426"/>
+</g>
+<g class="K K-notes" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="960" cy="541.5" r="9"/><circle cx="960" cy="541.5" r="3"/>
+<circle cx="1000" cy="595.5" r="9"/><circle cx="1000" cy="595.5" r="3"/>
+<circle cx="1080" cy="568.5" r="9"/><circle cx="1080" cy="568.5" r="3"/>
+<circle cx="1120" cy="541.5" r="9"/><circle cx="1120" cy="541.5" r="3"/>
+<circle cx="1160" cy="514.5" r="9"/><circle cx="1160" cy="514.5" r="3"/>
+<circle cx="1240" cy="568.5" r="9"/><circle cx="1240" cy="568.5" r="3"/>
+</g>
+<g class="K K-higher" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1304,684L1304,478M1308.1,489.3L1304,478L1299.9,489.3"/>
+<text stroke="none" x="1326" y="544" text-anchor="start" font-size="22" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HIGHER NOTES,</text>
+<text stroke="none" x="1326" y="574" text-anchor="start" font-size="22" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HIGHER UP</text>
+</g>
+</svg>

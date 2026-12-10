@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="fresh" aria-label="The pause: 150 minutes without a publish, then nothing is offered">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="400" cy="452" r="304"/>
+<circle cx="400" cy="452" r="150"/>
+<path d="M70,452L96,452M102,452L106,452M112,452L138,452M144,452L148,452M154,452L180,452M186,452L190,452M196,452L222,452M228,452L232,452M238,452L264,452M270,452L274,452M280,452L306,452M312,452L316,452M322,452L348,452M354,452L358,452M364,452L390,452M396,452L400,452M406,452L432,452M438,452L442,452M448,452L474,452M480,452L484,452M490,452L516,452M522,452L526,452M532,452L558,452M564,452L568,452M574,452L600,452M606,452L610,452M616,452L642,452M648,452L652,452M658,452L684,452M690,452L694,452M700,452L726,452"/>
+<path d="M400,122L400,148M400,154L400,158M400,164L400,190M400,196L400,200M400,206L400,232M400,238L400,242M400,248L400,274M400,280L400,284M400,290L400,316M400,322L400,326M400,332L400,358M400,364L400,368M400,374L400,400M400,406L400,410M400,416L400,442M400,448L400,452M400,458L400,484M400,490L400,494M400,500L400,526M400,532L400,536M400,542L400,568M400,574L400,578M400,584L400,610M400,616L400,620M400,626L400,652M400,658L400,662M400,668L400,694M400,700L400,704M400,710L400,736M400,742L400,746M400,752L400,778"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="400" cy="452" r="270"/>
+<path d="M400,216L400,182"/>
+<path d="M604.4,334L633.8,317"/>
+<path d="M604.4,570L633.8,587"/>
+<path d="M400,688L400,722"/>
+<path d="M195.6,570L166.2,587"/>
+<path d="M195.6,334L166.2,317"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M445,196.9L446.9,186.1"/>
+<path d="M485.5,217.1L492.3,198.3"/>
+<path d="M529.5,227.7L535,218.2"/>
+<path d="M560.7,260.5L573.6,245.2"/>
+<path d="M598.4,285.5L606.8,278.4"/>
+<path d="M643.4,363.4L653.7,359.7"/>
+<path d="M646.2,408.6L665.9,405.1"/>
+<path d="M659,452L670,452"/>
+<path d="M646.2,495.4L665.9,498.9"/>
+<path d="M643.4,540.6L653.7,544.3"/>
+<path d="M598.4,618.5L606.8,625.6"/>
+<path d="M560.7,643.5L573.6,658.8"/>
+<path d="M529.5,676.3L535,685.8"/>
+<path d="M485.5,686.9L492.3,705.7"/>
+<path d="M445,707.1L446.9,717.9"/>
+<path d="M355,707.1L353.1,717.9"/>
+<path d="M314.5,686.9L307.7,705.7"/>
+<path d="M270.5,676.3L265,685.8"/>
+<path d="M239.3,643.5L226.4,658.8"/>
+<path d="M201.6,618.5L193.2,625.6"/>
+<path d="M156.6,540.6L146.3,544.3"/>
+<path d="M153.8,495.4L134.1,498.9"/>
+<path d="M141,452L130,452"/>
+<path d="M153.8,408.6L134.1,405.1"/>
+<path d="M156.6,363.4L146.3,359.7"/>
+<path d="M201.6,285.5L193.2,278.4"/>
+<path d="M239.3,260.5L226.4,245.2"/>
+<path d="M270.5,227.7L265,218.2"/>
+<path d="M314.5,217.1L307.7,198.3"/>
+<path d="M355,196.9L353.1,186.1"/>
+<circle cx="400" cy="452" r="18"/>
+<path d="M382.6,447.5L395.5,434.6M382.2,454.9L402.9,434.2M384,460.2L408.2,436M386.9,464.4L412.4,438.9M390.9,467.5L415.5,442.9M395.9,469.5L417.5,447.9M402.7,469.8L417.8,454.7"/>
+<path d="M219.3,330.1L228.2,317.8"/>
+<path d="M238,306.1L248.6,295.2"/>
+<path d="M259.9,285L271.9,275.6"/>
+<path d="M284.5,267.1L297.7,259.5"/>
+<path d="M311.3,252.8L325.4,247.1"/>
+<path d="M339.9,242.4L354.7,238.8"/>
+<path d="M369.7,236.1L384.8,234.5"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="400" y="126" text-anchor="middle" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="689.3" y="293" text-anchor="middle" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">30</text>
+<text x="689.3" y="627" text-anchor="middle" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">60</text>
+<text x="400" y="794" text-anchor="middle" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">90</text>
+<text x="110.7" y="627" text-anchor="middle" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">120</text>
+<text x="110.7" y="293" text-anchor="middle" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">150</text>
+<text x="400" y="514" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MINUTES SINCE</text>
+<text x="400" y="540" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE LAST PUBLISH</text>
+<text x="400" y="826" text-anchor="middle" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">staleMinutes, 150 by default</text>
+</g>
+<g class="K K-arc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M400,234A218 218 0 1 1 211.2,343"/>
+</g>
+<g class="K K-hand" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M400,452L226.8,352"/>
+<path d="M154,310L176.6,323"/>
+</g>
+<g class="K K-paused" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="150" y="196" text-anchor="middle" font-size="24" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PAUSED</text>
+<text x="150" y="224" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NOTHING OFFERED</text>
+</g>
+</svg>

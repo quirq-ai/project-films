@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="folder" aria-label="One folder per topic: the template and llm-serving">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M480,168L480,194M480,200L480,204M480,210L480,236M480,242L480,246M480,252L480,278M480,284L480,288M480,294L480,320M480,326L480,330M480,336L480,362M480,368L480,372M480,378L480,404M480,410L480,414M480,420L480,446M480,452L480,456M480,462L480,488M480,494L480,498M480,504L480,530M480,536L480,540M480,546L480,572M480,578L480,582M480,588L480,614M480,620L480,624M480,630L480,656M480,662L480,666M480,672L480,698M480,704L480,708M480,714L480,740M480,746L480,750M480,756L480,782M480,788L480,792M480,798L480,824M480,830L480,834M480,840L480,850"/>
+<path d="M520,866L520,875.5M540,866L540,871M560,866L560,871M580,866L580,871M600,866L600,871M620,866L620,875.5M640,866L640,871M660,866L660,871M680,866L680,871M700,866L700,871M720,866L720,875.5M740,866L740,871M760,866L760,871M780,866L780,871M800,866L800,871M820,866L820,875.5M840,866L840,871M860,866L860,871M880,866L880,871M900,866L900,871M920,866L920,875.5M940,866L940,871M960,866L960,871M980,866L980,871M1000,866L1000,871M1020,866L1020,875.5M1040,866L1040,871M1060,866L1060,871M1080,866L1080,871M1100,866L1100,871M1120,866L1120,875.5M1140,866L1140,871M1160,866L1160,871M1180,866L1180,871M1200,866L1200,871M1220,866L1220,875.5M1240,866L1240,871M1260,866L1260,871M1280,866L1280,871M1300,866L1300,871M1320,866L1320,875.5M1340,866L1340,871M1360,866L1360,871M1380,866L1380,871M1400,866L1400,871M1420,866L1420,875.5M1440,866L1440,871M1460,866L1460,871M1480,866L1480,871M1500,866L1500,871M1520,866L1520,875.5"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="544" y1="286" x2="1496" y2="286"/>
+<line x1="544" y1="406" x2="1496" y2="406"/>
+<line x1="544" y1="538" x2="1496" y2="538"/>
+<line x1="544" y1="636" x2="1496" y2="636"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M520,168L520,850L1520,850L1520,168L884,168L850,128L530,128Q520,128 520,138Z"/>
+<path d="M554,552L595.4,552L610,566.6L610,624L554,624ZM595.4,552L595.4,566.6L610,566.6"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M564,582L595,582M564,596L580.4,596"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="546" y="157" text-anchor="start" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">llm-serving/</text>
+<text x="1520" y="154" text-anchor="end" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE TOPIC</text>
+<text x="644" y="582" text-anchor="start" font-size="24" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">package.json</text>
+<text x="644" y="616" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">builds its own pages</text>
+<text x="1060" y="582" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"build": "present build"</text>
+<text x="1060" y="612" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"dev": "present dev"</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M112,170.2L112,318L332,318L332,170.2L211.4,170.2L191.2,150L120,150Q112,150 112,158Z"/>
+<path d="M138,206L160.2,206L168,213.8L168,246L138,246ZM160.2,206L160.2,213.8L168,213.8"/>
+<path d="M182,206L204.2,206L212,213.8L212,246L182,246ZM204.2,206L204.2,213.8L212,213.8"/>
+<path d="M226,206L248.2,206L256,213.8L256,246L226,246ZM248.2,206L248.2,213.8L256,213.8"/>
+<path d="M270,206L292.2,206L300,213.8L300,246L270,246ZM292.2,206L292.2,213.8L300,213.8"/>
+<text x="112" y="352" text-anchor="start" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">_template/</text>
+<path d="M342,232L506,232M493.8,236.5L506,232L493.8,227.5"/>
+<text x="112" y="418" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">scripts/new-topic.sh</text>
+<text x="112" y="448" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">llm-serving</text>
+<text x="112" y="500" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">copies the template,</text>
+<text x="112" y="532" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">fills in {{TOPIC}}, {{DATE}}</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M554,180L595.4,180L610,194.6L610,252L554,252ZM595.4,180L595.4,194.6L610,194.6"/>
+<path d="M564,210L590.7,210M564,224L578.7,224"/>
+<text x="644" y="210" text-anchor="start" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GOAL.md</text>
+<text x="644" y="244" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the questions, and the outputs asked for</text>
+<text x="1100" y="194" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REQUESTED OUTPUTS</text>
+<rect x="1100" y="210" width="24" height="24" rx="4"/>
+<path d="M1105,222L1110,228L1119,216"/>
+<text x="1136" y="229" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">onepager</text>
+<rect x="1300" y="210" width="24" height="24" rx="4"/>
+<text x="1336" y="229" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">slide</text>
+<rect x="1100" y="250" width="24" height="24" rx="4"/>
+<path d="M1105,262L1110,268L1119,256"/>
+<text x="1136" y="269" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">report</text>
+<rect x="1300" y="250" width="24" height="24" rx="4"/>
+<path d="M1305,262L1310,268L1319,256"/>
+<text x="1336" y="269" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M554,300L595.4,300L610,314.6L610,372L554,372ZM595.4,300L595.4,314.6L610,314.6"/>
+<path d="M564,330L592.7,330M564,344L578,344"/>
+<text x="644" y="330" text-anchor="start" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AGENTS.md</text>
+<text x="644" y="364" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the guide for the agent</text>
+<text x="1060" y="314" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HOW TO VERIFY</text>
+<text x="1060" y="348" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Links point at the benchmark repo</text>
+<text x="1060" y="376" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">at a full commit hash, not at main.</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M554,420L595.4,420L610,434.6L610,492L554,492ZM595.4,420L595.4,434.6L610,434.6"/>
+<path d="M564,450L591.1,450M564,464L576.3,464"/>
+<text x="644" y="450" text-anchor="start" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">README.md</text>
+<text x="644" y="484" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">status, findings, published outputs</text>
+<text x="1060" y="430" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EACH FINDING</text>
+<text x="1060" y="460" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">**Finding in one sentence.**</text>
+<text x="1060" y="488" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Source: [title](link).</text>
+<text x="1060" y="516" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Verified: YYYY-MM-DD.</text>
+</g>
+<g class="K K-5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M552,660L552,704L614,704L614,660L582.8,660L576.8,654L560,654Q552,654 552,662Z"/>
+<text x="644" y="680" text-anchor="start" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">output/</text>
+<path d="M644,710.3L644,742L690,742L690,710.3L667.6,710.3L663.3,706L652,706Q644,706 644,714Z"/>
+<path d="M648,725.4L655.4,718M648,733.9L663.9,718M650.4,740L672.4,718M658.9,740L680.9,718M667.4,740L686,721.4M675.9,740L686,729.9M684.3,740L686,738.3"/>
+<text x="702" y="722" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">onepager/</text>
+<text x="702" y="748" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 one-pagers</text>
+<path d="M864,710.3L864,742L910,742L910,710.3L887.6,710.3L883.3,706L872,706Q864,706 864,714Z"/>
+<text x="922" y="722" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">slide/</text>
+<text x="922" y="748" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">README only</text>
+<path d="M1084,710.3L1084,742L1130,742L1130,710.3L1107.6,710.3L1103.3,706L1092,706Q1084,706 1084,714Z"/>
+<path d="M1088,725.4L1095.4,718M1088,733.9L1103.9,718M1090.4,740L1112.4,718M1098.9,740L1120.9,718M1107.4,740L1126,721.4M1115.9,740L1126,729.9M1124.3,740L1126,738.3"/>
+<text x="1142" y="722" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">report/</text>
+<text x="1142" y="748" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 reports</text>
+<path d="M1304,710.3L1304,742L1350,742L1350,710.3L1327.6,710.3L1323.3,706L1312,706Q1304,706 1304,714Z"/>
+<path d="M1308,725.4L1315.4,718M1308,733.9L1323.9,718M1310.4,740L1332.4,718M1318.9,740L1340.9,718M1327.4,740L1346,721.4M1335.9,740L1346,729.9M1344.3,740L1346,738.3"/>
+<text x="1362" y="722" text-anchor="start" font-size="19" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app/</text>
+<text x="1362" y="748" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 app</text>
+<text x="644" y="810" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">only the ticked formats may hold files</text>
+</g>
+</svg>

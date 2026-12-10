@@ -1,0 +1,917 @@
+{
+  "10": {
+    "text": "Steps point into one recording, and no wait runs past a second and a half: forty-one seconds of tests replay in six.",
+    "said": "Steps point into one recording, and no wait runs past a second and a half: forty-one seconds of tests replay in six.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.555,
+    "words": [
+      {
+        "text": "Steps",
+        "start": 0.08,
+        "end": 0.56
+      },
+      {
+        "text": "point",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "into",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "one",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "recording,",
+        "start": 1.36,
+        "end": 2.16
+      },
+      {
+        "text": "and",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "no",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "wait",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "runs",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "past",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "a",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "second",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "and",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "a",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "half:",
+        "start": 4.72,
+        "end": 5.44
+      },
+      {
+        "text": "forty-one",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "seconds",
+        "start": 6.16,
+        "end": 6.56
+      },
+      {
+        "text": "of",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "tests",
+        "start": 6.72,
+        "end": 7.12
+      },
+      {
+        "text": "replay",
+        "start": 7.28,
+        "end": 7.84
+      },
+      {
+        "text": "in",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "text": "six.",
+        "start": 8,
+        "end": 8.32
+      }
+    ],
+    "heard": "Steps point into one recording, and no wait runs past a second and a half. Forty-one seconds of tests replay in six."
+  },
+  "11": {
+    "text": "Around the terminals: twenty-two pages in two sections, qq and xo.",
+    "said": "Around the terminals: twenty-two pages in two sections, Q-Q and ex-oh.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 5.446,
+    "words": [
+      {
+        "text": "Around",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "the",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "terminals:",
+        "start": 0.56,
+        "end": 1.2
+      },
+      {
+        "text": "twenty-two",
+        "start": 1.2,
+        "end": 2.16
+      },
+      {
+        "text": "pages",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "in",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "two",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "sections,",
+        "start": 3.04,
+        "end": 3.52
+      },
+      {
+        "text": "qq",
+        "start": 3.52,
+        "end": 4.48
+      },
+      {
+        "text": "and",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "xo.",
+        "start": 4.64,
+        "end": 5.28
+      }
+    ],
+    "heard": "Around the terminals twenty two pages in two sections QQ and XO."
+  },
+  "12": {
+    "text": "Pick a command, or type one. quirq docs: qq and xo, one command at a time.",
+    "said": "Pick a command, or type one. kwirk docs: Q-Q and ex-oh, one command at a time.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.287,
+    "words": [
+      {
+        "text": "Pick",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "command,",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "or",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "type",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "one.",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "text": "quirq",
+        "start": 2.08,
+        "end": 2.72
+      },
+      {
+        "text": "docs:",
+        "start": 2.72,
+        "end": 3.36
+      },
+      {
+        "text": "qq",
+        "start": 3.36,
+        "end": 4.08
+      },
+      {
+        "text": "and",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "xo,",
+        "start": 4.24,
+        "end": 4.88
+      },
+      {
+        "text": "one",
+        "start": 4.88,
+        "end": 4.96
+      },
+      {
+        "text": "command",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "at",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "a",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "time.",
+        "start": 5.76,
+        "end": 6.08
+      }
+    ],
+    "heard": "Pick a command or type one. Quirk docs. QQ and XO one command at a time."
+  },
+  "01": {
+    "text": "Pick a command, and this terminal plays back what it printed in a real run.",
+    "said": "Pick a command, and this terminal plays back what it printed in a real run.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 4.736,
+    "words": [
+      {
+        "text": "Pick",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "command,",
+        "start": 0.48,
+        "end": 1.12
+      },
+      {
+        "text": "and",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "this",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "terminal",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "plays",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "back",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "what",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "it",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "printed",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "in",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "a",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "real",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "run.",
+        "start": 4.24,
+        "end": 4.64
+      }
+    ],
+    "heard": "Pick a command, and this terminal plays back what it printed in a real run."
+  },
+  "02": {
+    "text": "This is quirq docs: qq and xo, one command at a time.",
+    "said": "This is kwirk docs: Q-Q and ex-oh, one command at a time.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 4.472,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "quirq",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "docs:",
+        "start": 0.8,
+        "end": 1.52
+      },
+      {
+        "text": "qq",
+        "start": 1.52,
+        "end": 2.16
+      },
+      {
+        "text": "and",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "xo,",
+        "start": 2.32,
+        "end": 3.04
+      },
+      {
+        "text": "one",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "command",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "at",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "a",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "time.",
+        "start": 4,
+        "end": 4.32
+      }
+    ],
+    "heard": "This is Quirk Docs. QQ and XO one command at a time."
+  },
+  "04": {
+    "text": "A script ran each recorded command for real in a throwaway account, keeping every line and its timing.",
+    "said": "A script ran each recorded command for real in a throwaway account, keeping every line and its timing.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.189,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "script",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "ran",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "each",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "recorded",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "command",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "for",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "real",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "in",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "a",
+        "start": 3.12,
+        "end": 3.2
+      },
+      {
+        "text": "throwaway",
+        "start": 3.2,
+        "end": 3.92
+      },
+      {
+        "text": "account,",
+        "start": 3.92,
+        "end": 4.8
+      },
+      {
+        "text": "keeping",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "every",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "line",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "and",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "its",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "timing.",
+        "start": 6.48,
+        "end": 7.04
+      }
+    ],
+    "heard": "A script ran each recorded command for real in a throwaway account, keeping every line and its timing."
+  },
+  "05": {
+    "text": "Every command is labelled: sixteen real runs, twenty against a stand-in server, ten written from source.",
+    "said": "Every command is labelled: sixteen real runs, twenty against a stand-in server, ten written from source.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.491,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "command",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "labelled:",
+        "start": 0.96,
+        "end": 1.84
+      },
+      {
+        "text": "sixteen",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "real",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "runs,",
+        "start": 2.96,
+        "end": 3.68
+      },
+      {
+        "text": "twenty",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "against",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "a",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "stand-in",
+        "start": 4.64,
+        "end": 5.28
+      },
+      {
+        "text": "server,",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "ten",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "written",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "from",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "source.",
+        "start": 6.88,
+        "end": 7.36
+      }
+    ],
+    "heard": "Every command is labeled. 16 real runs, 20 against a stand in server, 10 written from source."
+  },
+  "06": {
+    "text": "Or type one. Known commands play back; anything else runs nowhere, and gets a suggestion.",
+    "said": "Or type one. Known commands play back; anything else runs nowhere, and gets a suggestion.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.331,
+    "words": [
+      {
+        "text": "Or",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "type",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "one.",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "Known",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "commands",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "play",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "back;",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "anything",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "else",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "runs",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "nowhere,",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "gets",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "a",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "suggestion.",
+        "start": 5.52,
+        "end": 6.24
+      }
+    ],
+    "heard": "Or type one. Known commands play back, anything else runs nowhere and gets a suggestion."
+  },
+  "07": {
+    "text": "Typing is trimmed and looked up among sixty accepted forms. A miss runs nothing; it only suggests.",
+    "said": "Typing is trimmed and looked up among sixty accepted forms. A miss runs nothing; it only suggests.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.453,
+    "words": [
+      {
+        "text": "Typing",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "trimmed",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "and",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "looked",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "up",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "among",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "sixty",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "accepted",
+        "start": 2.64,
+        "end": 3.36
+      },
+      {
+        "text": "forms.",
+        "start": 3.36,
+        "end": 4.24
+      },
+      {
+        "text": "A",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "miss",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "runs",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "nothing;",
+        "start": 5.44,
+        "end": 6.16
+      },
+      {
+        "text": "it",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "only",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "suggests.",
+        "start": 6.56,
+        "end": 7.28
+      }
+    ],
+    "heard": "Typing is trimmed and looked up among sixty accepted forms. A miss runs nothing, it only suggests."
+  },
+  "09": {
+    "text": "A journey sets five steps, from getting a repo to running it, beside one recorded run. Each replays, then ticks off.",
+    "said": "A journey sets five steps, from getting a repo to running it, beside one recorded run. Each replays, then ticks off.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.507,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "journey",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "sets",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "five",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "steps,",
+        "start": 1.28,
+        "end": 2
+      },
+      {
+        "text": "from",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "getting",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "a",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "repo",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "to",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "running",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "it,",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "beside",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "one",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "recorded",
+        "start": 4.8,
+        "end": 5.52
+      },
+      {
+        "text": "run.",
+        "start": 5.52,
+        "end": 6.24
+      },
+      {
+        "text": "Each",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "replays,",
+        "start": 6.64,
+        "end": 7.44
+      },
+      {
+        "text": "then",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "ticks",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "off.",
+        "start": 8.08,
+        "end": 8.32
+      }
+    ],
+    "heard": "A journey sets five steps, from getting a repo to running it, beside one recorded run. Each replays then ticks off."
+  }
+}

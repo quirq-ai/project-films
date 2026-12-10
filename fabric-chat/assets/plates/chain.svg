@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="chain" aria-label="The chain: blocks 7 to 10, each naming the hash of the one before">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="40" y1="181" x2="1560" y2="181"/>
+<line x1="74" y1="174" x2="74" y2="188"/>
+<line x1="394" y1="174" x2="394" y2="188"/>
+<line x1="460" y1="174" x2="460" y2="188"/>
+<line x1="780" y1="174" x2="780" y2="188"/>
+<line x1="846" y1="174" x2="846" y2="188"/>
+<line x1="1166" y1="174" x2="1166" y2="188"/>
+<line x1="1232" y1="174" x2="1232" y2="188"/>
+<line x1="1552" y1="174" x2="1552" y2="188"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="74" y="196" width="320" height="324" rx="12"/>
+<line x1="74" y1="260" x2="394" y2="260"/>
+<line x1="74" y1="432" x2="394" y2="432"/>
+<rect x="460" y="196" width="320" height="324" rx="12"/>
+<line x1="460" y1="260" x2="780" y2="260"/>
+<line x1="460" y1="432" x2="780" y2="432"/>
+<rect x="846" y="196" width="320" height="324" rx="12"/>
+<line x1="846" y1="260" x2="1166" y2="260"/>
+<line x1="846" y1="432" x2="1166" y2="432"/>
+<rect x="1232" y="196" width="320" height="324" rx="12"/>
+<line x1="1232" y1="260" x2="1552" y2="260"/>
+<line x1="1232" y1="432" x2="1552" y2="432"/>
+<rect x="250" y="664" width="1100" height="74" rx="12"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M98,360L307.8,360M98,378L343.7,378M98,396L226.1,396"/>
+<path d="M484,360L732.8,360M484,378L698.1,378M484,396L588.9,396"/>
+<path d="M870,360L1087.8,360M870,378L1093.7,378M870,396L995.7,396"/>
+<path d="M1256,360L1401.5,360"/>
+<path d="M40,236L40,480"/>
+<path d="M250,670.3L256.3,664M250,680.2L266.2,664M250,690.1L276.1,664M250,700L284,666M250,709.9L284,675.9M250,719.8L284,685.8M250,729.7L284,695.7M251.6,738L284,705.6M261.5,738L284,715.5M271.4,738L284,725.4M281.3,738L284,735.3"/>
+<path d="M1316,670.3L1322.3,664M1316,680.2L1332.2,664M1316,690.1L1342.1,664M1316,700L1350,666M1316,709.9L1350,675.9M1316,719.8L1350,685.8M1316,729.7L1350,695.7M1317.6,738L1350,705.6M1327.5,738L1350,715.5M1337.4,738L1350,725.4M1347.3,738L1350,735.3"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M98,328L382,328"/>
+<path d="M382,328C434,328 420,496 472,496"/>
+<path d="M472,496L656,496"/>
+<circle cx="382" cy="328" r="4"/>
+<circle cx="472" cy="496" r="4"/>
+<path d="M484,328L768,328"/>
+<path d="M768,328C820,328 806,496 858,496"/>
+<path d="M858,496L1042,496"/>
+<circle cx="768" cy="328" r="4"/>
+<circle cx="858" cy="496" r="4"/>
+<path d="M870,328L1154,328"/>
+<path d="M1154,328C1206,328 1192,496 1244,496"/>
+<path d="M1244,496L1428,496"/>
+<circle cx="1154" cy="328" r="4"/>
+<circle cx="1244" cy="496" r="4"/>
+<path d="M86,496L44,496M54.3,492.2L44,496L54.3,499.8"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="74" y="150" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COMMONS · THE NEWEST FOUR OF 11 BLOCKS</text>
+<text x="1552" y="150" text-anchor="end" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BLOCKS TAB, THE SANDBOX</text>
+<text x="98" y="241" text-anchor="start" font-size="25" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BLOCK 7</text>
+<text x="98" y="292" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">hash</text>
+<text x="98" y="318" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">13ccb059…927353</text>
+<text x="370" y="414" text-anchor="end" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">8 transactions</text>
+<text x="98" y="460" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">previous</text>
+<text x="98" y="486" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">block 6's hash</text>
+<text x="484" y="241" text-anchor="start" font-size="25" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BLOCK 8</text>
+<text x="484" y="292" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">hash</text>
+<text x="484" y="318" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">14b780f6…8a7f5b</text>
+<text x="756" y="414" text-anchor="end" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6 transactions</text>
+<text x="484" y="460" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">previous</text>
+<text x="484" y="486" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">13ccb059…927353</text>
+<text x="870" y="241" text-anchor="start" font-size="25" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BLOCK 9</text>
+<text x="870" y="292" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">hash</text>
+<text x="870" y="318" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">268083d7…57e95c</text>
+<text x="1142" y="414" text-anchor="end" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 transactions</text>
+<text x="870" y="460" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">previous</text>
+<text x="870" y="486" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">14b780f6…8a7f5b</text>
+<text x="1256" y="241" text-anchor="start" font-size="25" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BLOCK 10</text>
+<text x="1256" y="292" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">hash</text>
+<text x="1256" y="318" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">c15c819b…63a9b2</text>
+<text x="1528" y="414" text-anchor="end" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 transaction</text>
+<text x="1256" y="460" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">previous</text>
+<text x="1256" y="486" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">268083d7…57e95c</text>
+<text x="800" y="710" text-anchor="middle" font-size="24" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">hash = SHA-256( number · previous hash · data hash )</text>
+<text x="800" y="648" text-anchor="middle" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHAT A BLOCK'S HASH IS MADE OF · server/decode.ts</text>
+</g>
+<g class="K K-alt" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M474,354.8L482.8,346M474,367.6L495.6,346M474,380.3L508.3,346M474,393L521,346M474,405.7L533.7,346M474,418.5L546.5,346M483.2,422L559.2,346M495.9,422L571.9,346M508.7,422L584.7,346M521.4,422L597.4,346M534.1,422L610.1,346M546.8,422L622.8,346M559.6,422L635.6,346M572.3,422L648.3,346M585,422L661,346M597.7,422L673.7,346M610.5,422L686.5,346M623.2,422L699.2,346M635.9,422L711.9,346M648.7,422L724.7,346M661.4,422L737.4,346M674.1,422L750.1,346M686.8,422L762.8,346M699.6,422L766,355.6M712.3,422L766,368.3M725,422L766,381M737.8,422L766,393.8M750.5,422L766,406.5M763.2,422L766,419.2"/>
+<rect x="474" y="346" width="292" height="76" rx="4"/>
+<text x="620" y="570" text-anchor="middle" font-size="20" letter-spacing="5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ALTERED</text>
+<path d="M620,550L620,526M623.4,535.4L620,526L616.6,535.4"/>
+</g>
+<g class="K K-b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M480,310L684,312"/>
+</g>
+<g class="K K-b9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M800,399L826,425M826,399L800,425"/>
+<path d="M866,310L1070,312"/>
+</g>
+<g class="K K-b10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1186,399L1212,425M1212,399L1186,425"/>
+<path d="M1252,310L1456,312"/>
+</g>
+</svg>

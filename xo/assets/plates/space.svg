@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="space" aria-label="A space: a name and up to ten projects at refs, installed side by side">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1380,250L1380,276M1380,282L1380,286M1380,292L1380,318M1380,324L1380,328M1380,334L1380,360M1380,366L1380,370M1380,376L1380,402M1380,408L1380,412M1380,418L1380,444M1380,450L1380,454M1380,460L1380,486M1380,492L1380,496M1380,502L1380,528M1380,534L1380,538M1380,544L1380,560"/>
+<line x1="990" y1="414" x2="990" y2="720"/>
+<path d="M120,842L120,851.5M140,842L140,847M160,842L160,847M180,842L180,847M200,842L200,847M220,842L220,851.5M240,842L240,847M260,842L260,847M280,842L280,847M300,842L300,847M320,842L320,851.5M340,842L340,847M360,842L360,847M380,842L380,847M400,842L400,847M420,842L420,851.5M440,842L440,847M460,842L460,847M480,842L480,847M500,842L500,847M520,842L520,851.5M540,842L540,847M560,842L560,847M580,842L580,847M600,842L600,847M620,842L620,851.5M640,842L640,847M660,842L660,847M680,842L680,847M700,842L700,847M720,842L720,851.5M740,842L740,847"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="120" y="104" width="620" height="724" rx="14"/>
+<line x1="120" y1="248" x2="740" y2="248"/>
+<path d="M942,340.1L942,414L1062,414L1062,340.1L990.5,340.1L980.4,330L950,330Q942,330 942,338Z"/>
+<rect x="1310" y="104" width="140" height="96" rx="10"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="150" y1="296" x2="710" y2="296"/>
+<line x1="1334" y1="104" x2="1334" y2="200"/>
+<circle cx="1376" cy="132" r="7"/>
+<circle cx="1376" cy="176" r="7"/>
+<circle cx="1412" cy="144" r="7"/>
+<path d="M1376,139L1376,169M1412,151Q1412,164 1384,170"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="154" y="140" text-anchor="start" font-size="18" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SPACE</text>
+<text x="706" y="140" text-anchor="end" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">rev 4</text>
+<text x="154" y="282" text-anchor="start" font-size="18" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PROJECTS</text>
+<text x="1080" y="384" text-anchor="start" font-size="24" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">./dev/</text>
+<text x="1380" y="232" text-anchor="middle" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">github.com</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="154" y="228" text-anchor="start" font-size="70" class="display" font-family="Instrument Serif, serif" fill="currentColor">dev</text>
+</g>
+<g class="K K-2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="150" y="306" width="560" height="40" rx="8"/>
+<rect x="150" y="357" width="560" height="40" rx="8"/>
+<rect x="150" y="408" width="560" height="40" rx="8"/>
+<rect x="150" y="459" width="560" height="40" rx="8"/>
+<rect x="150" y="510" width="560" height="40" rx="8"/>
+<rect x="150" y="561" width="560" height="40" rx="8"/>
+<rect x="150" y="612" width="560" height="40" rx="8"/>
+<rect x="150" y="663" width="560" height="40" rx="8"/>
+<rect x="150" y="714" width="560" height="40" rx="8"/>
+<rect x="150" y="765" width="560" height="40" rx="8"/>
+<text x="706" y="282" text-anchor="end" font-size="18" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AT MOST 10</text>
+<text x="172" y="333" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ada/app</text>
+<text x="172" y="384" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ada/api</text>
+<text x="172" y="435" text-anchor="start" font-size="20" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ada/docs</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="436" y="333" text-anchor="start" font-size="20" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">main</text>
+<text x="436" y="384" text-anchor="start" font-size="20" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">v2.1</text>
+<text x="436" y="435" text-anchor="start" font-size="20" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4f9c2e1</text>
+<text x="570" y="333" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a branch</text>
+<text x="570" y="384" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a tag</text>
+<text x="570" y="435" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a commit</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M752,372L930,372M917.8,376.5L930,372L917.8,367.5"/>
+<text x="842" y="352" text-anchor="middle" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo install</text>
+<text x="842" y="404" text-anchor="middle" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">space:dev</text>
+<path d="M990,414L990,720"/>
+<path d="M990,474L1030,474"/>
+<path d="M990,556L1030,556"/>
+<path d="M990,638L1030,638"/>
+<path d="M1040,455.5L1040,496L1104,496L1104,455.5L1066,455.5L1060.5,450L1048,450Q1040,450 1040,458Z"/>
+<path d="M1040,537.5L1040,578L1104,578L1104,537.5L1066,537.5L1060.5,532L1048,532Q1040,532 1040,540Z"/>
+<path d="M1040,619.5L1040,660L1104,660L1104,619.5L1066,619.5L1060.5,614L1048,614Q1040,614 1040,622Z"/>
+<text x="1122" y="481" text-anchor="start" font-size="22" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app/</text>
+<text x="1122" y="563" text-anchor="start" font-size="22" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">api/</text>
+<text x="1122" y="645" text-anchor="start" font-size="22" letter-spacing="0.3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">docs/</text>
+<text x="1206" y="481" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">at main</text>
+<text x="1206" y="563" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">at v2.1</text>
+<text x="1206" y="645" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">at 4f9c2e1</text>
+<path d="M990,720L1030,720"/>
+<path d="M1044,694L1076.6,694L1088,705.4L1088,748L1044,748ZM1076.6,694L1076.6,705.4L1088,705.4"/>
+<text x="1122" y="727" text-anchor="start" font-size="21" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.xo/state.json</text>
+<text x="1122" y="762" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the rev and each ref, as installed</text>
+</g>
+<g class="K K-5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1400,250Q1480,430 1336,520M1344,509.7L1336,520L1348.7,517.3"/>
+<text x="1352" y="300" text-anchor="end" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">cloned over https,</text>
+<text x="1352" y="330" text-anchor="end" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no submodules</text>
+</g>
+</svg>

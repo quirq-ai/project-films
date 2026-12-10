@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="recorder" aria-label="How a run is recorded: the spec, recorder.py and the recording">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="90" y1="168" x2="1510" y2="168"/>
+<path d="M90,168L90,158.5M110,168L110,163M130,168L130,163M150,168L150,163M170,168L170,163M190,168L190,158.5M210,168L210,163M230,168L230,163M250,168L250,163M270,168L270,163M290,168L290,158.5M310,168L310,163M330,168L330,163M350,168L350,163M370,168L370,163M390,168L390,158.5M410,168L410,163M430,168L430,163M450,168L450,163M470,168L470,163M490,168L490,158.5M510,168L510,163M530,168L530,163M550,168L550,163M570,168L570,163M590,168L590,158.5M610,168L610,163M630,168L630,163M650,168L650,163M670,168L670,163M690,168L690,158.5M710,168L710,163M730,168L730,163M750,168L750,163M770,168L770,163M790,168L790,158.5M810,168L810,163M830,168L830,163M850,168L850,163M870,168L870,163M890,168L890,158.5M910,168L910,163M930,168L930,163M950,168L950,163M970,168L970,163M990,168L990,158.5M1010,168L1010,163M1030,168L1030,163M1050,168L1050,163M1070,168L1070,163M1090,168L1090,158.5M1110,168L1110,163M1130,168L1130,163M1150,168L1150,163M1170,168L1170,163M1190,168L1190,158.5M1210,168L1210,163M1230,168L1230,163M1250,168L1250,163M1270,168L1270,163M1290,168L1290,158.5M1310,168L1310,163M1330,168L1330,163M1350,168L1350,163M1370,168L1370,163M1390,168L1390,158.5M1410,168L1410,163M1430,168L1430,163M1450,168L1450,163M1470,168L1470,163M1490,168L1490,158.5M1510,168L1510,163"/>
+<line x1="255" y1="172" x2="255" y2="188"/>
+<line x1="800" y1="172" x2="800" y2="188"/>
+<line x1="1330" y1="172" x2="1330" y2="188"/>
+<line x1="1176" y1="700" x2="1484" y2="700"/>
+<path d="M1176,700L1176,709.5M1206.8,700L1206.8,705M1237.6,700L1237.6,709.5M1268.4,700L1268.4,705M1299.2,700L1299.2,709.5M1330,700L1330,705M1360.8,700L1360.8,709.5M1391.6,700L1391.6,705M1422.4,700L1422.4,709.5M1453.2,700L1453.2,705M1484,700L1484,709.5"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M132,214L325.9,214L394,282.1L394,666L132,666ZM325.9,214L325.9,282.1L394,282.1"/>
+<rect x="566" y="200" width="468" height="560" rx="16"/>
+<line x1="566" y1="244" x2="1034" y2="244"/>
+<rect x="1160" y="200" width="340" height="452" rx="12"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M118,228L118,686L372,686"/>
+<path d="M104,242L104,700L358,700"/>
+<line x1="152" y1="270" x2="340" y2="270"/>
+<circle cx="588" cy="222" r="5"/>
+<circle cx="606" cy="222" r="5"/>
+<circle cx="624" cy="222" r="5"/>
+<line x1="1180" y1="252" x2="1480" y2="252"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1244" y1="363" x2="1325.6" y2="363"/>
+<line x1="1244" y1="425" x2="1325.6" y2="425"/>
+<line x1="1244" y1="487" x2="1315.4" y2="487"/>
+<line x1="1244" y1="549" x2="1325.6" y2="549"/>
+<line x1="1244" y1="611" x2="1325.6" y2="611"/>
+<path d="M1218.1,674L1218.1,700"/>
+<path d="M1228.5,674L1228.5,700"/>
+<path d="M1396,674L1396,700"/>
+<path d="M1462.2,674L1462.2,700"/>
+<path d="M1464.2,674L1464.2,700"/>
+<path d="M1176,687L1464.2,687"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="255" y="140" text-anchor="middle" font-size="22" letter-spacing="5" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE SPEC</text>
+<text x="152" y="252" text-anchor="start" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">home-qq.json</text>
+<text x="255" y="748" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">home-xo.json, first-build.json</text>
+<text x="255" y="782" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 SPECS · 43 STEPS</text>
+<text x="800" y="140" text-anchor="middle" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">recorder.py</text>
+<text x="800" y="229" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">for each step</text>
+<text x="1330" y="140" text-anchor="middle" font-size="22" letter-spacing="5" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE RECORDING</text>
+<text x="1180" y="236" text-anchor="start" font-size="16" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/journeys/home-qq.json</text>
+<text x="1176" y="734" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1237.6" y="734" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="1299.2" y="734" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="1360.8" y="734" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text x="1422.4" y="734" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="1484" y="734" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5 s</text>
+<text x="1330" y="790" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every line, with the seconds before it</text>
+</g>
+<g class="K K-1 t-main" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="152" y="306" text-anchor="start" font-size="18" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">home</text>
+<text stroke="none" x="170" y="340" text-anchor="start" font-size="18" letter-spacing="0" font-weight="400" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/home/qq-demo</text>
+<text stroke="none" x="152" y="374" text-anchor="start" font-size="18" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">steps (18)</text>
+<text stroke="none" x="170" y="408" text-anchor="start" font-size="18" letter-spacing="0" font-weight="400" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">id</text>
+<text stroke="none" x="188" y="442" text-anchor="start" font-size="18" letter-spacing="0" font-weight="400" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">qq-test</text>
+<text stroke="none" x="170" y="476" text-anchor="start" font-size="18" letter-spacing="0" font-weight="400" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cmd</text>
+<text stroke="none" x="188" y="510" text-anchor="start" font-size="15" letter-spacing="0" font-weight="400" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">qq test --toolchain</text>
+<text stroke="none" x="188" y="544" text-anchor="start" font-size="15" letter-spacing="0" font-weight="400" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">node=~/toolchains/node</text>
+<text stroke="none" x="152" y="584" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">…</text>
+<path d="M408,440L548,440M535.8,444.5L548,440L535.8,435.5"/>
+</g>
+<g class="K K-2 t-main" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="598" y="272" width="404" height="150" rx="10"/>
+<path d="M622,314L636,326L622,338"/>
+<text stroke="none" x="650" y="333" text-anchor="start" font-size="22" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">bash -c CMD</text>
+<text stroke="none" x="622" y="384" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">pty.fork(): a real terminal</text>
+<text stroke="none" x="622" y="408" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">each chunk timed as it arrives</text>
+</g>
+<g class="K K-3 t-det" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="598" y="446" width="404" height="290" rx="10"/>
+<text stroke="none" x="622" y="482" text-anchor="start" font-size="19" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HOME=/home/qq-demo</text>
+<text stroke="none" x="622" y="514" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TERM=dumb COLUMNS=96</text>
+<text stroke="none" x="622" y="540" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NO_COLOR=1</text>
+<text stroke="none" x="622" y="584" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dropped:</text>
+<text stroke="none" x="622" y="618" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">*_KEY</text>
+<line x1="619" y1="612" x2="679" y2="612"/>
+<text stroke="none" x="742" y="618" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOKEN</text>
+<line x1="739" y1="612" x2="799" y2="612"/>
+<text stroke="none" x="852" y="618" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SECRET</text>
+<line x1="849" y1="612" x2="919.8" y2="612"/>
+<text stroke="none" x="622" y="650" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PASSWORD</text>
+<line x1="619" y1="644" x2="711.4" y2="644"/>
+<text stroke="none" x="762" y="650" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COOKIE</text>
+<line x1="759" y1="644" x2="829.8" y2="644"/>
+<text stroke="none" x="870" y="650" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">…</text>
+<text stroke="none" x="622" y="700" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">home printed as ~, colours stripped</text>
+</g>
+<g class="K K-4 t-main" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1046,440L1146,440M1133.8,444.5L1146,440L1133.8,435.5"/>
+<rect x="1176" y="274" width="308" height="52" rx="6"/>
+<text stroke="none" x="1190" y="296" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cmd</text>
+<text stroke="none" x="1244" y="319" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">qq test --toolchain …</text>
+<rect x="1176" y="336" width="308" height="52" rx="6"/>
+<text stroke="none" x="1190" y="358" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">out</text>
+<text stroke="none" x="1244" y="381" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PASS … toolchain-check</text>
+<rect x="1176" y="398" width="308" height="52" rx="6"/>
+<text stroke="none" x="1190" y="420" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">out</text>
+<text stroke="none" x="1244" y="443" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PASS … install</text>
+<rect x="1176" y="460" width="308" height="52" rx="6"/>
+<text stroke="none" x="1190" y="482" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">out</text>
+<text stroke="none" x="1244" y="505" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PASS … build</text>
+<rect x="1176" y="522" width="308" height="52" rx="6"/>
+<text stroke="none" x="1190" y="544" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">out</text>
+<text stroke="none" x="1244" y="567" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PASS … typecheck</text>
+<rect x="1176" y="584" width="308" height="52" rx="6"/>
+<text stroke="none" x="1190" y="606" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">end</text>
+<text stroke="none" x="1244" y="629" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">code 0</text>
+</g>
+<g class="K K-acc t-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="1244" y="358" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dt 0.684</text>
+<text stroke="none" x="1244" y="420" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dt 0.168</text>
+<text stroke="none" x="1244" y="482" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dt 2.72</text>
+<text stroke="none" x="1244" y="544" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dt 1.074</text>
+<text stroke="none" x="1244" y="606" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dt 0.032</text>
+</g>
+</svg>

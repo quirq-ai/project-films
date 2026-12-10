@@ -1,0 +1,1052 @@
+{
+  "10": {
+    "text": "Six villagers keep the camp: two sit by the fire, and four wander a navmesh baked around it.",
+    "said": "Six villagers keep the camp: two sit by the fire, and four wander a nav mesh baked around it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 6.406,
+    "words": [
+      {
+        "text": "Six",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "villagers",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "keep",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "camp:",
+        "start": 1.36,
+        "end": 2.08
+      },
+      {
+        "text": "two",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "sit",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "by",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "the",
+        "start": 2.88,
+        "end": 2.96
+      },
+      {
+        "text": "fire,",
+        "start": 2.96,
+        "end": 3.52
+      },
+      {
+        "text": "and",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "four",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "wander",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "a",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "navmesh",
+        "start": 4.72,
+        "end": 5.44
+      },
+      {
+        "text": "baked",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "around",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "it.",
+        "start": 6.16,
+        "end": 6.4
+      }
+    ],
+    "heard": "Six villagers keep the camp, two sit by the fire, and four wander a nav mesh baked around it."
+  },
+  "11": {
+    "text": "Setup is one PowerShell command. It pins every download, checks the SHA-256 of each, and refuses to install on a mismatch.",
+    "said": "Setup is one PowerShell command. It pins every download, checks the shah two five six of each, and refuses to install on a mismatch.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 10.368,
+    "words": [
+      {
+        "text": "Setup",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "one",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "PowerShell",
+        "start": 1.12,
+        "end": 2
+      },
+      {
+        "text": "command.",
+        "start": 2,
+        "end": 2.8
+      },
+      {
+        "text": "It",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "pins",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "every",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "download,",
+        "start": 4.08,
+        "end": 4.96
+      },
+      {
+        "text": "checks",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.44
+      },
+      {
+        "text": "SHA-256",
+        "start": 5.44,
+        "end": 6.88
+      },
+      {
+        "text": "of",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "each,",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "and",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "refuses",
+        "start": 7.84,
+        "end": 8.48
+      },
+      {
+        "text": "to",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "install",
+        "start": 8.72,
+        "end": 9.2
+      },
+      {
+        "text": "on",
+        "start": 9.2,
+        "end": 9.36
+      },
+      {
+        "text": "a",
+        "start": 9.36,
+        "end": 9.52
+      },
+      {
+        "text": "mismatch.",
+        "start": 9.52,
+        "end": 10.24
+      }
+    ],
+    "heard": "Setup is one PowerShell command. It pins every download, checks the Shaw two five six of each, and refuses to install on a mismatch."
+  },
+  "12": {
+    "text": "Find all twelve, and five fireworks go up. Open World: an island to explore, on foot or by truck.",
+    "said": "Find all twelve, and five fireworks go up. Open World: an island to explore, on foot or by truck.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 7.651,
+    "words": [
+      {
+        "text": "Find",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "all",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "twelve,",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "and",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "five",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "fireworks",
+        "start": 1.76,
+        "end": 2.48
+      },
+      {
+        "text": "go",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "up.",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "Open",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "World:",
+        "start": 3.92,
+        "end": 4.64
+      },
+      {
+        "text": "an",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "island",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "text": "to",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "explore,",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "on",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "foot",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "or",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "by",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "truck.",
+        "start": 7.04,
+        "end": 7.44
+      }
+    ],
+    "heard": "Find all twelve and five fireworks go up. Open world. An island to explore on foot or by truck."
+  },
+  "01": {
+    "text": "A column of light stands on the highest summit, one of twelve beacons hidden across this island.",
+    "said": "A column of light stands on the highest summit, one of twelve beacons hidden across this island.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.324,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "column",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "of",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "light",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "stands",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "on",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "the",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "highest",
+        "start": 1.92,
+        "end": 2.48
+      },
+      {
+        "text": "summit,",
+        "start": 2.48,
+        "end": 3.36
+      },
+      {
+        "text": "one",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "of",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "twelve",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "beacons",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "hidden",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "across",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "this",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "island.",
+        "start": 5.68,
+        "end": 6.16
+      }
+    ],
+    "heard": "A column of light stands on the highest summit, one of twelve beacons hidden across this island."
+  },
+  "04": {
+    "text": "One seed grows it all: rolling hills, ridged mountains and a ragged coast, on a map two kilometres a side.",
+    "said": "One seed grows it all: rolling hills, ridged mountains and a ragged coast, on a map two kilometres a side.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.784,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "seed",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "grows",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "it",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "all:",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "rolling",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "hills,",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "ridged",
+        "start": 3.04,
+        "end": 3.68
+      },
+      {
+        "text": "mountains",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "and",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "a",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "ragged",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "coast,",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "on",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "a",
+        "start": 5.84,
+        "end": 5.92
+      },
+      {
+        "text": "map",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "two",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "kilometres",
+        "start": 6.56,
+        "end": 7.26
+      },
+      {
+        "text": "a",
+        "start": 7.26,
+        "end": 7.33
+      },
+      {
+        "text": "side.",
+        "start": 7.33,
+        "end": 7.68
+      }
+    ],
+    "heard": "One seed grows it all, rolling hills, ridged mountains, and a ragged coast, on a map two kilometers aside."
+  },
+  "02": {
+    "text": "This is Open World, an island to explore on foot or in a four-by-four truck, made with Godot.",
+    "said": "This is Open World, an island to explore on foot or in a four-by-four truck, made with Godot.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.028,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "Open",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "World,",
+        "start": 0.96,
+        "end": 1.76
+      },
+      {
+        "text": "an",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "island",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "to",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "explore",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "on",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "foot",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "or",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "in",
+        "start": 4,
+        "end": 4.08
+      },
+      {
+        "text": "a",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "four-by-four",
+        "start": 4.24,
+        "end": 5.2
+      },
+      {
+        "text": "truck,",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "made",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "with",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "Godot.",
+        "start": 6.08,
+        "end": 6.96
+      }
+    ],
+    "heard": "This is open world, an island to explore on foot or in a four by four truck, made with Godot."
+  },
+  "05": {
+    "text": "Three beacons crown the highest summits. Nine more stand on gentle ground, over two hundred and sixty metres apart.",
+    "said": "Three beacons crown the highest summits. Nine more stand on gentle ground, over two hundred and sixty metres apart.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.459,
+    "words": [
+      {
+        "text": "Three",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "beacons",
+        "start": 0.32,
+        "end": 0.96
+      },
+      {
+        "text": "crown",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "highest",
+        "start": 1.6,
+        "end": 2.16
+      },
+      {
+        "text": "summits.",
+        "start": 2.16,
+        "end": 3.2
+      },
+      {
+        "text": "Nine",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "more",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "stand",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "on",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "gentle",
+        "start": 4.64,
+        "end": 5.2
+      },
+      {
+        "text": "ground,",
+        "start": 5.2,
+        "end": 5.92
+      },
+      {
+        "text": "over",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "two",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "hundred",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "and",
+        "start": 6.8,
+        "end": 6.88
+      },
+      {
+        "text": "sixty",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "metres",
+        "start": 7.36,
+        "end": 7.84
+      },
+      {
+        "text": "apart.",
+        "start": 7.84,
+        "end": 8.32
+      }
+    ],
+    "heard": "Three beacons crown the highest summits. Nine more stand on gentle ground, over two hundred and sixty meters apart."
+  },
+  "06": {
+    "text": "Sand rims the shore, grass the flats, bare rock the cliffs, and over eight and a half thousand trees climb the hills.",
+    "said": "Sand rims the shore, grass the flats, bare rock the cliffs, and over eight and a half thousand trees climb the hills.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.149,
+    "words": [
+      {
+        "text": "Sand",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "rims",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "the",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "shore,",
+        "start": 1.12,
+        "end": 1.76
+      },
+      {
+        "text": "grass",
+        "start": 1.76,
+        "end": 2.32
+      },
+      {
+        "text": "the",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "flats,",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "bare",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "rock",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "cliffs,",
+        "start": 4.24,
+        "end": 4.96
+      },
+      {
+        "text": "and",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "over",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "eight",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "and",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "a",
+        "start": 5.84,
+        "end": 5.92
+      },
+      {
+        "text": "half",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "thousand",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "trees",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "climb",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "the",
+        "start": 7.44,
+        "end": 7.52
+      },
+      {
+        "text": "hills.",
+        "start": 7.52,
+        "end": 8.08
+      }
+    ],
+    "heard": "Sand rims the shore, grass the flats, bare rock the cliffs, and over eight and a half thousand trees climb the hills."
+  },
+  "08": {
+    "text": "A whole day turns in twenty-four minutes. After dusk a dim moon rises, and crickets sing inland.",
+    "said": "A whole day turns in twenty-four minutes. After dusk a dim moon rises, and crickets sing inland.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 7.221,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "whole",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "day",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "turns",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "in",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "twenty-four",
+        "start": 1.28,
+        "end": 2
+      },
+      {
+        "text": "minutes.",
+        "start": 2,
+        "end": 2.88
+      },
+      {
+        "text": "After",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "dusk",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "dim",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "moon",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "rises,",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "and",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "crickets",
+        "start": 5.6,
+        "end": 6.24
+      },
+      {
+        "text": "sing",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "inland.",
+        "start": 6.56,
+        "end": 7.12
+      }
+    ],
+    "heard": "A whole day turns in twenty four minutes. After dusk a dim moon rises, and crickets sing inland."
+  },
+  "09": {
+    "text": "In Jolt physics the truck weighs 1,200 kilograms. All four wheels drive, and its steering limit shrinks with speed.",
+    "said": "In Jolt physics the truck weighs 1,200 kilograms. All four wheels drive, and its steering limit shrinks with speed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 9.34,
+    "words": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "Jolt",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "physics",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "truck",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "weighs",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "1,200",
+        "start": 2,
+        "end": 3.28
+      },
+      {
+        "text": "kilograms.",
+        "start": 3.28,
+        "end": 4.72
+      },
+      {
+        "text": "All",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "four",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "wheels",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "drive,",
+        "start": 6,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "its",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "steering",
+        "start": 7.12,
+        "end": 7.68
+      },
+      {
+        "text": "limit",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "shrinks",
+        "start": 8,
+        "end": 8.56
+      },
+      {
+        "text": "with",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "speed.",
+        "start": 8.72,
+        "end": 9.2
+      }
+    ],
+    "heard": "In jolt physics, the truck weighs one thousand two hundred kilograms. All four wheels drive, and its steering limit shrinks with speed."
+  }
+}

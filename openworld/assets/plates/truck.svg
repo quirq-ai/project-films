@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="truck" aria-label="The truck in Jolt: mesh, boxes, wheels, headlights; engine and steering against speed">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="105" y1="520" x2="1440" y2="520"/>
+<line x1="120" y1="522" x2="108" y2="534"/>
+<line x1="153" y1="522" x2="141" y2="534"/>
+<line x1="186" y1="522" x2="174" y2="534"/>
+<line x1="219" y1="522" x2="207" y2="534"/>
+<line x1="252" y1="522" x2="240" y2="534"/>
+<line x1="285" y1="522" x2="273" y2="534"/>
+<line x1="318" y1="522" x2="306" y2="534"/>
+<line x1="351" y1="522" x2="339" y2="534"/>
+<line x1="384" y1="522" x2="372" y2="534"/>
+<line x1="417" y1="522" x2="405" y2="534"/>
+<line x1="450" y1="522" x2="438" y2="534"/>
+<line x1="483" y1="522" x2="471" y2="534"/>
+<line x1="516" y1="522" x2="504" y2="534"/>
+<line x1="549" y1="522" x2="537" y2="534"/>
+<line x1="582" y1="522" x2="570" y2="534"/>
+<line x1="615" y1="522" x2="603" y2="534"/>
+<line x1="648" y1="522" x2="636" y2="534"/>
+<line x1="681" y1="522" x2="669" y2="534"/>
+<line x1="714" y1="522" x2="702" y2="534"/>
+<line x1="747" y1="522" x2="735" y2="534"/>
+<line x1="780" y1="522" x2="768" y2="534"/>
+<line x1="813" y1="522" x2="801" y2="534"/>
+<line x1="846" y1="522" x2="834" y2="534"/>
+<line x1="879" y1="522" x2="867" y2="534"/>
+<line x1="912" y1="522" x2="900" y2="534"/>
+<line x1="945" y1="522" x2="933" y2="534"/>
+<line x1="978" y1="522" x2="966" y2="534"/>
+<line x1="1011" y1="522" x2="999" y2="534"/>
+<line x1="1044" y1="522" x2="1032" y2="534"/>
+<line x1="1077" y1="522" x2="1065" y2="534"/>
+<line x1="1110" y1="522" x2="1098" y2="534"/>
+<line x1="1143" y1="522" x2="1131" y2="534"/>
+<line x1="1176" y1="522" x2="1164" y2="534"/>
+<line x1="1209" y1="522" x2="1197" y2="534"/>
+<line x1="1242" y1="522" x2="1230" y2="534"/>
+<line x1="1275" y1="522" x2="1263" y2="534"/>
+<line x1="1308" y1="522" x2="1296" y2="534"/>
+<line x1="1341" y1="522" x2="1329" y2="534"/>
+<line x1="1374" y1="522" x2="1362" y2="534"/>
+<line x1="1407" y1="522" x2="1395" y2="534"/>
+<rect x="300" y="313.8" width="600" height="112.5"/>
+<rect x="487.5" y="193.8" width="255" height="127.5"/>
+<path d="M456.5,578L787.1,578M778.6,581.1L787.1,578L778.6,574.9M464.9,574.9L456.5,578L464.9,581.1"/>
+<line x1="456.5" y1="454.8" x2="410.8" y2="500.4"/>
+<line x1="922.5" y1="362.5" x2="1249.7" y2="405"/>
+<line x1="760" y1="660" x2="760" y2="900"/>
+<line x1="760" y1="900" x2="1400" y2="900"/>
+<line x1="1400" y1="660" x2="1400" y2="900"/>
+<line x1="760" y1="900" x2="760" y2="908"/>
+<line x1="975.5" y1="900" x2="975.5" y2="908"/>
+<line x1="1191" y1="900" x2="1191" y2="908"/>
+<line x1="1406.5" y1="900" x2="1406.5" y2="908"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M478.8,454.8L764.7,454.8M882.8,389.5L882.8,433M861,389.5L882.8,389.5M904.5,389.5L898.2,389.5M882.8,389.5L898.2,389.5M882.8,389.5L904.5,389.5"/>
+<path d="M861,389.5L904.5,389.5M882.8,433L898.2,433M861,433L882.8,433M904.5,433L898.2,433M904.5,433L882.8,433M861,433L904.5,433"/>
+<path d="M861,433L861,389.5M898.2,433L898.2,389.5M687,346L687,302.5M708.8,302.5L687,302.5M708.8,346L708.8,302.5M708.8,346L687,346"/>
+<path d="M317.3,367.8L317.3,411.3M339,367.8L317.3,367.8M295.5,367.8L301.8,367.8M317.3,367.8L301.8,367.8M317.3,367.8L295.5,367.8M339,367.8L295.5,367.8"/>
+<path d="M317.3,411.3L301.8,411.3M339,411.3L317.3,411.3M295.5,411.3L301.8,411.3M317.3,411.3L295.5,411.3M339,411.3L295.5,411.3M339,411.3L339,367.8"/>
+<path d="M301.8,411.3L301.8,367.8M687,433L550.2,433M702.5,433L687,433M534.9,433L550.2,433M702.5,433L708.8,433M528.5,433L708.8,433"/>
+<path d="M528.5,433L534.9,433M702.5,433L702.5,411.3M702.5,411.3L708.8,411.3M708.8,411.3L708.8,433M702.5,411.3L687,411.3M528.5,433L528.5,411.3"/>
+<path d="M528.5,411.3L534.9,411.3M534.9,411.3L534.9,433M687,411.3L550.2,411.3M534.9,411.3L550.2,411.3M528.5,411.3L708.8,411.3M904.5,389.5L904.5,383.2"/>
+<path d="M882.8,383.2L904.5,383.2M904.5,383.2L904.5,367.8M882.8,367.8L904.5,367.8M904.5,367.8L904.5,352.3M882.8,352.3L904.5,352.3M882.8,346L904.5,346"/>
+<path d="M904.5,352.3L904.5,346M872,384.1L872,379.3M872,379.3L872,367.8M872,356.2L872,367.8M872,351.4L872,356.2M872,356.2L882.8,352.3"/>
+<path d="M872,351.4L882.8,346M872,367.8L882.8,367.8M882.8,389.5L872,384.1M872,379.3L882.8,383.2M513,237.3L513,346M534.8,237.3L534.8,346"/>
+<path d="M513,346L534.8,346M534.8,237.3L513,237.3M513,237.3L513,221.8M534.8,221.8L513,221.8M534.8,237.3L534.8,221.8M513,221.8L513,215.5"/>
+<path d="M534.8,221.8L534.8,215.5M524,226.5L545.7,226.5M545.7,226.5L545.7,220M524,220L545.7,220M545.7,220L545.7,204.7M524,204.7L545.7,204.7"/>
+<path d="M545.7,204.7L545.7,189.3M524,189.3L545.7,189.3M524,183L545.7,183M545.7,189.3L545.7,183M513,216.1L513,204.7M513,193.1L513,204.7"/>
+<path d="M513,188.4L513,193.1M513,193.1L524,189.3M513,188.4L524,183M513,204.7L524,204.7M524,226.5L513,220.9M513,216.1L524,220"/>
+<path d="M339,346L534.8,346M557.1,324.3L686.4,324.3M861,324.3L708.8,324.3M719.1,394.2L708.8,433M719.1,394.2L747.6,365.8M747.6,365.8L786.5,355.3"/>
+<path d="M786.5,355.3L825.2,365.8M825.2,365.8L853.7,394.2M864,433L853.7,394.2M861,324.3L876.5,330.6M882.8,433L864,433M876.5,330.6L882.8,346"/>
+<path d="M882.8,346L882.8,433M534.8,324.3L534.8,433M708.8,433L534.8,433M708.8,324.3L534.8,324.3M703.4,302.5L795.8,302.5M795.8,302.5L826.5,302.5"/>
+<path d="M826.5,302.5L839.3,302.5M703.4,302.5L708.8,324.3M708.8,324.3L795.8,324.3M826.5,324.3L826.5,302.5M795.8,324.3L826.5,324.3M826.5,324.3L839.3,324.3"/>
+<path d="M839.3,324.3L839.3,302.5M556.5,237.3L687,237.3M556.5,237.3L534.8,324.3M557.1,324.3L534.8,324.3M708.8,324.3L687,237.3M686.4,324.3L708.8,324.3"/>
+<path d="M534.8,324.3L534.8,302.5M339,346L339,302.5M534.8,346L534.8,302.5M339,302.5L534.8,302.5M317.3,413.7L323.5,413.7M323.5,302.5L323.5,413.7"/>
+<path d="M317.3,302.5L323.5,302.5M323.5,302.5L339,302.5M339,413.7L323.5,413.7M339,302.5L317.3,302.5M534.8,302.5L317.3,302.5M339,413.7L384.6,413.7"/>
+<path d="M384.6,413.7L389.9,394.2M418.4,365.8L389.9,394.2M457.1,355.3L418.4,365.8M495.9,365.8L457.1,355.3M524.4,394.2L495.9,365.8M534.8,433L524.4,394.2"/>
+<path d="M534.8,302.5L534.8,433M708.8,433L864,433M534.8,433L384.6,413.7"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M435.3,454.8L478.8,454.8M764.7,454.8L808.2,454.8M440.6,471.4L435,476.8M435,476.8L425.9,454.8M433.7,454.8L425.9,454.8M440.6,471.4L433.7,454.8M457.1,389.5L457.1,401.2M457.1,389.5L503.3,408.6"/>
+<path d="M503.3,408.6L494.9,417M457.1,401.2L494.9,417M391.8,454.8L411,501M391.8,454.8L411,408.6M391.8,454.8L403.7,454.8M411,408.6L419.3,417M403.7,454.8L419.3,417M457.1,520L503.3,501"/>
+<path d="M503.3,501L522.3,454.8M411,501L457.1,520M411,408.6L457.1,389.5M419.3,417L457.1,401.2M503.3,408.6L522.3,454.8M479.3,476.8L488.4,454.8M473.7,471.4L479.3,476.8M473.7,471.4L480.6,454.8"/>
+<path d="M480.6,454.8L488.4,454.8M433.7,454.8L440.6,438.1M440.6,438.1L457.1,431.4M440.6,471.4L457.1,478.2M457.1,431.4L473.7,438.1M457.1,478.2L473.7,471.4M480.6,454.8L473.7,438.1M457.1,478.2L457.1,486.1"/>
+<path d="M435,476.8L457.1,486.1M457.1,520L457.1,508.3M457.1,508.3L494.9,492.6M503.3,501L494.9,492.6M457.1,486.1L479.3,476.8M419.3,492.6L403.7,454.8M411,501L419.3,492.6M457.1,508.3L419.3,492.6"/>
+<path d="M479.3,432.7L488.4,454.8M473.7,438.1L479.3,432.7M440.6,438.1L435,432.7M435,432.7L457.1,423.4M457.1,431.4L457.1,423.4M425.9,454.8L435,432.7M494.9,492.6L510.6,454.8M522.3,454.8L510.6,454.8"/>
+<path d="M510.6,454.8L494.9,417M457.1,423.4L479.3,432.7M427.7,484.3L457.1,496.5M457.1,496.5L486.6,484.3M427.7,484.3L415.4,454.8M415.4,454.8L427.7,425.2M427.7,425.2L457.1,413.1M486.6,484.3L498.8,454.8"/>
+<path d="M457.1,413.1L486.6,425.2M486.6,425.2L498.8,454.8M427.7,484.3L435,476.8M457.1,496.5L457.1,486.1M415.4,454.8L425.9,454.8M427.7,425.2L435,432.7M457.1,413.1L457.1,423.4M498.8,454.8L488.4,454.8"/>
+<path d="M486.6,425.2L479.3,432.7M486.6,484.3L479.3,476.8M740.3,408.6L748.7,417M740.3,408.6L786.5,389.5M786.5,389.5L786.5,401.2M748.7,417L786.5,401.2M786.5,520L832.5,501M786.5,520L740.3,501"/>
+<path d="M851.7,454.8L832.5,501M721.2,454.8L732.9,454.8M740.3,408.6L721.2,454.8M732.9,454.8L748.7,417M832.5,408.6L786.5,389.5M832.5,408.6L824.3,417M786.5,401.2L824.3,417M721.2,454.8L740.3,501"/>
+<path d="M769.8,471.4L764.3,476.8M769.8,471.4L786.5,478.2M786.5,478.2L786.5,486.1M764.3,476.8L786.5,486.1M786.5,431.4L769.8,438.1M769.8,438.1L764.3,432.7M764.3,432.7L786.5,423.4M786.5,431.4L786.5,423.4"/>
+<path d="M769.8,471.4L762.9,454.8M762.9,454.8L769.8,438.1M786.5,431.4L803,438.1M786.5,478.2L803,471.4M809.9,454.8L803,438.1M803,471.4L809.9,454.8M839.9,454.8L824.3,417M851.7,454.8L832.5,408.6"/>
+<path d="M851.7,454.8L839.9,454.8M740.3,501L748.7,492.6M786.5,508.3L748.7,492.6M786.5,520L786.5,508.3M832.5,501L824.3,492.6M824.3,492.6L839.9,454.8M808.5,476.8L817.7,454.8M803,471.4L808.5,476.8"/>
+<path d="M809.9,454.8L817.7,454.8M786.5,508.3L824.3,492.6M808.5,432.7L786.5,423.4M803,438.1L808.5,432.7M764.3,476.8L755.1,454.8M762.9,454.8L755.1,454.8M786.5,486.1L808.5,476.8M808.5,432.7L817.7,454.8"/>
+<path d="M755.1,454.8L764.3,432.7M748.7,492.6L732.9,454.8M756.9,484.3L786.5,496.5M786.5,496.5L815.9,484.3M756.9,484.3L744.8,454.8M744.8,454.8L756.9,425.2M756.9,425.2L786.5,413.1M815.9,484.3L828.2,454.8"/>
+<path d="M815.9,425.2L786.5,413.1M815.9,425.2L828.2,454.8M756.9,484.3L764.3,476.8M786.5,496.5L786.5,486.1M744.8,454.8L755.1,454.8M756.9,425.2L764.3,432.7M828.2,454.8L817.7,454.8M815.9,425.2L808.5,432.7"/>
+<path d="M786.5,413.1L786.5,423.4M815.9,484.3L808.5,476.8"/>
+<circle cx="787.1" cy="454.8" r="65.3"/>
+<path d="M779.1,454.8H795.05M787.1,446.8V462.75"/>
+<circle cx="456.5" cy="454.8" r="65.3"/>
+<path d="M448.5,454.8H464.45M456.5,446.8V462.75"/>
+<line x1="922.5" y1="362.5" x2="1222.6" y2="225.2"/>
+<line x1="922.5" y1="362.5" x2="1114.2" y2="520"/>
+<path d="M1222.6,225.2A330 330 0 0 1 1249.7,405"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="621.8" y="608" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2.20 m</text>
+<text x="376.5" y="460.8" text-anchor="end" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">r 0.435 m</text>
+<text x="300" y="269.8" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COLLISION BOXES</text>
+<text x="1267.7" y="397" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HEADLIGHTS</text>
+<text x="1267.7" y="423" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">32° · 80 m</text>
+<text x="760" y="930" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="975.5" y="930" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">40</text>
+<text x="1191" y="930" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">80</text>
+<text x="1406.5" y="930" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">120</text>
+<text x="1400" y="956" text-anchor="end" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">km/h · TOP 33 m/s</text>
+</g>
+<g class="K K-mass t-main" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="600" cy="497.5" r="13"/>
+<path d="M600,484.5A13 13 0 0 1 613,497.5L600,497.5Z"/>
+<path d="M600,510.5A13 13 0 0 1 587,497.5L600,497.5Z"/>
+<line x1="600" y1="510.5" x2="600" y2="544"/>
+<g class="K-lbl" stroke="none"><text x="586" y="554" text-anchor="end" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CENTRE OF MASS 0.15 m UP</text></g>
+</g>
+<g class="K K-drive t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="760" y1="660" x2="1400" y2="900"/>
+<path d="M757.1,508L837.1,508M827.7,511.4L837.1,508L827.7,504.6"/>
+<path d="M426.5,508L506.5,508M497.1,511.4L506.5,508L497.1,504.6"/>
+<g class="K-lbl" stroke="none"><text x="748" y="666" text-anchor="end" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2,400 N</text><text x="748" y="906" text-anchor="end" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text><text x="857" y="882" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">engine force, each wheel</text><text x="817.1" y="584" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ALL FOUR DRIVEN</text></g>
+</g>
+<g class="K K-steer t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="760" y1="670.8" x2="1400" y2="849.6"/>
+<g class="K-lbl" stroke="none"><text x="1412" y="676.8" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">28.6°</text><text x="1412" y="855.6" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6.3°</text><text x="1089.7" y="740.9" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">steering limit</text><text x="817.1" y="560" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FRONT PAIR STEERS</text></g>
+</g>
+</svg>

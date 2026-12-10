@@ -1,0 +1,44 @@
+6.4s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/a0-empty@2x.png
+  mark plane 1 down: 762 ms into the recording
+  mark plane 1 up: 1525 ms into the recording
+  mark plane 2 down: 1638 ms into the recording
+  mark plane 2 up: 2259 ms into the recording
+  mark plane 3 down: 2371 ms into the recording
+  mark plane 3 up: 2675 ms into the recording
+  mark plane 4 down: 2787 ms into the recording
+  mark plane 4 up: 3108 ms into the recording
+  mark plane 5 down: 3220 ms into the recording
+  mark plane 5 up: 3674 ms into the recording
+12.3s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/clip-plane.mp4
+12.9s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/a1-plane@2x.png
+26.7s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/a2-fli@2x.png
+  mark E: 982 ms into the recording
+  mark erase down: 2211 ms into the recording
+  mark erase up: 2775 ms into the recording
+  mark P: 3487 ms into the recording
+  mark Y 1 down: 3822 ms into the recording
+  mark Y 1 up: 4075 ms into the recording
+  mark Y 2 down: 4167 ms into the recording
+  mark Y 2 up: 4406 ms into the recording
+  mark Y 3 down: 4498 ms into the recording
+  mark Y 3 up: 4742 ms into the recording
+  mark T: 5496 ms into the recording
+  mark click: 5653 ms into the recording
+  mark type: 5726 ms into the recording
+  mark typed: 6476 ms into the recording
+  mark add: 6618 ms into the recording
+  mark added: 6635 ms into the recording
+35.6s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/clip-fix.mp4
+36.6s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/a7-note@2x.png
+39.3s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/a8-final@2x.png
+  IndexedDB read -> tools/session/idb-1-before-closing.json
+  browser closed at 39.4s; opening the same profile again
+43.2s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/b1-reopened@2x.png
+  IndexedDB read -> tools/session/idb-2-reopened.json
+  reloaded at 44.8s
+48.5s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/b2-reloaded@2x.png
+49.5s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/e1-menu@2x.png
+  downloaded paper-backup-2026-12-10.json (75213 bytes) -> tools/session/paper-backup.json
+50.8s /Users/surshar/Programming/XO/ClaudeWorkspace/project-films/paper/assets/captures/e2-toast@2x.png
+  IndexedDB read -> tools/session/idb-3-after-export.json
+  12 requests -> tools/session/netlog.json

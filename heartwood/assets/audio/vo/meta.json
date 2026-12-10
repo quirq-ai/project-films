@@ -1,0 +1,1132 @@
+{
+  "10": {
+    "text": "Each part lights the tree its own way. The heart sends rings, the chords swell, and the melody is drawn on a sheet through the trunk, higher notes higher up.",
+    "said": "Each part lights the tree its own way. The heart sends rings, the chords swell, and the melody is drawn on a sheet through the trunk, higher notes higher up.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 10.535,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "part",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "lights",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "tree",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "its",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "own",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "way.",
+        "start": 2.16,
+        "end": 2.72
+      },
+      {
+        "text": "The",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "heart",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "sends",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "rings,",
+        "start": 3.84,
+        "end": 4.56
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "chords",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "swell,",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "and",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.24
+      },
+      {
+        "text": "melody",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "is",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "drawn",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "text": "on",
+        "start": 7.28,
+        "end": 7.36
+      },
+      {
+        "text": "a",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "sheet",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "through",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "the",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "trunk,",
+        "start": 8.32,
+        "end": 8.96
+      },
+      {
+        "text": "higher",
+        "start": 8.96,
+        "end": 9.44
+      },
+      {
+        "text": "notes",
+        "start": 9.44,
+        "end": 9.84
+      },
+      {
+        "text": "higher",
+        "start": 9.84,
+        "end": 10.16
+      },
+      {
+        "text": "up.",
+        "start": 10.16,
+        "end": 10.48
+      }
+    ],
+    "heard": "Each part lights the tree its own way. The heart sends rings, the cords swell, and the melody is drawn on a sheet through the trunk, higher notes higher up."
+  },
+  "11": {
+    "text": "Heartwood. An old tree with a heartbeat, waiting for your song. Open it, and play it something.",
+    "said": "Heartwood. An old tree with a heartbeat, waiting for your song. Open it, and play it something.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.059,
+    "words": [
+      {
+        "text": "Heartwood.",
+        "start": 0.08,
+        "end": 0.96
+      },
+      {
+        "text": "An",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "old",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "tree",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "with",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "a",
+        "start": 1.76,
+        "end": 1.84
+      },
+      {
+        "text": "heartbeat,",
+        "start": 1.84,
+        "end": 2.56
+      },
+      {
+        "text": "waiting",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "for",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "your",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "song.",
+        "start": 3.44,
+        "end": 4.16
+      },
+      {
+        "text": "Open",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "it,",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "play",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "it",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "something.",
+        "start": 5.44,
+        "end": 5.92
+      }
+    ],
+    "heard": "Heartwood, an old tree with a heartbeat waiting for your song. Open it and play it something."
+  },
+  "01": {
+    "text": "This old tree is 5.9 million soft blobs of colour. And it has a heartbeat.",
+    "said": "This old tree is 5.9 million soft blobs of colour. And it has a heartbeat.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.705,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "old",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "tree",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "is",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "5.9",
+        "start": 1.2,
+        "end": 2.16
+      },
+      {
+        "text": "million",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "soft",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "blobs",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "of",
+        "start": 3.6,
+        "end": 3.68
+      },
+      {
+        "text": "colour.",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "And",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "it",
+        "start": 4.56,
+        "end": 4.64
+      },
+      {
+        "text": "has",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "a",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "heartbeat.",
+        "start": 4.96,
+        "end": 5.6
+      }
+    ],
+    "heard": "This old tree is five point nine million soft blobs of color, and it has a heartbeat."
+  },
+  "02": {
+    "text": "This is Heartwood. Play it music, and it pulses. Tap it, and it sings back. Or write it a song of your own.",
+    "said": "This is Heartwood. Play it music, and it pulses. Tap it, and it sings back. Or write it a song of your own.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.291,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "Heartwood.",
+        "start": 0.32,
+        "end": 1.2
+      },
+      {
+        "text": "Play",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "it",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "music,",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "and",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "it",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "pulses.",
+        "start": 2.4,
+        "end": 3.44
+      },
+      {
+        "text": "Tap",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "it,",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "and",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "it",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "sings",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "back.",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "Or",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "write",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "it",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "a",
+        "start": 6.16,
+        "end": 6.24
+      },
+      {
+        "text": "song",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "of",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "your",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "own.",
+        "start": 6.8,
+        "end": 7.2
+      }
+    ],
+    "heard": "This is Heartwood, play it music and it pulses. Tap it and it sings back, or write it a song of your own."
+  },
+  "04": {
+    "text": "Each blob is a Gaussian splat: a soft, see-through smudge with a position, a size, a tilt and a colour. Millions of them, blended, make the tree.",
+    "said": "Each blob is a Gaussian splat: a soft, see-through smudge with a position, a size, a tilt and a colour. Millions of them, blended, make the tree.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 11.005,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "blob",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "text": "Gaussian",
+        "start": 0.8,
+        "end": 1.6
+      },
+      {
+        "text": "splat:",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "soft,",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "see-through",
+        "start": 3.12,
+        "end": 3.84
+      },
+      {
+        "text": "smudge",
+        "start": 3.84,
+        "end": 4.4
+      },
+      {
+        "text": "with",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "a",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "position,",
+        "start": 4.72,
+        "end": 5.52
+      },
+      {
+        "text": "a",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "size,",
+        "start": 5.76,
+        "end": 6.4
+      },
+      {
+        "text": "a",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "tilt",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "and",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "a",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "colour.",
+        "start": 7.44,
+        "end": 8.32
+      },
+      {
+        "text": "Millions",
+        "start": 8.32,
+        "end": 8.96
+      },
+      {
+        "text": "of",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "them,",
+        "start": 9.12,
+        "end": 9.28
+      },
+      {
+        "text": "blended,",
+        "start": 9.44,
+        "end": 10
+      },
+      {
+        "text": "make",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "the",
+        "start": 10.32,
+        "end": 10.48
+      },
+      {
+        "text": "tree.",
+        "start": 10.48,
+        "end": 10.88
+      }
+    ],
+    "heard": "Each blob is a Gaussian splat, a soft see through smudge with a position, a size, a tilt, and a color. Millions of them blended make the tree."
+  },
+  "05": {
+    "text": "On every heartbeat, a ring of light runs out from the trunk. A strong one on the lub, and a softer one on the dub.",
+    "said": "On every heartbeat, a ring of light runs out from the trunk. A strong one on the lub, and a softer one on the dub.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.015,
+    "words": [
+      {
+        "text": "On",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "every",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "heartbeat,",
+        "start": 0.48,
+        "end": 1.36
+      },
+      {
+        "text": "a",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "ring",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "of",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "light",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "runs",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "out",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "from",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "the",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "trunk.",
+        "start": 3.36,
+        "end": 4.24
+      },
+      {
+        "text": "A",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "strong",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "one",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "on",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "lub,",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "and",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "a",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "softer",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "one",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "on",
+        "start": 7.12,
+        "end": 7.2
+      },
+      {
+        "text": "the",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "dub.",
+        "start": 7.44,
+        "end": 8
+      }
+    ],
+    "heard": "On every heartbeat, a ring of light runs out from the trunk, a strong one on the lub and a softer one on the dub."
+  },
+  "06": {
+    "text": "Every beat is timed on the audio clock. As you hear it, a ring sets off, and a shader lifts, swells and lights every splat it passes.",
+    "said": "Every beat is timed on the audio clock. As you hear it, a ring sets off, and a shader lifts, swells and lights every splat it passes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 9.912,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "beat",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "timed",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "on",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "the",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "audio",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "clock.",
+        "start": 2,
+        "end": 2.88
+      },
+      {
+        "text": "As",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "you",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "hear",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "it,",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "a",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "ring",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "text": "sets",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "off,",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "and",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "a",
+        "start": 5.68,
+        "end": 5.76
+      },
+      {
+        "text": "shader",
+        "start": 5.76,
+        "end": 6.4
+      },
+      {
+        "text": "lifts,",
+        "start": 6.4,
+        "end": 7.12
+      },
+      {
+        "text": "swells",
+        "start": 7.12,
+        "end": 7.6
+      },
+      {
+        "text": "and",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "lights",
+        "start": 7.92,
+        "end": 8.32
+      },
+      {
+        "text": "every",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "splat",
+        "start": 8.56,
+        "end": 8.88
+      },
+      {
+        "text": "it",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "passes.",
+        "start": 9.2,
+        "end": 9.6
+      }
+    ],
+    "heard": "Every beat is timed on the audio clock. As you hear it, a ring sets off, and a shader lifts, swells and lights every splat it passes."
+  },
+  "07": {
+    "text": "Tap the tree, and a ripple spreads from that very spot, with a note. The higher you tap, the higher it sings.",
+    "said": "Tap the tree, and a ripple spreads from that very spot, with a note. The higher you tap, the higher it sings.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.312,
+    "words": [
+      {
+        "text": "Tap",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "tree,",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "and",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "a",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "ripple",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "spreads",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "from",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "that",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "very",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "spot,",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "with",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "a",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "note.",
+        "start": 3.76,
+        "end": 4.48
+      },
+      {
+        "text": "The",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "higher",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "you",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "tap,",
+        "start": 5.36,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "higher",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "it",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "sings.",
+        "start": 6.64,
+        "end": 7.2
+      }
+    ],
+    "heard": "Tap the tree, and a ripple spreads from that very spot with a note. The higher you tap, the higher it sings."
+  },
+  "09": {
+    "text": "In the studio, you write the song: six parts, sixteen steps, and every square is in key. Share it as a link.",
+    "said": "In the studio, you write the song: six parts, sixteen steps, and every square is in key. Share it as a link.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.165,
+    "words": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "studio,",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "you",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "write",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "song:",
+        "start": 1.44,
+        "end": 2.16
+      },
+      {
+        "text": "six",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "parts,",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "sixteen",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "steps,",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "and",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "every",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "square",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "is",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "in",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "key.",
+        "start": 5.2,
+        "end": 6
+      },
+      {
+        "text": "Share",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "it",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "as",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "a",
+        "start": 6.64,
+        "end": 6.72
+      },
+      {
+        "text": "link.",
+        "start": 6.72,
+        "end": 7.04
+      }
+    ],
+    "heard": "In the studio, you write the song. Six parts, sixteen steps, and every square is in key. Share it as a link."
+  }
+}

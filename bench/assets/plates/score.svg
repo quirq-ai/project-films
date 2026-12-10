@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="score" aria-label="Against the best">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="80" y1="260" x2="80" y2="440"/>
+<line x1="660" y1="626" x2="1570" y2="626"/>
+<line x1="660" y1="672" x2="1570" y2="672"/>
+<line x1="660" y1="718" x2="1570" y2="718"/>
+<line x1="660" y1="764" x2="1570" y2="764"/>
+<line x1="660" y1="810" x2="1570" y2="810"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="80" y1="300" x2="1480" y2="300"/>
+<line x1="80" y1="400" x2="1480" y2="400"/>
+<circle cx="545.9" cy="300" r="5"/>
+<circle cx="545.9" cy="400" r="5"/>
+<circle cx="818.1" cy="300" r="5"/>
+<circle cx="818.1" cy="400" r="5"/>
+<circle cx="876.3" cy="300" r="5"/>
+<circle cx="876.3" cy="400" r="5"/>
+<circle cx="955.3" cy="300" r="5"/>
+<circle cx="955.3" cy="400" r="5"/>
+<circle cx="1090.9" cy="300" r="5"/>
+<circle cx="1090.9" cy="400" r="5"/>
+<circle cx="1148.5" cy="300" r="5"/>
+<circle cx="1148.5" cy="400" r="5"/>
+<circle cx="1231.4" cy="300" r="5"/>
+<circle cx="1231.4" cy="400" r="5"/>
+<circle cx="1381.8" cy="300" r="5"/>
+<circle cx="1381.8" cy="400" r="5"/>
+<circle cx="1480" cy="300" r="5"/>
+<circle cx="1480" cy="400" r="5"/>
+<line x1="660" y1="566" x2="1570" y2="566"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80,300L80,314M134.9,300L134.9,307M189.8,300L189.8,307M244.6,300L244.6,307M299.5,300L299.5,307M354.4,300L354.4,314M409.3,300L409.3,307M464.2,300L464.2,307M519,300L519,307M573.9,300L573.9,307M628.8,300L628.8,314M683.7,300L683.7,307M738.6,300L738.6,307M793.4,300L793.4,307M848.3,300L848.3,307M903.2,300L903.2,314M958.1,300L958.1,307M1013,300L1013,307M1067.8,300L1067.8,307M1122.7,300L1122.7,307M1177.6,300L1177.6,314M1232.5,300L1232.5,307M1287.4,300L1287.4,307M1342.3,300L1342.3,307M1397.1,300L1397.1,307M1452,300L1452,314"/>
+<path d="M80,400L80,386M150,400L150,395M220,400L220,391M290,400L290,395M360,400L360,391M430,400L430,395M500,400L500,391M570,400L570,395M640,400L640,391M710,400L710,395M780,400L780,386M850,400L850,395M920,400L920,391M990,400L990,395M1060,400L1060,391M1130,400L1130,395M1200,400L1200,391M1270,400L1270,395M1340,400L1340,391M1410,400L1410,395M1480,400L1480,386"/>
+<path d="M545.9,344L545.9,350M545.9,356L545.9,362M545.9,368L545.9,374M545.9,380L545.9,386"/>
+<path d="M818.1,344L818.1,350M818.1,356L818.1,362M818.1,368L818.1,374M818.1,380L818.1,386"/>
+<path d="M876.3,344L876.3,350M876.3,356L876.3,362M876.3,368L876.3,374M876.3,380L876.3,386"/>
+<path d="M955.3,344L955.3,350M955.3,356L955.3,362M955.3,368L955.3,374M955.3,380L955.3,386"/>
+<path d="M1090.9,344L1090.9,350M1090.9,356L1090.9,362M1090.9,368L1090.9,374M1090.9,380L1090.9,386"/>
+<path d="M1148.5,344L1148.5,350M1148.5,356L1148.5,362M1148.5,368L1148.5,374M1148.5,380L1148.5,386"/>
+<path d="M1231.4,344L1231.4,350M1231.4,356L1231.4,362M1231.4,368L1231.4,374M1231.4,380L1231.4,386"/>
+<path d="M1381.8,344L1381.8,350M1381.8,356L1381.8,362M1381.8,368L1381.8,374M1381.8,380L1381.8,386"/>
+<path d="M1480,344L1480,350M1480,356L1480,362M1480,368L1480,374M1480,380L1480,386"/>
+<path d="M545.9,214L545.9,258"/>
+<path d="M1231.4,214L1231.4,258"/>
+<path d="M1480,240L1480,258"/>
+</g>
+<g class="X-ex" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="1231.4" y="474" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">209.8 ÷ 255.1 = 82</text>
+</g>
+<g class="X-best" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1480,300L1480,400"/>
+<circle cx="1480" cy="300" r="15"/>
+<circle cx="1480" cy="400" r="15"/>
+<text stroke="none" x="1498" y="228" text-anchor="end" font-size="15" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE BEST RUN = 100</text>
+</g>
+<g class="X-shift" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1502,400L1572,400M1561.7,403.8L1572,400L1561.7,396.2"/>
+<text stroke="none" x="1570" y="512" text-anchor="end" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a better run moves the 100,</text>
+<text stroke="none" x="1570" y="540" text-anchor="end" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and every other score falls</text>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="80" y="150" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SPEED FOR ONE USER · BALANCED · 10 DEC 2026</text>
+<text x="354.4" y="332" text-anchor="middle" font-size="13" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">50</text>
+<text x="628.8" y="332" text-anchor="middle" font-size="13" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100</text>
+<text x="903.2" y="332" text-anchor="middle" font-size="13" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">150</text>
+<text x="1177.6" y="332" text-anchor="middle" font-size="13" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">200</text>
+<text x="1452" y="332" text-anchor="middle" font-size="13" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">250</text>
+<text x="92" y="278" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOK/S</text>
+<text x="92" y="432" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SCORE</text>
+<text x="545.9" y="278" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">84.9</text>
+<text x="545.9" y="434" text-anchor="middle" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">33</text>
+<text x="818.1" y="278" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">134.5</text>
+<text x="818.1" y="434" text-anchor="middle" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">53</text>
+<text x="876.3" y="278" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">145.1</text>
+<text x="876.3" y="434" text-anchor="middle" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">57</text>
+<text x="955.3" y="278" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">159.5</text>
+<text x="955.3" y="434" text-anchor="middle" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">63</text>
+<text x="1090.9" y="278" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">184.2</text>
+<text x="1090.9" y="434" text-anchor="middle" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">72</text>
+<text x="1148.5" y="278" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">194.7</text>
+<text x="1148.5" y="434" text-anchor="middle" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">76</text>
+<text x="1231.4" y="278" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">209.8</text>
+<text x="1231.4" y="434" text-anchor="middle" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">82</text>
+<text x="1381.8" y="278" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">237.2</text>
+<text x="1381.8" y="434" text-anchor="middle" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">93</text>
+<text x="1480" y="278" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">255.1</text>
+<text x="1480" y="434" text-anchor="middle" font-size="20" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100</text>
+<text x="545.9" y="204" text-anchor="middle" font-size="17" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Qwen3.5-9B</text>
+<text x="1240.4" y="204" text-anchor="end" font-size="17" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Qwen3.6-35B-A3B</text>
+<text x="1498" y="196" text-anchor="end" font-size="17" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">gpt-oss-20b</text>
+<text x="660" y="556" text-anchor="start" font-size="14" letter-spacing="2.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE RULES, WORKED FOR gpt-oss-20b</text>
+<text x="660" y="602" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HIGHER IS BETTER</text>
+<text x="900" y="602" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">value ÷ best</text>
+<text x="1270" y="596" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">255.1 ÷ 255.1 = 100</text>
+<text x="1270" y="616" text-anchor="start" font-size="12" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">speed for one user</text>
+<text x="660" y="648" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LOWER IS BETTER</text>
+<text x="900" y="648" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">best ÷ value</text>
+<text x="1270" y="642" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">15 ms ÷ 25 ms = 60</text>
+<text x="1270" y="662" text-anchor="start" font-size="12" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">first token, one user</text>
+<text x="660" y="694" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COUNTS</text>
+<text x="900" y="694" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">log2(1+value) ÷ log2(1+best)</text>
+<text x="1270" y="688" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">130,816 tokens → 85</text>
+<text x="1270" y="708" text-anchor="start" font-size="12" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">longest prompt</text>
+<text x="660" y="740" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A CATEGORY</text>
+<text x="900" y="740" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the mean of its metrics</text>
+<text x="1270" y="734" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">(100 + 60) ÷ 2 = 80</text>
+<text x="1270" y="754" text-anchor="start" font-size="12" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">responsiveness</text>
+<text x="660" y="786" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OVERALL</text>
+<text x="900" y="786" text-anchor="start" font-size="17" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">weighted mean × success</text>
+<text x="1270" y="780" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">88.2 × 100% = 88</text>
+<text x="1270" y="800" text-anchor="start" font-size="12" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">balanced weights</text>
+</g>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="send" aria-label="Pressing Send: sign, endorse, order, check and commit">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="70" y1="318" x2="1530" y2="318"/>
+<path d="M70,640L70,649.5M90,640L90,645M110,640L110,645M130,640L130,645M150,640L150,645M170,640L170,649.5M190,640L190,645M210,640L210,645M230,640L230,645M250,640L250,645M270,640L270,649.5M290,640L290,645M310,640L310,645M330,640L330,645M350,640L350,645M370,640L370,649.5M390,640L390,645M410,640L410,645M430,640L430,645M450,640L450,645M470,640L470,649.5M490,640L490,645M510,640L510,645M530,640L530,645M550,640L550,645M570,640L570,649.5M590,640L590,645M610,640L610,645M630,640L630,645M650,640L650,645M670,640L670,649.5M690,640L690,645M710,640L710,645M730,640L730,645M750,640L750,645M770,640L770,649.5M790,640L790,645M810,640L810,645M830,640L830,645M850,640L850,645M870,640L870,649.5M890,640L890,645M910,640L910,645M930,640L930,645M950,640L950,645M970,640L970,649.5M990,640L990,645M1010,640L1010,645M1030,640L1030,645M1050,640L1050,645M1070,640L1070,649.5M1090,640L1090,645M1110,640L1110,645M1130,640L1130,645M1150,640L1150,645M1170,640L1170,649.5M1190,640L1190,645M1210,640L1210,645M1230,640L1230,645M1250,640L1250,645M1270,640L1270,649.5M1290,640L1290,645M1310,640L1310,645M1330,640L1330,645M1350,640L1350,645M1370,640L1370,649.5M1390,640L1390,645M1410,640L1410,645M1430,640L1430,645M1450,640L1450,645M1470,640L1470,649.5M1490,640L1490,645M1510,640L1510,645M1530,640L1530,645"/>
+<circle cx="220" cy="318" r="132"/>
+<circle cx="600" cy="318" r="132"/>
+<circle cx="990" cy="318" r="132"/>
+<circle cx="1380" cy="318" r="132"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="1530" y="150" text-anchor="end" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one message, one transaction</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M160,336C172,320 180,348 194,332S214,324 226,336S250,328 264,334"/>
+<circle cx="274" cy="392" r="15"/>
+<circle cx="274" cy="392" r="5"/>
+<path d="M289,392L348,392M328,392L328,406M340,392L340,404"/>
+<text x="220" y="492" text-anchor="middle" font-size="24" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 · SIGN</text>
+<text x="220" y="530" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">with the author's</text>
+<text x="220" y="560" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">own key</text>
+<text x="220" y="600" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CN=alice · AsterMSP</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M360,318L458,318M445.8,322.5L458,318L445.8,313.5"/>
+<rect x="514" y="240" width="120" height="40" rx="6"/>
+<circle cx="528" cy="252" r="2.8"/>
+<text x="576" y="267" text-anchor="middle" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ASTER</text>
+<path d="M656,260L666,270L686,248"/>
+<rect x="514" y="294" width="120" height="40" rx="6"/>
+<circle cx="528" cy="306" r="2.8"/>
+<text x="576" y="321" text-anchor="middle" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BIRCH</text>
+<line x1="656" y1="314" x2="686" y2="314"/>
+<rect x="514" y="348" width="120" height="40" rx="6"/>
+<circle cx="528" cy="360" r="2.8"/>
+<text x="576" y="375" text-anchor="middle" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CEDAR</text>
+<path d="M656,368L666,378L686,356"/>
+<text x="600" y="492" text-anchor="middle" font-size="24" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 · ENDORSE</text>
+<text x="600" y="530" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">peers run the rules;</text>
+<text x="600" y="560" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">more than half must endorse</text>
+<text x="600" y="600" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Aster Labs and Cedar Works</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M740,318L848,318M835.8,322.5L848,318L835.8,313.5"/>
+<rect x="932" y="220" width="26" height="18" rx="2"/>
+<rect x="984" y="210" width="26" height="18" rx="2"/>
+<rect x="1036" y="222" width="26" height="18" rx="2"/>
+<path d="M916,254L1064,254L1006,312L1006,334L974,334L974,312Z"/>
+<rect x="938" y="348" width="104" height="54" rx="6"/>
+<line x1="952" y1="364" x2="1028" y2="364"/>
+<line x1="952" y1="376" x2="1028" y2="376"/>
+<line x1="952" y1="388" x2="1004" y2="388"/>
+<path d="M1010,388.2L1016.2,382M1010,395.3L1023.3,382M1016.3,396L1030.3,382M1023.4,396L1036,383.4M1030.5,396L1036,390.5"/>
+<text x="990" y="492" text-anchor="middle" font-size="24" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 · ORDER</text>
+<text x="990" y="530" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the Raft orderers put</text>
+<text x="990" y="560" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">it in a block</text>
+<text x="990" y="600" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">batch timeout: 1 s</text>
+</g>
+<g class="K K-4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1130,318L1238,318M1225.8,322.5L1238,318L1225.8,313.5"/>
+<rect x="1292" y="270" width="48" height="15" rx="2"/>
+<rect x="1292" y="292" width="48" height="15" rx="2"/>
+<rect x="1292" y="314" width="48" height="15" rx="2"/>
+<rect x="1292" y="336" width="48" height="15" rx="2"/>
+<path d="M1302,374L1312,384L1332,362"/>
+<rect x="1356" y="256" width="48" height="15" rx="2"/>
+<rect x="1356" y="278" width="48" height="15" rx="2"/>
+<rect x="1356" y="300" width="48" height="15" rx="2"/>
+<rect x="1356" y="322" width="48" height="15" rx="2"/>
+<path d="M1366,360L1376,370L1396,348"/>
+<rect x="1420" y="270" width="48" height="15" rx="2"/>
+<rect x="1420" y="292" width="48" height="15" rx="2"/>
+<rect x="1420" y="314" width="48" height="15" rx="2"/>
+<rect x="1420" y="336" width="48" height="15" rx="2"/>
+<path d="M1430,374L1440,384L1460,362"/>
+<text x="1380" y="492" text-anchor="middle" font-size="24" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4 · CHECK AND COMMIT</text>
+<text x="1380" y="530" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every peer checks it, then</text>
+<text x="1380" y="560" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">adds it to its own copy</text>
+<text x="1380" y="600" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VALID</text>
+</g>
+<g class="K K-msg" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="138" y="244" width="164" height="112" rx="9"/>
+<path d="M156,268L270.6,268M156,286L267.8,286M156,304L235.5,304"/>
+</g>
+<g class="K K-t" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110,706L710,706M701.5,709.1L710,706L701.5,702.9M118.5,702.9L110,706L118.5,709.1"/>
+<path d="M880,706L1100,706M1091.5,709.1L1100,706L1091.5,702.9M888.5,702.9L880,706L888.5,709.1"/>
+<path d="M1270,706L1490,706M1481.5,709.1L1490,706L1481.5,702.9M1278.5,702.9L1270,706L1278.5,709.1"/>
+<text x="410" y="690" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ENDORSED IN 9 MS</text>
+<text x="990" y="690" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ORDERED IN 5 MS</text>
+<text x="1380" y="690" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COMMITTED IN 1.03 S</text>
+<text x="800" y="764" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Alice's Friday message, block 10, as the app timed it (not to scale)</text>
+</g>
+</svg>

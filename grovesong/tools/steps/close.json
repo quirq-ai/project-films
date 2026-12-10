@@ -1,0 +1,66 @@
+[
+ {
+  "wait": 9000
+ },
+ {
+  "eval": "localStorage.setItem('grovesong.song.v1', JSON.stringify({ ids: [142, 121, 135, 133, 18], bpm: 96 })), localStorage.getItem('grovesong.song.v1')"
+ },
+ {
+  "reload": true
+ },
+ {
+  "wait": 10000
+ },
+ {
+  "listen": true
+ },
+ {
+  "click": "::-p-text(Begin)"
+ },
+ {
+  "wait": 4500
+ },
+ {
+  "key": "KeyV"
+ },
+ {
+  "wait": 2600
+ },
+ {
+  "wheel": 150,
+  "at": [
+   640,
+   400
+  ]
+ },
+ {
+  "wait": 1500
+ },
+ {
+  "key": "KeyH"
+ },
+ {
+  "wait": 700
+ },
+ {
+  "eval": "window.grovesong.walker.drift = true, window.grovesong.song.steps.map((t) => t.id + ':' + t.note.name + ':' + t.voice.id)"
+ },
+ {
+  "record": "close",
+  "ms": 15000,
+  "during": [
+   {
+    "wait": 800
+   },
+   {
+    "key": "KeyP"
+   }
+  ]
+ },
+ {
+  "key": "KeyP"
+ },
+ {
+  "eval": "[window.grovesong.heard.size, window.grovesong.song.bpm]"
+ }
+]

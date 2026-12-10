@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="sources" aria-label="Where each value comes from: state branches, config on main, the GitHub API, one Signal">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="60" y1="586" x2="1540" y2="586"/>
+<path d="M60,586L60,595.5M80,586L80,591M100,586L100,591M120,586L120,591M140,586L140,591M160,586L160,595.5M180,586L180,591M200,586L200,591M220,586L220,591M240,586L240,591M260,586L260,595.5M280,586L280,591M300,586L300,591M320,586L320,591M340,586L340,591M360,586L360,595.5M380,586L380,591M400,586L400,591M420,586L420,591M440,586L440,591M460,586L460,595.5M480,586L480,591M500,586L500,591M520,586L520,591M540,586L540,591M560,586L560,595.5M580,586L580,591M600,586L600,591M620,586L620,591M640,586L640,591M660,586L660,595.5M680,586L680,591M700,586L700,591M720,586L720,591M740,586L740,591M760,586L760,595.5M780,586L780,591M800,586L800,591M820,586L820,591M840,586L840,591M860,586L860,595.5M880,586L880,591M900,586L900,591M920,586L920,591M940,586L940,591M960,586L960,595.5M980,586L980,591M1000,586L1000,591M1020,586L1020,591M1040,586L1040,591M1060,586L1060,595.5M1080,586L1080,591M1100,586L1100,591M1120,586L1120,591M1140,586L1140,591M1160,586L1160,595.5M1180,586L1180,591M1200,586L1200,591M1220,586L1220,591M1240,586L1240,591M1260,586L1260,595.5M1280,586L1280,591M1300,586L1300,591M1320,586L1320,591M1340,586L1340,591M1360,586L1360,595.5M1380,586L1380,591M1400,586L1400,591M1420,586L1420,591M1440,586L1440,591M1460,586L1460,595.5M1480,586L1480,591M1500,586L1500,591M1520,586L1520,591M1540,586L1540,591"/>
+<path d="M280,586L280,612M280,618L280,622M280,628L280,640"/>
+<path d="M800,586L800,612M800,618L800,622M800,628L800,640"/>
+<path d="M1320,586L1320,612M1320,618L1320,622M1320,628L1320,640"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="60" y="110" width="440" height="452" rx="16"/>
+<rect x="580" y="110" width="440" height="452" rx="16"/>
+<rect x="1100" y="110" width="440" height="452" rx="16"/>
+<rect x="450" y="656" width="700" height="182" rx="16"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150,690L150,802"/>
+<path d="M1210,690L1210,802"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="800" y="80" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">only public data, from the repos that own it</text>
+<text x="800" y="694" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EVERY READ BECOMES ONE SIGNAL</text>
+<text x="170" y="716" text-anchor="start" font-size="30" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">10 s</text>
+<text x="170" y="750" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">per request, whatever the source</text>
+<text x="170" y="790" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">cached 2 to 60 min</text>
+<text x="1230" y="716" text-anchor="start" font-size="30" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2×</text>
+<text x="1230" y="750" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">read more than twice its window</text>
+<text x="1230" y="790" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">ago: stale, never fresh</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M280,142L280,194"/>
+<path d="M280,174Q280,158 306,154"/>
+<circle cx="280" cy="138" r="5"/>
+<circle cx="280" cy="198" r="5"/>
+<circle cx="311" cy="153" r="5"/>
+<text x="280" y="242" text-anchor="middle" font-size="21" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STATE BRANCHES</text>
+<line x1="100" y1="262" x2="460" y2="262"/>
+<circle cx="112" cy="294" r="3"/>
+<text x="126" y="300" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">release: release-state</text>
+<circle cx="112" cy="328" r="3"/>
+<text x="126" y="334" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">gardener: tree-status</text>
+<circle cx="112" cy="362" r="3"/>
+<text x="126" y="368" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">test-pipelines: results</text>
+<circle cx="112" cy="396" r="3"/>
+<text x="126" y="402" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">perf: perf-data</text>
+<text x="280" y="508" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">raw files, no token;</text>
+<text x="280" y="534" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">up to 5 min behind</text>
+<path d="M280,566L280,650M276.6,640.6L280,650L283.4,640.6"/>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M780,140L809.6,140L820,150.4L820,194L780,194ZM809.6,140L809.6,150.4L820,150.4"/>
+<path d="M789,164L811,164M789,174L811,174M789,184L805,184"/>
+<text x="800" y="242" text-anchor="middle" font-size="21" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONFIG ON MAIN</text>
+<line x1="620" y1="262" x2="980" y2="262"/>
+<circle cx="632" cy="294" r="3"/>
+<text x="646" y="300" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">infra-config: repos.toml</text>
+<circle cx="632" cy="328" r="3"/>
+<text x="646" y="334" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">infra-config: channels.toml</text>
+<circle cx="632" cy="362" r="3"/>
+<text x="646" y="368" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">gate: settings/github.toml</text>
+<circle cx="632" cy="396" r="3"/>
+<text x="646" y="402" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">monitoring: config/repos.json</text>
+<text x="800" y="508" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">raw on main, cached 10 min;</text>
+<text x="800" y="534" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">its own repos.json is built in</text>
+<path d="M800,566L800,650M796.6,640.6L800,650L803.4,640.6"/>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1306,142Q1294,142 1294,154L1294,162Q1294,168 1286,168Q1294,168 1294,174L1294,182Q1294,194 1306,194"/>
+<path d="M1334,142Q1346,142 1346,154L1346,162Q1346,168 1354,168Q1346,168 1346,174L1346,182Q1346,194 1334,194"/>
+<circle cx="1313" cy="168" r="2.6"/>
+<circle cx="1327" cy="168" r="2.6"/>
+<text x="1320" y="242" text-anchor="middle" font-size="21" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE GITHUB API</text>
+<line x1="1140" y1="262" x2="1500" y2="262"/>
+<circle cx="1152" cy="294" r="3"/>
+<text x="1166" y="300" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PRs and reviews, one search</text>
+<circle cx="1152" cy="328" r="3"/>
+<text x="1166" y="334" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">check runs, deployments</text>
+<circle cx="1152" cy="362" r="3"/>
+<text x="1166" y="368" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the writers' workflow runs</text>
+<circle cx="1152" cy="396" r="3"/>
+<text x="1166" y="402" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">qq-failure issues</text>
+<circle cx="1152" cy="430" r="3"/>
+<text x="1166" y="436" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the org's repo list</text>
+<text x="1320" y="508" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a read-only token, GET only;</text>
+<text x="1320" y="534" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">target: under 500 calls an hour</text>
+<path d="M1320,566L1320,650M1316.6,640.6L1320,650L1323.4,640.6"/>
+</g>
+<g class="K K-sig" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="482" y="712" width="636" height="104" rx="12"/>
+<text x="800" y="754" text-anchor="middle" font-size="18" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">source · sourceUrl · fetchedAt · maxAge</text>
+<text x="800" y="792" text-anchor="middle" font-size="18" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ok: the value  |  not ok: the reason</text>
+</g>
+</svg>

@@ -1,0 +1,1227 @@
+{
+  "10": {
+    "text": "Nine metrics feed five scores: responsiveness, capacity, long documents, long context, and quality.",
+    "said": "Nine metrics feed five scores: responsiveness, capacity, long documents, long context, and quality.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.181,
+    "words": [
+      {
+        "text": "Nine",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "metrics",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "feed",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "five",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "scores:",
+        "start": 1.68,
+        "end": 2.32
+      },
+      {
+        "text": "responsiveness,",
+        "start": 2.64,
+        "end": 3.92
+      },
+      {
+        "text": "capacity,",
+        "start": 3.92,
+        "end": 4.96
+      },
+      {
+        "text": "long",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "documents,",
+        "start": 5.36,
+        "end": 6.24
+      },
+      {
+        "text": "long",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "context,",
+        "start": 6.64,
+        "end": 7.28
+      },
+      {
+        "text": "and",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "quality.",
+        "start": 7.52,
+        "end": 8.08
+      }
+    ],
+    "heard": "Nine metrics feed five scores responsiveness, capacity, long documents, long context, and quality."
+  },
+  "11": {
+    "text": "Pick a use case, like voice and live chat, and its weights and targets rescore the whole board.",
+    "said": "Pick a use case, like voice and live chat, and its weights and targets rescore the whole board.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.307,
+    "words": [
+      {
+        "text": "Pick",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "use",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "case,",
+        "start": 0.72,
+        "end": 1.36
+      },
+      {
+        "text": "like",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "voice",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "and",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "live",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "chat,",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "text": "and",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "its",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "weights",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "and",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "targets",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "rescore",
+        "start": 4.8,
+        "end": 5.52
+      },
+      {
+        "text": "the",
+        "start": 5.52,
+        "end": 5.6
+      },
+      {
+        "text": "whole",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "board.",
+        "start": 5.76,
+        "end": 6.16
+      }
+    ],
+    "heard": "Pick a use case, like voice and live chat, and its weights and targets rescore the whole board."
+  },
+  "13": {
+    "text": "Coding gets its own test: fifty real GitHub issues, each tackled alone in a terminal, with no network.",
+    "said": "Coding gets its own test: fifty real GitHub issues, each tackled alone in a terminal, with no network.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 7.782,
+    "words": [
+      {
+        "text": "Coding",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "gets",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "its",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "own",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "test:",
+        "start": 1.36,
+        "end": 2.16
+      },
+      {
+        "text": "fifty",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "real",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "GitHub",
+        "start": 3.04,
+        "end": 3.84
+      },
+      {
+        "text": "issues,",
+        "start": 3.84,
+        "end": 4.48
+      },
+      {
+        "text": "each",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "tackled",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "text": "alone",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "in",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "a",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "terminal,",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "with",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "no",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "network.",
+        "start": 7.04,
+        "end": 7.68
+      }
+    ],
+    "heard": "Coding gets its own test. Fifty real GitHub issues, each tackled alone in a terminal with no network."
+  },
+  "14": {
+    "text": "The best so far fixes thirty-five of fifty. For now, coding stays out of the overall score.",
+    "said": "The best so far fixes thirty-five of fifty. For now, coding stays out of the overall score.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 6.939,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "best",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "so",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "far",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "fixes",
+        "start": 0.96,
+        "end": 1.6
+      },
+      {
+        "text": "thirty-five",
+        "start": 1.6,
+        "end": 2.24
+      },
+      {
+        "text": "of",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "fifty.",
+        "start": 2.48,
+        "end": 3.44
+      },
+      {
+        "text": "For",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "now,",
+        "start": 3.76,
+        "end": 4.32
+      },
+      {
+        "text": "coding",
+        "start": 4.32,
+        "end": 5.04
+      },
+      {
+        "text": "stays",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "out",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "of",
+        "start": 5.6,
+        "end": 5.68
+      },
+      {
+        "text": "the",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "overall",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "score.",
+        "start": 6.32,
+        "end": 6.8
+      }
+    ],
+    "heard": "The best so far fixes thirty five of fifty. For now, coding stays out of the overall score."
+  },
+  "15": {
+    "text": "Every run is kept in the repo, never overwritten. The newest, from the ninth of December, made it eleven.",
+    "said": "Every run is kept in the repo, never overwritten. The newest, from the ninth of December, made it eleven.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 7.199,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "run",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "kept",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "in",
+        "start": 1.12,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "repo,",
+        "start": 1.36,
+        "end": 2.16
+      },
+      {
+        "text": "never",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "overwritten.",
+        "start": 2.56,
+        "end": 3.76
+      },
+      {
+        "text": "The",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "newest,",
+        "start": 4,
+        "end": 4.72
+      },
+      {
+        "text": "from",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "the",
+        "start": 4.96,
+        "end": 5.04
+      },
+      {
+        "text": "ninth",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "of",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "December,",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "made",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "it",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "eleven.",
+        "start": 6.48,
+        "end": 6.88
+      }
+    ],
+    "heard": "Every run is kept in the repo, never overwritten. The newest, from the ninth of December, made it eleven."
+  },
+  "16": {
+    "text": "One graphics card, every run on the record. Pick your job, and see which model serves it best.",
+    "said": "One graphics card, every run on the record. Pick your job, and see which model serves it best.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 6.75,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "graphics",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "card,",
+        "start": 0.96,
+        "end": 1.52
+      },
+      {
+        "text": "every",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "run",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "on",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "the",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "record.",
+        "start": 2.48,
+        "end": 3.36
+      },
+      {
+        "text": "Pick",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "your",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "job,",
+        "start": 4,
+        "end": 4.4
+      },
+      {
+        "text": "and",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "see",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "which",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "model",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "serves",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "it",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "best.",
+        "start": 6.32,
+        "end": 6.72
+      }
+    ],
+    "heard": "One graphics card, every run on the record. Pick your job and see which model serves it best."
+  },
+  "01": {
+    "text": "Nine open models. One graphics card. Which of them serves people best?",
+    "said": "Nine open models. One graphics card. Which of them serves people best?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.354,
+    "words": [
+      {
+        "text": "Nine",
+        "start": 0.08,
+        "end": 0.56
+      },
+      {
+        "text": "open",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "models.",
+        "start": 0.96,
+        "end": 1.76
+      },
+      {
+        "text": "One",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "graphics",
+        "start": 2.08,
+        "end": 2.72
+      },
+      {
+        "text": "card.",
+        "start": 2.72,
+        "end": 3.36
+      },
+      {
+        "text": "Which",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "of",
+        "start": 3.68,
+        "end": 3.76
+      },
+      {
+        "text": "them",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "serves",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "people",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "best?",
+        "start": 4.72,
+        "end": 5.12
+      }
+    ],
+    "heard": "Nine open models, one graphics card. Which of them serves people best?"
+  },
+  "02": {
+    "text": "This is quirq bench: every model tested the same way, on the same machine, and ranked for your job.",
+    "said": "This is kwirk bench: every model tested the same way, on the same machine, and ranked for your job.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.848,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "quirq",
+        "start": 0.4,
+        "end": 0.982
+      },
+      {
+        "text": "bench:",
+        "start": 0.982,
+        "end": 1.68
+      },
+      {
+        "text": "every",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "model",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "tested",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "the",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "same",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "way,",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "on",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "the",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "same",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "machine,",
+        "start": 4.48,
+        "end": 5.2
+      },
+      {
+        "text": "and",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "ranked",
+        "start": 5.44,
+        "end": 5.92
+      },
+      {
+        "text": "for",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "your",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "job.",
+        "start": 6.24,
+        "end": 6.64
+      }
+    ],
+    "heard": "This is quirkbench. Every model tested the same way, on the same machine, and ranked for your job."
+  },
+  "04": {
+    "text": "Each model is served by vLLM on that one card, while a benchmark client times every request.",
+    "said": "Each model is served by V-L-L-M on that one card, while a benchmark client times every request.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.081,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "model",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "served",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "by",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "vLLM",
+        "start": 1.52,
+        "end": 2.56
+      },
+      {
+        "text": "on",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "that",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "one",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "card,",
+        "start": 3.2,
+        "end": 3.92
+      },
+      {
+        "text": "while",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "a",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "benchmark",
+        "start": 4.32,
+        "end": 5.04
+      },
+      {
+        "text": "client",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "times",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "every",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "request.",
+        "start": 6.4,
+        "end": 6.96
+      }
+    ],
+    "heard": "Each model is served by VLLM on that one card, while a benchmark client times every request."
+  },
+  "05": {
+    "text": "Three tests: up to two thousand and forty-eight users at once, prompts up to a million tokens, and long documents.",
+    "said": "Three tests: up to two thousand and forty-eight users at once, prompts up to a million tokens, and long documents.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.361,
+    "words": [
+      {
+        "text": "Three",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "tests:",
+        "start": 0.48,
+        "end": 1.36
+      },
+      {
+        "text": "up",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "to",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "two",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "thousand",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "and",
+        "start": 2.56,
+        "end": 2.64
+      },
+      {
+        "text": "forty-eight",
+        "start": 2.64,
+        "end": 3.44
+      },
+      {
+        "text": "users",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "at",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "once,",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "prompts",
+        "start": 4.72,
+        "end": 5.36
+      },
+      {
+        "text": "up",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "to",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "a",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "million",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "tokens,",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "and",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "long",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "documents.",
+        "start": 7.52,
+        "end": 8.24
+      }
+    ],
+    "heard": "Three tests, up to two thousand and forty eight users at once, prompts up to a million tokens and long documents."
+  },
+  "06": {
+    "text": "As the crowd grows, each person's answer slows, while the server's total output climbs.",
+    "said": "As the crowd grows, each person's answer slows, while the server's total output climbs.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.372,
+    "words": [
+      {
+        "text": "As",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "crowd",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "grows,",
+        "start": 0.8,
+        "end": 1.6
+      },
+      {
+        "text": "each",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "person's",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "answer",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "slows,",
+        "start": 2.88,
+        "end": 3.76
+      },
+      {
+        "text": "while",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "server's",
+        "start": 4.24,
+        "end": 4.88
+      },
+      {
+        "text": "total",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "output",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "climbs.",
+        "start": 5.6,
+        "end": 6.24
+      }
+    ],
+    "heard": "As the crowd grows, each person's answer slows, while the server's total output climbs."
+  },
+  "07": {
+    "text": "Knowledge too: the same two thousand MMLU-Pro questions for every model, and every answer kept.",
+    "said": "Knowledge too: the same two thousand M M L U Pro questions for every model, and every answer kept.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.739,
+    "words": [
+      {
+        "text": "Knowledge",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "too:",
+        "start": 0.72,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "same",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "two",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "thousand",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "MMLU-Pro",
+        "start": 2.88,
+        "end": 4.4
+      },
+      {
+        "text": "questions",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "for",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "every",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "model,",
+        "start": 5.52,
+        "end": 6.16
+      },
+      {
+        "text": "and",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "every",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "answer",
+        "start": 6.64,
+        "end": 7.12
+      },
+      {
+        "text": "kept.",
+        "start": 7.12,
+        "end": 7.6
+      }
+    ],
+    "heard": "Knowledge too. The same two thousand M M L U pro questions for every model, and every answer kept."
+  },
+  "09": {
+    "text": "Each metric is measured against the best run, which gets a hundred. So a better run lowers everyone else.",
+    "said": "Each metric is measured against the best run, which gets a hundred. So a better run lowers everyone else.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.339,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "metric",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "is",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "measured",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "against",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "best",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "run,",
+        "start": 2.56,
+        "end": 3.12
+      },
+      {
+        "text": "which",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "gets",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "a",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "hundred.",
+        "start": 3.92,
+        "end": 4.8
+      },
+      {
+        "text": "So",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "a",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "better",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "run",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "lowers",
+        "start": 5.92,
+        "end": 6.48
+      },
+      {
+        "text": "everyone",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "else.",
+        "start": 6.8,
+        "end": 7.12
+      }
+    ],
+    "heard": "Each metric is measured against the best run, which gets a hundred. So a better run lowers everyone else."
+  }
+}

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="fights" aria-label="Soldiers surround a hero and archers halt to shoot">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="450" cy="520" r="120"/>
+<circle cx="450" cy="520" r="180"/>
+<circle cx="450" cy="520" r="300"/>
+<path d="M120,520L146,520M152,520L156,520M162,520L188,520M194,520L198,520M204,520L230,520M236,520L240,520M246,520L272,520M278,520L282,520M288,520L314,520M320,520L324,520M330,520L356,520M362,520L366,520M372,520L398,520M404,520L408,520M414,520L440,520M446,520L450,520M456,520L482,520M488,520L492,520M498,520L524,520M530,520L534,520M540,520L566,520M572,520L576,520M582,520L608,520M614,520L618,520M624,520L650,520M656,520L660,520M666,520L692,520M698,520L702,520M708,520L734,520M740,520L744,520M750,520L776,520"/>
+<path d="M450,190L450,216M450,222L450,226M450,232L450,258M450,264L450,268M450,274L450,300M450,306L450,310M450,316L450,342M450,348L450,352M450,358L450,384M450,390L450,394M450,400L450,426M450,432L450,436M450,442L450,468M450,474L450,478M450,484L450,510M450,516L450,520M450,526L450,552M450,558L450,562M450,568L450,594M450,600L450,604M450,610L450,636M450,642L450,646M450,652L450,678M450,684L450,688M450,694L450,720M450,726L450,730M450,736L450,762M450,768L450,772M450,778L450,804M450,810L450,814M450,820L450,846"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="450" cy="520" r="9"/>
+<circle cx="450" cy="520" r="3"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="752.5" cy="120" r="3.2"/>
+<circle cx="774.7" cy="137.2" r="3.2"/>
+<circle cx="747.5" cy="154.3" r="3.2"/>
+<circle cx="743.2" cy="171.5" r="3.2"/>
+<circle cx="764.5" cy="188.7" r="3.2"/>
+<circle cx="776.7" cy="205.9" r="3.2"/>
+<circle cx="758.5" cy="223" r="3.2"/>
+<circle cx="740.6" cy="240.2" r="3.2"/>
+<circle cx="779" cy="257.4" r="3.2"/>
+<circle cx="773.6" cy="274.6" r="3.2"/>
+<circle cx="741.5" cy="291.7" r="3.2"/>
+<circle cx="766.4" cy="308.9" r="3.2"/>
+<circle cx="779.4" cy="326.1" r="3.2"/>
+<circle cx="752.7" cy="343.3" r="3.2"/>
+<circle cx="752.8" cy="360.4" r="3.2"/>
+<circle cx="772" cy="377.6" r="3.2"/>
+<circle cx="778.6" cy="394.8" r="3.2"/>
+<circle cx="759.2" cy="412" r="3.2"/>
+<circle cx="746.4" cy="429.1" r="3.2"/>
+<circle cx="770.2" cy="446.3" r="3.2"/>
+<circle cx="768.7" cy="463.5" r="3.2"/>
+<circle cx="772.8" cy="515" r="3.2"/>
+<circle cx="758.3" cy="566.5" r="3.2"/>
+<circle cx="779.5" cy="583.7" r="3.2"/>
+<circle cx="750.8" cy="600.9" r="3.2"/>
+<circle cx="748.8" cy="618" r="3.2"/>
+<circle cx="774.8" cy="635.2" r="3.2"/>
+<circle cx="769.3" cy="652.4" r="3.2"/>
+<circle cx="753.2" cy="669.6" r="3.2"/>
+<circle cx="760.5" cy="686.7" r="3.2"/>
+<circle cx="769.9" cy="703.9" r="3.2"/>
+<circle cx="761.2" cy="721.1" r="3.2"/>
+<circle cx="746.5" cy="738.3" r="3.2"/>
+<circle cx="764.8" cy="755.4" r="3.2"/>
+<circle cx="767.1" cy="772.6" r="3.2"/>
+<circle cx="760.2" cy="789.8" r="3.2"/>
+<circle cx="736.8" cy="807" r="3.2"/>
+<circle cx="774.8" cy="824.1" r="3.2"/>
+<circle cx="765.1" cy="841.3" r="3.2"/>
+<circle cx="757.3" cy="858.5" r="3.2"/>
+<circle cx="760.6" cy="875.7" r="3.2"/>
+<circle cx="782.7" cy="892.8" r="3.2"/>
+<line x1="1000" y1="750" x2="1336" y2="750"/>
+<line x1="1000" y1="743" x2="1000" y2="757"/>
+<line x1="1084" y1="743" x2="1084" y2="757"/>
+<line x1="1168" y1="743" x2="1168" y2="757"/>
+<line x1="1252" y1="743" x2="1252" y2="757"/>
+<line x1="1336" y1="743" x2="1336" y2="757"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="557.7" y="597.7" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">12 m</text>
+<text x="606.5" y="632.6" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">18 m</text>
+<text x="704.2" y="702.3" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">30 m</text>
+<text x="480" y="580" text-anchor="start" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A HERO</text>
+<text x="745" y="884" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE REST MARCH ON</text>
+<text x="1000" y="784" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1084" y="784" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.2</text>
+<text x="1168" y="784" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.4</text>
+<text x="1252" y="784" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.6</text>
+<text x="1336" y="784" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.8</text>
+<text x="1358" y="756" text-anchor="start" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SECONDS</text>
+<text x="1000" y="858" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RINGS TO SCALE, 10 px A METRE;</text>
+<text x="1000" y="884" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SOLDIERS PLACED SCHEMATICALLY</text>
+</g>
+<g class="K K-surround t-acc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="475.5" cy="514.8" r="4.2"/>
+<line x1="475.5" y1="514.8" x2="462.2" y2="517.5"/>
+<circle cx="469.5" cy="502.8" r="4.2"/>
+<line x1="469.5" y1="502.8" x2="459.3" y2="511.8"/>
+<circle cx="458.3" cy="495.3" r="4.2"/>
+<line x1="458.3" y1="495.3" x2="453.9" y2="508.2"/>
+<circle cx="444.8" cy="494.5" r="4.2"/>
+<line x1="444.8" y1="494.5" x2="447.5" y2="507.8"/>
+<circle cx="432.8" cy="500.5" r="4.2"/>
+<line x1="432.8" y1="500.5" x2="441.8" y2="510.7"/>
+<circle cx="425.3" cy="511.7" r="4.2"/>
+<line x1="425.3" y1="511.7" x2="438.2" y2="516.1"/>
+<circle cx="424.5" cy="525.2" r="4.2"/>
+<line x1="424.5" y1="525.2" x2="437.8" y2="522.5"/>
+<circle cx="430.5" cy="537.2" r="4.2"/>
+<line x1="430.5" y1="537.2" x2="440.7" y2="528.2"/>
+<circle cx="441.7" cy="544.7" r="4.2"/>
+<line x1="441.7" y1="544.7" x2="446.1" y2="531.8"/>
+<circle cx="455.2" cy="545.5" r="4.2"/>
+<line x1="455.2" y1="545.5" x2="452.5" y2="532.2"/>
+<circle cx="467.2" cy="539.5" r="4.2"/>
+<line x1="467.2" y1="539.5" x2="458.2" y2="529.3"/>
+<circle cx="474.7" cy="528.3" r="4.2"/>
+<line x1="474.7" y1="528.3" x2="461.8" y2="523.9"/>
+<circle cx="361.9" cy="454.2" r="4.2"/>
+<path d="M369.4,459.8L424.4,500.8M415.7,498.3L424.4,500.8L419.4,493.3"/>
+<circle cx="349" cy="563.7" r="4.2"/>
+<path d="M357.6,560L420.6,532.7M414.1,538.9L420.6,532.7L411.6,533.2"/>
+<circle cx="416.2" cy="624.7" r="4.2"/>
+<path d="M419.1,615.8L440.2,550.5M440.5,559.4L440.2,550.5L434.6,557.5"/>
+<g class="K-lbl" stroke="none"><text x="150" y="750" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">up to 12 close in,</text><text x="150" y="782" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">nearest first</text></g>
+</g>
+<g class="K K-spear t-main" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1000,230L1176.4,230"/>
+<line x1="1176.4" y1="220" x2="1176.4" y2="240"/>
+<line x1="1000" y1="220" x2="1000" y2="240"/>
+<path d="M1176.4,230L1226.8,230"/>
+<line x1="1226.8" y1="220" x2="1226.8" y2="240"/>
+<path d="M1226.8,230L1361.2,230"/>
+<line x1="1361.2" y1="220" x2="1361.2" y2="240"/>
+<path d="M1000,400L1126,400"/>
+<line x1="1126" y1="390" x2="1126" y2="410"/>
+<line x1="1000" y1="390" x2="1000" y2="410"/>
+<path d="M1126,400L1168,400"/>
+<line x1="1168" y1="390" x2="1168" y2="410"/>
+<path d="M1168,400L1294,400"/>
+<line x1="1294" y1="390" x2="1294" y2="410"/>
+<g class="K-lbl" stroke="none"><text x="1000" y="200" text-anchor="start" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SPEAR</text><text x="1088.2" y="264" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WIND-UP 0.42</text><text x="1201.6" y="290" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.12</text><text x="1294" y="264" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RECOVER 0.32</text><text x="1000" y="370" text-anchor="start" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LANCE, ON HORSEBACK</text><text x="1063" y="434" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WIND-UP 0.3</text><text x="1147" y="460" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.1</text><text x="1231" y="434" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.3</text></g>
+</g>
+<g class="K K-halt t-acc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="621" cy="280.9" r="4.2"/>
+<path d="M611.9,278.1Q615.2,289 626.6,288.5"/>
+<path d="M621,280.9Q517.2,355.2 462.1,509.6"/>
+<circle cx="570.1" cy="251.6" r="4.2"/>
+<path d="M560.7,250.7Q566,260.8 577.1,258.1"/>
+<circle cx="514.4" cy="233.1" r="4.2"/>
+<path d="M504.9,234.1Q512.2,242.9 522.5,238"/>
+<path d="M514.4,233.1Q454.7,328.8 453.5,504.4"/>
+<circle cx="456.1" cy="226.1" r="4.2"/>
+<path d="M447.1,228.9Q455.9,236.1 465,229.3"/>
+<circle cx="397.6" cy="230.7" r="4.2"/>
+<path d="M389.3,235.3Q399.4,240.5 407,232.1"/>
+<path d="M397.6,230.7Q392.4,327.6 446.3,504.4"/>
+<circle cx="341.2" cy="246.9" r="4.2"/>
+<path d="M333.9,253Q344.9,256.2 350.6,246.3"/>
+<circle cx="289.1" cy="274" r="4.2"/>
+<path d="M283.2,281.4Q294.6,282.3 298.3,271.5"/>
+<path d="M289.1,274Q342.6,349.2 446.4,504.4"/>
+<g class="K-lbl" stroke="none"><text x="300" y="132" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">7 archers halt at 30 m</text></g>
+</g>
+<g class="K K-bow t-main" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1000,570L1294,570"/>
+<line x1="1294" y1="560" x2="1294" y2="580"/>
+<line x1="1000" y1="560" x2="1000" y2="580"/>
+<g class="K-lbl" stroke="none"><text x="1000" y="540" text-anchor="start" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BOW, AT 30 m</text><text x="1147" y="604" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DRAW 0.7</text><text x="1000" y="662" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">loosed at where he stands, 30 m/s</text></g>
+</g>
+</svg>

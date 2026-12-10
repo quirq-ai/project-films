@@ -1,0 +1,1102 @@
+{
+  "10": {
+    "text": "One command keeps the whole hub in one folder. New projects arrive by themselves, and a conflict pauses only its own.",
+    "said": "One command keeps the whole hub in one folder. New projects arrive by themselves, and a conflict pauses only its own.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.764,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "command",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "keeps",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "whole",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "hub",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "in",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "one",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "folder.",
+        "start": 2.48,
+        "end": 3.36
+      },
+      {
+        "text": "New",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "projects",
+        "start": 3.84,
+        "end": 4.48
+      },
+      {
+        "text": "arrive",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "by",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "themselves,",
+        "start": 5.2,
+        "end": 6.08
+      },
+      {
+        "text": "and",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "a",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "conflict",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "pauses",
+        "start": 7.04,
+        "end": 7.68
+      },
+      {
+        "text": "only",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "its",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "own.",
+        "start": 8.24,
+        "end": 8.64
+      }
+    ],
+    "heard": "One command keeps the whole hub in one folder. New projects arrive by themselves, and a conflict pauses only its own."
+  },
+  "11": {
+    "text": "An agent runs the same way. Every three seconds its edits are committed, then pushed under its own name.",
+    "said": "An agent runs the same way. Every three seconds its edits are committed, then pushed under its own name.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.224,
+    "words": [
+      {
+        "text": "An",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "agent",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "runs",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "same",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "way.",
+        "start": 2,
+        "end": 2.56
+      },
+      {
+        "text": "Every",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "three",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "seconds",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "its",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "edits",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "are",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "committed,",
+        "start": 4.48,
+        "end": 5.28
+      },
+      {
+        "text": "then",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "pushed",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "under",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "its",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "own",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "name.",
+        "start": 6.64,
+        "end": 7.12
+      }
+    ],
+    "heard": "An agent runs the same way. Every three seconds its edits are committed, then pushed under its own name."
+  },
+  "12": {
+    "text": "On one laptop, nine pushes reached all three copies within about three seconds of landing.",
+    "said": "On one laptop, nine pushes reached all three copies within about three seconds of landing.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.059,
+    "words": [
+      {
+        "text": "On",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "one",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "laptop,",
+        "start": 0.48,
+        "end": 1.44
+      },
+      {
+        "text": "nine",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "pushes",
+        "start": 1.92,
+        "end": 2.56
+      },
+      {
+        "text": "reached",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "all",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "three",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "copies",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "text": "within",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "about",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "three",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "seconds",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "of",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "landing.",
+        "start": 5.44,
+        "end": 5.92
+      }
+    ],
+    "heard": "On one laptop, nine pushes reached all three copies within about three seconds of landing."
+  },
+  "13": {
+    "text": "One team, its agents, and plain git. Push once, and every copy has it within seconds.",
+    "said": "One team, its agents, and plain git. Push once, and every copy has it within seconds.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 6.441,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "team,",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "its",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "agents,",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "and",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "plain",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "git.",
+        "start": 2.32,
+        "end": 3.2
+      },
+      {
+        "text": "Push",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "once,",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "and",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "every",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "copy",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "has",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "it",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "within",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "seconds.",
+        "start": 5.76,
+        "end": 6.32
+      }
+    ],
+    "heard": "One team, its agents, and plain git. Push once, and every copy has it within seconds."
+  },
+  "01": {
+    "text": "One push, with plain git. Two seconds later, three other copies have it.",
+    "said": "One push, with plain git. Two seconds later, three other copies have it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.054,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "push,",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "with",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "plain",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "git.",
+        "start": 1.44,
+        "end": 2.24
+      },
+      {
+        "text": "Two",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "seconds",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "later,",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "three",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "other",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "copies",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "have",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "it.",
+        "start": 4.72,
+        "end": 4.96
+      }
+    ],
+    "heard": "One push with plain git. Two seconds later, three other copies have it."
+  },
+  "02": {
+    "text": "This is hub: a git server for one team, shared by its people and its AI agents.",
+    "said": "This is hub: a git server for one team, shared by its people and its AI agents.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.011,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "hub:",
+        "start": 0.4,
+        "end": 1.2
+      },
+      {
+        "text": "a",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "git",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "server",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "for",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "one",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "team,",
+        "start": 2.64,
+        "end": 3.2
+      },
+      {
+        "text": "shared",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "by",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "its",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "people",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "and",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "its",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "AI",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "agents.",
+        "start": 5.36,
+        "end": 5.92
+      }
+    ],
+    "heard": "This is Hub, a Git server for one team, shared by its people and its AI agents."
+  },
+  "04": {
+    "text": "A hub belongs to one team. A new hub starts empty, and the first person to sign in becomes its owner.",
+    "said": "A hub belongs to one team. A new hub starts empty, and the first person to sign in becomes its owner.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.461,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "hub",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "belongs",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "to",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "one",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "team.",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "A",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "new",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "hub",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "starts",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "empty,",
+        "start": 3.6,
+        "end": 4.4
+      },
+      {
+        "text": "and",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "the",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "first",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "person",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "to",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "sign",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "in",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "becomes",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "its",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "owner.",
+        "start": 6.88,
+        "end": 7.44
+      }
+    ],
+    "heard": "A hub belongs to one team. A new hub starts empty, and the first person to sign in becomes its owner."
+  },
+  "05": {
+    "text": "Owners add the others. Signing in alone lets you read; members push to every project.",
+    "said": "Owners add the others. Signing in alone lets you read; members push to every project.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.224,
+    "words": [
+      {
+        "text": "Owners",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "add",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "others.",
+        "start": 1.04,
+        "end": 1.84
+      },
+      {
+        "text": "Signing",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "in",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "alone",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "lets",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "you",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "read;",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "text": "members",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "push",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "to",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "every",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "project.",
+        "start": 5.52,
+        "end": 5.92
+      }
+    ],
+    "heard": "Owners add the others. Signing in alone lets you read. Members push to every project."
+  },
+  "06": {
+    "text": "Making an agent mints a fresh identity, whose token only owners can read. It joins as a member, never an owner.",
+    "said": "Making an agent mints a fresh identity, whose token only owners can read. It joins as a member, never an owner.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.469,
+    "words": [
+      {
+        "text": "Making",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "an",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "agent",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "mints",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "a",
+        "start": 1.52,
+        "end": 1.6
+      },
+      {
+        "text": "fresh",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "identity,",
+        "start": 2,
+        "end": 2.72
+      },
+      {
+        "text": "whose",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "token",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "only",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "owners",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "text": "can",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "read.",
+        "start": 4.72,
+        "end": 5.52
+      },
+      {
+        "text": "It",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "joins",
+        "start": 5.76,
+        "end": 6.32
+      },
+      {
+        "text": "as",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "a",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "member,",
+        "start": 6.72,
+        "end": 7.28
+      },
+      {
+        "text": "never",
+        "start": 7.28,
+        "end": 7.68
+      },
+      {
+        "text": "an",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "owner.",
+        "start": 7.84,
+        "end": 8.32
+      }
+    ],
+    "heard": "Making an agent mints a fresh identity, whose token only owners can read. It joins as a member, never an owner."
+  },
+  "07": {
+    "text": "Its home is the project with its name: who it is, how it works, and what it remembers.",
+    "said": "Its home is the project with its name: who it is, how it works, and what it remembers.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 5.833,
+    "words": [
+      {
+        "text": "Its",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "home",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "the",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "project",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "with",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "its",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "name:",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "who",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "it",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "is,",
+        "start": 3.04,
+        "end": 3.52
+      },
+      {
+        "text": "how",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "it",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "works,",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "text": "and",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "what",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "it",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "remembers.",
+        "start": 4.96,
+        "end": 5.44
+      }
+    ],
+    "heard": "Its home is the project with its name. Who it is, how it works, and what it remembers."
+  },
+  "09": {
+    "text": "Underneath, it is plain git. A small helper lets it talk to a remote named hub, so origin stays free for GitHub.",
+    "said": "Underneath, it is plain git. A small helper lets it talk to a remote named hub, so origin stays free for GitHub.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.657,
+    "words": [
+      {
+        "text": "Underneath,",
+        "start": 0,
+        "end": 0.88
+      },
+      {
+        "text": "it",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "is",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "plain",
+        "start": 1.2,
+        "end": 1.76
+      },
+      {
+        "text": "git.",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "A",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "small",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "helper",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "lets",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "it",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "talk",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "to",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "a",
+        "start": 4.56,
+        "end": 4.64
+      },
+      {
+        "text": "remote",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "named",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "hub,",
+        "start": 5.44,
+        "end": 6.16
+      },
+      {
+        "text": "so",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "origin",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "stays",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "free",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "for",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "GitHub.",
+        "start": 7.84,
+        "end": 8.64
+      }
+    ],
+    "heard": "Underneath, it is plain Git. A small helper lets it talk to a remote named Hub, so origin stays free for GitHub."
+  }
+}

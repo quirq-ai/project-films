@@ -1,0 +1,1212 @@
+{
+  "10": {
+    "text": "Each soldier is an agent in a C++ crowd: the valley becomes a navmesh, and Detour steers up to 1,600 at once.",
+    "said": "Each soldier is an agent in a C++ crowd: the valley becomes a navmesh, and Dee-tour steers up to 1,600 at once.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 10.219,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "soldier",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "an",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "agent",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "in",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "a",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "C++",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "crowd:",
+        "start": 3.12,
+        "end": 4
+      },
+      {
+        "text": "the",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "valley",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "becomes",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "a",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "navmesh,",
+        "start": 5.12,
+        "end": 6.16
+      },
+      {
+        "text": "and",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "Detour",
+        "start": 6.4,
+        "end": 7.12
+      },
+      {
+        "text": "steers",
+        "start": 7.12,
+        "end": 7.52
+      },
+      {
+        "text": "up",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "to",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "1,600",
+        "start": 8.08,
+        "end": 9.44
+      },
+      {
+        "text": "at",
+        "start": 9.44,
+        "end": 9.6
+      },
+      {
+        "text": "once.",
+        "start": 9.6,
+        "end": 10.08
+      }
+    ],
+    "heard": "Each soldier is an agent in a C plus plus crowd. The valley becomes a navmesh, and Detour steers up to one thousand six hundred at once."
+  },
+  "11": {
+    "text": "One Dijkstra search out from the camp routes them all, and no tower may cut the camp off.",
+    "said": "One Dike-stra search out from the camp routes them all, and no tower may cut the camp off.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 5.853,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "Dijkstra",
+        "start": 0.24,
+        "end": 1.12
+      },
+      {
+        "text": "search",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "out",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "from",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "the",
+        "start": 1.92,
+        "end": 2
+      },
+      {
+        "text": "camp",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "routes",
+        "start": 2.32,
+        "end": 2.88
+      },
+      {
+        "text": "them",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "all,",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "and",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "no",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "tower",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "may",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "cut",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "the",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "camp",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "off.",
+        "start": 5.44,
+        "end": 5.76
+      }
+    ],
+    "heard": "One Dykstraw search out from the camp routes them all, and no tower may cut the camp off."
+  },
+  "12": {
+    "text": "Near a hero the army fights back: up to twelve close in with spears, and seven archers halt at thirty metres.",
+    "said": "Near a hero the army fights back: up to twelve close in with spears, and seven archers halt at thirty metres.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 8,
+    "words": [
+      {
+        "text": "Near",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.48
+      },
+      {
+        "text": "hero",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "army",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "fights",
+        "start": 1.6,
+        "end": 2.16
+      },
+      {
+        "text": "back:",
+        "start": 2.16,
+        "end": 2.72
+      },
+      {
+        "text": "up",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "to",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "twelve",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "close",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "in",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "with",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "spears,",
+        "start": 4.4,
+        "end": 5.2
+      },
+      {
+        "text": "and",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "seven",
+        "start": 5.44,
+        "end": 5.92
+      },
+      {
+        "text": "archers",
+        "start": 5.92,
+        "end": 6.48
+      },
+      {
+        "text": "halt",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "at",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "thirty",
+        "start": 6.96,
+        "end": 7.44
+      },
+      {
+        "text": "metres.",
+        "start": 7.44,
+        "end": 7.92
+      }
+    ],
+    "heard": "Near a hero the army fights back, up to twelve close in with spears, and seven archers halt at thirty meters."
+  },
+  "13": {
+    "text": "The shataghni hurls its logs at whoever has the most neighbours, and Krishna's discus seeks the thickest crowd.",
+    "said": "The shataghni hurls its logs at whoever has the most neighbours, and Krishna's discus seeks the thickest crowd.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 7.465,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "text": "shataghni",
+        "start": 0.08,
+        "end": 0.96
+      },
+      {
+        "text": "hurls",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "its",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "logs",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "at",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "whoever",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "has",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "the",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "most",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "neighbours,",
+        "start": 3.12,
+        "end": 3.92
+      },
+      {
+        "text": "and",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "Krishna's",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "discus",
+        "start": 4.88,
+        "end": 5.76
+      },
+      {
+        "text": "seeks",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "thickest",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "text": "crowd.",
+        "start": 6.88,
+        "end": 7.44
+      }
+    ],
+    "heard": "The shadagny hurls its logs at whoever has the most neighbors, and Krishna's discus seeks the thickest crowd."
+  },
+  "14": {
+    "text": "Each of those 220 soldiers was steered by the crowd. Kurukshetra: build, call down the astras, and fight as a hero.",
+    "said": "Each of those 220 soldiers was steered by the crowd. Kurukshetra: build, call down the astras, and fight as a hero.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 9.542,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "of",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "those",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "220",
+        "start": 0.72,
+        "end": 1.76
+      },
+      {
+        "text": "soldiers",
+        "start": 1.76,
+        "end": 2.24
+      },
+      {
+        "text": "was",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "steered",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "by",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "crowd.",
+        "start": 3.36,
+        "end": 4.24
+      },
+      {
+        "text": "Kurukshetra:",
+        "start": 4.24,
+        "end": 5.84
+      },
+      {
+        "text": "build,",
+        "start": 5.84,
+        "end": 6.48
+      },
+      {
+        "text": "call",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "down",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "the",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "astras,",
+        "start": 7.2,
+        "end": 8.08
+      },
+      {
+        "text": "and",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "fight",
+        "start": 8.24,
+        "end": 8.56
+      },
+      {
+        "text": "as",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "a",
+        "start": 8.72,
+        "end": 8.8
+      },
+      {
+        "text": "hero.",
+        "start": 8.8,
+        "end": 9.28
+      }
+    ],
+    "heard": "Each of those two hundred twenty soldiers was steered by the crowd. Curekshetra, build, call down the Astras, and fight as a hero."
+  },
+  "01": {
+    "text": "On the tenth day of the war, 220 Kaurava soldiers march on the Pandava camp.",
+    "said": "On the tenth day of the war, 220 Kaurava soldiers march on the Pandava camp.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.836,
+    "words": [
+      {
+        "text": "On",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "the",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "tenth",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "day",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "of",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "war,",
+        "start": 1.2,
+        "end": 1.76
+      },
+      {
+        "text": "220",
+        "start": 1.76,
+        "end": 2.288
+      },
+      {
+        "text": "Kaurava",
+        "start": 2.288,
+        "end": 3.52
+      },
+      {
+        "text": "soldiers",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "march",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "on",
+        "start": 4.4,
+        "end": 4.48
+      },
+      {
+        "text": "the",
+        "start": 4.48,
+        "end": 4.56
+      },
+      {
+        "text": "Pandava",
+        "start": 4.56,
+        "end": 5.36
+      },
+      {
+        "text": "camp.",
+        "start": 5.44,
+        "end": 5.76
+      }
+    ],
+    "heard": "On the tenth day of the war, two hundred twenty Korava soldiers march on the Pandava camp."
+  },
+  "02": {
+    "text": "This is Kurukshetra: a story-driven tower defense across seven days of the Mahabharata war.",
+    "said": "This is Kurukshetra: a story-driven tower defense across seven days of the Mahabharata war.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.552,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "Kurukshetra:",
+        "start": 0.32,
+        "end": 1.84
+      },
+      {
+        "text": "a",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "story-driven",
+        "start": 2,
+        "end": 2.88
+      },
+      {
+        "text": "tower",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "defense",
+        "start": 3.36,
+        "end": 3.92
+      },
+      {
+        "text": "across",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "seven",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "days",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "of",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 4.96
+      },
+      {
+        "text": "Mahabharata",
+        "start": 4.96,
+        "end": 6.16
+      },
+      {
+        "text": "war.",
+        "start": 6.16,
+        "end": 6.4
+      }
+    ],
+    "heard": "This is Kurikshetra, a story driven tower defense across seven days of the Mahabharata War."
+  },
+  "04": {
+    "text": "Before each battle, Sanjaya tells the day to the blind king: today, Bhishma lays down his bow before Shikhandi.",
+    "said": "Before each battle, Sanjaya tells the day to the blind king: today, Bhishma lays down his bow before Shikhandi.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 8.233,
+    "words": [
+      {
+        "text": "Before",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "each",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "battle,",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "text": "Sanjaya",
+        "start": 1.2,
+        "end": 2.24
+      },
+      {
+        "text": "tells",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "the",
+        "start": 2.48,
+        "end": 2.56
+      },
+      {
+        "text": "day",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "to",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "the",
+        "start": 2.96,
+        "end": 3.04
+      },
+      {
+        "text": "blind",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "king:",
+        "start": 3.6,
+        "end": 4.4
+      },
+      {
+        "text": "today,",
+        "start": 4.4,
+        "end": 5.2
+      },
+      {
+        "text": "Bhishma",
+        "start": 5.2,
+        "end": 6
+      },
+      {
+        "text": "lays",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "down",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "his",
+        "start": 6.56,
+        "end": 6.64
+      },
+      {
+        "text": "bow",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "before",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "Shikhandi.",
+        "start": 7.2,
+        "end": 8.16
+      }
+    ],
+    "heard": "Before each battle, Sanjaya tells the day to the blind king. Today, Bhishma lays down his bow before Shikundi."
+  },
+  "05": {
+    "text": "Seven of the eighteen days are played, in two waves each, and each day has its own turn.",
+    "said": "Seven of the eighteen days are played, in two waves each, and each day has its own turn.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.165,
+    "words": [
+      {
+        "text": "Seven",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "of",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "the",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "eighteen",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "days",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "are",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "played,",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "in",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "two",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "waves",
+        "start": 2.88,
+        "end": 3.52
+      },
+      {
+        "text": "each,",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "and",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "each",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "day",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "has",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "its",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "own",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "turn.",
+        "start": 5.6,
+        "end": 6
+      }
+    ],
+    "heard": "Seven of the eighteen days are played, in two waves each, and each day has its own turn."
+  },
+  "06": {
+    "text": "You build defenses in the passes: archer machans, the shataghni that hurls spiked logs, and the serpent pillar.",
+    "said": "You build defenses in the passes: archer machaans, the shataghni that hurls spiked logs, and the serpent pillar.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.085,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "build",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "defenses",
+        "start": 0.48,
+        "end": 1.12
+      },
+      {
+        "text": "in",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "passes:",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "archer",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "machans,",
+        "start": 2.8,
+        "end": 4
+      },
+      {
+        "text": "the",
+        "start": 4,
+        "end": 4.08
+      },
+      {
+        "text": "shataghni",
+        "start": 4.08,
+        "end": 5.04
+      },
+      {
+        "text": "that",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "hurls",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "spiked",
+        "start": 5.6,
+        "end": 6.16
+      },
+      {
+        "text": "logs,",
+        "start": 6.16,
+        "end": 6.8
+      },
+      {
+        "text": "and",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "the",
+        "start": 6.96,
+        "end": 7.04
+      },
+      {
+        "text": "serpent",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "text": "pillar.",
+        "start": 7.52,
+        "end": 8.08
+      }
+    ],
+    "heard": "You build defenses in the passes, archer matchons, the shadagny that hurl spiked logs, and the serpent pillar."
+  },
+  "07": {
+    "text": "Astras fall where you point: Agneyastra, Agni's fire, comes down as a pillar of light, then a blast.",
+    "said": "Astras fall where you point: Agneyastra, Agni's fire, comes down as a pillar of light, then a blast.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.636,
+    "words": [
+      {
+        "text": "Astras",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "fall",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "where",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "you",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "point:",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "Agneyastra,",
+        "start": 1.84,
+        "end": 3.28
+      },
+      {
+        "text": "Agni's",
+        "start": 3.28,
+        "end": 4
+      },
+      {
+        "text": "fire,",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "comes",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "down",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "as",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "a",
+        "start": 5.36,
+        "end": 5.44
+      },
+      {
+        "text": "pillar",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "text": "of",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "light,",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "then",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "a",
+        "start": 6.88,
+        "end": 6.96
+      },
+      {
+        "text": "blast.",
+        "start": 6.96,
+        "end": 7.52
+      }
+    ],
+    "heard": "Astras fall where you point. Agni Astra, Agni's fire, comes down as a pillar of light, then a blast."
+  },
+  "08": {
+    "text": "Or press Enter and fight over the shoulder: Krishna takes the reins, and Arjuna draws Gandiva.",
+    "said": "Or press Enter and fight over the shoulder: Krishna takes the reins, and Arjuna draws Gandeeva.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 6.791,
+    "words": [
+      {
+        "text": "Or",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "press",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "Enter",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "and",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "fight",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "over",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "the",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "shoulder:",
+        "start": 2,
+        "end": 2.8
+      },
+      {
+        "text": "Krishna",
+        "start": 2.8,
+        "end": 3.52
+      },
+      {
+        "text": "takes",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "reins,",
+        "start": 4,
+        "end": 4.64
+      },
+      {
+        "text": "and",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "Arjuna",
+        "start": 4.88,
+        "end": 5.6
+      },
+      {
+        "text": "draws",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "Gandiva.",
+        "start": 5.92,
+        "end": 6.72
+      }
+    ],
+    "heard": "Or press enter and fight over the shoulder. Krishna takes the reins, and Arjuna draws Gandiva."
+  }
+}

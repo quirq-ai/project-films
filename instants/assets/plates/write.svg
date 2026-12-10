@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="write" aria-label="Write, then check: Claude writes the post as JSON, figures without a valid source are deleted, and the post is saved to Curie, which the site reads">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="1130" y1="120" x2="1130" y2="820"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="104" y="234" width="180" height="230" rx="6"/>
+<rect x="93" y="223" width="180" height="230" rx="6"/>
+<rect x="82" y="212" width="180" height="230" rx="6"/>
+<rect x="71" y="201" width="180" height="230" rx="6"/>
+<rect x="60" y="190" width="180" height="230" rx="6"/>
+<path d="M292,316L334,316M324.6,319.4L334,316L324.6,312.6"/>
+<rect x="340" y="236" width="220" height="160" rx="10"/>
+<path d="M562,316L596,316M587.5,319.1L596,316L587.5,312.9"/>
+<path d="M650,266L700,316L650,366L600,316Z"/>
+<path d="M702,316L742,316M733.5,319.1L742,316L733.5,312.9"/>
+<rect x="510" y="610" width="220" height="72" rx="7"/>
+<path d="M748,150L1073.8,150L1110,186.2L1110,710L748,710ZM1073.8,150L1073.8,186.2L1110,186.2"/>
+<path d="M1200,170L1260.5,170L1284,193.5L1284,274L1200,274ZM1260.5,170L1260.5,193.5L1284,193.5"/>
+<path d="M1112,300L1192,236M1186.3,245.4L1192,236L1181.6,239.5"/>
+<path d="M1180,410L1180.9,407.1L1183.8,404.2L1188.4,401.4L1194.9,398.7L1203,396.2L1212.7,393.8L1223.9,391.6L1236.5,389.7L1250.2,388L1264.9,386.6L1280.5,385.5L1296.6,384.7L1313.2,384.2L1330,384L1346.8,384.2L1363.4,384.7L1379.5,385.5L1395.1,386.6L1409.8,388L1423.5,389.7L1436.1,391.6L1447.3,393.8L1457,396.2L1465.1,398.7L1471.6,401.4L1476.2,404.2L1479.1,407.1L1480,410"/>
+<path d="M1480,410L1479.1,412.9L1476.2,415.8L1471.6,418.6L1465.1,421.3L1457,423.8L1447.3,426.2L1436.1,428.4L1423.5,430.3L1409.8,432L1395.1,433.4L1379.5,434.5L1363.4,435.3L1346.8,435.8L1330,436L1313.2,435.8L1296.6,435.3L1280.5,434.5L1264.9,433.4L1250.2,432L1236.5,430.3L1223.9,428.4L1212.7,426.2L1203,423.8L1194.9,421.3L1188.4,418.6L1183.8,415.8L1180.9,412.9L1180,410"/>
+<line x1="1180" y1="410" x2="1180" y2="520"/>
+<line x1="1480" y1="410" x2="1480" y2="520"/>
+<path d="M1480,520L1479.1,522.9L1476.2,525.8L1471.6,528.6L1465.1,531.3L1457,533.8L1447.3,536.2L1436.1,538.4L1423.5,540.3L1409.8,542L1395.1,543.4L1379.5,544.5L1363.4,545.3L1346.8,545.8L1330,546L1313.2,545.8L1296.6,545.3L1280.5,544.5L1264.9,543.4L1250.2,542L1236.5,540.3L1223.9,538.4L1212.7,536.2L1203,533.8L1194.9,531.3L1188.4,528.6L1183.8,525.8L1180.9,522.9L1180,520"/>
+<rect x="1190" y="618" width="280" height="140" rx="8"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M84,236L215.7,236M84,258L208.7,258M84,280L196.4,280M84,302L198.1,302M84,324L202.1,324M84,346L219.4,346M84,368L149.1,368"/>
+<path d="M650,366L650,604"/>
+<path d="M530,636L655.9,636M530,658L623.2,658"/>
+<path d="M1458,455.5L1464.6,444M1458,467.5L1471.6,444M1458,479.5L1476,448.3M1458,491.5L1476,460.3M1458,503.5L1476,472.3M1458,515.5L1476,484.3M1462.3,520L1476,496.3M1469.3,520L1476,508.3"/>
+<line x1="1190" y1="646" x2="1470" y2="646"/>
+<circle cx="1208" cy="632" r="4"/>
+<circle cx="1222" cy="632" r="4"/>
+<circle cx="1236" cy="632" r="4"/>
+<path d="M1214,680L1388.3,680M1214,702L1392.9,702M1214,724L1314.6,724"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M500,660L740,632"/>
+<path d="M504,622L736,676"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="60" y="160" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE MATERIAL</text>
+<text x="60" y="496" text-anchor="start" font-size="16" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">s1 TO s12 + GIT FACTS</text>
+<text x="60" y="530" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">plus tables and numbers</text>
+<text x="60" y="556" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">found in the docs</text>
+<text x="450" y="312" text-anchor="middle" font-size="44" class="display" font-family="Instrument Serif, serif" fill="currentColor">Claude</text>
+<text x="450" y="352" text-anchor="middle" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE POST AS JSON</text>
+<text x="340" y="430" text-anchor="start" font-size="14" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">claude -p --json-schema</text>
+<text x="340" y="452" text-anchor="start" font-size="14" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">or the API, one tool call</text>
+<text x="650" y="321" text-anchor="middle" font-size="13" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CHECK</text>
+<text x="730" y="714" text-anchor="end" font-size="13" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A FIGURE WITH NO VALID SOURCE</text>
+<text x="748" y="132" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE POST</text>
+</g>
+<g class="K K-1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="768" y="192" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">title</text>
+<text x="888" y="192" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Solar Claude</text>
+<text x="768" y="216" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor"></text>
+<text x="888" y="216" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Observatory</text>
+<text x="768" y="246" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">topic</text>
+<text x="888" y="246" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Simulation &amp; Science</text>
+<text x="768" y="276" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">kind</text>
+<text x="888" y="276" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Tool</text>
+<line x1="768" y1="296" x2="1090" y2="296"/>
+<text x="768" y="324" text-anchor="start" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SLIDES</text>
+<text x="768" y="354" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 cover</text>
+<text x="888" y="354" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">a telescope and...</text>
+<text x="768" y="382" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 table</text>
+<text x="888" y="382" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ten instruments</text>
+<text x="768" y="410" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 table</text>
+<text x="888" y="410" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src s2</text>
+<text x="768" y="438" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4 numbers</text>
+<text x="888" y="438" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">84.7% · 2% · 16</text>
+<text x="768" y="462" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor"></text>
+<text x="888" y="462" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src s2 · s2 · git</text>
+<text x="768" y="490" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5 chart</text>
+<text x="888" y="490" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">100 · 0 · 44.4</text>
+<text x="768" y="514" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor"></text>
+<text x="888" y="514" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src s4</text>
+<text x="768" y="542" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6 timeline</text>
+<text x="888" y="542" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src git</text>
+<text x="768" y="570" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7 takeaway</text>
+<text x="888" y="570" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">a question, a...</text>
+<line x1="768" y1="592" x2="1090" y2="592"/>
+<text x="768" y="620" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sources</text>
+<text x="888" y="620" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">s1 s2 s4 s10 git</text>
+</g>
+<g class="K K-2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="636" y="500" text-anchor="end" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EVERY FIGURE NEEDS</text>
+<text x="636" y="520" text-anchor="end" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A SOURCE THAT EXISTS;</text>
+<text x="636" y="546" text-anchor="end" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CHART VALUES MUST BE</text>
+<text x="636" y="566" text-anchor="end" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">IN THAT SOURCE'S TEXT</text>
+</g>
+<g class="K K-3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="1200" y="306" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">posts/solar-claude.json</text>
+<path d="M1242,320L1242,376"/>
+<path d="M1234,366L1242,378L1250,366"/>
+<text x="1330" y="482" text-anchor="middle" font-size="40" class="display" font-family="Instrument Serif, serif" fill="currentColor">Curie</text>
+<text x="1330" y="572" text-anchor="middle" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">QUIRQ/CURIE ON SPACEHUB</text>
+<path d="M1330,584L1330,608"/>
+<path d="M1322,598L1330,610L1338,598"/>
+<text x="1190" y="790" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">INSTANTS.QUIRQ.DEV READS IT</text>
+<text x="1190" y="818" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">view only</text>
+</g>
+<g class="K K-4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="492" y="656" text-anchor="end" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">deleted</text>
+</g>
+</svg>

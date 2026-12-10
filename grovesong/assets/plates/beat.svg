@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="beat" aria-label="One note per beat: the composer books each note just ahead on the audio clock, and loops">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="200" y1="496" x2="200" y2="560"/>
+<line x1="450" y1="496" x2="450" y2="560"/>
+<line x1="700" y1="496" x2="700" y2="560"/>
+<line x1="950" y1="496" x2="950" y2="560"/>
+<line x1="1200" y1="496" x2="1200" y2="560"/>
+<line x1="1450" y1="496" x2="1450" y2="560"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="160" y1="560" x2="1500" y2="560"/>
+<circle cx="200" cy="466" r="30"/>
+<circle cx="450" cy="466" r="30"/>
+<circle cx="700" cy="466" r="30"/>
+<circle cx="950" cy="466" r="30"/>
+<circle cx="1200" cy="466" r="30"/>
+<rect x="102" y="162" width="36" height="36" rx="6"/>
+<rect x="146" y="162" width="36" height="36" rx="6"/>
+<rect x="190" y="162" width="36" height="36" rx="6"/>
+<rect x="234" y="162" width="36" height="36" rx="6"/>
+<rect x="278" y="162" width="36" height="36" rx="6"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="322" y="162" width="36" height="36" rx="6"/>
+<rect x="366" y="162" width="36" height="36" rx="6"/>
+<rect x="410" y="162" width="36" height="36" rx="6"/>
+<rect x="454" y="162" width="36" height="36" rx="6"/>
+<rect x="498" y="162" width="36" height="36" rx="6"/>
+<rect x="542" y="162" width="36" height="36" rx="6"/>
+<rect x="586" y="162" width="36" height="36" rx="6"/>
+<rect x="630" y="162" width="36" height="36" rx="6"/>
+<rect x="674" y="162" width="36" height="36" rx="6"/>
+<rect x="718" y="162" width="36" height="36" rx="6"/>
+<rect x="762" y="162" width="36" height="36" rx="6"/>
+<rect x="806" y="162" width="36" height="36" rx="6"/>
+<rect x="850" y="162" width="36" height="36" rx="6"/>
+<rect x="894" y="162" width="36" height="36" rx="6"/>
+<rect x="938" y="162" width="36" height="36" rx="6"/>
+<rect x="982" y="162" width="36" height="36" rx="6"/>
+<rect x="1026" y="162" width="36" height="36" rx="6"/>
+<rect x="1070" y="162" width="36" height="36" rx="6"/>
+<rect x="1114" y="162" width="36" height="36" rx="6"/>
+<rect x="1158" y="162" width="36" height="36" rx="6"/>
+<rect x="1202" y="162" width="36" height="36" rx="6"/>
+<rect x="1246" y="162" width="36" height="36" rx="6"/>
+<rect x="1290" y="162" width="36" height="36" rx="6"/>
+<rect x="1334" y="162" width="36" height="36" rx="6"/>
+<rect x="1378" y="162" width="36" height="36" rx="6"/>
+<rect x="1422" y="162" width="36" height="36" rx="6"/>
+<rect x="1466" y="162" width="36" height="36" rx="6"/>
+<circle cx="1450" cy="466" r="30"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="100" y="116" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE SONG: UP TO 32 TREES, IN THE ORDER TAPPED</text>
+<text x="120" y="185" text-anchor="middle" font-size="13" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">D4</text>
+<text x="164" y="185" text-anchor="middle" font-size="13" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">F♯4</text>
+<text x="208" y="185" text-anchor="middle" font-size="13" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A4</text>
+<text x="252" y="185" text-anchor="middle" font-size="13" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">E4</text>
+<text x="296" y="185" text-anchor="middle" font-size="13" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">D5</text>
+<text x="1502" y="224" text-anchor="end" font-size="13" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">32</text>
+<text x="100" y="292" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SAVED IN THE BROWSER AS TREE IDS 142, 121, 135, 133, 18 AND 96 BPM</text>
+<text x="200" y="478" text-anchor="middle" font-size="32" class="display" font-family="Instrument Serif, serif" fill="currentColor">D4</text>
+<text x="200" y="524" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">KALIMBA · 142</text>
+<text x="450" y="478" text-anchor="middle" font-size="32" class="display" font-family="Instrument Serif, serif" fill="currentColor">F♯4</text>
+<text x="450" y="524" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">KALIMBA · 121</text>
+<text x="700" y="478" text-anchor="middle" font-size="32" class="display" font-family="Instrument Serif, serif" fill="currentColor">A4</text>
+<text x="700" y="524" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HANDPAN · 135</text>
+<text x="950" y="478" text-anchor="middle" font-size="32" class="display" font-family="Instrument Serif, serif" fill="currentColor">E4</text>
+<text x="950" y="524" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HANDPAN · 133</text>
+<text x="1200" y="478" text-anchor="middle" font-size="32" class="display" font-family="Instrument Serif, serif" fill="currentColor">D5</text>
+<text x="1200" y="524" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BELLS · 18</text>
+<text x="1450" y="478" text-anchor="middle" font-size="32" class="display" font-family="Instrument Serif, serif" fill="currentColor">D4</text>
+<text x="1450" y="524" text-anchor="middle" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AGAIN</text>
+<text x="160" y="846" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">each note at velocity 0.85, on the Web Audio clock</text>
+</g>
+<g class="K K-beat t-main" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="200" y1="546" x2="200" y2="574"/>
+<line x1="450" y1="546" x2="450" y2="574"/>
+<line x1="700" y1="546" x2="700" y2="574"/>
+<line x1="950" y1="546" x2="950" y2="574"/>
+<line x1="1200" y1="546" x2="1200" y2="574"/>
+<line x1="1450" y1="546" x2="1450" y2="574"/>
+<path d="M200,742L450,742M441.5,745.1L450,742L441.5,738.9M208.5,738.9L200,742L208.5,745.1"/>
+<g class="K-lbl" stroke="none"><text x="200" y="600" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text><text x="450" y="600" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.625</text><text x="700" y="600" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1.25</text><text x="950" y="600" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1.875</text><text x="1200" y="600" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2.5</text><text x="1450" y="600" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3.125 S</text><text x="325" y="776" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE BEAT = 60 / 96 = 0.625 S</text></g>
+</g>
+<g class="K K-timer t-det" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200,660L200,670M210,660L210,670M220,660L220,670M230,660L230,670M240,660L240,670M250,660L250,670M260,660L260,670M270,660L270,670M280,660L280,670M290,660L290,670M300,660L300,670M310,660L310,670M320,660L320,670M330,660L330,670M340,660L340,670M350,660L350,670M360,660L360,670M370,660L370,670M380,660L380,670M390,660L390,670M400,660L400,670M410,660L410,670M420,660L420,670M430,660L430,670M440,660L440,670M450,660L450,670M460,660L460,670M470,660L470,670M480,660L480,670M490,660L490,670M500,660L500,670M510,660L510,670M520,660L520,670M530,660L530,670M540,660L540,670M550,660L550,670M560,660L560,670M570,660L570,670M580,660L580,670M590,660L590,670M600,660L600,670M610,660L610,670M620,660L620,670M630,660L630,670M640,660L640,670M650,660L650,670M660,660L660,670M670,660L670,670M680,660L680,670M690,660L690,670M700,660L700,670M710,660L710,670M720,660L720,670M730,660L730,670M740,660L740,670M750,660L750,670M760,660L760,670M770,660L770,670M780,660L780,670M790,660L790,670M800,660L800,670M810,660L810,670M820,660L820,670M830,660L830,670M840,660L840,670M850,660L850,670M860,660L860,670M870,660L870,670M880,660L880,670M890,660L890,670M900,660L900,670M910,660L910,670M920,660L920,670M930,660L930,670M940,660L940,670M950,660L950,670M960,660L960,670M970,660L970,670M980,660L980,670M990,660L990,670M1000,660L1000,670M1010,660L1010,670M1020,660L1020,670M1030,660L1030,670M1040,660L1040,670M1050,660L1050,670M1060,660L1060,670M1070,660L1070,670M1080,660L1080,670M1090,660L1090,670M1100,660L1100,670M1110,660L1110,670M1120,660L1120,670M1130,660L1130,670M1140,660L1140,670M1150,660L1150,670M1160,660L1160,670M1170,660L1170,670M1180,660L1180,670M1190,660L1190,670M1200,660L1200,670M1210,660L1210,670M1220,660L1220,670M1230,660L1230,670M1240,660L1240,670M1250,660L1250,670M1260,660L1260,670M1270,660L1270,670M1280,660L1280,670M1290,660L1290,670M1300,660L1300,670M1310,660L1310,670M1320,660L1320,670M1330,660L1330,670M1340,660L1340,670M1350,660L1350,670M1360,660L1360,670M1370,660L1370,670M1380,660L1380,670M1390,660L1390,670M1400,660L1400,670M1410,660L1410,670M1420,660L1420,670M1430,660L1430,670M1440,660L1440,670M1450,660L1450,670"/>
+<g class="K-lbl" stroke="none"><text x="1450" y="700" text-anchor="end" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A TIMER CHECKS EVERY 25 MS</text></g>
+</g>
+<g class="K K-now t-acc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="200" y1="400" x2="200" y2="640"/>
+<rect x="200" y="420" width="60" height="220"/>
+<path d="M200,427L207,420M200,441.2L221.2,420M200,455.3L235.3,420M200,469.5L249.5,420M200,483.6L260,423.6M200,497.7L260,437.7M200,511.9L260,451.9M200,526L260,466M200,540.2L260,480.2M200,554.3L260,494.3M200,568.5L260,508.5M200,582.6L260,522.6M200,596.7L260,536.7M200,610.9L260,550.9M200,625L260,565M200,639.2L260,579.2M213.3,640L260,593.3M227.5,640L260,607.5M241.6,640L260,621.6M255.7,640L260,635.7"/>
+<g class="K-lbl" stroke="none"><text x="200" y="390" text-anchor="middle" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NOW</text><text x="268" y="634" text-anchor="start" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BOOKED 0.15 S AHEAD</text></g>
+</g>
+<g class="K K-loop t-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M296,202C296,254 120,254 120,204M123.4,213.4L120,204L116.6,213.4"/>
+<g class="K-lbl" stroke="none"><text x="326" y="246" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">then back to the first, until you stop</text></g>
+</g>
+<g class="K K-b1 t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="200" cy="466" r="40"/>
+<g class="K-lbl" stroke="none"></g>
+</g>
+<g class="K K-b2 t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="450" cy="466" r="40"/>
+<g class="K-lbl" stroke="none"></g>
+</g>
+<g class="K K-b3 t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="700" cy="466" r="40"/>
+<g class="K-lbl" stroke="none"></g>
+</g>
+<g class="K K-b4 t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="950" cy="466" r="40"/>
+<g class="K-lbl" stroke="none"></g>
+</g>
+<g class="K K-b5 t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1200" cy="466" r="40"/>
+<g class="K-lbl" stroke="none"></g>
+</g>
+</svg>

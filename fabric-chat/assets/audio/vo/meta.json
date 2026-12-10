@@ -1,0 +1,1222 @@
+{
+  "10": {
+    "text": "Release 0.3.0 is three public images. A fresh machine ran eighty-six checks on them first.",
+    "said": "Release zero point three point oh is three public images. A fresh machine ran eighty-six checks on them first.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.378,
+    "words": [
+      {
+        "text": "Release",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "0.3.0",
+        "start": 0.64,
+        "end": 2.56
+      },
+      {
+        "text": "is",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "three",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "public",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "images.",
+        "start": 3.84,
+        "end": 4.8
+      },
+      {
+        "text": "A",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "fresh",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "machine",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "ran",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "eighty-six",
+        "start": 6.32,
+        "end": 7.04
+      },
+      {
+        "text": "checks",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "on",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "them",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "first.",
+        "start": 7.84,
+        "end": 8.32
+      }
+    ],
+    "heard": "Release 0.3.0 is three public images. A fresh machine ran eighty-six checks on them first."
+  },
+  "12": {
+    "text": "Press Send: it is signed, endorsed by peers, ordered into a block, and checked by every peer.",
+    "said": "Press Send: it is signed, endorsed by peers, ordered into a block, and checked by every peer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.54,
+    "words": [
+      {
+        "text": "Press",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "Send:",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "it",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "is",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "signed,",
+        "start": 1.6,
+        "end": 2.32
+      },
+      {
+        "text": "endorsed",
+        "start": 2.32,
+        "end": 2.96
+      },
+      {
+        "text": "by",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "peers,",
+        "start": 3.12,
+        "end": 3.76
+      },
+      {
+        "text": "ordered",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "into",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "a",
+        "start": 4.4,
+        "end": 4.48
+      },
+      {
+        "text": "block,",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "checked",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "by",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "every",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "peer.",
+        "start": 5.92,
+        "end": 6.4
+      }
+    ],
+    "heard": "Press send. It is signed, endorsed by peers, ordered into a block, and checked by every peer."
+  },
+  "13": {
+    "text": "The app's panel follows one message: Alice's certificate, both peers, block seven, the verdict.",
+    "said": "The app's panel follows one message: Alice's certificate, both peers, block seven, the verdict.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 6.652,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "app's",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "panel",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "follows",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "one",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "message:",
+        "start": 1.68,
+        "end": 2.56
+      },
+      {
+        "text": "Alice's",
+        "start": 2.56,
+        "end": 3.28
+      },
+      {
+        "text": "certificate,",
+        "start": 3.28,
+        "end": 4.08
+      },
+      {
+        "text": "both",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "peers,",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "block",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "seven,",
+        "start": 5.44,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "verdict.",
+        "start": 6.08,
+        "end": 6.56
+      }
+    ],
+    "heard": "The apps panel follows one message. Alice's certificate, both peers, block seven, the verdict."
+  },
+  "14": {
+    "text": "Each block names the hash of the one before it. Alter an old block, and every later hash changes.",
+    "said": "Each block names the hash of the one before it. Alter an old block, and every later hash changes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 6.823,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "block",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "names",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "hash",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "of",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "the",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "one",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "before",
+        "start": 2.16,
+        "end": 2.72
+      },
+      {
+        "text": "it.",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "Alter",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "an",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "old",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "block,",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "every",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "later",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "hash",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "changes.",
+        "start": 6.16,
+        "end": 6.72
+      }
+    ],
+    "heard": "Each block names the hash of the one before it. Alter an old block, and every later hash changes."
+  },
+  "15": {
+    "text": "In a private channel, only its companies keep the words. Cedar's peer gets just a hash.",
+    "said": "In a private channel, only its companies keep the words. Cedar's peer gets just a hash.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 6.14,
+    "words": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "private",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "channel,",
+        "start": 0.72,
+        "end": 1.36
+      },
+      {
+        "text": "only",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "its",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "companies",
+        "start": 1.92,
+        "end": 2.56
+      },
+      {
+        "text": "keep",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "the",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "words.",
+        "start": 3.12,
+        "end": 3.84
+      },
+      {
+        "text": "Cedar's",
+        "start": 3.84,
+        "end": 4.64
+      },
+      {
+        "text": "peer",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "gets",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "just",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "a",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "hash.",
+        "start": 5.52,
+        "end": 6
+      }
+    ],
+    "heard": "In a private channel, only its companies keep the words. Cedar's Pier gets just a hash."
+  },
+  "16": {
+    "text": "Every message a transaction, every company its own node. Fabric Chat: team chat on a shared ledger.",
+    "said": "Every message a transaction, every company its own node. Fabric Chat: team chat on a shared ledger.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 7.527,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "message",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "transaction,",
+        "start": 0.88,
+        "end": 1.84
+      },
+      {
+        "text": "every",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "company",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "its",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "own",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "node.",
+        "start": 3.2,
+        "end": 4.08
+      },
+      {
+        "text": "Fabric",
+        "start": 4.08,
+        "end": 4.8
+      },
+      {
+        "text": "Chat:",
+        "start": 4.8,
+        "end": 5.44
+      },
+      {
+        "text": "team",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "chat",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "on",
+        "start": 6.32,
+        "end": 6.4
+      },
+      {
+        "text": "a",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "shared",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "ledger.",
+        "start": 6.88,
+        "end": 7.44
+      }
+    ],
+    "heard": "Every message a transaction, every company its own node. Fabric chat, team chat on a shared ledger."
+  },
+  "01": {
+    "text": "This message was endorsed by two companies, ordered into block ten, and committed in about a second.",
+    "said": "This message was endorsed by two companies, ordered into block ten, and committed in about a second.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.926,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "message",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "was",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "endorsed",
+        "start": 1.04,
+        "end": 1.68
+      },
+      {
+        "text": "by",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "two",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "companies,",
+        "start": 2.08,
+        "end": 3.04
+      },
+      {
+        "text": "ordered",
+        "start": 3.04,
+        "end": 3.52
+      },
+      {
+        "text": "into",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "block",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "ten,",
+        "start": 4.24,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "committed",
+        "start": 5.12,
+        "end": 5.76
+      },
+      {
+        "text": "in",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "about",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "a",
+        "start": 6.24,
+        "end": 6.32
+      },
+      {
+        "text": "second.",
+        "start": 6.32,
+        "end": 6.72
+      }
+    ],
+    "heard": "This message was endorsed by two companies, ordered into block ten, and committed in about a second."
+  },
+  "02": {
+    "text": "This is Fabric Chat: Slack-style team chat where every message is a transaction on a Hyperledger Fabric ledger.",
+    "said": "This is Fabric Chat: Slack-style team chat where every message is a transaction on a Hyperledger Fabric ledger.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.944,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "Fabric",
+        "start": 0.4,
+        "end": 1.12
+      },
+      {
+        "text": "Chat:",
+        "start": 1.12,
+        "end": 1.92
+      },
+      {
+        "text": "Slack-style",
+        "start": 1.92,
+        "end": 2.96
+      },
+      {
+        "text": "team",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "chat",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "where",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "every",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "message",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "is",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "a",
+        "start": 4.88,
+        "end": 4.96
+      },
+      {
+        "text": "transaction",
+        "start": 4.96,
+        "end": 5.6
+      },
+      {
+        "text": "on",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "a",
+        "start": 5.92,
+        "end": 6
+      },
+      {
+        "text": "Hyperledger",
+        "start": 6,
+        "end": 6.96
+      },
+      {
+        "text": "Fabric",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "ledger.",
+        "start": 7.36,
+        "end": 7.92
+      }
+    ],
+    "heard": "This is Fabric Chat, Slack style team chat where every message is a transaction on a hyperledger fabric ledger."
+  },
+  "04": {
+    "text": "Three made-up companies each run their own node: a certificate authority, a peer holding the ledger, an orderer.",
+    "said": "Three made-up companies each run their own node: a certificate authority, a peer holding the ledger, an orderer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.942,
+    "words": [
+      {
+        "text": "Three",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "made-up",
+        "start": 0.32,
+        "end": 0.96
+      },
+      {
+        "text": "companies",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "each",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "run",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "their",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "own",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "node:",
+        "start": 2.48,
+        "end": 3.36
+      },
+      {
+        "text": "a",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "certificate",
+        "start": 3.52,
+        "end": 4.24
+      },
+      {
+        "text": "authority,",
+        "start": 4.24,
+        "end": 5.12
+      },
+      {
+        "text": "a",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "peer",
+        "start": 5.28,
+        "end": 5.84
+      },
+      {
+        "text": "holding",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "the",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "ledger,",
+        "start": 6.4,
+        "end": 7.04
+      },
+      {
+        "text": "an",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "orderer.",
+        "start": 7.2,
+        "end": 7.84
+      }
+    ],
+    "heard": "Three made up companies each run their own node, a certificate authority, a peer holding the ledger, an orderer."
+  },
+  "05": {
+    "text": "A workspace is one ledger. Every company on it keeps a full copy; one left off gets nothing.",
+    "said": "A workspace is one ledger. Every company on it keeps a full copy; one left off gets nothing.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.713,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "workspace",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "one",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "ledger.",
+        "start": 1.28,
+        "end": 2.24
+      },
+      {
+        "text": "Every",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "company",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "on",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "it",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "keeps",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.84
+      },
+      {
+        "text": "full",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "copy;",
+        "start": 4.24,
+        "end": 4.88
+      },
+      {
+        "text": "one",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "left",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "off",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "gets",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "nothing.",
+        "start": 6.16,
+        "end": 6.56
+      }
+    ],
+    "heard": "A workspace is one ledger. Every company on it keeps a full copy, one left off gets nothing."
+  },
+  "06": {
+    "text": "Each pane talks only to its own company's peer. Alice's offer reaches Bob through the ledger.",
+    "said": "Each pane talks only to its own company's peer. Alice's offer reaches Bob through the ledger.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.704,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "pane",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "talks",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "only",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "to",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "its",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "own",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "company's",
+        "start": 1.92,
+        "end": 2.64
+      },
+      {
+        "text": "peer.",
+        "start": 2.64,
+        "end": 3.28
+      },
+      {
+        "text": "Alice's",
+        "start": 3.52,
+        "end": 4.32
+      },
+      {
+        "text": "offer",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "reaches",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "Bob",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "through",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "the",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "ledger.",
+        "start": 6,
+        "end": 6.56
+      }
+    ],
+    "heard": "Each pain talks only to its own company's peer. Alice's offer reaches Bob through the ledger."
+  },
+  "08": {
+    "text": "Off the sandbox, a company copies a three-file template, runs one command, and has its own server.",
+    "said": "Off the sandbox, a company copies a three-file template, runs one command, and has its own server.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 7.611,
+    "words": [
+      {
+        "text": "Off",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "the",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "sandbox,",
+        "start": 0.48,
+        "end": 1.44
+      },
+      {
+        "text": "a",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "company",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "copies",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "a",
+        "start": 2.8,
+        "end": 2.88
+      },
+      {
+        "text": "three-file",
+        "start": 2.88,
+        "end": 3.68
+      },
+      {
+        "text": "template,",
+        "start": 3.68,
+        "end": 4.56
+      },
+      {
+        "text": "runs",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "one",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "command,",
+        "start": 5.28,
+        "end": 6
+      },
+      {
+        "text": "and",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "has",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "its",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "own",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "server.",
+        "start": 6.96,
+        "end": 7.52
+      }
+    ],
+    "heard": "Off the sandbox, a company copies a three file template, runs one command, and has its own server."
+  },
+  "09": {
+    "text": "Two companies set up apart share a workspace by swapping public cards. Nothing secret changes hands.",
+    "said": "Two companies set up apart share a workspace by swapping public cards. Nothing secret changes hands.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.176,
+    "words": [
+      {
+        "text": "Two",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "companies",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "set",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "up",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "apart",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "share",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.16
+      },
+      {
+        "text": "workspace",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "by",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "swapping",
+        "start": 2.96,
+        "end": 3.68
+      },
+      {
+        "text": "public",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "cards.",
+        "start": 4,
+        "end": 4.96
+      },
+      {
+        "text": "Nothing",
+        "start": 4.96,
+        "end": 5.52
+      },
+      {
+        "text": "secret",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "changes",
+        "start": 6,
+        "end": 6.56
+      },
+      {
+        "text": "hands.",
+        "start": 6.56,
+        "end": 6.96
+      }
+    ],
+    "heard": "Two companies set up apart share a workspace by swapping public cards. Nothing secret changes hands."
+  }
+}

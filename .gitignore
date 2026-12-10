@@ -1,0 +1,20 @@
+node_modules/
+renders/
+previews/
+.hyperframes/
+.src/
+.env
+.env.*
+out/
+index.html
+assets/fonts/
+assets/vendor/
+assets/tex/grain.png
+assets/audio/music/.build-*
+.media/cache/
+
+# Kept out of this public repo. The quirq-voice film is about a private repository: its
+# notes and captures come from it. The qtube film's research notes cite the private source
+# of the qtube site. Both films are on https://tube.quirq.dev.
+quirq-voice/
+tube/FACTS.md

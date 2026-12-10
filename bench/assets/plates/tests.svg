@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="tests" aria-label="Three tests">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="58" y1="470" x2="484" y2="470"/>
+<line x1="652" y1="300" x2="652" y2="538"/>
+<line x1="1114" y1="470" x2="1542" y2="470"/>
+<line x1="28" y1="742" x2="1572" y2="742"/>
+<path d="M28,742L28,751.5M44.1,742L44.1,747M60.2,742L60.2,747M76.3,742L76.3,747M92.3,742L92.3,747M108.4,742L108.4,747M124.5,742L124.5,747M140.6,742L140.6,747M156.7,742L156.7,751.5M172.8,742L172.8,747M188.8,742L188.8,747M204.9,742L204.9,747M221,742L221,747M237.1,742L237.1,747M253.2,742L253.2,747M269.3,742L269.3,747M285.3,742L285.3,751.5M301.4,742L301.4,747M317.5,742L317.5,747M333.6,742L333.6,747M349.7,742L349.7,747M365.8,742L365.8,747M381.8,742L381.8,747M397.9,742L397.9,747M414,742L414,751.5M430.1,742L430.1,747M446.2,742L446.2,747M462.3,742L462.3,747M478.3,742L478.3,747M494.4,742L494.4,747M510.5,742L510.5,747M526.6,742L526.6,747M542.7,742L542.7,751.5M558.8,742L558.8,747M574.8,742L574.8,747M590.9,742L590.9,747M607,742L607,747M623.1,742L623.1,747M639.2,742L639.2,747M655.3,742L655.3,747M671.3,742L671.3,751.5M687.4,742L687.4,747M703.5,742L703.5,747M719.6,742L719.6,747M735.7,742L735.7,747M751.8,742L751.8,747M767.8,742L767.8,747M783.9,742L783.9,747M800,742L800,751.5M816.1,742L816.1,747M832.2,742L832.2,747M848.3,742L848.3,747M864.3,742L864.3,747M880.4,742L880.4,747M896.5,742L896.5,747M912.6,742L912.6,747M928.7,742L928.7,751.5M944.8,742L944.8,747M960.8,742L960.8,747M976.9,742L976.9,747M993,742L993,747M1009.1,742L1009.1,747M1025.2,742L1025.2,747M1041.3,742L1041.3,747M1057.3,742L1057.3,751.5M1073.4,742L1073.4,747M1089.5,742L1089.5,747M1105.6,742L1105.6,747M1121.7,742L1121.7,747M1137.8,742L1137.8,747M1153.8,742L1153.8,747M1169.9,742L1169.9,747M1186,742L1186,751.5M1202.1,742L1202.1,747M1218.2,742L1218.2,747M1234.3,742L1234.3,747M1250.3,742L1250.3,747M1266.4,742L1266.4,747M1282.5,742L1282.5,747M1298.6,742L1298.6,747M1314.7,742L1314.7,751.5M1330.8,742L1330.8,747M1346.8,742L1346.8,747M1362.9,742L1362.9,747M1379,742L1379,747M1395.1,742L1395.1,747M1411.2,742L1411.2,747M1427.3,742L1427.3,747M1443.3,742L1443.3,751.5M1459.4,742L1459.4,747M1475.5,742L1475.5,747M1491.6,742L1491.6,747M1507.7,742L1507.7,747M1523.8,742L1523.8,747M1539.8,742L1539.8,747M1555.9,742L1555.9,747M1572,742L1572,751.5"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="28" y="140" width="488" height="560" rx="12"/>
+<line x1="28" y1="204" x2="516" y2="204"/>
+<line x1="52" y1="572" x2="492" y2="572"/>
+<rect x="556" y="140" width="488" height="560" rx="12"/>
+<line x1="556" y1="204" x2="1044" y2="204"/>
+<line x1="580" y1="572" x2="1020" y2="572"/>
+<rect x="1084" y="140" width="488" height="560" rx="12"/>
+<line x1="1084" y1="204" x2="1572" y2="204"/>
+<line x1="1108" y1="572" x2="1548" y2="572"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="X-t1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="52" y="244" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">ShareGPT chats, about 260 tokens in,</text>
+<text stroke="none" x="52" y="272" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">200 out; 3 requests a user, at least 24</text>
+<rect x="64" y="452" width="26" height="18" rx="2"/>
+<rect x="99" y="439" width="26" height="31" rx="2"/>
+<rect x="134" y="426" width="26" height="44" rx="2"/>
+<rect x="169" y="413" width="26" height="57" rx="2"/>
+<rect x="204" y="400" width="26" height="70" rx="2"/>
+<rect x="239" y="387" width="26" height="83" rx="2"/>
+<rect x="274" y="374" width="26" height="96" rx="2"/>
+<rect x="309" y="361" width="26" height="109" rx="2"/>
+<rect x="344" y="348" width="26" height="122" rx="2"/>
+<path d="M347,352.7L348.7,351M347,361.2L357.2,351M347,369.7L365.7,351M347,378.2L367,358.2M347,386.7L367,366.7M347,395.2L367,375.2M347,403.6L367,383.6M347,412.1L367,392.1M347,420.6L367,400.6M347,429.1L367,409.1M347,437.6L367,417.6M347,446.1L367,426.1M347,454.6L367,434.6M347,463L367,443M351.5,467L367,451.5M360,467L367,460"/>
+<rect x="379" y="335" width="26" height="135" rx="2"/>
+<path d="M382,345.6L389.6,338M382,354.1L398.1,338M382,362.6L402,342.6M382,371.1L402,351.1M382,379.6L402,359.6M382,388.1L402,368.1M382,396.6L402,376.6M382,405L402,385M382,413.5L402,393.5M382,422L402,402M382,430.5L402,410.5M382,439L402,419M382,447.5L402,427.5M382,456L402,436M382,464.4L402,444.4M387.9,467L402,452.9M396.4,467L402,461.4"/>
+<rect x="414" y="322" width="26" height="148" rx="2"/>
+<path d="M417,330.1L422.1,325M417,338.5L430.5,325M417,347L437,327M417,355.5L437,335.5M417,364L437,344M417,372.5L437,352.5M417,381L437,361M417,389.5L437,369.5M417,397.9L437,377.9M417,406.4L437,386.4M417,414.9L437,394.9M417,423.4L437,403.4M417,431.9L437,411.9M417,440.4L437,420.4M417,448.8L437,428.8M417,457.3L437,437.3M417,465.8L437,445.8M424.3,467L437,454.3M432.8,467L437,462.8"/>
+<rect x="449" y="309" width="26" height="161" rx="2"/>
+<path d="M452,314.4L454.4,312M452,322.9L462.9,312M452,331.4L471.4,312M452,339.9L472,319.9M452,348.4L472,328.4M452,356.9L472,336.9M452,365.4L472,345.4M452,373.8L472,353.8M452,382.3L472,362.3M452,390.8L472,370.8M452,399.3L472,379.3M452,407.8L472,387.8M452,416.3L472,396.3M452,424.8L472,404.8M452,433.2L472,413.2M452,441.7L472,421.7M452,450.2L472,430.2M452,458.7L472,438.7M452.2,467L472,447.2M460.7,467L472,455.7M469.2,467L472,464.2"/>
+<text stroke="none" x="77" y="496" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text stroke="none" x="217" y="496" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">16</text>
+<text stroke="none" x="357" y="496" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">256</text>
+<text stroke="none" x="462" y="496" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2,048</text>
+<text stroke="none" x="52" y="532" text-anchor="start" font-size="14" letter-spacing="2.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">USERS AT ONCE, DOUBLING</text>
+</g>
+<g class="X-t2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="580" y="244" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one user, one prompt at a time,</text>
+<text stroke="none" x="580" y="272" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">256 tokens written each</text>
+<text stroke="none" x="638" y="325" text-anchor="end" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1K</text>
+<rect x="652" y="310" width="56.7" height="20" rx="2"/>
+<text stroke="none" x="638" y="359" text-anchor="end" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">8K</text>
+<rect x="652" y="344" width="141.7" height="20" rx="2"/>
+<text stroke="none" x="638" y="393" text-anchor="end" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">32K</text>
+<rect x="652" y="378" width="198.3" height="20" rx="2"/>
+<text stroke="none" x="638" y="427" text-anchor="end" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">131K</text>
+<rect x="652" y="412" width="255" height="20" rx="2"/>
+<text stroke="none" x="638" y="461" text-anchor="end" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">262K</text>
+<rect x="652" y="446" width="283.3" height="20" rx="2"/>
+<text stroke="none" x="638" y="495" text-anchor="end" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">524K</text>
+<rect x="652" y="480" width="311.7" height="20" rx="2"/>
+<text stroke="none" x="638" y="529" text-anchor="end" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1M</text>
+<rect x="652" y="514" width="340" height="20" rx="2"/>
+<path d="M655,522.5L660.5,517M655,531L669,517M663.5,531L677.5,517M672,531L686,517M680.4,531L694.4,517M688.9,531L702.9,517M697.4,531L711.4,517M705.9,531L719.9,517M714.4,531L728.4,517M722.9,531L736.9,517M731.4,531L745.4,517M739.8,531L753.8,517M748.3,531L762.3,517M756.8,531L770.8,517M765.3,531L779.3,517M773.8,531L787.8,517M782.3,531L796.3,517M790.8,531L804.8,517M799.2,531L813.2,517M807.7,531L821.7,517M816.2,531L830.2,517M824.7,531L838.7,517M833.2,531L847.2,517M841.7,531L855.7,517M850.1,531L864.1,517M858.6,531L872.6,517M867.1,531L881.1,517M875.6,531L889.6,517M884.1,531L898.1,517M892.6,531L906.6,517M901.1,531L915.1,517M909.5,531L923.5,517M918,531L932,517M926.5,531L940.5,517M935,531L949,517M943.5,531L957.5,517M952,531L966,517M960.5,531L974.5,517M968.9,531L982.9,517M977.4,531L989,519.4M985.9,531L989,527.9"/>
+<text stroke="none" x="580" y="562" text-anchor="start" font-size="13" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOKENS, OR UP TO THE MODEL'S LIMIT</text>
+</g>
+<g class="X-t3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="1108" y="244" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">32,768-token documents,</text>
+<text stroke="none" x="1108" y="272" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">512 tokens written each</text>
+<path d="M1135,430L1155.7,430L1163,437.3L1163,464L1135,464ZM1155.7,430L1155.7,437.3L1163,437.3"/>
+<text stroke="none" x="1150" y="496" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<path d="M1223,430L1243.7,430L1251,437.3L1251,464L1223,464ZM1243.7,430L1243.7,437.3L1251,437.3"/>
+<path d="M1223,393L1243.7,393L1251,400.3L1251,427L1223,427ZM1243.7,393L1243.7,400.3L1251,400.3"/>
+<text stroke="none" x="1238" y="496" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<path d="M1311,430L1331.7,430L1339,437.3L1339,464L1311,464ZM1331.7,430L1331.7,437.3L1339,437.3"/>
+<path d="M1311,393L1331.7,393L1339,400.3L1339,427L1311,427ZM1331.7,393L1331.7,400.3L1339,400.3"/>
+<path d="M1311,356L1331.7,356L1339,363.3L1339,390L1311,390ZM1331.7,356L1331.7,363.3L1339,363.3"/>
+<text stroke="none" x="1326" y="496" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">16</text>
+<path d="M1399,430L1419.7,430L1427,437.3L1427,464L1399,464ZM1419.7,430L1419.7,437.3L1427,437.3"/>
+<path d="M1399,393L1419.7,393L1427,400.3L1427,427L1399,427ZM1419.7,393L1419.7,400.3L1427,400.3"/>
+<path d="M1399,356L1419.7,356L1427,363.3L1427,390L1399,390ZM1419.7,356L1419.7,363.3L1427,363.3"/>
+<path d="M1399,319L1419.7,319L1427,326.3L1427,353L1399,353ZM1419.7,319L1419.7,326.3L1427,326.3"/>
+<text stroke="none" x="1414" y="496" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">64</text>
+<path d="M1487,430L1507.7,430L1515,437.3L1515,464L1487,464ZM1507.7,430L1507.7,437.3L1515,437.3"/>
+<path d="M1487,393L1507.7,393L1515,400.3L1515,427L1487,427ZM1507.7,393L1507.7,400.3L1515,400.3"/>
+<path d="M1487,356L1507.7,356L1515,363.3L1515,390L1487,390ZM1507.7,356L1507.7,363.3L1515,363.3"/>
+<path d="M1487,319L1507.7,319L1515,326.3L1515,353L1487,353ZM1507.7,319L1507.7,326.3L1515,326.3"/>
+<path d="M1487,282L1507.7,282L1515,289.3L1515,316L1487,316ZM1507.7,282L1507.7,289.3L1515,289.3"/>
+<text stroke="none" x="1502" y="496" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">256</text>
+<text stroke="none" x="1108" y="532" text-anchor="start" font-size="14" letter-spacing="2.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">USERS AT ONCE</text>
+</g>
+<g class="X-n1" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="52" y="646" text-anchor="start" font-size="64" class="display" font-family="Instrument Serif, serif" fill="currentColor">98,832</text>
+</g>
+<g class="X-n2" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="580" y="646" text-anchor="start" font-size="64" class="display" font-family="Instrument Serif, serif" fill="currentColor">165</text>
+</g>
+<g class="X-n3" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="1108" y="646" text-anchor="start" font-size="64" class="display" font-family="Instrument Serif, serif" fill="currentColor">8,996</text>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="52" y="186" text-anchor="start" font-size="40" class="display" font-family="Instrument Serif, serif" fill="currentColor">1</text>
+<text x="92" y="181" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MANY USERS</text>
+<text x="52" y="676" text-anchor="start" font-size="14" letter-spacing="2.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REQUESTS, ALL 11 RUNS</text>
+<text x="580" y="186" text-anchor="start" font-size="40" class="display" font-family="Instrument Serif, serif" fill="currentColor">2</text>
+<text x="620" y="181" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LONGER PROMPTS</text>
+<text x="580" y="676" text-anchor="start" font-size="14" letter-spacing="2.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REQUESTS, ALL 11 RUNS</text>
+<text x="1108" y="186" text-anchor="start" font-size="40" class="display" font-family="Instrument Serif, serif" fill="currentColor">3</text>
+<text x="1148" y="181" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LONG DOCUMENTS</text>
+<text x="1108" y="676" text-anchor="start" font-size="14" letter-spacing="2.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REQUESTS, ALL 11 RUNS</text>
+<text x="800" y="790" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EVERY STEP USES BRAND-NEW PROMPTS: NOTHING IS SERVED FROM CACHE</text>
+</g>
+</svg>

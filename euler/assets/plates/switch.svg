@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="switch" aria-label="Start, stop, restart: the route's handler between a build and its prepared runtime">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60,420L86,420M92,420L96,420M102,420L128,420M134,420L138,420M144,420L170,420M176,420L180,420M186,420L212,420M218,420L222,420M228,420L254,420M260,420L264,420M270,420L296,420M302,420L306,420M312,420L338,420M344,420L348,420M354,420L380,420M386,420L390,420M396,420L422,420M428,420L432,420M438,420L464,420M470,420L474,420M480,420L506,420M512,420L516,420M522,420L548,420M554,420L558,420M564,420L590,420M596,420L600,420M606,420L632,420M638,420L642,420M648,420L674,420M680,420L684,420M690,420L716,420M722,420L726,420M732,420L758,420M764,420L768,420M774,420L800,420M806,420L810,420M816,420L842,420M848,420L852,420M858,420L884,420M890,420L894,420M900,420L926,420M932,420L936,420M942,420L968,420M974,420L978,420M984,420L1010,420M1016,420L1020,420M1026,420L1052,420M1058,420L1062,420M1068,420L1094,420M1100,420L1104,420M1110,420L1136,420M1142,420L1146,420M1152,420L1178,420M1184,420L1188,420M1194,420L1220,420M1226,420L1230,420M1236,420L1262,420M1268,420L1272,420M1278,420L1304,420M1310,420L1314,420M1320,420L1346,420M1352,420L1356,420M1362,420L1388,420M1394,420L1398,420M1404,420L1430,420M1436,420L1440,420M1446,420L1472,420M1478,420L1482,420M1488,420L1514,420M1520,420L1524,420M1530,420L1550,420"/>
+<path d="M250,250L250,268M250,276L250,279M250,287L250,305M250,313L250,316M250,324L250,342M250,350L250,353M250,361L250,379M250,387L250,390M250,398L250,416M250,424L250,427M250,435L250,453M250,461L250,464M250,472L250,490M250,498L250,501M250,509L250,527M250,535L250,538M250,546L250,564M250,572L250,575M250,583L250,601M250,609L250,612M250,620L250,630"/>
+<path d="M640,250L640,268M640,276L640,279M640,287L640,305M640,313L640,316M640,324L640,342M640,350L640,353M640,361L640,379M640,387L640,390M640,398L640,416M640,424L640,427M640,435L640,453M640,461L640,464M640,472L640,490M640,498L640,501M640,509L640,527M640,535L640,538M640,546L640,564M640,572L640,575M640,583L640,601M640,609L640,612M640,620L640,630"/>
+<path d="M1340,250L1340,268M1340,276L1340,279M1340,287L1340,305M1340,313L1340,316M1340,324L1340,342M1340,350L1340,353M1340,361L1340,379M1340,387L1340,390M1340,398L1340,416M1340,424L1340,427M1340,435L1340,453M1340,461L1340,464M1340,472L1340,490M1340,498L1340,501M1340,509L1340,527M1340,535L1340,538M1340,546L1340,564M1340,572L1340,575M1340,583L1340,601M1340,609L1340,612M1340,620L1340,630"/>
+<line x1="110" y1="238" x2="1500" y2="238"/>
+<path d="M110,238L110,228.5M129.9,238L129.9,233M149.7,238L149.7,233M169.6,238L169.6,233M189.4,238L189.4,233M209.3,238L209.3,228.5M229.1,238L229.1,233M249,238L249,233M268.9,238L268.9,233M288.7,238L288.7,233M308.6,238L308.6,228.5M328.4,238L328.4,233M348.3,238L348.3,233M368.1,238L368.1,233M388,238L388,233M407.9,238L407.9,228.5M427.7,238L427.7,233M447.6,238L447.6,233M467.4,238L467.4,233M487.3,238L487.3,233M507.1,238L507.1,228.5M527,238L527,233M546.9,238L546.9,233M566.7,238L566.7,233M586.6,238L586.6,233M606.4,238L606.4,228.5M626.3,238L626.3,233M646.1,238L646.1,233M666,238L666,233M685.9,238L685.9,233M705.7,238L705.7,228.5M725.6,238L725.6,233M745.4,238L745.4,233M765.3,238L765.3,233M785.1,238L785.1,233M805,238L805,228.5M824.9,238L824.9,233M844.7,238L844.7,233M864.6,238L864.6,233M884.4,238L884.4,233M904.3,238L904.3,228.5M924.1,238L924.1,233M944,238L944,233M963.9,238L963.9,233M983.7,238L983.7,233M1003.6,238L1003.6,228.5M1023.4,238L1023.4,233M1043.3,238L1043.3,233M1063.1,238L1063.1,233M1083,238L1083,233M1102.9,238L1102.9,228.5M1122.7,238L1122.7,233M1142.6,238L1142.6,233M1162.4,238L1162.4,233M1182.3,238L1182.3,233M1202.1,238L1202.1,228.5M1222,238L1222,233M1241.9,238L1241.9,233M1261.7,238L1261.7,233M1281.6,238L1281.6,233M1301.4,238L1301.4,228.5M1321.3,238L1321.3,233M1341.1,238L1341.1,233M1361,238L1361,233M1380.9,238L1380.9,233M1400.7,238L1400.7,228.5M1420.6,238L1420.6,233M1440.4,238L1440.4,233M1460.3,238L1460.3,233M1480.1,238L1480.1,233M1500,238L1500,228.5"/>
+<line x1="110" y1="652" x2="1500" y2="652"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170,316L288.4,316L330,357.6L330,516L170,516ZM288.4,316L288.4,357.6L330,357.6"/>
+<circle cx="640" cy="420" r="86"/>
+<circle cx="800" cy="420" r="9"/>
+<circle cx="1020" cy="420" r="9"/>
+<rect x="1180" y="365" width="320" height="110" rx="14"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M161,325L279.4,325L321,366.6L321,525L161,525ZM279.4,325L279.4,366.6L321,366.6"/>
+<path d="M152,334L270.4,334L312,375.6L312,534L152,534ZM270.4,334L270.4,375.6L312,375.6"/>
+<path d="M192,370L285.1,370M192,392L282.8,392M192,414L294.2,414M192,436L288.8,436M192,458L294.2,458M192,480L249.9,480"/>
+<path d="M726,420L735,420M714.5,463L722.3,467.5M683,494.5L687.5,502.3M640,506L640,515M597,494.5L592.5,502.3M565.5,463L557.7,467.5M554,420L545,420M565.5,377L557.7,372.5M597,345.5L592.5,337.7M640,334L640,325M683,345.5L687.5,337.7M714.5,377L722.3,372.5"/>
+<circle cx="640" cy="420" r="32.7"/>
+<line x1="736" y1="420" x2="791" y2="420"/>
+<line x1="1029" y1="420" x2="1180" y2="420"/>
+<path d="M1572,420L1512,420M1521.4,416.6L1512,420L1521.4,423.4"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="250" y="180" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE BUILD</text>
+<text x="250" y="210" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">on disk</text>
+<text x="640" y="180" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE RUNTIME</text>
+<text x="640" y="210" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">in Euler's process</text>
+<text x="910" y="180" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE SWITCH</text>
+<text x="910" y="210" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the route's handler</text>
+<text x="1340" y="180" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE ROUTE</text>
+<text x="1340" y="210" text-anchor="middle" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">what a request reaches</text>
+<text x="250" y="580" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app/innernet/.next-euler/</text>
+<text x="250" y="606" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BUILD_ID · quirq-build.json</text>
+<text x="640" y="580" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">next({ dev: false })</text>
+<text x="640" y="606" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">prepare(), once</text>
+<text x="1340" y="428" text-anchor="middle" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/app/innernet/</text>
+<text x="1544" y="404" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET</text>
+<text x="910" y="472" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">item.handler</text>
+<text x="1500" y="840" text-anchor="end" font-size="13" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/compiled.mjs:133-159</text>
+</g>
+<g class="K K-on" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="809" y1="420" x2="1010" y2="420"/>
+</g>
+<g class="K K-prep" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M352,420L534,420M522.7,424.1L534,420L522.7,415.9"/>
+</g>
+<g class="K K-check" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="330" cy="308" r="21"/>
+<path d="M320,308L327,316L341,299"/>
+<text stroke="none" x="330" y="274" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">inspectBuild()</text>
+</g>
+<g class="K K-off" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="805.1" y1="416.8" x2="979.8" y2="307.7"/>
+<text stroke="none" x="1340" y="511" text-anchor="middle" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">503 · innernet is stopped</text>
+</g>
+<g class="K K-kept" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M512,420A128 128 0 1 1 768,420A128 128 0 1 1 512,420"/>
+<text stroke="none" x="640" y="278" text-anchor="middle" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">kept, ready</text>
+</g>
+<g class="K K-l1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="152" y="710" text-anchor="start" font-size="17" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">START</text>
+<text stroke="none" x="300" y="710" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">build found · runtime prepared once · route points at it</text>
+</g>
+<g class="K K-l2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="152" y="760" text-anchor="start" font-size="17" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STOP</text>
+<text stroke="none" x="300" y="760" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">handler = null · runtime kept · requests get 503</text>
+</g>
+<g class="K K-l3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text stroke="none" x="152" y="810" text-anchor="start" font-size="17" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RESTART</text>
+<text stroke="none" x="300" y="810" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">route points at the same runtime again</text>
+</g>
+</svg>

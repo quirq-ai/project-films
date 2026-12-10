@@ -1,0 +1,967 @@
+{
+  "10": {
+    "text": "Reports read like a journal, sources at the back, and the app puts every run on one leaderboard.",
+    "said": "Reports read like a journal, sources at the back, and the app puts every run on one leaderboard.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 6.672,
+    "words": [
+      {
+        "text": "Reports",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "text": "read",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "like",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "a",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "journal,",
+        "start": 1.52,
+        "end": 2.24
+      },
+      {
+        "text": "sources",
+        "start": 2.24,
+        "end": 2.88
+      },
+      {
+        "text": "at",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "the",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "back,",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "and",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "the",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "app",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "puts",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "every",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "run",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "on",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "one",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "leaderboard.",
+        "start": 5.76,
+        "end": 6.56
+      }
+    ],
+    "heard": "Reports read like a journal, sources at the back, and the app puts every run on one leaderboard."
+  },
+  "11": {
+    "text": "Each finding, its source, and the day it was checked. The quirq research hub: research, verified.",
+    "said": "Each finding, its source, and the day it was checked. The kwirk research hub: research, verified.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.751,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "finding,",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "its",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "source,",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "and",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.76
+      },
+      {
+        "text": "day",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "it",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "was",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "checked.",
+        "start": 2.4,
+        "end": 3.04
+      },
+      {
+        "text": "The",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "quirq",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "research",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "hub:",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "research,",
+        "start": 5.12,
+        "end": 5.76
+      },
+      {
+        "text": "verified.",
+        "start": 5.84,
+        "end": 6.72
+      }
+    ],
+    "heard": "Each finding its source and the day it was checked. The Quirk Research Hub Research Verified."
+  },
+  "01": {
+    "text": "At most thirty-nine short chat requests at once, then a queue. On this hub, a finding comes with its source.",
+    "said": "At most thirty-nine short chat requests at once, then a queue. On this hub, a finding comes with its source.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.76,
+    "words": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "most",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "thirty-nine",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "short",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "chat",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "requests",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "at",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "once,",
+        "start": 2.64,
+        "end": 3.2
+      },
+      {
+        "text": "then",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "a",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "queue.",
+        "start": 3.76,
+        "end": 4.56
+      },
+      {
+        "text": "On",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "this",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "hub,",
+        "start": 5.12,
+        "end": 5.68
+      },
+      {
+        "text": "a",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "finding",
+        "start": 5.92,
+        "end": 6.4
+      },
+      {
+        "text": "comes",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "with",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "its",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "source.",
+        "start": 7.04,
+        "end": 7.52
+      }
+    ],
+    "heard": "At most 39 short chat requests at once, then a cue. On this hub, a finding comes with its source."
+  },
+  "02": {
+    "text": "This is the quirq research hub: research checked against sources, with every topic mapped as published, in research, or proposed.",
+    "said": "This is the kwirk research hub: research checked against sources, with every topic mapped as published, in research, or proposed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 8.917,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "the",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "quirq",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "research",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "hub:",
+        "start": 1.52,
+        "end": 2.16
+      },
+      {
+        "text": "research",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "checked",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "against",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "sources,",
+        "start": 3.6,
+        "end": 4.56
+      },
+      {
+        "text": "with",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "every",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "topic",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "mapped",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "as",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "published,",
+        "start": 6.32,
+        "end": 6.96
+      },
+      {
+        "text": "in",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "research,",
+        "start": 7.2,
+        "end": 7.84
+      },
+      {
+        "text": "or",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "proposed.",
+        "start": 8.16,
+        "end": 8.8
+      }
+    ],
+    "heard": "This is the Quirk Research Hub, research checked against sources, with every topic mapped as published, in research or proposed."
+  },
+  "04": {
+    "text": "Each topic is one folder, made from a template: a goal, a guide for the agent, its findings, and the outputs asked for.",
+    "said": "Each topic is one folder, made from a template: a goal, a guide for the agent, its findings, and the outputs asked for.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 8.7,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "topic",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "one",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "folder,",
+        "start": 1.2,
+        "end": 1.92
+      },
+      {
+        "text": "made",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "from",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.48
+      },
+      {
+        "text": "template:",
+        "start": 2.48,
+        "end": 3.52
+      },
+      {
+        "text": "a",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "goal,",
+        "start": 3.76,
+        "end": 4.4
+      },
+      {
+        "text": "a",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "guide",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "for",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "the",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "agent,",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "its",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "findings,",
+        "start": 6.24,
+        "end": 6.96
+      },
+      {
+        "text": "and",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "the",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "outputs",
+        "start": 7.36,
+        "end": 7.92
+      },
+      {
+        "text": "asked",
+        "start": 7.92,
+        "end": 8.32
+      },
+      {
+        "text": "for.",
+        "start": 8.32,
+        "end": 8.64
+      }
+    ],
+    "heard": "Each topic is one folder, made from a template, a goal, a guide for the agent, its findings, and the outputs asked for."
+  },
+  "05": {
+    "text": "Its state is one row in the README: proposed, then researching once the goal is agreed, then published with a verified output.",
+    "said": "Its state is one row in the read me: proposed, then researching once the goal is agreed, then published with a verified output.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 9.277,
+    "words": [
+      {
+        "text": "Its",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "state",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "one",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "row",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "in",
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "README:",
+        "start": 1.68,
+        "end": 2.88
+      },
+      {
+        "text": "proposed,",
+        "start": 2.88,
+        "end": 3.92
+      },
+      {
+        "text": "then",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "researching",
+        "start": 4.16,
+        "end": 4.96
+      },
+      {
+        "text": "once",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "the",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "goal",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "is",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "agreed,",
+        "start": 5.92,
+        "end": 6.72
+      },
+      {
+        "text": "then",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "published",
+        "start": 7.04,
+        "end": 7.6
+      },
+      {
+        "text": "with",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "a",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "verified",
+        "start": 7.92,
+        "end": 8.56
+      },
+      {
+        "text": "output.",
+        "start": 8.56,
+        "end": 9.2
+      }
+    ],
+    "heard": "Its state is one row in the readme, proposed, then researching once the goal is agreed, then published with a verified output."
+  },
+  "06": {
+    "text": "Every finding names its source and the day it was checked. This topic has twenty-six.",
+    "said": "Every finding names its source and the day it was checked. This topic has twenty-six.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 5.951,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "finding",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "names",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "its",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "source",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "and",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "the",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "day",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "it",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "was",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "checked.",
+        "start": 2.96,
+        "end": 3.84
+      },
+      {
+        "text": "This",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "topic",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "has",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "twenty-six.",
+        "start": 4.96,
+        "end": 5.6
+      }
+    ],
+    "heard": "Every finding names its source and the day it was checked. This topic has twenty six."
+  },
+  "07": {
+    "text": "Links to raw results name their commit. Open one, and the file shows the same thirty-nine, from sixty-four users up.",
+    "said": "Links to raw results name their commit. Open one, and the file shows the same thirty-nine, from sixty-four users up.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 8.873,
+    "words": [
+      {
+        "text": "Links",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "to",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "raw",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "results",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "name",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "their",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "commit.",
+        "start": 1.92,
+        "end": 2.88
+      },
+      {
+        "text": "Open",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "one,",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "text": "and",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "file",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "shows",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "same",
+        "start": 5.44,
+        "end": 5.92
+      },
+      {
+        "text": "thirty-nine,",
+        "start": 5.92,
+        "end": 7.04
+      },
+      {
+        "text": "from",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "sixty-four",
+        "start": 7.28,
+        "end": 8
+      },
+      {
+        "text": "users",
+        "start": 8,
+        "end": 8.48
+      },
+      {
+        "text": "up.",
+        "start": 8.48,
+        "end": 8.8
+      }
+    ],
+    "heard": "Links to raw results name their commit. Open one, and the file shows the same thirty nine from sixty four users up."
+  },
+  "09": {
+    "text": "Every pull request runs the check. Then each topic becomes pages, and the index and map are read from its README.",
+    "said": "Every pull request runs the check. Then each topic becomes pages, and the index and map are read from its read me.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.271,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "pull",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "request",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "runs",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "check.",
+        "start": 1.92,
+        "end": 2.72
+      },
+      {
+        "text": "Then",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "each",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "topic",
+        "start": 3.52,
+        "end": 3.92
+      },
+      {
+        "text": "becomes",
+        "start": 3.92,
+        "end": 4.56
+      },
+      {
+        "text": "pages,",
+        "start": 4.56,
+        "end": 5.36
+      },
+      {
+        "text": "and",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "the",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "index",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "and",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "map",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "are",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "read",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "from",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "its",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "README.",
+        "start": 7.44,
+        "end": 8.24
+      }
+    ],
+    "heard": "Every pull request runs the check, then each topic becomes pages, and the index and map are read from its readme."
+  }
+}

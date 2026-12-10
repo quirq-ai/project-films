@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="pull" aria-label="Only the cores: each star sums one softened pull per core, never star on star">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M380,310L389.8,308M397.7,306.5L407.5,304.5M415.3,302.9L425.1,301M433,299.4L442.8,297.4M450.6,295.9L460.4,293.9M468.3,292.3L478.1,290.4M485.9,288.8L495.7,286.9M503.6,285.3L513.4,283.3M521.2,281.8L531,279.8M538.9,278.2L548.7,276.3M556.5,274.7L566.3,272.7M574.2,271.2L584,269.2M591.8,267.6L601.6,265.7M609.5,264.1L619.3,262.1M627.1,260.6L636.9,258.6M644.8,257L654.6,255.1M662.4,253.5L672.2,251.6M680.1,250L689.9,248M697.7,246.5L707.5,244.5M715.4,242.9L725.2,241M733,239.4L742.8,237.4M750.7,235.9L760.5,233.9M768.3,232.3L778.1,230.4M786,228.8L795.8,226.8M803.6,225.3L813.4,223.3M821.3,221.7L831.1,219.8M838.9,218.2L848.7,216.3M856.6,214.7L866.4,212.7M874.2,211.2L880,210"/>
+<path d="M380,310L385.8,318.1M390.4,324.7L396.2,332.8M400.9,339.3L406.7,347.5M411.3,354L417.1,362.2M421.7,368.7L427.5,376.8M432.2,383.3L438,391.5M442.6,398L448.4,406.2M453,412.7L458.8,420.8M463.5,427.4L469.2,435.5M473.9,442L479.7,450.2M484.3,456.7L490.1,464.8M494.7,471.4L500.5,479.5M505.2,486L511,494.2M515.6,500.7L521.4,508.8M526,515.4L531.8,523.5M536.5,530L542.3,538.2M546.9,544.7L552.7,552.9M557.3,559.4L563.1,567.5M567.8,574L573.6,582.2M578.2,588.7L584,596.9M588.6,603.4L594.4,611.5M599.1,618.1L604.9,626.2M609.5,632.7L615.3,640.9M619.9,647.4L625.7,655.5M630.4,662.1L636.1,670.2M640.8,676.7L646.6,684.9M651.2,691.4L657,699.5M661.6,706.1L667.4,714.2M672.1,720.7L677.9,728.9M682.5,735.4L688.3,743.6M692.9,750.1L698.7,758.2"/>
+<path d="M880,210L876.9,219.5M874.4,227.1L871.3,236.6M868.8,244.2L865.7,253.7M863.2,261.3L860.1,270.8M857.6,278.4L854.5,287.9M852,295.5L848.9,305M846.4,312.6L843.3,322.1M840.8,329.8L837.7,339.3M835.2,346.9L832.1,356.4M829.6,364L826.5,373.5M824,381.1L820.9,390.6M818.4,398.2L815.3,407.7M812.8,415.3L809.7,424.8M807.2,432.4L804.1,441.9M801.6,449.5L798.5,459M796,466.6L792.9,476.1M790.4,483.7L787.3,493.2M784.8,500.8L781.7,510.3M779.2,517.9L776.1,527.4M773.6,535L770.5,544.5M768,552.1L764.9,561.6M762.4,569.3L759.3,578.8M756.8,586.4L753.7,595.9M751.2,603.5L748.1,613M745.6,620.6L742.5,630.1M740,637.7L736.9,647.2M734.4,654.8L731.3,664.3M728.8,671.9L725.7,681.4M723.2,689L720.1,698.5M717.6,706.1L714.5,715.6M712,723.2L708.9,732.7M706.4,740.3L703.3,749.8M700.8,757.4L700,760"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="380" cy="310" r="33.9"/>
+<circle cx="880" cy="210" r="29.2"/>
+<circle cx="700" cy="760" r="24.7"/>
+<circle cx="600" cy="470" r="7"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M350.3,295.9L371.3,278.3M347.3,306.2L382,277.2M347.3,314L389.6,278.5M348.9,320.6L395.8,281.2M351.4,326.3L401,284.7M354.9,331.2L405.3,288.9M359.2,335.5L408.7,293.9M364.3,338.9L411.2,299.6M370.6,341.5L412.7,306.2M378.3,342.9L412.6,314.1M389.2,341.6L409.5,324.5"/>
+<path d="M854.1,198.8L873.5,182.5M851.8,208.6L883.5,182M852.4,215.9L890.6,183.8M854.5,222L896.3,186.9M857.6,227.2L900.8,190.9M861.8,231.5L904.4,195.8M867,235L906.9,201.5M873.4,237.4L908.2,208.3M881.9,238.2L907.4,216.7"/>
+<path d="M677.9,751.6L695.5,736.7M676.3,760.7L704.8,736.8M677.6,767.5L711.3,739.2M680.3,773.1L716.3,742.8M684.2,777.6L720.1,747.5M689.3,781.1L722.7,753.2M696,783.3L723.7,760.1M705.8,782.9L721.6,769.7"/>
+<circle cx="799.2" cy="214.2" r="3"/>
+<circle cx="772.8" cy="401.5" r="3"/>
+<circle cx="768.2" cy="182.7" r="3"/>
+<circle cx="682.8" cy="612.9" r="3"/>
+<circle cx="807.1" cy="670.6" r="3"/>
+<circle cx="351.2" cy="369.1" r="3"/>
+<circle cx="843.9" cy="715.9" r="3"/>
+<circle cx="595.2" cy="557.7" r="3"/>
+<circle cx="794.3" cy="299.6" r="3"/>
+<circle cx="431" cy="703" r="3"/>
+<circle cx="306" cy="643.3" r="3"/>
+<circle cx="698.3" cy="590.4" r="3"/>
+<circle cx="333.7" cy="709" r="3"/>
+<circle cx="638.8" cy="403.8" r="3"/>
+<circle cx="915.6" cy="397.3" r="3"/>
+<circle cx="837.4" cy="283.8" r="3"/>
+<circle cx="528.1" cy="208.6" r="3"/>
+<circle cx="745.6" cy="372.4" r="3"/>
+<circle cx="570.6" cy="172.1" r="3"/>
+<circle cx="512.7" cy="184.5" r="3"/>
+<circle cx="548.4" cy="405.2" r="3"/>
+<circle cx="509.6" cy="518.3" r="3"/>
+<circle cx="555.8" cy="577.8" r="3"/>
+<circle cx="894.4" cy="427.8" r="3"/>
+<circle cx="654.5" cy="652.1" r="3"/>
+<circle cx="688.4" cy="405.8" r="3"/>
+<circle cx="453.1" cy="532" r="3"/>
+<circle cx="358.5" cy="569.1" r="3"/>
+<circle cx="504.3" cy="209.5" r="3"/>
+<circle cx="625.3" cy="615.8" r="3"/>
+<circle cx="525.7" cy="202.9" r="3"/>
+<circle cx="675.9" cy="632.6" r="3"/>
+<circle cx="609.9" cy="255.3" r="3"/>
+<circle cx="883.5" cy="728.6" r="3"/>
+<circle cx="319.8" cy="739.4" r="3"/>
+<circle cx="927.2" cy="706.5" r="3"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M590.3,462.9L446.3,358.2M458.8,361.8L446.3,358.2L453.6,369"/>
+<path d="M608.8,461.8L662.9,411.5M657,423.1L662.9,411.5L651,416.6"/>
+<path d="M603.9,481.3L624.7,541.5M616.5,531.4L624.7,541.5L624.9,528.5"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="380" y="260.1" text-anchor="middle" font-size="22" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">m 1,600</text>
+<text x="880" y="164.8" text-anchor="middle" font-size="22" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">m 950</text>
+<text x="700" y="719.3" text-anchor="middle" font-size="22" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">m 480</text>
+<text x="560" y="500" text-anchor="start" font-size="26" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">S</text>
+<text x="800" y="560" text-anchor="start" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">cores pull each other</text>
+<text x="800" y="594" text-anchor="start" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SOFTENING 600</text>
+<text x="300" y="860" text-anchor="start" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a = Σ G m d / (d² + 300)^1.5  over the cores</text>
+</g>
+<g class="K K-never t-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="645" cy="335" r="5"/>
+<path d="M600,470L601.9,464.3M604.1,457.7L606,452M608.2,445.3L610.1,439.6M612.3,433L614.2,427.3M616.4,420.7L618.3,415M620.6,408.3L622.5,402.6M624.7,396L626.6,390.3M628.8,383.7L630.7,378M632.9,371.3L634.8,365.6M637,359L638.9,353.3M641.1,346.7L643,341"/>
+<path d="M612.5,392.5L632.5,412.5M632.5,392.5L612.5,412.5"/>
+<path d="M645,327L640,146"/>
+<g class="K-lbl" stroke="none"><text x="560" y="130" text-anchor="start" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">stars never pull on stars</text></g>
+</g>
+<g class="K K-grid t-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1070,250L1070,670M1070,250L1490,250M1085,250L1085,670M1070,265L1490,265M1100,250L1100,670M1070,280L1490,280M1115,250L1115,670M1070,295L1490,295M1130,250L1130,670M1070,310L1490,310M1145,250L1145,670M1070,325L1490,325M1160,250L1160,670M1070,340L1490,340M1175,250L1175,670M1070,355L1490,355M1190,250L1190,670M1070,370L1490,370M1205,250L1205,670M1070,385L1490,385M1220,250L1220,670M1070,400L1490,400M1235,250L1235,670M1070,415L1490,415M1250,250L1250,670M1070,430L1490,430M1265,250L1265,670M1070,445L1490,445M1280,250L1280,670M1070,460L1490,460M1295,250L1295,670M1070,475L1490,475M1310,250L1310,670M1070,490L1490,490M1325,250L1325,670M1070,505L1490,505M1340,250L1340,670M1070,520L1490,520M1355,250L1355,670M1070,535L1490,535M1370,250L1370,670M1070,550L1490,550M1385,250L1385,670M1070,565L1490,565M1400,250L1400,670M1070,580L1490,580M1415,250L1415,670M1070,595L1490,595M1430,250L1430,670M1070,610L1490,610M1445,250L1445,670M1070,625L1490,625M1460,250L1460,670M1070,640L1490,640M1475,250L1475,670M1070,655L1490,655M1490,250L1490,670M1070,670L1490,670"/>
+<g class="K-lbl" stroke="none"><text x="1070" y="716" text-anchor="start" font-size="22" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EVERY PAIR OF 4,700 STARS</text><text x="1070" y="762" text-anchor="start" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">11,042,650: about 783 squares</text></g>
+</g>
+<g class="K K-gridbox t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1070" y="250" width="420" height="420"/>
+<g class="K-lbl" stroke="none"></g>
+</g>
+<g class="K K-one t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1070" y="250" width="15" height="15"/>
+<path d="M1072,252L1083,263M1083,252L1072,263"/>
+<path d="M1077.5,250L1077.5,190L1130,190"/>
+<g class="K-lbl" stroke="none"><text x="1142" y="180" text-anchor="start" font-size="24" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">14,100 PAIRS A STEP</text><text x="1142" y="210" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4,700 STARS × 3 CORES</text></g>
+</g>
+</svg>

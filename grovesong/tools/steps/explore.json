@@ -1,0 +1,19 @@
+[
+  {"wait": 9000},
+  {"click": "::-p-text(Begin)"},
+  {"wait": 6000},
+  {"shot": "x-walk"},
+  {"dump": "walk"},
+  {"key": "KeyV"},
+  {"wait": 3500},
+  {"shot": "x-space"},
+  {"dump": "space"},
+  {"key": "KeyM"},
+  {"wait": 2500},
+  {"shot": "x-map"},
+  {"key": "Escape"},
+  {"wait": 800},
+  {"key": "KeyN"},
+  {"wait": 3500},
+  {"shot": "x-space-night"}
+]

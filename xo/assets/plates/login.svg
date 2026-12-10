@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="login" aria-label="The browser login: browser, xo login, the xo server and Clerk">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M190,292L190,318M190,324L190,328M190,334L190,360M190,366L190,370M190,376L190,402M190,408L190,412M190,418L190,444M190,450L190,454M190,460L190,486M190,492L190,496M190,502L190,528M190,534L190,538M190,544L190,570M190,576L190,580M190,586L190,612M190,618L190,622M190,628L190,654M190,660L190,664M190,670L190,696M190,702L190,706M190,712L190,738M190,744L190,748M190,754L190,780M190,786L190,790M190,796L190,812"/>
+<path d="M570,292L570,318M570,324L570,328M570,334L570,360M570,366L570,370M570,376L570,402M570,408L570,412M570,418L570,444M570,450L570,454M570,460L570,486M570,492L570,496M570,502L570,528M570,534L570,538M570,544L570,570M570,576L570,580M570,586L570,612M570,618L570,622M570,628L570,654M570,660L570,664M570,670L570,696M570,702L570,706M570,712L570,738M570,744L570,748M570,754L570,780M570,786L570,790M570,796L570,812"/>
+<path d="M1010,292L1010,318M1010,324L1010,328M1010,334L1010,360M1010,366L1010,370M1010,376L1010,402M1010,408L1010,412M1010,418L1010,444M1010,450L1010,454M1010,460L1010,486M1010,492L1010,496M1010,502L1010,528M1010,534L1010,538M1010,544L1010,570M1010,576L1010,580M1010,586L1010,612M1010,618L1010,622M1010,628L1010,654M1010,660L1010,664M1010,670L1010,696M1010,702L1010,706M1010,712L1010,738M1010,744L1010,748M1010,754L1010,780M1010,786L1010,790M1010,796L1010,812"/>
+<path d="M1410,292L1410,318M1410,324L1410,328M1410,334L1410,360M1410,366L1410,370M1410,376L1410,402M1410,408L1410,412M1410,418L1410,444M1410,450L1410,454M1410,460L1410,486M1410,492L1410,496M1410,502L1410,528M1410,534L1410,538M1410,544L1410,570M1410,576L1410,580M1410,586L1410,612M1410,618L1410,622M1410,628L1410,654M1410,660L1410,664M1410,670L1410,696M1410,702L1410,706M1410,712L1410,738M1410,744L1410,748M1410,754L1410,780M1410,786L1410,790M1410,796L1410,812"/>
+<line x1="110" y1="286" x2="1490" y2="286"/>
+<path d="M110,286L110,295.5M140,286L140,291M170,286L170,291M200,286L200,291M230,286L230,291M260,286L260,295.5M290,286L290,291M320,286L320,291M350,286L350,291M380,286L380,291M410,286L410,295.5M440,286L440,291M470,286L470,291M500,286L500,291M530,286L530,291M560,286L560,295.5M590,286L590,291M620,286L620,291M650,286L650,291M680,286L680,291M710,286L710,295.5M740,286L740,291M770,286L770,291M800,286L800,291M830,286L830,291M860,286L860,295.5M890,286L890,291M920,286L920,291M950,286L950,291M980,286L980,291M1010,286L1010,295.5M1040,286L1040,291M1070,286L1070,291M1100,286L1100,291M1130,286L1130,291M1160,286L1160,295.5M1190,286L1190,291M1220,286L1220,291M1250,286L1250,291M1280,286L1280,291M1310,286L1310,295.5M1340,286L1340,291M1370,286L1370,291M1400,286L1400,291M1430,286L1430,291M1460,286L1460,295.5M1490,286L1490,291"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="114" y="104" width="152" height="100" rx="9"/>
+<line x1="114" y1="128" x2="266" y2="128"/>
+<rect x="494" y="104" width="152" height="100" rx="9"/>
+<line x1="494" y1="128" x2="646" y2="128"/>
+<rect x="938" y="104" width="144" height="44" rx="7"/>
+<rect x="938" y="158" width="144" height="44" rx="7"/>
+<rect x="1346" y="100" width="128" height="108" rx="10"/>
+<rect x="1380" y="184" width="60" height="14" rx="7"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="128" cy="116" r="3.6"/>
+<circle cx="140" cy="116" r="3.6"/>
+<circle cx="152" cy="116" r="3.6"/>
+<rect x="168" y="110" width="84" height="12" rx="6"/>
+<path d="M134,150L227.3,150M134,166L233.2,166M134,182L184.5,182"/>
+<circle cx="508" cy="116" r="3.6"/>
+<circle cx="520" cy="116" r="3.6"/>
+<circle cx="532" cy="116" r="3.6"/>
+<path d="M516,148L530,160L516,172"/>
+<line x1="540" y1="174" x2="564" y2="174"/>
+<path d="M516,190L554.1,190"/>
+<circle cx="960" cy="126" r="4.5"/>
+<line x1="980" y1="126" x2="1060" y2="126"/>
+<circle cx="960" cy="180" r="4.5"/>
+<line x1="980" y1="180" x2="1060" y2="180"/>
+<circle cx="1410" cy="124" r="11"/>
+<rect x="1366" y="144" width="88" height="14" rx="4"/>
+<rect x="1366" y="164" width="88" height="14" rx="4"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="190" y="240" text-anchor="middle" font-size="22" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BROWSER</text>
+<text x="570" y="240" text-anchor="middle" font-size="22" letter-spacing="1" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo login</text>
+<text x="1010" y="240" text-anchor="middle" font-size="22" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO SERVER</text>
+<text x="1410" y="240" text-anchor="middle" font-size="22" letter-spacing="4" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLERK</text>
+<text x="190" y="268" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">this machine</text>
+<text x="570" y="268" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">this machine</text>
+<text x="1010" y="268" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">xo.quirq.dev</text>
+<text x="1410" y="268" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the sign-in</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="570" cy="326" r="17"/>
+<path d="M600,326L1000,326M987.8,330.5L1000,326L987.8,321.5"/>
+<text x="570" y="332.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="790" y="311" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET /login</text>
+<text x="790" y="358" text-anchor="middle" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Clerk's address · 3 ports · 90 days</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="570" cy="396" r="17"/>
+<path d="M540,396L200,396M212.2,391.5L200,396L212.2,400.5"/>
+<text x="570" y="402.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="380" y="381" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPENS THE SIGN-IN</text>
+<text x="380" y="428" text-anchor="middle" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">a one-time verifier's SHA-256</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="190" cy="466" r="17"/>
+<path d="M220,466L1400,466M1387.8,470.5L1400,466L1387.8,461.5"/>
+<text x="190" y="472.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text x="800" y="451" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOU SIGN IN AT CLERK</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1410" cy="536" r="17"/>
+<path d="M1380,536L200,536M212.2,531.5L200,536L212.2,540.5"/>
+<text x="1410" y="542.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="800" y="521" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BACK WITH A ONE-TIME CODE</text>
+<path d="M198,584L560,584M547.8,588.5L560,584L547.8,579.5"/>
+<text x="380" y="569" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">127.0.0.1:8976/callback</text>
+<text x="546" y="628" text-anchor="end" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">xo waits up to 5 minutes</text>
+</g>
+<g class="K K-5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="570" cy="664" r="17"/>
+<path d="M600,664L1000,664M987.8,668.5L1000,664L987.8,659.5"/>
+<text x="570" y="670.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5</text>
+<text x="790" y="649" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST /login/browser</text>
+<text x="790" y="696" text-anchor="middle" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">code + verifier</text>
+</g>
+<g class="K K-6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1010" cy="728" r="17"/>
+<path d="M1040,728L1400,728M1387.8,732.5L1400,728L1387.8,723.5"/>
+<text x="1010" y="734.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6</text>
+<text x="1210" y="713" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/oauth/token</text>
+<text x="1210" y="760" text-anchor="middle" font-size="19" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/oauth/userinfo: who you are</text>
+</g>
+<g class="K K-7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1010" cy="792" r="17"/>
+<path d="M980,792L580,792M592.2,787.5L580,792L592.2,796.5"/>
+<text x="1010" y="798.5" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7</text>
+<text x="790" y="777" text-anchor="middle" font-size="21" letter-spacing="1.2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR KEY · ak_…</text>
+</g>
+<g class="K K-8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="790" y="832" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">reused if 7+ days are left; else new, for 90 days</text>
+</g>
+</svg>

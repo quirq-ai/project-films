@@ -1,0 +1,24 @@
+[
+  {"wait": 9000},
+  {"listen": true},
+  {"click": "::-p-text(Begin)"},
+  {"wait": 5500},
+  {"key": "KeyV"},
+  {"wait": 2500},
+  {"wheel": 150, "at": [640, 400]},
+  {"wait": 300},
+  {"wheel": 150, "at": [640, 400]},
+  {"wait": 2500},
+  {"key": "KeyH"},
+  {"wait": 800},
+  {"record": "t-hook", "ms": 7000, "during": [
+    {"wait": 800},
+    {"pickTree": {"pick": "near", "region": "Handpan Heath"}},
+    {"wait": 1600},
+    {"pickTree": {"pick": "near", "region": "Kalimba Copse"}},
+    {"wait": 1600},
+    {"pickTree": {"pick": "near", "region": "Glass Glade"}}
+  ]},
+  {"shot": "t-hook-end"},
+  {"eval": "[window.grovesong.audio.ctx.state, window.grovesong.heard.size]"}
+]
