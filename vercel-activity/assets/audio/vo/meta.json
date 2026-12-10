@@ -1,0 +1,1157 @@
+{
+  "10": {
+    "text": "The second is in the code: eight fields per deploy. No preview links, no IDs, no authors or emails, no logs.",
+    "said": "The second is in the code: eight fields per deploy. No preview links, no eye dees, no authors or emails, no logs.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.857,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "second",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "in",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "code:",
+        "start": 1.04,
+        "end": 1.76
+      },
+      {
+        "text": "eight",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "fields",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "per",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "deploy.",
+        "start": 2.8,
+        "end": 3.84
+      },
+      {
+        "text": "No",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "preview",
+        "start": 4.08,
+        "end": 4.64
+      },
+      {
+        "text": "links,",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "no",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "IDs,",
+        "start": 5.36,
+        "end": 6.08
+      },
+      {
+        "text": "no",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "authors",
+        "start": 6.32,
+        "end": 6.8
+      },
+      {
+        "text": "or",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "emails,",
+        "start": 7.12,
+        "end": 7.84
+      },
+      {
+        "text": "no",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "logs.",
+        "start": 8.08,
+        "end": 8.56
+      }
+    ],
+    "heard": "The second is in the code. Eight fields per deploy. No preview links, no IDs, no authors or emails, no logs."
+  },
+  "11": {
+    "text": "A commit message needs one more yes. GitHub, asked with no login, must call the repo public. Any error hides it.",
+    "said": "A commit message needs one more yes. GitHub, asked with no login, must call the repo public. Any error hides it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 8.564,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "commit",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "message",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "needs",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "one",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "more",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "yes.",
+        "start": 1.84,
+        "end": 2.64
+      },
+      {
+        "text": "GitHub,",
+        "start": 2.64,
+        "end": 3.76
+      },
+      {
+        "text": "asked",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "with",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "no",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "login,",
+        "start": 4.64,
+        "end": 5.36
+      },
+      {
+        "text": "must",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "call",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "the",
+        "start": 5.84,
+        "end": 5.92
+      },
+      {
+        "text": "repo",
+        "start": 5.92,
+        "end": 6.48
+      },
+      {
+        "text": "public.",
+        "start": 6.48,
+        "end": 7.2
+      },
+      {
+        "text": "Any",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "error",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "hides",
+        "start": 7.84,
+        "end": 8.24
+      },
+      {
+        "text": "it.",
+        "start": 8.24,
+        "end": 8.4
+      }
+    ],
+    "heard": "A commit message needs one more yes. GitHub, asked with no login, must call the repo public. Any error hides it."
+  },
+  "12": {
+    "text": "In our local run, every made-up deploy carries an email address. The page shows zero.",
+    "said": "In our local run, every made-up deploy carries an email address. The page shows zero.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.604,
+    "words": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "our",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "local",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "run,",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "every",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "made-up",
+        "start": 1.52,
+        "end": 2.16
+      },
+      {
+        "text": "deploy",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "carries",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "an",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "email",
+        "start": 3.28,
+        "end": 3.84
+      },
+      {
+        "text": "address.",
+        "start": 3.84,
+        "end": 4.8
+      },
+      {
+        "text": "The",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "page",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "shows",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "zero.",
+        "start": 5.92,
+        "end": 6.48
+      }
+    ],
+    "heard": "In our local run, every made up deploy carries an email address. The page shows zero."
+  },
+  "13": {
+    "text": "A private Vercel account, two short lists, one public page. vercel-activity: our workspace's deploys, and nothing more.",
+    "said": "A private Versell account, two short lists, one public page. Versell activity: our workspace's deploys, and nothing more.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 9.01,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "private",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "Vercel",
+        "start": 0.4,
+        "end": 1.2
+      },
+      {
+        "text": "account,",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "text": "two",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "short",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "lists,",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "one",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "public",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "page.",
+        "start": 3.84,
+        "end": 4.72
+      },
+      {
+        "text": "vercel-activity:",
+        "start": 4.72,
+        "end": 6.24
+      },
+      {
+        "text": "our",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "workspace's",
+        "start": 6.48,
+        "end": 7.28
+      },
+      {
+        "text": "deploys,",
+        "start": 7.36,
+        "end": 8.08
+      },
+      {
+        "text": "and",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "nothing",
+        "start": 8.24,
+        "end": 8.56
+      },
+      {
+        "text": "more.",
+        "start": 8.56,
+        "end": 8.88
+      }
+    ],
+    "heard": "A private Vercell account, two short lists, one public page. Vercell activity, our workspace's deploys, and nothing more."
+  },
+  "01": {
+    "text": "This page is public. The Vercel account behind it is not. Two short lists stand between them.",
+    "said": "This page is public. The Versell account behind it is not. Two short lists stand between them.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.592,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "page",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "public.",
+        "start": 0.96,
+        "end": 1.68
+      },
+      {
+        "text": "The",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "Vercel",
+        "start": 1.84,
+        "end": 2.64
+      },
+      {
+        "text": "account",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "behind",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "it",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "is",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "not.",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "text": "Two",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "short",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "lists",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "stand",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "between",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "them.",
+        "start": 6.16,
+        "end": 6.48
+      }
+    ],
+    "heard": "This page is public. The Vercelle account behind it is not. Two short lists stand between them."
+  },
+  "02": {
+    "text": "This is vercel-activity: a public dashboard of the Vercel projects deployed from our workspace.",
+    "said": "This is Versell activity: a public dashboard of the Versell projects deployed from our workspace.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.697,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "vercel-activity:",
+        "start": 0.4,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "public",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "dashboard",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "of",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "the",
+        "start": 3.6,
+        "end": 3.68
+      },
+      {
+        "text": "Vercel",
+        "start": 3.68,
+        "end": 4.48
+      },
+      {
+        "text": "projects",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "deployed",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "from",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "our",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "workspace.",
+        "start": 5.92,
+        "end": 6.56
+      }
+    ],
+    "heard": "This is Vercell Activity, a public dashboard of the Vercell projects deployed from our workspace."
+  },
+  "04": {
+    "text": "Our local run feeds it a made-up account of five projects. Three come from the workspace, so the page shows three.",
+    "said": "Our local run feeds it a made-up account of five projects. Three come from the workspace, so the page shows three.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.906,
+    "words": [
+      {
+        "text": "Our",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "local",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "run",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "feeds",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "it",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "a",
+        "start": 1.36,
+        "end": 1.44
+      },
+      {
+        "text": "made-up",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "account",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "of",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "five",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "projects.",
+        "start": 2.96,
+        "end": 4
+      },
+      {
+        "text": "Three",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "come",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "from",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "workspace,",
+        "start": 5.04,
+        "end": 6
+      },
+      {
+        "text": "so",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "the",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "page",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "shows",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "text": "three.",
+        "start": 7.28,
+        "end": 7.76
+      }
+    ],
+    "heard": "Our local run feeds it a made up account of five projects. Three come from the workspace, so the page shows three."
+  },
+  "05": {
+    "text": "Each deploy becomes one row: did it work, which commit, how long it built. A private repo gets a hash instead of a message.",
+    "said": "Each deploy becomes one row: did it work, which commit, how long it built. A private repo gets a hash instead of a message.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 9.058,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "deploy",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "becomes",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "one",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "row:",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "did",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "it",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "work,",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "which",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "commit,",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "how",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "long",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "it",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "built.",
+        "start": 5.04,
+        "end": 5.84
+      },
+      {
+        "text": "A",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "private",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "repo",
+        "start": 6.4,
+        "end": 7.04
+      },
+      {
+        "text": "gets",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "a",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "hash",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "instead",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "of",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "a",
+        "start": 8.24,
+        "end": 8.32
+      },
+      {
+        "text": "message.",
+        "start": 8.32,
+        "end": 8.72
+      }
+    ],
+    "heard": "Each deploy becomes one row. Did it work? Which commit? How long it built? A private repo gets a hash instead of a message."
+  },
+  "06": {
+    "text": "Each project gets a card, with its custom domain. Vercel's own addresses carry the team's slug, so they are left out.",
+    "said": "Each project gets a card, with its custom domain. Versell's own addresses carry the team's slug, so they are left out.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.68,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "project",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "gets",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "card,",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "with",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "its",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "custom",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "domain.",
+        "start": 2.8,
+        "end": 3.76
+      },
+      {
+        "text": "Vercel's",
+        "start": 3.76,
+        "end": 4.8
+      },
+      {
+        "text": "own",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "addresses",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "carry",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "the",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "team's",
+        "start": 6,
+        "end": 6.56
+      },
+      {
+        "text": "slug,",
+        "start": 6.56,
+        "end": 7.36
+      },
+      {
+        "text": "so",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "they",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "are",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "left",
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "text": "out.",
+        "start": 8.24,
+        "end": 8.56
+      }
+    ],
+    "heard": "Each project gets a card, with its custom domain. Vercell's own addresses carry the team's slug, so they are left out."
+  },
+  "07": {
+    "text": "A second page shows the account: its name, its domains, and only workspace projects beside them.",
+    "said": "A second page shows the account: its name, its domains, and only workspace projects beside them.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.4,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "second",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "page",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "shows",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "account:",
+        "start": 1.52,
+        "end": 2.48
+      },
+      {
+        "text": "its",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "name,",
+        "start": 2.8,
+        "end": 3.52
+      },
+      {
+        "text": "its",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "domains,",
+        "start": 3.84,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "only",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "workspace",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "projects",
+        "start": 6.08,
+        "end": 6.64
+      },
+      {
+        "text": "beside",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "them.",
+        "start": 7.04,
+        "end": 7.36
+      }
+    ],
+    "heard": "A second page shows the account, its name, its domains, and only workspace projects beside them."
+  },
+  "09": {
+    "text": "The first list is a file of GitHub repos. A Vercel project appears only if it is linked to one of them.",
+    "said": "The first list is a file of GitHub repos. A Versell project appears only if it is linked to one of them.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.39,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "first",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "list",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "is",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "file",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "of",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "GitHub",
+        "start": 1.84,
+        "end": 2.72
+      },
+      {
+        "text": "repos.",
+        "start": 2.72,
+        "end": 3.6
+      },
+      {
+        "text": "A",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "Vercel",
+        "start": 3.76,
+        "end": 4.64
+      },
+      {
+        "text": "project",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "appears",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "only",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "if",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "it",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "is",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "linked",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "to",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "one",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "of",
+        "start": 6.88,
+        "end": 6.96
+      },
+      {
+        "text": "them.",
+        "start": 6.96,
+        "end": 7.28
+      }
+    ],
+    "heard": "The first list is a file of GitHub repos. A Vercell project appears only if it is linked to one of them."
+  }
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="account" aria-label="Five made-up projects, a list of three repos, three on the page">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="20" y1="140" x2="500" y2="140"/>
+<path d="M20,140L20,130.5M40,140L40,135M60,140L60,135M80,140L80,135M100,140L100,130.5M120,140L120,135M140,140L140,135M160,140L160,135M180,140L180,130.5M200,140L200,135M220,140L220,135M240,140L240,135M260,140L260,130.5M280,140L280,135M300,140L300,135M320,140L320,135M340,140L340,130.5M360,140L360,135M380,140L380,135M400,140L400,135M420,140L420,130.5M440,140L440,135M460,140L460,135M480,140L480,135M500,140L500,130.5"/>
+<path d="M900,360L926,360M932,360L936,360M942,360L968,360M974,360L978,360M984,360L1010,360M1016,360L1020,360M1026,360L1030,360"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="20" y="154" width="480" height="72" rx="10"/>
+<rect x="20" y="249" width="480" height="72" rx="10"/>
+<rect x="20" y="344" width="480" height="72" rx="10"/>
+<rect x="20" y="439" width="480" height="72" rx="10"/>
+<rect x="20" y="534" width="480" height="72" rx="10"/>
+<path d="M600,170L852,170L900,218L900,540L600,540ZM852,170L852,218L900,218"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M32,176L32,191L54,191L54,176L41.1,176L39,174L40,174Q32,174 32,182Z"/>
+<path d="M32,271L32,286L54,286L54,271L41.1,271L39,269L40,269Q32,269 32,277Z"/>
+<path d="M32,366L32,381L54,381L54,366L41.1,366L39,364L40,364Q32,364 32,372Z"/>
+<path d="M32,461L32,476L54,476L54,461L41.1,461L39,459L40,459Q32,459 32,467Z"/>
+<path d="M32,556L32,571L54,571L54,556L41.1,556L39,554L40,554Q32,554 32,562Z"/>
+<line x1="620" y1="232" x2="840" y2="232"/>
+<line x1="620" y1="470" x2="880" y2="470"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="64" y="188" text-anchor="start" font-size="22" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">example-site</text>
+<text x="64" y="213" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">github · example-org/example-site</text>
+<text x="480" y="194" text-anchor="end" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">nextjs</text>
+<text x="64" y="283" text-anchor="start" font-size="22" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">example-app</text>
+<text x="64" y="308" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">github · example-org/example-app</text>
+<text x="480" y="289" text-anchor="end" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">vite</text>
+<text x="64" y="378" text-anchor="start" font-size="22" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">example-docs</text>
+<text x="64" y="403" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">github · example-org/example-docs</text>
+<text x="480" y="384" text-anchor="end" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">astro</text>
+<text x="64" y="473" text-anchor="start" font-size="22" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">example-blog</text>
+<text x="64" y="498" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">github · example-org/example-blog</text>
+<text x="480" y="479" text-anchor="end" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">nextjs</text>
+<text x="64" y="568" text-anchor="start" font-size="22" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">example-sandbox</text>
+<text x="64" y="593" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">no Git link</text>
+<text x="20" y="122" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STAND-IN VERCEL API · 5 MADE-UP PROJECTS</text>
+<text x="624" y="214" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">workspace.json</text>
+<text x="624" y="266" text-anchor="start" font-size="13" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LOCAL RUN COPY</text>
+<text x="624" y="292" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"repos": [</text>
+<text x="640" y="326" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"example-org/example-site",</text>
+<text x="640" y="360" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"example-org/example-app",</text>
+<text x="640" y="394" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"example-org/example-docs"</text>
+<text x="624" y="428" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">]</text>
+<text x="624" y="504" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the real file lists 7 repos</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M506,190L630,321M619.3,315.6L630,321L625.2,310"/>
+<path d="M506,285L630,355M618.2,353L630,355L622.2,345.9"/>
+<path d="M506,380L630,389M618.5,392.3L630,389L619.1,384.1"/>
+</g>
+<g class="K K-2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M506,475L586,475M586,464L586,486"/>
+<path d="M60,467L234.4,467"/>
+<text x="510" y="505" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NOT LISTED</text>
+</g>
+<g class="K K-3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M506,570L586,570M586,559L586,581"/>
+<path d="M60,562L275.5,562"/>
+<text x="510" y="600" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NO GIT LINK</text>
+</g>
+<g class="K K-4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M908,360L1016,360M1004.7,364.1L1016,360L1004.7,355.9"/>
+<text x="962" y="394" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 PROJECTS</text>
+</g>
+</svg>

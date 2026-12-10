@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="check" aria-label="One more yes: GitHub, asked with no token, must call the repo public">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M450,500L476,500M482,500L486,500M492,500L518,500M524,500L528,500M534,500L560,500M566,500L570,500M576,500L602,500M608,500L612,500M618,500L644,500M650,500L654,500M660,500L686,500M692,500L696,500M702,500L728,500M734,500L738,500M744,500L770,500M776,500L780,500M786,500L812,500M818,500L822,500M828,500L854,500M860,500L864,500M870,500L896,500M902,500L906,500M912,500L938,500M944,500L948,500M954,500L980,500M986,500L990,500M996,500L1022,500M1028,500L1032,500M1038,500L1064,500M1070,500L1074,500M1080,500L1106,500M1112,500L1116,500M1122,500L1148,500M1154,500L1158,500M1164,500L1190,500M1196,500L1200,500M1206,500L1232,500M1238,500L1242,500M1248,500L1274,500M1280,500L1284,500M1290,500L1316,500M1322,500L1326,500M1332,500L1358,500M1364,500L1368,500M1374,500L1400,500M1406,500L1410,500M1416,500L1442,500M1448,500L1452,500M1458,500L1484,500M1490,500L1494,500M1500,500L1526,500M1532,500L1536,500M1542,500L1560,500"/>
+<line x1="20" y1="782" x2="1560" y2="782"/>
+<path d="M20,782L20,772.5M39.7,782L39.7,777M59.5,782L59.5,777M79.2,782L79.2,777M99,782L99,777M118.7,782L118.7,772.5M138.5,782L138.5,777M158.2,782L158.2,777M177.9,782L177.9,777M197.7,782L197.7,777M217.4,782L217.4,772.5M237.2,782L237.2,777M256.9,782L256.9,777M276.7,782L276.7,777M296.4,782L296.4,777M316.2,782L316.2,772.5M335.9,782L335.9,777M355.6,782L355.6,777M375.4,782L375.4,777M395.1,782L395.1,777M414.9,782L414.9,772.5M434.6,782L434.6,777M454.4,782L454.4,777M474.1,782L474.1,777M493.8,782L493.8,777M513.6,782L513.6,772.5M533.3,782L533.3,777M553.1,782L553.1,777M572.8,782L572.8,777M592.6,782L592.6,777M612.3,782L612.3,772.5M632.1,782L632.1,777M651.8,782L651.8,777M671.5,782L671.5,777M691.3,782L691.3,777M711,782L711,772.5M730.8,782L730.8,777M750.5,782L750.5,777M770.3,782L770.3,777M790,782L790,777M809.7,782L809.7,772.5M829.5,782L829.5,777M849.2,782L849.2,777M869,782L869,777M888.7,782L888.7,777M908.5,782L908.5,772.5M928.2,782L928.2,777M947.9,782L947.9,777M967.7,782L967.7,777M987.4,782L987.4,777M1007.2,782L1007.2,772.5M1026.9,782L1026.9,777M1046.7,782L1046.7,777M1066.4,782L1066.4,777M1086.2,782L1086.2,777M1105.9,782L1105.9,772.5M1125.6,782L1125.6,777M1145.4,782L1145.4,777M1165.1,782L1165.1,777M1184.9,782L1184.9,777M1204.6,782L1204.6,772.5M1224.4,782L1224.4,777M1244.1,782L1244.1,777M1263.8,782L1263.8,777M1283.6,782L1283.6,777M1303.3,782L1303.3,772.5M1323.1,782L1323.1,777M1342.8,782L1342.8,777M1362.6,782L1362.6,777M1382.3,782L1382.3,777M1402.1,782L1402.1,772.5M1421.8,782L1421.8,777M1441.5,782L1441.5,777M1461.3,782L1461.3,777M1481,782L1481,777M1500.8,782L1500.8,772.5M1520.5,782L1520.5,777M1540.3,782L1540.3,777M1560,782L1560,777"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="30" y="296" width="420" height="250" rx="12"/>
+<path d="M450,500L512,500M500.7,504.1L512,500L500.7,495.9"/>
+<path d="M600,418L682,500L600,582L518,500Z"/>
+<rect x="400" y="130" width="400" height="160" rx="12"/>
+<rect x="980" y="280" width="540" height="150" rx="12"/>
+<rect x="980" y="560" width="540" height="150" rx="12"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="30" y1="352" x2="450" y2="352"/>
+<line x1="50" y1="416" x2="430" y2="416"/>
+<line x1="50" y1="468" x2="430" y2="468"/>
+<path d="M600,432L668,500L600,568L532,500Z"/>
+<line x1="400" y1="188" x2="800" y2="188"/>
+<path d="M736,149.9L743.9,142M736,158.4L752.4,142M736,166.9L760.9,142M736,175.3L769.3,142M743.8,176L777.8,142M752.3,176L784,144.3M760.8,176L784,152.8M769.3,176L784,161.3M777.8,176L784,169.8"/>
+<line x1="980" y1="332" x2="1520" y2="332"/>
+<line x1="980" y1="612" x2="1520" y2="612"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="54" y="332" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE DEPLOY · meta</text>
+<text x="54" y="396" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">githubCommitSha</text>
+<text x="430" y="396" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">shown, 7 characters</text>
+<text x="54" y="448" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">githubCommitRef</text>
+<text x="430" y="448" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">shown, the branch</text>
+<text x="54" y="500" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">githubCommitMessage</text>
+<text x="430" y="500" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">needs one more yes</text>
+<text x="600" y="507" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PUBLIC?</text>
+<text x="424" y="168" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">api.github.com</text>
+<text x="424" y="226" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET /repos/{org}/{repo}</text>
+<text x="424" y="262" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">headers: Accept and User-Agent only</text>
+<text x="1004" y="314" text-anchor="start" font-size="19" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SHOWN</text>
+<text x="1004" y="372" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the first line of the message</text>
+<text x="1004" y="406" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and the card's GitHub link</text>
+<text x="1004" y="594" text-anchor="start" font-size="19" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HIDDEN</text>
+<text x="1004" y="652" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the row reads commit &lt;sha&gt;</text>
+<text x="1004" y="686" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and the card has no GitHub link</text>
+<text x="40" y="760" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SHOW_PRIVATE_COMMIT_MESSAGES=true skips the question · off by default</text>
+</g>
+<g class="K K-0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50,512L430,512"/>
+</g>
+<g class="K K-1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M578,410L578,298M582.1,309.3L578,298L573.9,309.3"/>
+<path d="M622,298L622,410M617.9,398.7L622,410L626.1,398.7"/>
+<rect x="826" y="202" width="150" height="40" rx="20"/>
+<text x="901" y="228" text-anchor="middle" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NO TOKEN</text>
+</g>
+<g class="K K-2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M688,500L820,500L820,355L972,355M959.8,359.5L972,355L959.8,350.5"/>
+<text x="834" y="478" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">200, private: false</text>
+</g>
+<g class="K K-3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M600,588L600,635L972,635M959.8,639.5L972,635L959.8,630.5"/>
+<text x="624" y="619" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">404 · RATE LIMIT · NETWORK ERROR</text>
+<text x="624" y="669" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">any failure fails closed</text>
+</g>
+</svg>
