@@ -1,0 +1,712 @@
+{
+  "02": {
+    "text": "This is quirq.dev, the quirq home base: all fifty-eight public repositories, in one place.",
+    "said": "This is kwirk dot dev, the kwirk home base: all fifty-eight public repositories, in one place.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.89,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "quirq.dev,",
+        "start": 0.32,
+        "end": 1.76
+      },
+      {
+        "text": "the",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "quirq",
+        "start": 1.92,
+        "end": 2.48
+      },
+      {
+        "text": "home",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "base:",
+        "start": 2.8,
+        "end": 3.44
+      },
+      {
+        "text": "all",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "fifty-eight",
+        "start": 3.76,
+        "end": 4.56
+      },
+      {
+        "text": "public",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "repositories,",
+        "start": 4.88,
+        "end": 5.92
+      },
+      {
+        "text": "in",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "one",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "place.",
+        "start": 6.4,
+        "end": 6.8
+      }
+    ],
+    "heard": "This is Quirk.dev, the Quirk Home base, all fifty eight public repositories in one place."
+  },
+  "01": {
+    "text": "Seventeen icons on a quiet desktop, each a quirq repository with a website.",
+    "said": "Seventeen icons on a quiet desktop, each a kwirk repository with a website.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.865,
+    "words": [
+      {
+        "text": "Seventeen",
+        "start": 0.08,
+        "end": 0.72
+      },
+      {
+        "text": "icons",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "text": "on",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "a",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "quiet",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "desktop,",
+        "start": 2,
+        "end": 3.04
+      },
+      {
+        "text": "each",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "a",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "quirq",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "repository",
+        "start": 4.08,
+        "end": 4.88
+      },
+      {
+        "text": "with",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "a",
+        "start": 5.04,
+        "end": 5.12
+      },
+      {
+        "text": "website.",
+        "start": 5.12,
+        "end": 5.76
+      }
+    ],
+    "heard": "Seventeen icons on a quiet desktop, each a quirk repository with a website."
+  },
+  "04": {
+    "text": "The list comes live from GitHub. Each repository gets a glyph and a colour; those with a website become icons.",
+    "said": "The list comes live from GitHub. Each repository gets a glyph and a colour; those with a website become icons.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 8.274,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "list",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "comes",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "live",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "from",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "GitHub.",
+        "start": 1.36,
+        "end": 2.48
+      },
+      {
+        "text": "Each",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "repository",
+        "start": 2.96,
+        "end": 3.76
+      },
+      {
+        "text": "gets",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "a",
+        "start": 4.08,
+        "end": 4.16
+      },
+      {
+        "text": "glyph",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "a",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "colour;",
+        "start": 5.04,
+        "end": 5.68
+      },
+      {
+        "text": "those",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "with",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "a",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "website",
+        "start": 6.4,
+        "end": 6.96
+      },
+      {
+        "text": "become",
+        "start": 6.96,
+        "end": 7.44
+      },
+      {
+        "text": "icons.",
+        "start": 7.44,
+        "end": 8.16
+      }
+    ],
+    "heard": "The list comes live from GitHub. Each repository gets a glyph and a color. Those with a website become icons."
+  },
+  "05": {
+    "text": "Click Docs, and its site opens in a window. The dock counts it.",
+    "said": "Click Docs, and its site opens in a window. The dock counts it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 4.32,
+    "words": [
+      {
+        "text": "Click",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "Docs,",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "and",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "its",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "site",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "opens",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "in",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.16
+      },
+      {
+        "text": "window.",
+        "start": 2.16,
+        "end": 2.96
+      },
+      {
+        "text": "The",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "dock",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "counts",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "it.",
+        "start": 4,
+        "end": 4.24
+      }
+    ],
+    "heard": "Click Docks and its sight opens in a window. The doc counts it."
+  },
+  "06": {
+    "text": "Each address is one window: new ones open on top, open ones come forward, and refused frames offer a new tab.",
+    "said": "Each address is one window: new ones open on top, open ones come forward, and refused frames offer a new tab.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.499,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "address",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "one",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "window:",
+        "start": 1.36,
+        "end": 2.16
+      },
+      {
+        "text": "new",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "ones",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "open",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "on",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "top,",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "open",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "ones",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "come",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "forward,",
+        "start": 5.12,
+        "end": 5.76
+      },
+      {
+        "text": "and",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "refused",
+        "start": 6,
+        "end": 6.56
+      },
+      {
+        "text": "frames",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "offer",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "a",
+        "start": 7.6,
+        "end": 7.68
+      },
+      {
+        "text": "new",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "tab.",
+        "start": 8,
+        "end": 8.4
+      }
+    ],
+    "heard": "Each address is one window. New ones open on top, open ones come forward, and refused frames offer a new tab."
+  },
+  "07": {
+    "text": "Open another, and the two share the row. The dock keeps Home, Projects and search a click away.",
+    "said": "Open another, and the two share the row. The dock keeps Home, Projects and search a click away.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 6.482,
+    "words": [
+      {
+        "text": "Open",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "another,",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "and",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "two",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "share",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "the",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "row.",
+        "start": 2.08,
+        "end": 2.88
+      },
+      {
+        "text": "The",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "dock",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "keeps",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "Home,",
+        "start": 3.92,
+        "end": 4.48
+      },
+      {
+        "text": "Projects",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "search",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "a",
+        "start": 5.6,
+        "end": 5.68
+      },
+      {
+        "text": "click",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "away.",
+        "start": 6,
+        "end": 6.32
+      }
+    ],
+    "heard": "Open another, and the two share the row. The doc keeps home, projects and search a click away."
+  },
+  "08": {
+    "text": "Every push to main is built and tested, and Vercel's GitHub app puts it live: twenty-five deploys so far.",
+    "said": "Every push to main is built and tested, and Ver-sell's GitHub app puts it live: twenty-five deploys so far.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 7.995,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "push",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "to",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "main",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "is",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "built",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "and",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "tested,",
+        "start": 1.92,
+        "end": 2.56
+      },
+      {
+        "text": "and",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "Vercel's",
+        "start": 2.8,
+        "end": 3.68
+      },
+      {
+        "text": "GitHub",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "app",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "puts",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "it",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "live:",
+        "start": 4.96,
+        "end": 5.76
+      },
+      {
+        "text": "twenty-five",
+        "start": 5.76,
+        "end": 6.56
+      },
+      {
+        "text": "deploys",
+        "start": 6.56,
+        "end": 7.28
+      },
+      {
+        "text": "so",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "far.",
+        "start": 7.52,
+        "end": 7.84
+      }
+    ],
+    "heard": "Every push to main is built and tested, and Vercell's GitHub app puts it live. Twenty five deploys so far."
+  },
+  "09": {
+    "text": "quirq.dev: everything quirq builds, in one little space.",
+    "said": "kwirk dot dev: everything kwirk builds, in one little space.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 4.096,
+    "words": [
+      {
+        "text": "quirq.dev:",
+        "start": 0,
+        "end": 0.96
+      },
+      {
+        "text": "everything",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "quirq",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "builds,",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "in",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "one",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "little",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "space.",
+        "start": 3.44,
+        "end": 3.92
+      }
+    ],
+    "heard": "Quirk dot dev Everything quirk builds in one little space."
+  }
+}

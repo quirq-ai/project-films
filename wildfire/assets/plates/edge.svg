@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="edge" aria-label="The edge at any minute is a contour of the arrival minutes">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="160" y1="80" x2="160" y2="920"/>
+<line x1="280" y1="80" x2="280" y2="920"/>
+<line x1="400" y1="80" x2="400" y2="920"/>
+<line x1="520" y1="80" x2="520" y2="920"/>
+<line x1="640" y1="80" x2="640" y2="920"/>
+<line x1="760" y1="80" x2="760" y2="920"/>
+<line x1="880" y1="80" x2="880" y2="920"/>
+<line x1="1000" y1="80" x2="1000" y2="920"/>
+<line x1="40" y1="200" x2="1120" y2="200"/>
+<line x1="40" y1="320" x2="1120" y2="320"/>
+<line x1="40" y1="440" x2="1120" y2="440"/>
+<line x1="40" y1="560" x2="1120" y2="560"/>
+<line x1="40" y1="680" x2="1120" y2="680"/>
+<line x1="40" y1="800" x2="1120" y2="800"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="40" y="80" width="1080" height="840"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="40" y="46" text-anchor="start" font-size="30" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EARLIEST MINUTE, AFTER 14:00</text>
+</g>
+<g class="K K-n" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="100" y="154" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">145</text>
+<text x="220" y="154" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">95</text>
+<text x="340" y="154" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">41</text>
+<text x="460" y="154" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">13</text>
+<text x="580" y="154" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">8</text>
+<text x="700" y="154" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7</text>
+<text x="820" y="154" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">11</text>
+<text x="940" y="154" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">14</text>
+<text x="1060" y="154" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">13</text>
+<text x="100" y="274" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">175</text>
+<text x="220" y="274" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">104</text>
+<text x="340" y="274" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">38</text>
+<text x="460" y="274" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">10</text>
+<text x="580" y="274" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5</text>
+<text x="700" y="274" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text x="820" y="274" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5</text>
+<text x="940" y="274" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">8</text>
+<text x="1060" y="274" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">9</text>
+<text x="100" y="394" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">213</text>
+<text x="220" y="394" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">134</text>
+<text x="340" y="394" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">71</text>
+<text x="460" y="394" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">13</text>
+<text x="580" y="394" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="700" y="394" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="820" y="394" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="940" y="394" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="1060" y="394" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6</text>
+<text x="100" y="514" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">288</text>
+<text x="220" y="514" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">211</text>
+<text x="340" y="514" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">142</text>
+<text x="460" y="514" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">76</text>
+<circle cx="580" cy="500" r="42"/>
+<text x="580" y="514" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="700" y="514" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="820" y="514" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text x="940" y="514" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5</text>
+<text x="1060" y="514" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7</text>
+<text x="100" y="634" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">356</text>
+<text x="220" y="634" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">291</text>
+<text x="340" y="634" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">221</text>
+<text x="460" y="634" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">137</text>
+<text x="580" y="634" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">72</text>
+<text x="700" y="634" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">13</text>
+<text x="820" y="634" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">10</text>
+<text x="940" y="634" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">12</text>
+<text x="1060" y="634" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">13</text>
+<text x="100" y="754" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">447</text>
+<text x="220" y="754" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">379</text>
+<text x="340" y="754" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">288</text>
+<text x="460" y="754" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">189</text>
+<text x="580" y="754" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">128</text>
+<text x="700" y="754" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">30</text>
+<text x="820" y="754" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">23</text>
+<text x="940" y="754" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">23</text>
+<text x="1060" y="754" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">19</text>
+<text x="100" y="874" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">518</text>
+<text x="220" y="874" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">451</text>
+<text x="340" y="874" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">337</text>
+<text x="460" y="874" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">254</text>
+<text x="580" y="874" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">190</text>
+<text x="700" y="874" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">75</text>
+<text x="820" y="874" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">36</text>
+<text x="940" y="874" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">32</text>
+<text x="1060" y="874" text-anchor="middle" font-size="40" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">29</text>
+</g>
+<g class="K K-c1" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M280,80L280,200L280,320L400,320L400,440L520,440L520,560L640,560L640,680L640,800L760,800L760,920"/>
+<path d="M760,920L760,946"/>
+<text x="774" y="954" text-anchor="start" font-size="34" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">15:00</text>
+<text x="1180" y="420" text-anchor="start" font-size="34" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">60 MIN → 15:00</text>
+</g>
+<g class="K K-c2" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M160,80L160,200L160,320L280,320L280,440L400,440L400,560L520,560L520,680L640,680L640,800L640,920"/>
+<path d="M640,920L640,946"/>
+<text x="640" y="986" text-anchor="middle" font-size="34" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">16:00</text>
+<text x="1180" y="486" text-anchor="start" font-size="34" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">120 MIN → 16:00</text>
+</g>
+<g class="K K-c3" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,440L160,440L160,560L280,560L280,680L400,680L400,800L520,800L520,920"/>
+<path d="M520,920L520,946"/>
+<text x="506" y="954" text-anchor="end" font-size="34" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">18:00</text>
+<text x="1180" y="552" text-anchor="start" font-size="34" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">240 MIN → 18:00</text>
+</g>
+</svg>

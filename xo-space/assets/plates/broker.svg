@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 680" fill="none" stroke="currentColor" data-plate="broker" aria-label="One local server in front of five agents, one adapter each">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30,608L56,608M62,608L66,608M72,608L98,608M104,608L108,608M114,608L140,608M146,608L150,608M156,608L182,608M188,608L192,608M198,608L224,608M230,608L234,608M240,608L266,608M272,608L276,608M282,608L308,608M314,608L318,608M324,608L350,608M356,608L360,608M366,608L392,608M398,608L402,608M408,608L434,608M440,608L444,608M450,608L476,608M482,608L486,608M492,608L518,608M524,608L528,608M534,608L560,608M566,608L570,608M576,608L602,608M608,608L612,608M618,608L644,608M650,608L654,608M660,608L686,608M692,608L696,608M702,608L728,608M734,608L738,608M744,608L770,608M776,608L780,608M786,608L812,608M818,608L822,608M828,608L854,608M860,608L864,608M870,608L896,608M902,608L906,608M912,608L938,608M944,608L948,608M954,608L980,608M986,608L990,608M996,608L1022,608M1028,608L1032,608M1038,608L1064,608M1070,608L1074,608M1080,608L1106,608M1112,608L1116,608M1122,608L1148,608M1154,608L1158,608M1164,608L1190,608M1196,608L1200,608M1206,608L1232,608M1238,608L1242,608M1248,608L1274,608M1280,608L1284,608M1290,608L1316,608M1322,608L1326,608M1332,608L1358,608M1364,608L1368,608M1374,608L1400,608M1406,608L1410,608M1416,608L1442,608M1448,608L1452,608M1458,608L1484,608M1490,608L1494,608M1500,608L1526,608M1532,608L1536,608M1542,608L1568,608M1574,608L1578,608M1584,608L1610,608M1616,608L1620,608M1626,608L1652,608M1658,608L1662,608M1668,608L1670,608"/>
+<path d="M40,650L40,661.4M60,650L60,656M80,650L80,656M100,650L100,656M120,650L120,656M140,650L140,661.4M160,650L160,656M180,650L180,656M200,650L200,656M220,650L220,656M240,650L240,661.4M260,650L260,656M280,650L280,656M300,650L300,656M320,650L320,656M340,650L340,661.4M360,650L360,656M380,650L380,656M400,650L400,656M420,650L420,656M440,650L440,661.4M460,650L460,656M480,650L480,656M500,650L500,656M520,650L520,656M540,650L540,661.4M560,650L560,656M580,650L580,656M600,650L600,656M620,650L620,656M640,650L640,661.4M660,650L660,656M680,650L680,656M700,650L700,656M720,650L720,656M740,650L740,661.4M760,650L760,656M780,650L780,656M800,650L800,656M820,650L820,656M840,650L840,661.4M860,650L860,656M880,650L880,656M900,650L900,656M920,650L920,656M940,650L940,661.4M960,650L960,656M980,650L980,656M1000,650L1000,656M1020,650L1020,656M1040,650L1040,661.4M1060,650L1060,656M1080,650L1080,656M1100,650L1100,656M1120,650L1120,656M1140,650L1140,661.4M1160,650L1160,656M1180,650L1180,656M1200,650L1200,656M1220,650L1220,656M1240,650L1240,661.4M1260,650L1260,656M1280,650L1280,656M1300,650L1300,656M1320,650L1320,656M1340,650L1340,661.4M1360,650L1360,656M1380,650L1380,656M1400,650L1400,656M1420,650L1420,656M1440,650L1440,661.4M1460,650L1460,656M1480,650L1480,656M1500,650L1500,656M1520,650L1520,656M1540,650L1540,661.4M1560,650L1560,656M1580,650L1580,656M1600,650L1600,656M1620,650L1620,656M1640,650L1640,661.4M1660,650L1660,656"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="40" y="170" width="270" height="64" rx="8"/>
+<rect x="40" y="274" width="270" height="64" rx="8"/>
+<rect x="40" y="378" width="270" height="64" rx="8"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M312,202L340,202L340,410L312,410M312,306L340,306"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="175" y="209" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SPACE UI · /space/</text>
+<text x="175" y="313" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO DESKTOP APP</text>
+<text x="175" y="417" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANY HTTP CLIENT</text>
+<text x="175" y="140" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">clients</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="server">
+<rect x="560" y="100" width="420" height="470" rx="10"/>
+<line x1="580" y1="238" x2="960" y2="238"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="server-det">
+<path d="M982,112.2L982.1,112M982,123L991.3,112M982,133.9L996,117.2M982,144.8L996,128.1M982,155.7L996,139M982,166.6L996,149.9M982,177.5L996,160.8M982,188.4L996,171.7M982,199.3L996,182.6M982,210.2L996,193.5M982,221.1L996,204.4M982,231.9L996,215.3M982,242.8L996,226.1M982,253.7L996,237M982,264.6L996,247.9M982,275.5L996,258.8M982,286.4L996,269.7M982,297.3L996,280.6M982,308.2L996,291.5M982,319.1L996,302.4M982,330L996,313.3M982,340.8L996,324.2M982,351.7L996,335M982,362.6L996,345.9M982,373.5L996,356.8M982,384.4L996,367.7M982,395.3L996,378.6M982,406.2L996,389.5M982,417.1L996,400.4M982,428L996,411.3M982,438.9L996,422.2M982,449.7L996,433.1M982,460.6L996,443.9M982,471.5L996,454.8M982,482.4L996,465.7M982,493.3L996,476.6M982,504.2L996,487.5M982,515.1L996,498.4M982,526L996,509.3M982,536.9L996,520.2M982,547.8L996,531.1M982,558.6L996,542M982,569.5L996,552.8M989.1,572L996,563.7"/>
+<circle cx="604" cy="291" r="4"/>
+<circle cx="604" cy="347" r="4"/>
+<circle cx="604" cy="403" r="4"/>
+<circle cx="604" cy="459" r="4"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="server-lbl">
+<text x="770" y="172" text-anchor="middle" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">xo-space</text>
+<text x="770" y="212" text-anchor="middle" font-size="19" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">127.0.0.1:5002</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="routes">
+<text x="622" y="298" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/chat</text>
+<text x="622" y="354" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/sessions</text>
+<text x="622" y="410" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/files</text>
+<text x="622" y="466" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/usage</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="server-note">
+<text x="770" y="540" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">runs no model of its own</text>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="call">
+<path d="M352,278L552,278M539.8,282.5L552,278L539.8,273.5"/>
+</g>
+<g class="X-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-key="stream">
+<path d="M552,334L352,334M363.3,329.9L352,334L363.3,338.1"/>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="call-lbl">
+<text x="452" y="262" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST /api/chat/prompt</text>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="stream-lbl">
+<text x="452" y="362" text-anchor="middle" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SSE STREAM</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="bus">
+<line x1="982" y1="300" x2="1020" y2="300"/>
+<line x1="1020" y1="140" x2="1020" y2="524"/>
+<line x1="1020" y1="140" x2="1046" y2="140"/>
+<line x1="1020" y1="236" x2="1046" y2="236"/>
+<line x1="1020" y1="332" x2="1046" y2="332"/>
+<line x1="1020" y1="428" x2="1046" y2="428"/>
+<line x1="1020" y1="524" x2="1046" y2="524"/>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="adapters">
+<path d="M1066,112L1196,112Q1206,112 1206,122L1206,158Q1206,168 1196,168L1066,168Q1056,168 1056,158L1056,122Q1056,112 1066,112Z"/>
+<path d="M1066,208L1196,208Q1206,208 1206,218L1206,254Q1206,264 1196,264L1066,264Q1056,264 1056,254L1056,218Q1056,208 1066,208Z"/>
+<path d="M1066,304L1196,304Q1206,304 1206,314L1206,350Q1206,360 1196,360L1066,360Q1056,360 1056,350L1056,314Q1056,304 1066,304Z"/>
+<path d="M1066,400L1196,400Q1206,400 1206,410L1206,446Q1206,456 1196,456L1066,456Q1056,456 1056,446L1056,410Q1056,400 1066,400Z"/>
+<path d="M1066,496L1196,496Q1206,496 1206,506L1206,542Q1206,552 1196,552L1066,552Q1056,552 1056,542L1056,506Q1056,496 1066,496Z"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="prongs">
+<path d="M1056,131L1046,131M1056,149L1046,149"/>
+<path d="M1056,227L1046,227M1056,245L1046,245"/>
+<path d="M1056,323L1046,323M1056,341L1046,341"/>
+<path d="M1056,419L1046,419M1056,437L1046,437"/>
+<path d="M1056,515L1046,515M1056,533L1046,533"/>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="adapter-lbl">
+<text x="1131" y="146" text-anchor="middle" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ADAPTER</text>
+<text x="1131" y="242" text-anchor="middle" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ADAPTER</text>
+<text x="1131" y="338" text-anchor="middle" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ADAPTER</text>
+<text x="1131" y="434" text-anchor="middle" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ADAPTER</text>
+<text x="1131" y="530" text-anchor="middle" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ADAPTER</text>
+</g>
+<g class="X-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-key="fan">
+<path d="M990,300L1020,300L1020,140L1046,140"/>
+<path d="M990,300L1020,300L1020,236L1046,236"/>
+<path d="M990,300L1020,300L1020,332L1046,332"/>
+<path d="M990,300L1020,300L1020,428L1046,428"/>
+<path d="M990,300L1020,300L1020,524L1046,524"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="links">
+<line x1="1208" y1="140" x2="1250" y2="140"/>
+<line x1="1208" y1="236" x2="1250" y2="236"/>
+<line x1="1208" y1="332" x2="1250" y2="332"/>
+<line x1="1208" y1="428" x2="1250" y2="428"/>
+<line x1="1208" y1="524" x2="1250" y2="524"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="agents">
+<text x="1262" y="134" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLAUDE CODE</text>
+<text x="1262" y="230" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CODEX</text>
+<text x="1262" y="326" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPENCLAW</text>
+<text x="1262" y="422" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HERMES</text>
+<text x="1262" y="518" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANTIGRAVITY</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="homes">
+<text x="1262" y="160" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">~/.claude</text>
+<text x="1262" y="256" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">~/.codex</text>
+<text x="1262" y="352" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">~/.openclaw</text>
+<text x="1262" y="448" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">~/.hermes</text>
+<text x="1262" y="544" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">~/.gemini/antigravity-cli</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="heads">
+<text x="1131" y="86" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one adapter each</text>
+<text x="1262" y="86" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the agents you already have</text>
+</g>
+</svg>

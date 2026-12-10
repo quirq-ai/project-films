@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 680" fill="none" stroke="currentColor" data-plate="graph" aria-label="The workspace map: every folder a project, its files beneath it, ties between files">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,656L40,667.4M60,656L60,662M80,656L80,662M100,656L100,662M120,656L120,662M140,656L140,667.4M160,656L160,662M180,656L180,662M200,656L200,662M220,656L220,662M240,656L240,667.4M260,656L260,662M280,656L280,662M300,656L300,662M320,656L320,662M340,656L340,667.4M360,656L360,662M380,656L380,662M400,656L400,662M420,656L420,662M440,656L440,667.4M460,656L460,662M480,656L480,662M500,656L500,662M520,656L520,662M540,656L540,667.4M560,656L560,662M580,656L580,662M600,656L600,662M620,656L620,662M640,656L640,667.4M660,656L660,662M680,656L680,662M700,656L700,662M720,656L720,662M740,656L740,667.4M760,656L760,662M780,656L780,662M800,656L800,662M820,656L820,662M840,656L840,667.4M860,656L860,662M880,656L880,662M900,656L900,662M920,656L920,662M940,656L940,667.4M960,656L960,662M980,656L980,662M1000,656L1000,662M1020,656L1020,662M1040,656L1040,667.4M1060,656L1060,662M1080,656L1080,662M1100,656L1100,662M1120,656L1120,662M1140,656L1140,667.4M1160,656L1160,662M1180,656L1180,662M1200,656L1200,662M1220,656L1220,662M1240,656L1240,667.4M1260,656L1260,662M1280,656L1280,662M1300,656L1300,662M1320,656L1320,662M1340,656L1340,667.4M1360,656L1360,662M1380,656L1380,662M1400,656L1400,662M1420,656L1420,662M1440,656L1440,667.4M1460,656L1460,662M1480,656L1480,662M1500,656L1500,662M1520,656L1520,662M1540,656L1540,667.4M1560,656L1560,662M1580,656L1580,662M1600,656L1600,662M1620,656L1620,662M1640,656L1640,667.4M1660,656L1660,662"/>
+<path d="M30,346L56,346M62,346L66,346M72,346L98,346M104,346L108,346M114,346L140,346M146,346L150,346M156,346L182,346M188,346L192,346M198,346L224,346M230,346L234,346M240,346L266,346M272,346L276,346M282,346L308,346M314,346L318,346M324,346L350,346M356,346L360,346M366,346L392,346M398,346L402,346M408,346L434,346M440,346L444,346M450,346L476,346M482,346L486,346M492,346L518,346M524,346L528,346M534,346L560,346M566,346L570,346M576,346L602,346M608,346L612,346M618,346L644,346M650,346L654,346M660,346L686,346M692,346L696,346M702,346L728,346M734,346L738,346M744,346L770,346M776,346L780,346M786,346L812,346M818,346L822,346M828,346L854,346M860,346L864,346M870,346L896,346M902,346L906,346M912,346L938,346M944,346L948,346M954,346L980,346M986,346L990,346M996,346L1022,346M1028,346L1032,346M1038,346L1064,346M1070,346L1074,346M1080,346L1106,346M1112,346L1116,346M1122,346L1148,346M1154,346L1158,346M1164,346L1190,346M1196,346L1200,346M1206,346L1232,346M1238,346L1242,346M1248,346L1274,346M1280,346L1284,346M1290,346L1316,346M1322,346L1326,346M1332,346L1358,346M1364,346L1368,346M1374,346L1400,346M1406,346L1410,346M1416,346L1442,346M1448,346L1452,346M1458,346L1484,346M1490,346L1494,346M1500,346L1526,346M1532,346L1536,346M1542,346L1568,346M1574,346L1578,346M1584,346L1610,346M1616,346L1620,346M1626,346L1652,346M1658,346L1662,346M1668,346L1670,346"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="root">
+<path d="M800,38.4L800,100L900,100L900,38.4L840.4,38.4L832,30L808,30Q800,30 800,38Z"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="root-lbl">
+<text x="918" y="62" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR WORKSPACE</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="root-note">
+<text x="918" y="92" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the xo-projects root</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="branches">
+<path d="M850,102L850,140L215,140L215,176"/>
+<path d="M850,102L850,140L640,140L640,176"/>
+<path d="M850,102L850,140L1060,140L1060,176"/>
+<path d="M850,102L850,140L1485,140L1485,176"/>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="projects">
+<path d="M159,187.6L159,258L271,258L271,187.6L204.4,187.6L194.8,178L167,178Q159,178 159,186Z"/>
+<path d="M584,187.6L584,258L696,258L696,187.6L629.4,187.6L619.8,178L592,178Q584,178 584,186Z"/>
+<path d="M1004,187.6L1004,258L1116,258L1116,187.6L1049.4,187.6L1039.8,178L1012,178Q1004,178 1004,186Z"/>
+<path d="M1429,187.6L1429,258L1541,258L1541,187.6L1474.4,187.6L1464.8,178L1437,178Q1429,178 1429,186Z"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="proj-lbl">
+<text x="215" y="292" text-anchor="middle" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PROJECT</text>
+<text x="640" y="292" text-anchor="middle" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PROJECT</text>
+<text x="1060" y="292" text-anchor="middle" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PROJECT</text>
+<text x="1485" y="292" text-anchor="middle" font-size="17" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PROJECT</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="proj-note">
+<text x="215" y="318" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">with its .xo/</text>
+<text x="640" y="318" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">with its .xo/</text>
+<text x="1060" y="318" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">with its .xo/</text>
+<text x="1485" y="318" text-anchor="middle" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">with its .xo/</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="stems">
+<path d="M215,326L215,364M215,412L215,432M156,432L274,432M156,432L156,452M215,432L215,452M274,432L274,452"/>
+<path d="M640,326L640,364M640,412L640,432M581,432L699,432M581,432L581,452M640,432L640,452M699,432L699,452"/>
+<path d="M1060,326L1060,364M1060,412L1060,432M1001,432L1119,432M1001,432L1001,452M1060,432L1060,452M1119,432L1119,452"/>
+<path d="M1485,326L1485,364M1485,412L1485,432M1426,432L1544,432M1426,432L1426,452M1485,432L1485,452M1544,432L1544,452"/>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="folders">
+<path d="M185,371.3L185,410L245,410L245,371.3L209.5,371.3L204.2,366L193,366Q185,366 185,374Z"/>
+<path d="M610,371.3L610,410L670,410L670,371.3L634.5,371.3L629.2,366L618,366Q610,366 610,374Z"/>
+<path d="M1030,371.3L1030,410L1090,410L1090,371.3L1054.5,371.3L1049.2,366L1038,366Q1030,366 1030,374Z"/>
+<path d="M1455,371.3L1455,410L1515,410L1515,371.3L1479.5,371.3L1474.2,366L1463,366Q1455,366 1455,374Z"/>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="files">
+<path d="M139,454L164.2,454L173,462.8L173,498L139,498ZM164.2,454L164.2,462.8L173,462.8"/>
+<path d="M198,454L223.2,454L232,462.8L232,498L198,498ZM223.2,454L223.2,462.8L232,462.8"/>
+<path d="M257,454L282.2,454L291,462.8L291,498L257,498ZM282.2,454L282.2,462.8L291,462.8"/>
+<path d="M564,454L589.2,454L598,462.8L598,498L564,498ZM589.2,454L589.2,462.8L598,462.8"/>
+<path d="M623,454L648.2,454L657,462.8L657,498L623,498ZM648.2,454L648.2,462.8L657,462.8"/>
+<path d="M682,454L707.2,454L716,462.8L716,498L682,498ZM707.2,454L707.2,462.8L716,462.8"/>
+<path d="M984,454L1009.2,454L1018,462.8L1018,498L984,498ZM1009.2,454L1009.2,462.8L1018,462.8"/>
+<path d="M1043,454L1068.2,454L1077,462.8L1077,498L1043,498ZM1068.2,454L1068.2,462.8L1077,462.8"/>
+<path d="M1102,454L1127.2,454L1136,462.8L1136,498L1102,498ZM1127.2,454L1127.2,462.8L1136,462.8"/>
+<path d="M1409,454L1434.2,454L1443,462.8L1443,498L1409,498ZM1434.2,454L1434.2,462.8L1443,462.8"/>
+<path d="M1468,454L1493.2,454L1502,462.8L1502,498L1468,498ZM1493.2,454L1493.2,462.8L1502,462.8"/>
+<path d="M1527,454L1552.2,454L1561,462.8L1561,498L1527,498ZM1552.2,454L1552.2,462.8L1561,462.8"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="files-lbl">
+<text x="95" y="392" text-anchor="end" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FOLDER</text>
+<text x="95" y="482" text-anchor="end" font-size="14" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FILES</text>
+</g>
+<g class="X-acc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" data-key="tie0">
+<path d="M156,502C156,576 274,576 274,502"/>
+<circle cx="156" cy="502" r="4"/>
+<circle cx="274" cy="502" r="4"/>
+</g>
+<g class="X-acc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" data-key="tie1">
+<path d="M1001,502C1001,558 1060,558 1060,502"/>
+<circle cx="1001" cy="502" r="4"/>
+<circle cx="1060" cy="502" r="4"/>
+</g>
+<g class="X-acc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" data-key="tie2">
+<path d="M1485,502C1485,558 1544,558 1544,502"/>
+<circle cx="1485" cy="502" r="4"/>
+<circle cx="1544" cy="502" r="4"/>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="tie-lbl">
+<text x="215" y="612" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">changed together ×3</text>
+<text x="1030" y="600" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">references</text>
+<text x="1514" y="600" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">tests</text>
+</g>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 680" fill="none" stroke="currentColor" data-plate="ids" aria-label="XO's own session ID and the agent's own, paired in sessionslist.json">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,666L40,677.4M60,666L60,672M80,666L80,672M100,666L100,672M120,666L120,672M140,666L140,677.4M160,666L160,672M180,666L180,672M200,666L200,672M220,666L220,672M240,666L240,677.4M260,666L260,672M280,666L280,672M300,666L300,672M320,666L320,672M340,666L340,677.4M360,666L360,672M380,666L380,672M400,666L400,672M420,666L420,672M440,666L440,677.4M460,666L460,672M480,666L480,672M500,666L500,672M520,666L520,672M540,666L540,677.4M560,666L560,672M580,666L580,672M600,666L600,672M620,666L620,672M640,666L640,677.4M660,666L660,672M680,666L680,672M700,666L700,672M720,666L720,672M740,666L740,677.4M760,666L760,672M780,666L780,672M800,666L800,672M820,666L820,672M840,666L840,677.4M860,666L860,672M880,666L880,672M900,666L900,672M920,666L920,672M940,666L940,677.4M960,666L960,672M980,666L980,672M1000,666L1000,672M1020,666L1020,672M1040,666L1040,677.4M1060,666L1060,672M1080,666L1080,672M1100,666L1100,672M1120,666L1120,672M1140,666L1140,677.4M1160,666L1160,672M1180,666L1180,672M1200,666L1200,672M1220,666L1220,672M1240,666L1240,677.4M1260,666L1260,672M1280,666L1280,672M1300,666L1300,672M1320,666L1320,672M1340,666L1340,677.4M1360,666L1360,672M1380,666L1380,672M1400,666L1400,672M1420,666L1420,672M1440,666L1440,677.4M1460,666L1460,672M1480,666L1480,672M1500,666L1500,672M1520,666L1520,672M1540,666L1540,677.4M1560,666L1560,672M1580,666L1580,672M1600,666L1600,672M1620,666L1620,672M1640,666L1640,677.4M1660,666L1660,672"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="245" y="170" text-anchor="middle" font-size="14" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO'S SIDE</text>
+<text x="1465" y="122" text-anchor="middle" font-size="14" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE AGENT'S SIDE</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="fe">
+<rect x="40" y="196" width="410" height="290" rx="10"/>
+<line x1="40" y1="250" x2="450" y2="250"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="fe-lbl">
+<text x="62" y="232" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FRONT END</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="fe-how">
+<text x="62" y="292" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">POST /api/chat/prompt answers</text>
+<text x="62" y="340" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"session_id":</text>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="fe-id">
+<text x="62" y="378" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"bbefa2d7-7ab7-4b4b-..."</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="fe-note">
+<text x="62" y="440" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">XO's own ID: a fresh uuid4</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="idx">
+<path d="M560,120L1099.4,120L1140,160.6L1140,590L560,590ZM1099.4,120L1099.4,160.6L1140,160.6"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="idx-det">
+<line x1="584" y1="196" x2="1116" y2="196"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="idx-lbl">
+<text x="584" y="166" text-anchor="start" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sessionslist.json</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="idx-path">
+<text x="584" y="228" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/xo-projects/main/.xo/sessions/</text>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="idx-key">
+<text x="584" y="290" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"claude:main:web:529ddf14": {</text>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="row-xo">
+<text x="616" y="350" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"sessionId": "bbefa2d7-..."</text>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="row-native">
+<text x="616" y="410" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"nativeSessionId": "10f943ad-..."</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="row-rest">
+<text x="616" y="466" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"backend": "claude_code", ...</text>
+<text x="584" y="520" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">}</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="idx-note">
+<text x="850" y="630" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">metadata only: no messages in this file</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="ag">
+<rect x="1250" y="150" width="430" height="180" rx="10"/>
+<rect x="1250" y="380" width="430" height="180" rx="10"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="ag-lbl">
+<text x="1272" y="188" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLAUDE CODE</text>
+<text x="1272" y="418" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CODEX</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="ag-where">
+<text x="1272" y="236" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.claude/projects/</text>
+<text x="1272" y="270" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">one .jsonl file per session</text>
+<text x="1272" y="466" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.codex/sessions/</text>
+<text x="1272" y="500" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">its rollout files</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="ag-note">
+<text x="1465" y="610" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the conversation itself</text>
+</g>
+<g class="X-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-key="link-l">
+<path d="M340,372L500,372L500,344L604,344"/>
+</g>
+<g class="X-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-key="link-r">
+<path d="M1000,404L1200,404L1200,262L1244,262"/>
+<path d="M1234.6,265.4L1244,262L1234.6,258.6"/>
+</g>
+</svg>

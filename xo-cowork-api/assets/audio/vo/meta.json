@@ -1,0 +1,1082 @@
+{
+  "10": {
+    "text": "Each conversation has two IDs: XO's own, and the one the agent keeps.",
+    "said": "Each conversation has two eye dees: X O's own, and the one the agent keeps.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 5.76,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "conversation",
+        "start": 0.4,
+        "end": 1.04
+      },
+      {
+        "text": "has",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "two",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "IDs:",
+        "start": 1.6,
+        "end": 2.933
+      },
+      {
+        "text": "XO's",
+        "start": 2.933,
+        "end": 3.6
+      },
+      {
+        "text": "own,",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "and",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.32
+      },
+      {
+        "text": "one",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "agent",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "keeps.",
+        "start": 5.12,
+        "end": 5.6
+      }
+    ],
+    "heard": "Each conversation has two IDs XO's own and the one the agent keeps."
+  },
+  "11": {
+    "text": "Claude Code is handed its ID up front; Codex reports one in its first event.",
+    "said": "Claude Code is handed its eye dee up front; Codex reports one in its first event.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 5.803,
+    "words": [
+      {
+        "text": "Claude",
+        "start": 0.08,
+        "end": 0.56
+      },
+      {
+        "text": "Code",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "is",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "handed",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "its",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "ID",
+        "start": 1.68,
+        "end": 2.24
+      },
+      {
+        "text": "up",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "front;",
+        "start": 2.48,
+        "end": 3.12
+      },
+      {
+        "text": "Codex",
+        "start": 3.12,
+        "end": 3.76
+      },
+      {
+        "text": "reports",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "text": "one",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "in",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "its",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "first",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "event.",
+        "start": 5.28,
+        "end": 5.68
+      }
+    ],
+    "heard": "Clawed code is handed its ID up front. Codex reports one in its first event."
+  },
+  "12": {
+    "text": "To learn who you are, it starts a browser sign-in and trades a poll token for an access token.",
+    "said": "To learn who you are, it starts a browser sign-in and trades a poll token for an access token.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.421,
+    "words": [
+      {
+        "text": "To",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "learn",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "who",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "you",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "are,",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "it",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "starts",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "browser",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "text": "sign-in",
+        "start": 2.8,
+        "end": 3.36
+      },
+      {
+        "text": "and",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "trades",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "a",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "poll",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "token",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "for",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "an",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "access",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "token.",
+        "start": 5.84,
+        "end": 6.32
+      }
+    ],
+    "heard": "To learn who you are, it starts a browser sign in and trades a poll token for an access token."
+  },
+  "13": {
+    "text": "That token stays in its memory. Ask for its state, and you learn whether it has one, never the token.",
+    "said": "That token stays in its memory. Ask for its state, and you learn whether it has one, never the token.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 6.976,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "token",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "stays",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "in",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "its",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "memory.",
+        "start": 1.52,
+        "end": 2.4
+      },
+      {
+        "text": "Ask",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "for",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "its",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "state,",
+        "start": 3.36,
+        "end": 3.92
+      },
+      {
+        "text": "and",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "you",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "learn",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "whether",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "it",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "has",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "one,",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "text": "never",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "the",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "token.",
+        "start": 6.4,
+        "end": 6.88
+      }
+    ],
+    "heard": "That token stays in its memory. Ask for its state, and you learn whether it has won, never the token."
+  },
+  "14": {
+    "text": "XO Cowork API: the local control plane for AI coding agents, and the service behind XO Space.",
+    "said": "X O Co-work API: the local control plane for AI coding agents, and the service behind X O Space.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 8.657,
+    "words": [
+      {
+        "text": "XO",
+        "start": 0,
+        "end": 0.284
+      },
+      {
+        "text": "Cowork",
+        "start": 0.284,
+        "end": 1.28
+      },
+      {
+        "text": "API:",
+        "start": 1.28,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "local",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "control",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "plane",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "for",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "AI",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "coding",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "agents,",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "and",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "service",
+        "start": 6.4,
+        "end": 6.8
+      },
+      {
+        "text": "behind",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "text": "XO",
+        "start": 7.28,
+        "end": 8
+      },
+      {
+        "text": "Space.",
+        "start": 8,
+        "end": 8.56
+      }
+    ],
+    "heard": "XO CoWork API, the local control plane for AI coding agents, and the service behind XO space."
+  },
+  "01": {
+    "text": "Behind XO Space runs one local service, and its docs list over a hundred and fifty routes.",
+    "said": "Behind X O Space runs one local service, and its docs list over a hundred and fifty routes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.976,
+    "words": [
+      {
+        "text": "Behind",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "XO",
+        "start": 0.48,
+        "end": 1.36
+      },
+      {
+        "text": "Space",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "runs",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "one",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "local",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "service,",
+        "start": 3.04,
+        "end": 3.76
+      },
+      {
+        "text": "and",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "its",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "docs",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "list",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "over",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "a",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "hundred",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "and",
+        "start": 5.76,
+        "end": 5.84
+      },
+      {
+        "text": "fifty",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "routes.",
+        "start": 6.32,
+        "end": 6.88
+      }
+    ],
+    "heard": "Behind XO space runs one local service, and its docs list over a hundred and fifty routes."
+  },
+  "04": {
+    "text": "By default it listens on port five thousand and two, with a router for every job.",
+    "said": "By default it listens on port five thousand and two, with a router for every job.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 5.756,
+    "words": [
+      {
+        "text": "By",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "default",
+        "start": 0.24,
+        "end": 0.88
+      },
+      {
+        "text": "it",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "listens",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "on",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "port",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "five",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "thousand",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "and",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "two,",
+        "start": 3.28,
+        "end": 3.84
+      },
+      {
+        "text": "with",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "a",
+        "start": 4.08,
+        "end": 4.16
+      },
+      {
+        "text": "router",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "for",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "every",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "job.",
+        "start": 5.12,
+        "end": 5.6
+      }
+    ],
+    "heard": "By default, it listens on port five thousand and two, with a router for every job."
+  },
+  "02": {
+    "text": "This is XO Cowork API: what it owns, how it briefs each agent, and how it knows you.",
+    "said": "This is X O Co-work API: what it owns, how it briefs each agent, and how it knows you.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.827,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "XO",
+        "start": 0.32,
+        "end": 0.622
+      },
+      {
+        "text": "Cowork",
+        "start": 0.622,
+        "end": 1.68
+      },
+      {
+        "text": "API:",
+        "start": 1.68,
+        "end": 2.72
+      },
+      {
+        "text": "what",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "it",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "owns,",
+        "start": 3.2,
+        "end": 3.92
+      },
+      {
+        "text": "how",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "it",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "briefs",
+        "start": 4.32,
+        "end": 4.88
+      },
+      {
+        "text": "each",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "agent,",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "and",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "how",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "it",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "knows",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "you.",
+        "start": 6.4,
+        "end": 6.72
+      }
+    ],
+    "heard": "This is XO Cowork API. What it owns, how it briefs each agent, and how it knows you."
+  },
+  "05": {
+    "text": "Sessions and chat come first, then agents, files, memory, secrets and search.",
+    "said": "Sessions and chat come first, then agents, files, memory, secrets and search.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 5.63,
+    "words": [
+      {
+        "text": "Sessions",
+        "start": 0.08,
+        "end": 0.56
+      },
+      {
+        "text": "and",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "chat",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "come",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "first,",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "text": "then",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "agents,",
+        "start": 2.4,
+        "end": 3.12
+      },
+      {
+        "text": "files,",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "memory,",
+        "start": 3.84,
+        "end": 4.4
+      },
+      {
+        "text": "secrets",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "search.",
+        "start": 5.04,
+        "end": 5.52
+      }
+    ],
+    "heard": "Sessions and chat come first, then agents, files, memory, secrets, and search."
+  },
+  "06": {
+    "text": "A fresh copy answers plainly: no sessions, stubbed memory and search, nothing outside home.",
+    "said": "A fresh copy answers plainly: no sessions, stubbed memory and search, nothing outside home.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.972,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "fresh",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "copy",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "answers",
+        "start": 0.96,
+        "end": 1.52
+      },
+      {
+        "text": "plainly:",
+        "start": 1.52,
+        "end": 2.4
+      },
+      {
+        "text": "no",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "sessions,",
+        "start": 2.72,
+        "end": 3.68
+      },
+      {
+        "text": "stubbed",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "memory",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "and",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "search,",
+        "start": 4.88,
+        "end": 5.52
+      },
+      {
+        "text": "nothing",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "outside",
+        "start": 5.92,
+        "end": 6.4
+      },
+      {
+        "text": "home.",
+        "start": 6.4,
+        "end": 6.88
+      }
+    ],
+    "heard": "A fresh copy answers plainly. No sessions, stubbed memory and search, nothing outside home."
+  },
+  "07": {
+    "text": "Ask for a skill, say code writer, and it spells it a different way for each agent.",
+    "said": "Ask for a skill, say code writer, and it spells it a different way for each agent.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 5.522,
+    "words": [
+      {
+        "text": "Ask",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "for",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "a",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "skill,",
+        "start": 0.8,
+        "end": 1.52
+      },
+      {
+        "text": "say",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "code",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "writer,",
+        "start": 2.32,
+        "end": 2.96
+      },
+      {
+        "text": "and",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "it",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "spells",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "it",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "a",
+        "start": 3.84,
+        "end": 3.92
+      },
+      {
+        "text": "different",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "way",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "for",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "each",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "agent.",
+        "start": 4.88,
+        "end": 5.36
+      }
+    ],
+    "heard": "Ask for a skill, say code writer, and it spells it a different way for each agent."
+  },
+  "08": {
+    "text": "Claude Code gets slash code-writer, Codex gets dollar code-writer, both inside your project folder.",
+    "said": "Claude Code gets slash code writer, Codex gets dollar code writer, both inside your project folder.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 7.137,
+    "words": [
+      {
+        "text": "Claude",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "Code",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "gets",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "slash",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "code-writer,",
+        "start": 1.52,
+        "end": 2.48
+      },
+      {
+        "text": "Codex",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "gets",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "dollar",
+        "start": 3.44,
+        "end": 3.976
+      },
+      {
+        "text": "code-writer,",
+        "start": 3.976,
+        "end": 4.96
+      },
+      {
+        "text": "both",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "inside",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "your",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "project",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "folder.",
+        "start": 6.48,
+        "end": 7.12
+      }
+    ],
+    "heard": "Claude code gets slash code writer, codex gets $riter, both inside your project folder."
+  }
+}

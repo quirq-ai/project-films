@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 680" fill="none" stroke="currentColor" data-plate="signin" aria-label="The browser poll-token sign-in: start, sign in, poll, consume; the token stays in memory">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,666L40,677.4M60,666L60,672M80,666L80,672M100,666L100,672M120,666L120,672M140,666L140,677.4M160,666L160,672M180,666L180,672M200,666L200,672M220,666L220,672M240,666L240,677.4M260,666L260,672M280,666L280,672M300,666L300,672M320,666L320,672M340,666L340,677.4M360,666L360,672M380,666L380,672M400,666L400,672M420,666L420,672M440,666L440,677.4M460,666L460,672M480,666L480,672M500,666L500,672M520,666L520,672M540,666L540,677.4M560,666L560,672M580,666L580,672M600,666L600,672M620,666L620,672M640,666L640,677.4M660,666L660,672M680,666L680,672M700,666L700,672M720,666L720,672M740,666L740,677.4M760,666L760,672M780,666L780,672M800,666L800,672M820,666L820,672M840,666L840,677.4M860,666L860,672M880,666L880,672M900,666L900,672M920,666L920,672M940,666L940,677.4M960,666L960,672M980,666L980,672M1000,666L1000,672M1020,666L1020,672M1040,666L1040,677.4M1060,666L1060,672M1080,666L1080,672M1100,666L1100,672M1120,666L1120,672M1140,666L1140,677.4M1160,666L1160,672M1180,666L1180,672M1200,666L1200,672M1220,666L1220,672M1240,666L1240,677.4M1260,666L1260,672M1280,666L1280,672M1300,666L1300,672M1320,666L1320,672M1340,666L1340,677.4M1360,666L1360,672M1380,666L1380,672M1400,666L1400,672M1420,666L1420,672M1440,666L1440,677.4M1460,666L1460,672M1480,666L1480,672M1500,666L1500,672M1520,666L1520,672M1540,666L1540,677.4M1560,666L1560,672M1580,666L1580,672M1600,666L1600,672M1620,666L1620,672M1640,666L1640,677.4M1660,666L1660,672"/>
+<path d="M190,104L190,114M190,122L190,132M190,140L190,150M190,158L190,168M190,176L190,186M190,194L190,204M190,212L190,222M190,230L190,240M190,248L190,258M190,266L190,276M190,284L190,294M190,302L190,312M190,320L190,330M190,338L190,348M190,356L190,366M190,374L190,384M190,392L190,402M190,410L190,420M190,428L190,438M190,446L190,456M190,464L190,474M190,482L190,492M190,500L190,510M190,518L190,528M190,536L190,546M190,554L190,564M190,572L190,582M190,590L190,600M190,608L190,618M190,626L190,636"/>
+<path d="M850,104L850,114M850,122L850,132M850,140L850,150M850,158L850,168M850,176L850,186M850,194L850,204M850,212L850,222M850,230L850,240M850,248L850,258M850,266L850,276M850,284L850,294M850,302L850,312M850,320L850,330M850,338L850,348M850,356L850,366M850,374L850,384M850,392L850,402M850,410L850,420M850,428L850,438M850,446L850,456M850,464L850,474M850,482L850,492M850,500L850,510M850,518L850,528"/>
+<path d="M1490,104L1490,114M1490,122L1490,132M1490,140L1490,150M1490,158L1490,168M1490,176L1490,186M1490,194L1490,204M1490,212L1490,222M1490,230L1490,240M1490,248L1490,258M1490,266L1490,276M1490,284L1490,294M1490,302L1490,312M1490,320L1490,330M1490,338L1490,348M1490,356L1490,366M1490,374L1490,384M1490,392L1490,402M1490,410L1490,420M1490,428L1490,438M1490,446L1490,456M1490,464L1490,474M1490,482L1490,492M1490,500L1490,510M1490,518L1490,528M1490,536L1490,546M1490,554L1490,564M1490,572L1490,582M1490,590L1490,600M1490,608L1490,618M1490,626L1490,636"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="heads">
+<rect x="40" y="36" width="300" height="60" rx="8"/>
+<rect x="680" y="36" width="340" height="60" rx="8"/>
+<rect x="1320" y="36" width="340" height="60" rx="8"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="heads-lbl">
+<text x="190" y="73" text-anchor="middle" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FRONT END</text>
+<text x="850" y="73" text-anchor="middle" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO COWORK API</text>
+<text x="1490" y="73" text-anchor="middle" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO PLATFORM</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="heads-sub">
+<text x="1490" y="122" text-anchor="middle" font-size="14" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">api-swarm-beta.xo.builders</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="s1">
+<path d="M198,166L842,166M831.7,169.8L842,166L831.7,162.2"/>
+<path d="M858,166L1482,166M1471.7,169.8L1482,166L1471.7,162.2"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="s1-lbl">
+<text x="214" y="154" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST /xo-auth/start</text>
+<text x="874" y="154" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/auth/browser/start</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="s1r">
+<path d="M1482,206L858,206M867.4,202.6L858,206L867.4,209.4"/>
+<path d="M842,206L198,206M207.4,202.6L198,206L207.4,209.4"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="s1r-lbl">
+<text x="214" y="232" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">authorize_url, auth_session_id,</text>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="s1r-acc">
+<text x="214" y="256" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">poll_token</text>
+</g>
+<g class="X-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-key="s2">
+<path d="M200,318Q840,288 1480,318M1469.5,321.3L1480,318L1469.9,313.7"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="s2-lbl">
+<text x="840" y="334" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">you sign in at authorize_url, in the browser</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="s3">
+<path d="M198,396L842,396M831.7,399.8L842,396L831.7,392.2"/>
+<path d="M858,396L1482,396M1471.7,399.8L1482,396L1471.7,392.2"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="s3-loop">
+<path d="M178,408C120,408 120,368 168,372M160.3,376.7L168,372L159.1,370.7"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="s3-lbl">
+<text x="214" y="384" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET /xo-auth/status/{id}</text>
+<text x="874" y="384" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/auth/browser/status/{id}</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="s3-note">
+<text x="214" y="422" text-anchor="start" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">?poll_token=...</text>
+<text x="60" y="446" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">until you finish</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="s4">
+<path d="M198,478L842,478M831.7,481.8L842,478L831.7,474.2"/>
+<path d="M858,478L1482,478M1471.7,481.8L1482,478L1471.7,474.2"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="s4-lbl">
+<text x="214" y="466" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST /xo-auth/consume</text>
+<text x="874" y="466" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/auth/browser/consume</text>
+</g>
+<g class="X-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-key="s4r">
+<path d="M1482,518L858,518M868.3,514.2L858,518L868.3,521.8"/>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="s4r-lbl">
+<text x="1466" y="508" text-anchor="end" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">access_token</text>
+</g>
+<g class="X-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-key="tok">
+<rect x="700" y="542" width="300" height="68" rx="10"/>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="tok-lbl">
+<text x="850" y="572" text-anchor="middle" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">auth_state</text>
+<text x="850" y="596" text-anchor="middle" font-size="13" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">IN MEMORY</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="s5">
+<path d="M692,576L198,576M207.4,572.6L198,576L207.4,579.4"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="s5-lbl">
+<text x="214" y="564" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{ success, user_id, ... }</text>
+<text x="214" y="604" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and no token</text>
+</g>
+</svg>

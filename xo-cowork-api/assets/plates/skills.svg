@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 680" fill="none" stroke="currentColor" data-plate="skills" aria-label="agent_type spelled as /code-writer for Claude Code and $code-writer for Codex">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,666L40,677.4M60,666L60,672M80,666L80,672M100,666L100,672M120,666L120,672M140,666L140,677.4M160,666L160,672M180,666L180,672M200,666L200,672M220,666L220,672M240,666L240,677.4M260,666L260,672M280,666L280,672M300,666L300,672M320,666L320,672M340,666L340,677.4M360,666L360,672M380,666L380,672M400,666L400,672M420,666L420,672M440,666L440,677.4M460,666L460,672M480,666L480,672M500,666L500,672M520,666L520,672M540,666L540,677.4M560,666L560,672M580,666L580,672M600,666L600,672M620,666L620,672M640,666L640,677.4M660,666L660,672M680,666L680,672M700,666L700,672M720,666L720,672M740,666L740,677.4M760,666L760,672M780,666L780,672M800,666L800,672M820,666L820,672M840,666L840,677.4M860,666L860,672M880,666L880,672M900,666L900,672M920,666L920,672M940,666L940,677.4M960,666L960,672M980,666L980,672M1000,666L1000,672M1020,666L1020,672M1040,666L1040,677.4M1060,666L1060,672M1080,666L1080,672M1100,666L1100,672M1120,666L1120,672M1140,666L1140,677.4M1160,666L1160,672M1180,666L1180,672M1200,666L1200,672M1220,666L1220,672M1240,666L1240,677.4M1260,666L1260,672M1280,666L1280,672M1300,666L1300,672M1320,666L1320,672M1340,666L1340,677.4M1360,666L1360,672M1380,666L1380,672M1400,666L1400,672M1420,666L1420,672M1440,666L1440,677.4M1460,666L1460,672M1480,666L1480,672M1500,666L1500,672M1520,666L1520,672M1540,666L1540,677.4M1560,666L1560,672M1580,666L1580,672M1600,666L1600,672M1620,666L1620,672M1640,666L1640,677.4M1660,666L1660,672"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="720" y="430" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the same rule for both agents</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="req">
+<rect x="40" y="196" width="450" height="200" rx="10"/>
+<line x1="40" y1="248" x2="490" y2="248"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="req-lbl">
+<text x="62" y="232" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">POST /api/chat/prompt</text>
+<text x="62" y="300" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"text": "fix the login bug",</text>
+<text x="62" y="346" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"agent_type": "Code_Writer"</text>
+</g>
+<g class="X-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-key="atype">
+<line x1="62" y1="360" x2="330" y2="360"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="req-note">
+<text x="265" y="440" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">from the front end</text>
+<text x="265" y="470" text-anchor="middle" font-size="12" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SAMPLE TEXT, MADE UP</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="a1">
+<path d="M500,296L552,296M541.7,299.8L552,296L541.7,292.2"/>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="rule">
+<rect x="560" y="214" width="320" height="164" rx="10"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="rule-det">
+<path d="M882,233.6L888.3,226M882,244.4L894,230.1M882,255.3L894,241M882,266.2L894,251.9M882,277.1L894,262.8M882,288L894,273.7M882,298.9L894,284.6M882,309.8L894,295.5M882,320.7L894,306.4M882,331.6L894,317.3M882,342.5L894,328.2M882,353.3L894,339M882,364.2L894,349.9M882,375.1L894,360.8M887,380L894,371.7"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="rule-head">
+<text x="720" y="250" text-anchor="middle" font-size="14" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SPELL THE NAME</text>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="rule-lbl">
+<text x="720" y="300" text-anchor="middle" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.lower()</text>
+<text x="720" y="344" text-anchor="middle" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"_" becomes "-"</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="a2">
+<path d="M892,296L924,296M914.6,299.4L924,296L914.6,292.6"/>
+</g>
+<g class="X-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" data-key="pill">
+<path d="M958,268L1098,268A28 28 0 0 1 1098,324L958,324A28 28 0 0 1 958,268Z"/>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="pill-lbl">
+<text x="1028" y="304" text-anchor="middle" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">code-writer</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="fork">
+<path d="M1128,284Q1150,170 1196,168M1185.8,172.2L1196,168L1185.5,164.7"/>
+<path d="M1128,308Q1150,476 1196,478M1185.5,481.3L1196,478L1185.8,473.8"/>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="cc">
+<rect x="1204" y="62" width="476" height="226" rx="10"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="cc-lbl">
+<text x="1228" y="102" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLAUDE CODE</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="cc-how">
+<text x="1228" y="140" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">looked up in its manifest's skills map</text>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="cc-acc">
+<text x="1228" y="204" text-anchor="start" font-size="38" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/code-writer</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="cc-dir">
+<path d="M1228,239.4L1228,264L1262,264L1262,239.4L1242.2,239.4L1238.9,236L1236,236Q1228,236 1228,244Z"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="cc-dir-lbl">
+<text x="1276" y="258" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">in the repo: .claude/skills/code-writer/</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="cx">
+<rect x="1204" y="364" width="476" height="226" rx="10"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="cx-lbl">
+<text x="1228" y="404" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CODEX</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="cx-how">
+<text x="1228" y="442" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a dollar sign, then the name</text>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="cx-acc">
+<text x="1228" y="506" text-anchor="start" font-size="38" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">$code-writer</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="cx-dir">
+<path d="M1228,541.4L1228,566L1262,566L1262,541.4L1242.2,541.4L1238.9,538L1236,538Q1228,538 1228,546Z"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="cx-dir-lbl">
+<text x="1276" y="560" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">in the repo: .agents/skills/code-writer/</text>
+</g>
+</svg>

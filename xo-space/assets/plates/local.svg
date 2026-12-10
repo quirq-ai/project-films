@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 680" fill="none" stroke="currentColor" data-plate="local" aria-label="XO Space listens only on this machine, needs no account, and sends nothing until you sign in">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,656L40,667.4M60,656L60,662M80,656L80,662M100,656L100,662M120,656L120,662M140,656L140,667.4M160,656L160,662M180,656L180,662M200,656L200,662M220,656L220,662M240,656L240,667.4M260,656L260,662M280,656L280,662M300,656L300,662M320,656L320,662M340,656L340,667.4M360,656L360,662M380,656L380,662M400,656L400,662M420,656L420,662M440,656L440,667.4M460,656L460,662M480,656L480,662M500,656L500,662M520,656L520,662M540,656L540,667.4M560,656L560,662M580,656L580,662M600,656L600,662M620,656L620,662M640,656L640,667.4M660,656L660,662M680,656L680,662M700,656L700,662M720,656L720,662M740,656L740,667.4M760,656L760,662M780,656L780,662M800,656L800,662M820,656L820,662M840,656L840,667.4M860,656L860,662M880,656L880,662M900,656L900,662M920,656L920,662M940,656L940,667.4M960,656L960,662M980,656L980,662M1000,656L1000,662M1020,656L1020,662M1040,656L1040,667.4M1060,656L1060,662M1080,656L1080,662M1100,656L1100,662M1120,656L1120,662M1140,656L1140,667.4M1160,656L1160,662M1180,656L1180,662M1200,656L1200,662M1220,656L1220,662M1240,656L1240,667.4M1260,656L1260,662M1280,656L1280,662M1300,656L1300,662M1320,656L1320,662M1340,656L1340,667.4M1360,656L1360,662M1380,656L1380,662M1400,656L1400,662M1420,656L1420,662M1440,656L1440,667.4M1460,656L1460,662M1480,656L1480,662M1500,656L1500,662M1520,656L1520,662M1540,656L1540,667.4M1560,656L1560,662M1580,656L1580,662M1600,656L1600,662M1620,656L1620,662M1640,656L1640,667.4M1660,656L1660,662"/>
+<path d="M1090,610L1116,610M1122,610L1126,610M1132,610L1158,610M1164,610L1168,610M1174,610L1200,610M1206,610L1210,610M1216,610L1242,610M1248,610L1252,610M1258,610L1284,610M1290,610L1294,610M1300,610L1326,610M1332,610L1336,610M1342,610L1368,610M1374,610L1378,610M1384,610L1410,610M1416,610L1420,610M1426,610L1452,610M1458,610L1462,610M1468,610L1494,610M1500,610L1504,610M1510,610L1536,610M1542,610L1546,610M1552,610L1578,610M1584,610L1588,610M1594,610L1620,610M1626,610L1630,610M1636,610L1662,610M1668,610L1670,610"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="110" y="170" width="330" height="220" rx="10"/>
+<rect x="600" y="150" width="360" height="260" rx="10"/>
+<path d="M444,254Q522,214 596,254M584.1,252.3L596,254L588,245"/>
+<path d="M596,330Q522,370 444,330M455.9,331.5L444,330L452.2,338.8"/>
+<rect x="130" y="470" width="74" height="92" rx="5"/>
+<rect x="308" y="470" width="74" height="92" rx="5"/>
+<rect x="486" y="470" width="74" height="92" rx="5"/>
+<rect x="664" y="470" width="74" height="92" rx="5"/>
+<rect x="842" y="470" width="74" height="92" rx="5"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="110" y1="208" x2="440" y2="208"/>
+<path d="M962,165.9L965.3,162M962,176.8L974.4,162M962,187.7L976,171M962,198.6L976,181.9M962,209.5L976,192.8M962,220.4L976,203.7M962,231.3L976,214.6M962,242.1L976,225.5M962,253L976,236.3M962,263.9L976,247.2M962,274.8L976,258.1M962,285.7L976,269M962,296.6L976,279.9M962,307.5L976,290.8M962,318.4L976,301.7M962,329.3L976,312.6M962,340.2L976,323.5M962,351L976,334.4M962,361.9L976,345.2M962,372.8L976,356.1M962,383.7L976,367M962,394.6L976,377.9M962,405.5L976,388.8M965.7,412L976,399.7M974.8,412L976,410.6"/>
+<path d="M140,500L194,500M140,530L194,530"/>
+<path d="M318,500L372,500M318,530L372,530"/>
+<path d="M496,500L550,500M496,530L550,530"/>
+<path d="M674,500L728,500M674,530L728,530"/>
+<path d="M852,500L906,500M852,530L906,530"/>
+<path d="M780,412L780,440M167,440L879,440M167,440L167,468M345,440L345,468M523,440L523,468M701,440L701,468M879,440L879,468"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="275" y="197" text-anchor="middle" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">your browser</text>
+<text x="275" y="296" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">localhost:5002/space/</text>
+<text x="780" y="218" text-anchor="middle" font-size="42" class="display" font-family="Instrument Serif, serif" fill="currentColor">xo-space</text>
+<text x="780" y="256" text-anchor="middle" font-size="19" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">127.0.0.1:5002</text>
+<text x="780" y="372" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">loopback only</text>
+<text x="167" y="590" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.claude</text>
+<text x="345" y="590" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.codex</text>
+<text x="523" y="590" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.openclaw</text>
+<text x="701" y="590" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.hermes</text>
+<text x="879" y="590" text-anchor="middle" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">~/.gemini/…</text>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="wall">
+<path d="M1050,272L1050,60Q1050,44 1034,44L76,44Q60,44 60,60L60,600Q60,616 76,616L1034,616Q1050,616 1050,600L1050,336"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="here">
+<text x="92" y="92" text-anchor="start" font-size="18" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THIS MACHINE</text>
+</g>
+<g class="X-ink2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" data-key="acct">
+<rect x="1300" y="220" width="330" height="132" rx="12"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="acct-lbl">
+<text x="1465" y="276" text-anchor="middle" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">an XO account</text>
+<text x="1465" y="316" text-anchor="middle" font-size="15" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NOT REQUIRED</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="out">
+<path d="M962,304L1036,304"/>
+</g>
+<g class="X-ink2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" data-key="out-beyond">
+<path d="M1064,304L1290,304M1279.7,307.8L1290,304L1279.7,300.2"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="until">
+<text x="1225" y="410" text-anchor="middle" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">until you sign in</text>
+<text x="1225" y="446" text-anchor="middle" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THEN A DAILY USAGE SUMMARY</text>
+<text x="1225" y="468" text-anchor="middle" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NO PROMPTS, NO FILES</text>
+</g>
+</svg>

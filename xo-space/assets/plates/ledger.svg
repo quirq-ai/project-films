@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 680" fill="none" stroke="currentColor" data-plate="ledger" aria-label="Every agent's usage in one ledger: tokens and cost, per model and per tool">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,656L40,667.4M60,656L60,662M80,656L80,662M100,656L100,662M120,656L120,662M140,656L140,667.4M160,656L160,662M180,656L180,662M200,656L200,662M220,656L220,662M240,656L240,667.4M260,656L260,662M280,656L280,662M300,656L300,662M320,656L320,662M340,656L340,667.4M360,656L360,662M380,656L380,662M400,656L400,662M420,656L420,662M440,656L440,667.4M460,656L460,662M480,656L480,662M500,656L500,662M520,656L520,662M540,656L540,667.4M560,656L560,662M580,656L580,662M600,656L600,662M620,656L620,662M640,656L640,667.4M660,656L660,662M680,656L680,662M700,656L700,662M720,656L720,662M740,656L740,667.4M760,656L760,662M780,656L780,662M800,656L800,662M820,656L820,662M840,656L840,667.4M860,656L860,662M880,656L880,662M900,656L900,662M920,656L920,662M940,656L940,667.4M960,656L960,662M980,656L980,662M1000,656L1000,662M1020,656L1020,662M1040,656L1040,667.4M1060,656L1060,662M1080,656L1080,662M1100,656L1100,662M1120,656L1120,662M1140,656L1140,667.4M1160,656L1160,662M1180,656L1180,662M1200,656L1200,662M1220,656L1220,662M1240,656L1240,667.4M1260,656L1260,662M1280,656L1280,662M1300,656L1300,662M1320,656L1320,662M1340,656L1340,667.4M1360,656L1360,662M1380,656L1380,662M1400,656L1400,662M1420,656L1420,662M1440,656L1440,667.4M1460,656L1460,662M1480,656L1480,662M1500,656L1500,662M1520,656L1520,662M1540,656L1540,667.4M1560,656L1560,662M1580,656L1580,662M1600,656L1600,662M1620,656L1620,662M1640,656L1640,667.4M1660,656L1660,662"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="names">
+<text x="50" y="156" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLAUDE CODE</text>
+<text x="50" y="246" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CODEX</text>
+<text x="50" y="336" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPENCLAW</text>
+<text x="50" y="426" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HERMES</text>
+<text x="50" y="516" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANTIGRAVITY</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="flows">
+<path d="M290,150Q420,150 512,330"/>
+<path d="M290,240Q420,240 512,330"/>
+<path d="M290,330Q420,330 512,330"/>
+<path d="M290,420Q420,420 512,330"/>
+<path d="M290,510Q420,510 512,330"/>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="flows-head">
+<path d="M488,330L514,330M502.7,334.1L514,330L502.7,325.9"/>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="service">
+<rect x="520" y="210" width="300" height="240" rx="10"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="db">
+<ellipse cx="670" cy="324" rx="66" ry="15"/>
+<path d="M604,324L604,386A66 15 0 0 0 736,386L736,324"/>
+<path d="M604,355A66 15 0 0 0 736,355"/>
+<path d="M822,228.7L827.6,222M822,239.6L836,222.9M822,250.5L836,233.8M822,261.3L836,244.7M822,272.2L836,255.6M822,283.1L836,266.4M822,294L836,277.3M822,304.9L836,288.2M822,315.8L836,299.1M822,326.7L836,310M822,337.6L836,320.9M822,348.5L836,331.8M822,359.4L836,342.7M822,370.2L836,353.6M822,381.1L836,364.5M822,392L836,375.3M822,402.9L836,386.2M822,413.8L836,397.1M822,424.7L836,408M822,435.6L836,418.9M822,446.5L836,429.8M822,457.4L836,440.7M827.3,462L836,451.6"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="service-lbl">
+<text x="670" y="268" text-anchor="middle" font-size="34" class="display" font-family="Instrument Serif, serif" fill="currentColor">usage service</text>
+<text x="670" y="432" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TELEMETRY.DB</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="to-ledger">
+<path d="M822,330L892,330M880.7,334.1L892,330L880.7,325.9"/>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="page">
+<rect x="900" y="110" width="740" height="470" rx="8"/>
+<line x1="916" y1="186" x2="1624" y2="186"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="cols">
+<line x1="1100" y1="134" x2="1100" y2="556"/>
+<line x1="1290" y1="134" x2="1290" y2="556"/>
+<line x1="1470" y1="134" x2="1470" y2="556"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="heads">
+<text x="930" y="162" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MODEL</text>
+<text x="1120" y="162" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOOL</text>
+<text x="1310" y="162" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TOKENS</text>
+<text x="1490" y="162" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COST</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="rows0">
+<path d="M930,228L1073,228M930,284L1068.2,284M930,340L1065.3,340M930,396L1060.4,396M930,452L1075.2,452M930,508L1016.4,508"/>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="ul0">
+<line x1="926" y1="174" x2="1007" y2="174"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="rows1">
+<path d="M1120,228L1255.6,228M1120,284L1248.4,284M1120,340L1235.7,340M1120,396L1237.5,396M1120,452L1241.5,452M1120,508L1209.9,508"/>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="ul1">
+<line x1="1116" y1="174" x2="1181.6" y2="174"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="rows2">
+<path d="M1310,228L1410.7,228M1310,284L1427.9,284M1310,340L1420.1,340M1310,396L1425.5,396M1310,452L1416.6,452M1310,508L1378.9,508"/>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="ul2">
+<line x1="1306" y1="174" x2="1402.4" y2="174"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="rows3">
+<path d="M1490,228L1595.5,228M1490,284L1599.9,284M1490,340L1596.4,340M1490,396L1585.6,396M1490,452L1585.5,452M1490,508L1553.6,508"/>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="ul3">
+<line x1="1486" y1="174" x2="1551.6" y2="174"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="cost-note">
+<text x="1270" y="626" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">cost as each agent reports it, or estimated from a price list</text>
+</g>
+</svg>

@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 680" fill="none" stroke="currentColor" data-plate="routers" aria-label="One FastAPI process on port 5002 by default, and the routers it mounts">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,666L40,677.4M60,666L60,672M80,666L80,672M100,666L100,672M120,666L120,672M140,666L140,677.4M160,666L160,672M180,666L180,672M200,666L200,672M220,666L220,672M240,666L240,677.4M260,666L260,672M280,666L280,672M300,666L300,672M320,666L320,672M340,666L340,677.4M360,666L360,672M380,666L380,672M400,666L400,672M420,666L420,672M440,666L440,677.4M460,666L460,672M480,666L480,672M500,666L500,672M520,666L520,672M540,666L540,677.4M560,666L560,672M580,666L580,672M600,666L600,672M620,666L620,672M640,666L640,677.4M660,666L660,672M680,666L680,672M700,666L700,672M720,666L720,672M740,666L740,677.4M760,666L760,672M780,666L780,672M800,666L800,672M820,666L820,672M840,666L840,677.4M860,666L860,672M880,666L880,672M900,666L900,672M920,666L920,672M940,666L940,677.4M960,666L960,672M980,666L980,672M1000,666L1000,672M1020,666L1020,672M1040,666L1040,677.4M1060,666L1060,672M1080,666L1080,672M1100,666L1100,672M1120,666L1120,672M1140,666L1140,677.4M1160,666L1160,672M1180,666L1180,672M1200,666L1200,672M1220,666L1220,672M1240,666L1240,677.4M1260,666L1260,672M1280,666L1280,672M1300,666L1300,672M1320,666L1320,672M1340,666L1340,677.4M1360,666L1360,672M1380,666L1380,672M1400,666L1400,672M1420,666L1420,672M1440,666L1440,677.4M1460,666L1460,672M1480,666L1480,672M1500,666L1500,672M1520,666L1520,672M1540,666L1540,677.4M1560,666L1560,672M1580,666L1580,672M1600,666L1600,672M1620,666L1620,672M1640,666L1640,677.4M1660,666L1660,672"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="545" y="38" text-anchor="start" font-size="14" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ROUTER</text>
+<text x="715" y="38" text-anchor="start" font-size="14" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PREFIX</text>
+<text x="1015" y="38" text-anchor="start" font-size="14" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHAT IT OWNS</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="server">
+<rect x="40" y="150" width="380" height="380" rx="10"/>
+<line x1="60" y1="300" x2="400" y2="300"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="server-det">
+<path d="M422,165.3L424.8,162M422,176.2L433.9,162M422,187.1L436,170.4M422,198L436,181.3M422,208.9L436,192.2M422,219.8L436,203.1M422,230.7L436,214M422,241.6L436,224.9M422,252.5L436,235.8M422,263.3L436,246.7M422,274.2L436,257.6M422,285.1L436,268.4M422,296L436,279.3M422,306.9L436,290.2M422,317.8L436,301.1M422,328.7L436,312M422,339.6L436,322.9M422,350.5L436,333.8M422,361.4L436,344.7M422,372.2L436,355.6M422,383.1L436,366.5M422,394L436,377.3M422,404.9L436,388.2M422,415.8L436,399.1M422,426.7L436,410M422,437.6L436,420.9M422,448.5L436,431.8M422,459.4L436,442.7M422,470.3L436,453.6M422,481.1L436,464.5M422,492L436,475.4M422,502.9L436,486.2M422,513.8L436,497.1M422,524.7L436,508M425,532L436,518.9M434.2,532L436,529.8"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="server-lbl">
+<text x="230" y="236" text-anchor="middle" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">xo-cowork-api</text>
+<text x="230" y="274" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FASTAPI · VERSION 1.0.0</text>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="port">
+<text x="230" y="400" text-anchor="middle" font-size="104" class="display" font-family="Instrument Serif, serif" fill="currentColor">5002</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="port-lbl">
+<text x="230" y="458" text-anchor="middle" font-size="15" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PORT, BY DEFAULT</text>
+<text x="230" y="504" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one process, 33 routers</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="bus">
+<line x1="422" y1="340" x2="470" y2="340"/>
+<line x1="470" y1="81" x2="470" y2="621"/>
+</g>
+<g class="X-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-key="row0">
+<rect x="520" y="58" width="1160" height="46" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="pr0">
+<line x1="470" y1="81" x2="520" y2="81"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="rn0">
+<text x="545" y="88" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">sessions</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="rp0">
+<text x="715" y="88" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/sessions</text>
+<text x="1015" y="89" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one index per project: .xo/sessions/sessionslist.json</text>
+</g>
+<g class="X-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-key="row1">
+<rect x="520" y="118" width="1160" height="46" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="pr1">
+<line x1="470" y1="141" x2="520" y2="141"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="rn1">
+<text x="545" y="148" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">chat</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="rp1">
+<text x="715" y="148" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/chat</text>
+<text x="1015" y="149" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">an SSE stream, with a heartbeat after 20 s of quiet</text>
+</g>
+<g class="X-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-key="row2">
+<rect x="520" y="178" width="1160" height="46" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="pr2">
+<line x1="470" y1="201" x2="520" y2="201"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="rn2">
+<text x="545" y="208" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">agents</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="rp2">
+<text x="715" y="208" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/agents</text>
+<text x="1015" y="209" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the active backend's agents only; main is reserved</text>
+</g>
+<g class="X-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-key="row3">
+<rect x="520" y="238" width="1160" height="46" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="pr3">
+<line x1="470" y1="261" x2="520" y2="261"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="rn3">
+<text x="545" y="268" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">files</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="rp3">
+<text x="715" y="268" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/files</text>
+<text x="1015" y="269" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">kept inside your home folder; uploads up to 100 MB</text>
+</g>
+<g class="X-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-key="row4">
+<rect x="520" y="298" width="1160" height="46" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="pr4">
+<line x1="470" y1="321" x2="520" y2="321"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="rn4">
+<text x="545" y="328" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">memory</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="rp4">
+<text x="715" y="328" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/workspace-memory</text>
+<text x="1015" y="329" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">stubbed for now</text>
+</g>
+<g class="X-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-key="row5">
+<rect x="520" y="358" width="1160" height="46" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="pr5">
+<line x1="470" y1="381" x2="520" y2="381"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="rn5">
+<text x="545" y="388" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">secrets</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="rp5">
+<text x="715" y="388" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/secrets</text>
+<text x="1015" y="389" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the agent's .env file; /keys returns names only</text>
+</g>
+<g class="X-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-key="row6">
+<rect x="520" y="418" width="1160" height="46" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="pr6">
+<line x1="470" y1="441" x2="520" y2="441"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="rn6">
+<text x="545" y="448" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">search</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="rp6">
+<text x="715" y="448" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/fts</text>
+<text x="1015" y="449" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">stubbed: always idle</text>
+</g>
+<g class="X-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-key="row7">
+<rect x="520" y="478" width="1160" height="46" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="pr7">
+<line x1="470" y1="501" x2="520" y2="501"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="rn7">
+<text x="545" y="508" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">channels</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="rp7">
+<text x="715" y="508" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/channels</text>
+<text x="1015" y="509" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">bot tokens go into the agent's .env file</text>
+</g>
+<g class="X-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-key="row8">
+<rect x="520" y="538" width="1160" height="46" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="pr8">
+<line x1="470" y1="561" x2="520" y2="561"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="rn8">
+<text x="545" y="568" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">auth</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="rp8">
+<text x="715" y="568" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/xo-auth</text>
+<text x="1015" y="569" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">browser sign-in; the token is held in memory</text>
+</g>
+<g class="X-acc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" data-key="row9">
+<rect x="520" y="598" width="1160" height="46" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="pr9">
+<line x1="470" y1="621" x2="520" y2="621"/>
+</g>
+<g class="X-lbl-acc" stroke="none" data-key="rn9">
+<text x="545" y="628" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">+ agent</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="rp9">
+<text x="715" y="628" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/remote-control</text>
+<text x="1015" y="629" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">claude_code's own routes, mounted only while it is active</text>
+</g>
+</svg>

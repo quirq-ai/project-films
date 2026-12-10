@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="daily" aria-label="The daily run: three triggers and the six steps of the wiki-sync job">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="668" y1="296" x2="668" y2="696"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="110" y="178" width="420" height="118" rx="12"/>
+<rect x="110" y="334" width="420" height="118" rx="12"/>
+<rect x="110" y="490" width="420" height="118" rx="12"/>
+<circle cx="162" cy="237" r="28"/>
+<rect x="140" y="368" width="44" height="52" rx="6"/>
+<rect x="138" y="528" width="50" height="42" rx="10"/>
+<rect x="610" y="160" width="890" height="640" rx="16"/>
+<circle cx="668" cy="276" r="19"/>
+<circle cx="668" cy="364" r="19"/>
+<circle cx="668" cy="452" r="19"/>
+<circle cx="668" cy="540" r="19"/>
+<circle cx="668" cy="628" r="19"/>
+<circle cx="668" cy="716" r="19"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M162,219L162,237L175,244"/>
+<path d="M183,237L188,237M182.8,249L184.5,250M174,257.8L175,259.5M162,258L162,263M150,257.8L149,259.5M141.2,249L139.5,250M141,237L136,237M141.2,225L139.5,224M150,216.2L149,214.5M162,216L162,211M174,216.2L175,214.5M182.8,225L184.5,224"/>
+<path d="M150,384L174,384M150,395L174,395M150,406L166,406"/>
+<path d="M192,394L206,394M200,388L206,394L200,400"/>
+<path d="M157,539L172,549L157,559Z"/>
+<path d="M534,237Q575,261.8 604,402M598.2,392.6L604,402L605.6,391.1"/>
+<path d="M534,393Q575,394.4 604,402M593,403L604,402L595,395.7"/>
+<path d="M534,549Q575,527 604,402M605.3,412.9L604,402L598,411.2"/>
+<line x1="630" y1="226" x2="1480" y2="226"/>
+<line x1="712" y1="326" x2="1460" y2="326"/>
+<line x1="712" y1="414" x2="1460" y2="414"/>
+<line x1="712" y1="502" x2="1460" y2="502"/>
+<line x1="712" y1="590" x2="1460" y2="590"/>
+<line x1="712" y1="678" x2="1460" y2="678"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="110" y="150" text-anchor="start" font-size="18" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WHAT STARTS IT</text>
+<text x="212" y="218" text-anchor="start" font-size="21" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">schedule</text>
+<text x="212" y="248" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cron "0 6 * * *"</text>
+<text x="212" y="278" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the daily safety net</text>
+<text x="212" y="374" text-anchor="start" font-size="21" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">repository_dispatch</text>
+<text x="212" y="404" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">quirq-wiki-sync</text>
+<text x="212" y="434" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">sent by a repository on push</text>
+<text x="212" y="530" text-anchor="start" font-size="21" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">workflow_dispatch</text>
+<text x="212" y="560" text-anchor="start" font-size="18" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">one repo, or all</text>
+<text x="212" y="590" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">started by hand</text>
+<text x="610" y="142" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.github/workflows/wiki-sync.yml</text>
+<text x="644" y="204" text-anchor="start" font-size="20" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">job  generate</text>
+<text x="1466" y="204" text-anchor="end" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">runs-on: ubuntu-latest</text>
+<text x="668" y="283" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="712" y="270" text-anchor="start" font-size="20" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Checkout wiki</text>
+<text x="712" y="300" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ref: main · fetch-depth: 0</text>
+<text x="668" y="371" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="712" y="358" text-anchor="start" font-size="20" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Set up Python</text>
+<text x="712" y="388" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">python-version: "3.12"</text>
+<text x="668" y="459" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text x="712" y="446" text-anchor="start" font-size="20" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Install generator</text>
+<text x="712" y="476" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">python -m pip install -e . "pytest==9.1.1"</text>
+<text x="668" y="547" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="712" y="534" text-anchor="start" font-size="20" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Test generator</text>
+<text x="712" y="564" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">python -m pytest</text>
+<text x="668" y="635" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5</text>
+<text x="712" y="622" text-anchor="start" font-size="20" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Generate wiki markdown</text>
+<text x="712" y="652" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">python -m quirq_wiki generate --out . --cache-dir .cache/repos</text>
+<text x="668" y="723" text-anchor="middle" font-size="18" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6</text>
+<text x="712" y="710" text-anchor="start" font-size="20" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Commit snapshot</text>
+<text x="712" y="740" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">[wiki-bot] regenerate org wiki snapshot · github-actions[bot]</text>
+<text x="1466" y="740" text-anchor="end" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">→ main</text>
+</g>
+<g class="K K-1" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="102" y="170" width="436" height="134" rx="16"/>
+<text x="110" y="680" text-anchor="start" font-size="18" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">67 RUNS · 3 OCT TO 9 DEC 2026</text>
+<text x="110" y="712" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ALL 67 STARTED BY THE SCHEDULE</text>
+<text x="110" y="744" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">66 SUCCEEDED · MEDIAN 48 S</text>
+<text x="110" y="776" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GITHUB QUEUED THEM LATE: MEDIAN 12:47 UTC</text>
+</g>
+<g class="K K-2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="668" cy="540" r="27"/>
+<path d="M712,573L865.6,573"/>
+</g>
+<g class="K K-3" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="668" cy="628" r="27"/>
+<path d="M712,661L1307.2,661"/>
+</g>
+<g class="K K-4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="668" cy="716" r="27"/>
+<path d="M712,749L1086.4,749"/>
+</g>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="pace" aria-label="The pace of one step: distance over a speed set by fuel, moisture, wind and slope">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<rect x="70" y="330" width="335" height="400" rx="6"/>
+<rect x="445" y="330" width="335" height="400" rx="6"/>
+<rect x="820" y="330" width="335" height="400" rx="6"/>
+<rect x="1195" y="330" width="335" height="400" rx="6"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="92" y="370" text-anchor="start" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FUEL</text>
+<text x="467" y="370" text-anchor="start" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DAMP</text>
+<text x="842" y="370" text-anchor="start" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WIND</text>
+<text x="1217" y="370" text-anchor="start" font-size="21" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SLOPE</text>
+</g>
+<g class="K K-f1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="190" text-anchor="middle" font-size="62" class="display" font-family="Instrument Serif, serif" fill="currentColor">next arrival = this arrival + distance ÷ speed</text>
+</g>
+<g class="K K-f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="262" text-anchor="middle" font-size="22" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SPEED = FUEL RATE × DAMP × WIND × SLOPE</text>
+</g>
+<g class="K K-fuel" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="92" y="429" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GRASS</text>
+<rect x="228" y="410" width="132" height="24" rx="2"/>
+<path d="M228,412.9L230.9,410M228,422.8L240.8,410M228,432.7L250.7,410M236.6,434L260.6,410M246.5,434L270.5,410M256.4,434L280.4,410M266.3,434L290.3,410M276.2,434L300.2,410M286.1,434L310.1,410M296,434L320,410M305.9,434L329.9,410M315.8,434L339.8,410M325.7,434L349.7,410M335.6,434L359.6,410M345.5,434L360,419.5M355.4,434L360,429.4"/>
+<text x="370" y="429" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">9.0</text>
+<text x="92" y="481" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BRUSH</text>
+<rect x="228" y="462" width="73.3" height="24" rx="2"/>
+<path d="M228,466L232,462M228,475.9L241.9,462M228,485.8L251.8,462M237.7,486L261.7,462M247.6,486L271.6,462M257.5,486L281.5,462M267.4,486L291.4,462M277.3,486L301.3,462M287.2,486L301.3,471.9M297.1,486L301.3,481.8"/>
+<text x="311.3" y="481" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5.0</text>
+<text x="92" y="533" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SLASH</text>
+<rect x="228" y="514" width="49.9" height="24" rx="2"/>
+<path d="M228,521.7L235.7,514M228,531.6L245.6,514M231.5,538L255.5,514M241.4,538L265.4,514M251.3,538L275.3,514M261.2,538L277.9,521.3M271.1,538L277.9,531.2"/>
+<text x="287.9" y="533" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3.4</text>
+<text x="92" y="585" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TIMBER</text>
+<rect x="228" y="566" width="35.2" height="24" rx="2"/>
+<path d="M228,575.4L237.4,566M228,585.3L247.3,566M233.2,590L257.2,566M243.1,590L263.2,569.9M253,590L263.2,579.8M262.9,590L263.2,589.7"/>
+<text x="273.2" y="585" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2.4</text>
+<text x="92" y="637" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">STRUCTURES</text>
+<rect x="228" y="618" width="17.6" height="24" rx="2"/>
+<path d="M228,627.7L237.7,618M228,637.6L245.6,620M233.5,642L245.6,629.9M243.4,642L245.6,639.8"/>
+<text x="255.6" y="637" text-anchor="start" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1.2</text>
+<text x="92" y="686" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">M/MIN · STILL AIR, 3% DAMP</text>
+<text x="92" y="714" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">non-burnable: 0</text>
+</g>
+<g class="K K-damp" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M491,422L491,650L759,650"/>
+<path d="M491,430L499.1,448.9L507.3,466.2L515.4,482.1L523.5,496.5L531.6,509.7L539.8,521.8L547.9,532.8L556,542.9L564.1,552.1L572.3,560.6L580.4,568.3L588.5,575.3L596.6,581.7L604.8,587.6L612.9,593L621,597.9L629.1,602.4L637.3,606.5L645.4,610.2L653.5,613.6L661.6,616.8L669.8,619.6L677.9,622.2L686,624.6L694.1,626.8L702.3,628.8L710.4,630.6L718.5,632.3L726.6,633.8L734.8,635.2L742.9,636.5L751,637.7"/>
+<circle cx="531.6" cy="509.7" r="6"/>
+<path d="M531.6,517.7L531.6,650"/>
+<path d="M539.6,505.7L577.6,469.7L601.6,469.7"/>
+<text x="607.6" y="475.7" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">8%: ×0.64</text>
+<text x="483" y="436" text-anchor="end" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×1</text>
+<text x="491" y="676" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3%</text>
+<text x="751" y="676" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">35%</text>
+<text x="621" y="702" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FUEL MOISTURE</text>
+</g>
+<g class="K K-wind" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1060,515L1068.2,525.5L1073.7,537.7L1076.3,550.8L1076,564.3L1073,577.4L1067.7,589.5L1060.6,600.3L1052.1,609.3L1043,616.6L1033.5,622L1024.3,625.8L1015.6,628.2L1007.5,629.4L1000.3,629.6L994,629L988.6,628L984.1,626.7L980.3,625.1L977.1,623.6L974.5,622L972.4,620.5L970.7,619L969.3,617.7L968.2,616.5L967.2,615.5L966.4,614.5L965.6,613.6L964.9,612.8L964.2,612.1L963.6,611.4L962.9,610.8L962.2,610.1L961.4,609.4L960.5,608.6L959.5,607.8L958.5,606.8L957.3,605.7L956,604.3L954.5,602.6L953,600.5L951.4,597.9L949.9,594.7L948.3,590.9L947,586.4L946,581L945.4,574.7L945.6,567.5L946.8,559.4L949.2,550.7L953,541.5L958.4,532L965.7,522.9L974.7,514.4L985.5,507.3L997.6,502L1010.7,499L1024.2,498.7L1037.3,501.3L1049.5,506.8L1060,515"/>
+<path d="M1004,605L1003.8,608.6M1003.3,612.1L1002.3,615.5M1001.1,618.8L999.4,622M997.5,625L995.3,627.8M992.8,630.3L990,632.5M987,634.4L983.8,636.1M980.5,637.3L977.1,638.3M973.6,638.8L970,639M966.4,638.8L962.9,638.3M959.5,637.3L956.2,636.1M953,634.4L950,632.5M947.2,630.3L944.7,627.8M942.5,625L940.6,622M938.9,618.8L937.7,615.5M936.7,612.1L936.2,608.6M936,605L936.2,601.4M936.7,597.9L937.7,594.5M938.9,591.2L940.6,588M942.5,585L944.7,582.2M947.2,579.7L950,577.5M953,575.6L956.2,573.9M959.5,572.7L962.9,571.7M966.4,571.2L970,571M973.6,571.2L977.1,571.7M980.5,572.7L983.8,573.9M987,575.6L990,577.5M992.8,579.7L995.3,582.2M997.5,585L999.4,588M1001.1,591.2L1002.3,594.5M1003.3,597.9L1003.8,601.4"/>
+<circle cx="970" cy="605" r="3"/>
+<text x="1065.9" y="509.1" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×3.74</text>
+<text x="940" y="575" text-anchor="end" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×1</text>
+<path d="M961,614L924,651"/>
+<text x="918" y="661" text-anchor="end" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×0.27</text>
+<path d="M1056,696L1102,650M1097.8,659.1L1102,650L1092.9,654.2"/>
+<text x="842" y="686" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FROM SW, 24 KM/H</text>
+<text x="842" y="714" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">downwind, across, upwind</text>
+</g>
+<g class="K K-slope" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1225,422L1225,650L1513,650"/>
+<path d="M1225,631.6L1232,631.6L1239,631.6L1246,631.6L1253,631.6L1260,631.6L1267,630.1L1274,628.4L1281,626.6L1288,624.7L1295,622.5L1302,620.3L1309,617.8L1316,615.1L1323,612.2L1330,609L1337,605.6L1344,601.9L1351,597.9L1358,593.6L1365,588.9L1372,583.8L1379,578.3L1386,572.3L1393,565.8L1400,558.8L1407,551.2L1414,543L1421,534.1L1428,524.5L1435,514L1442,502.7L1449,490.4L1456,477.1L1463,462.7L1470,447.1L1477,447.1L1484,447.1L1491,447.1L1498,447.1L1505,447.1"/>
+<path d="M1365,650L1365,460"/>
+<circle cx="1470" cy="447.1" r="5"/>
+<circle cx="1260" cy="631.6" r="5"/>
+<text x="1460" y="439.1" text-anchor="end" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×3.32</text>
+<text x="1238" y="611.6" text-anchor="start" font-size="19" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×0.30</text>
+<text x="1357" y="576.9" text-anchor="end" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">×1</text>
+<text x="1260" y="676" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DOWN</text>
+<text x="1365" y="676" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FLAT</text>
+<text x="1470" y="676" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">UP</text>
+<text x="1365" y="702" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RISE OVER RUN, ±60%</text>
+</g>
+</svg>

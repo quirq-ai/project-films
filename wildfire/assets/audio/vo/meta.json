@@ -1,0 +1,1082 @@
+{
+  "10": {
+    "text": "Each step takes its distance over a speed: the fuel's own rate, slowed by damp, pushed by wind and slope.",
+    "said": "Each step takes its distance over a speed: the fuel's own rate, slowed by damp, pushed by wind and slope.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.511,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "step",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "takes",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "its",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "distance",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "over",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "a",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "speed:",
+        "start": 2,
+        "end": 2.72
+      },
+      {
+        "text": "the",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "fuel's",
+        "start": 2.96,
+        "end": 3.52
+      },
+      {
+        "text": "own",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "rate,",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "slowed",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "by",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "damp,",
+        "start": 5.04,
+        "end": 5.76
+      },
+      {
+        "text": "pushed",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "by",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "wind",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "slope.",
+        "start": 6.88,
+        "end": 7.36
+      }
+    ],
+    "heard": "Each step takes its distance over a speed. The fuel's own rate, slowed by damp, pushed by wind and slope."
+  },
+  "11": {
+    "text": "So the edge at any minute is a contour of those numbers, and scrubbing is exact and instant.",
+    "said": "So the edge at any minute is a contour of those numbers, and scrubbing is exact and instant.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.245,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "edge",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "at",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "any",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "minute",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "is",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "a",
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "text": "contour",
+        "start": 1.68,
+        "end": 2.24
+      },
+      {
+        "text": "of",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "those",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "numbers,",
+        "start": 2.64,
+        "end": 3.44
+      },
+      {
+        "text": "and",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "scrubbing",
+        "start": 3.68,
+        "end": 4.4
+      },
+      {
+        "text": "is",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "exact",
+        "start": 4.64,
+        "end": 5.2
+      },
+      {
+        "text": "and",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "instant.",
+        "start": 5.52,
+        "end": 6.16
+      }
+    ],
+    "heard": "So the edge at any minute is a contour of those numbers, and scrubbing is exact and instant."
+  },
+  "12": {
+    "text": "Every cell, its minute. Every hour, one drag away. Wildfire Spread: a fire's spread, hour by hour.",
+    "said": "Every cell, its minute. Every hour, one drag away. Wildfire Spread: a fire's spread, hour by hour.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 7.971,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "cell,",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "its",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "text": "minute.",
+        "start": 0.96,
+        "end": 1.6
+      },
+      {
+        "text": "Every",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "hour,",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "one",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "drag",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "away.",
+        "start": 3.04,
+        "end": 3.84
+      },
+      {
+        "text": "Wildfire",
+        "start": 3.84,
+        "end": 4.8
+      },
+      {
+        "text": "Spread:",
+        "start": 4.8,
+        "end": 5.44
+      },
+      {
+        "text": "a",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "fire's",
+        "start": 5.68,
+        "end": 6.32
+      },
+      {
+        "text": "spread,",
+        "start": 6.32,
+        "end": 6.8
+      },
+      {
+        "text": "hour",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "by",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "hour.",
+        "start": 7.36,
+        "end": 7.68
+      }
+    ],
+    "heard": "Every cell its minute, every hour one drag away. Wildfire spread, a fires spread hour by hour."
+  },
+  "01": {
+    "text": "A fire starts at two in the afternoon, with a south-west wind behind it. Where will its edge be by midnight?",
+    "said": "A fire starts at two in the afternoon, with a south-west wind behind it. Where will its edge be by midnight?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.506,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "fire",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "starts",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "at",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "two",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "in",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "the",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "afternoon,",
+        "start": 1.92,
+        "end": 2.72
+      },
+      {
+        "text": "with",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "a",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "south-west",
+        "start": 3.12,
+        "end": 3.84
+      },
+      {
+        "text": "wind",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "behind",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "text": "it.",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "Where",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "will",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "its",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "edge",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "be",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "by",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "midnight?",
+        "start": 6.8,
+        "end": 7.36
+      }
+    ],
+    "heard": "A fire starts at two in the afternoon, with a southwest wind behind it. Where will its edge be by midnight?"
+  },
+  "02": {
+    "text": "This is Wildfire Spread: a fire-behaviour model that maps a fire's spread, hour by hour.",
+    "said": "This is Wildfire Spread: a fire-behaviour model that maps a fire's spread, hour by hour.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.6,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "Wildfire",
+        "start": 0.4,
+        "end": 1.28
+      },
+      {
+        "text": "Spread:",
+        "start": 1.28,
+        "end": 2
+      },
+      {
+        "text": "a",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "fire-behaviour",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "model",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "that",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "maps",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "a",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "fire's",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "spread,",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "hour",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "by",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "hour.",
+        "start": 6,
+        "end": 6.48
+      }
+    ],
+    "heard": "This is wildfire spread, a fire behavior model that maps a fire's spread hour by hour."
+  },
+  "04": {
+    "text": "Drag the timeline back to the first spark or on to the next afternoon, with each past hour traced as a faint line.",
+    "said": "Drag the timeline back to the first spark or on to the next afternoon, with each past hour traced as a faint line.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.953,
+    "words": [
+      {
+        "text": "Drag",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "timeline",
+        "start": 0.64,
+        "end": 1.28
+      },
+      {
+        "text": "back",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "to",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "first",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "spark",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "or",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "on",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "to",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "the",
+        "start": 3.52,
+        "end": 3.6
+      },
+      {
+        "text": "next",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "afternoon,",
+        "start": 3.92,
+        "end": 4.96
+      },
+      {
+        "text": "with",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "each",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "past",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "hour",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "traced",
+        "start": 6.32,
+        "end": 6.8
+      },
+      {
+        "text": "as",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "a",
+        "start": 6.96,
+        "end": 7.04
+      },
+      {
+        "text": "faint",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "line.",
+        "start": 7.44,
+        "end": 7.84
+      }
+    ],
+    "heard": "Drag the timeline back to the first spark or on to the next afternoon, with each past hour traced as a faint line."
+  },
+  "05": {
+    "text": "Flare-ups are found where burning cells gather, and each one keeps its number as it moves across the hills.",
+    "said": "Flare-ups are found where burning cells gather, and each one keeps its number as it moves across the hills.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.559,
+    "words": [
+      {
+        "text": "Flare-ups",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "text": "are",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "found",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "where",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "burning",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "cells",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "gather,",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "and",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "each",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "one",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "keeps",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "its",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "number",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "as",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "it",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "moves",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "across",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "the",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "hills.",
+        "start": 5.92,
+        "end": 6.4
+      }
+    ],
+    "heard": "Flare ups are found where burning cells gather, and each one keeps its number as it moves across the hills."
+  },
+  "06": {
+    "text": "Drop a spot fire just upwind of the lookout, and the flames reach it before seven tonight, not after five tomorrow.",
+    "said": "Drop a spot fire just up-wind of the lookout, and the flames reach it before seven tonight, not after five tomorrow.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.021,
+    "words": [
+      {
+        "text": "Drop",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "spot",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "fire",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "just",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "upwind",
+        "start": 1.6,
+        "end": 2.24
+      },
+      {
+        "text": "of",
+        "start": 2.24,
+        "end": 2.32
+      },
+      {
+        "text": "the",
+        "start": 2.32,
+        "end": 2.4
+      },
+      {
+        "text": "lookout,",
+        "start": 2.4,
+        "end": 3.28
+      },
+      {
+        "text": "and",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "the",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "flames",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "reach",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "it",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "before",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "seven",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "tonight,",
+        "start": 5.6,
+        "end": 6.32
+      },
+      {
+        "text": "not",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "after",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "five",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "text": "tomorrow.",
+        "start": 7.28,
+        "end": 7.92
+      }
+    ],
+    "heard": "Drop a spot fire just up wind of the lookout, and the flames reach it before seven tonight, not after five tomorrow."
+  },
+  "07": {
+    "text": "Cut a line along the valley road, and the model solves again: the fire no longer reaches Quarry Road's sixty-eight homes.",
+    "said": "Cut a line along the valley road, and the model solves again: the fire no longer reaches Quarry Road's sixty-eight homes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 8.468,
+    "words": [
+      {
+        "text": "Cut",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.48
+      },
+      {
+        "text": "line",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "along",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "the",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "valley",
+        "start": 1.12,
+        "end": 1.68
+      },
+      {
+        "text": "road,",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "and",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "the",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "model",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "solves",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "again:",
+        "start": 3.6,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "fire",
+        "start": 4.56,
+        "end": 5.12
+      },
+      {
+        "text": "no",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "longer",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "reaches",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "Quarry",
+        "start": 6,
+        "end": 6.72
+      },
+      {
+        "text": "Road's",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "sixty-eight",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "homes.",
+        "start": 7.84,
+        "end": 8.24
+      }
+    ],
+    "heard": "Cut a line along the valley road, and the model solves again. The fire no longer reaches Quarry Road's 68 homes."
+  },
+  "09": {
+    "text": "Underneath are 264 by 180 cells of thirty metres. One Dijkstra sweep gives each the earliest minute fire can reach it.",
+    "said": "Underneath are 264 by 180 cells of thirty metres. One Dike-struh sweep gives each the earliest minute fire can reach it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 10.873,
+    "words": [
+      {
+        "text": "Underneath",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "are",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "264",
+        "start": 0.96,
+        "end": 2.48
+      },
+      {
+        "text": "by",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "180",
+        "start": 2.72,
+        "end": 3.68
+      },
+      {
+        "text": "cells",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "of",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "thirty",
+        "start": 4.4,
+        "end": 4.96
+      },
+      {
+        "text": "metres.",
+        "start": 4.96,
+        "end": 5.92
+      },
+      {
+        "text": "One",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "Dijkstra",
+        "start": 6.32,
+        "end": 7.44
+      },
+      {
+        "text": "sweep",
+        "start": 7.44,
+        "end": 7.92
+      },
+      {
+        "text": "gives",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "each",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "the",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "text": "earliest",
+        "start": 8.64,
+        "end": 9.2
+      },
+      {
+        "text": "minute",
+        "start": 9.2,
+        "end": 9.6
+      },
+      {
+        "text": "fire",
+        "start": 9.6,
+        "end": 10
+      },
+      {
+        "text": "can",
+        "start": 10,
+        "end": 10.24
+      },
+      {
+        "text": "reach",
+        "start": 10.24,
+        "end": 10.48
+      },
+      {
+        "text": "it.",
+        "start": 10.48,
+        "end": 10.72
+      }
+    ],
+    "heard": "Underneath are two hundred sixty four by one hundred eighty cells of thirty meters. One Dijkstras sweep gives each the earliest minute fire can reach it."
+  }
+}

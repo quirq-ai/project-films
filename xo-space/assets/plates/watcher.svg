@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 680" fill="none" stroke="currentColor" data-plate="watcher" aria-label="The watcher reads each agent's session files once a second and keeps no conversation">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,650L40,661.4M60,650L60,656M80,650L80,656M100,650L100,656M120,650L120,656M140,650L140,661.4M160,650L160,656M180,650L180,656M200,650L200,656M220,650L220,656M240,650L240,661.4M260,650L260,656M280,650L280,656M300,650L300,656M320,650L320,656M340,650L340,661.4M360,650L360,656M380,650L380,656M400,650L400,656M420,650L420,656M440,650L440,661.4M460,650L460,656M480,650L480,656M500,650L500,656M520,650L520,656M540,650L540,661.4M560,650L560,656M580,650L580,656M600,650L600,656M620,650L620,656M640,650L640,661.4M660,650L660,656M680,650L680,656M700,650L700,656M720,650L720,656M740,650L740,661.4M760,650L760,656M780,650L780,656M800,650L800,656M820,650L820,656M840,650L840,661.4M860,650L860,656M880,650L880,656M900,650L900,656M920,650L920,656M940,650L940,661.4M960,650L960,656M980,650L980,656M1000,650L1000,656M1020,650L1020,656M1040,650L1040,661.4M1060,650L1060,656M1080,650L1080,656M1100,650L1100,656M1120,650L1120,656M1140,650L1140,661.4M1160,650L1160,656M1180,650L1180,656M1200,650L1200,656M1220,650L1220,656M1240,650L1240,661.4M1260,650L1260,656M1280,650L1280,656M1300,650L1300,656M1320,650L1320,656M1340,650L1340,661.4M1360,650L1360,656M1380,650L1380,656M1400,650L1400,656M1420,650L1420,656M1440,650L1440,661.4M1460,650L1460,656M1480,650L1480,656M1500,650L1500,656M1520,650L1520,656M1540,650L1540,661.4M1560,650L1560,656M1580,650L1580,656M1600,650L1600,656M1620,650L1620,656M1640,650L1640,661.4M1660,650L1660,656"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="files">
+<path d="M52,96L83.1,96L94,106.9L94,150L52,150ZM83.1,96L83.1,106.9L94,106.9"/>
+<path d="M52,200L83.1,200L94,210.9L94,254L52,254ZM83.1,200L83.1,210.9L94,210.9"/>
+<path d="M52,304L83.1,304L94,314.9L94,358L52,358ZM83.1,304L83.1,314.9L94,314.9"/>
+<path d="M52,408L83.1,408L94,418.9L94,462L52,462ZM83.1,408L83.1,418.9L94,418.9"/>
+<path d="M52,512L83.1,512L94,522.9L94,566L52,566ZM83.1,512L83.1,522.9L94,522.9"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="files-det">
+<path d="M60,118L78.3,118M60,127L79.5,127M60,136L69.9,136"/>
+<path d="M60,222L79.7,222M60,231L79.2,231M60,240L73.7,240"/>
+<path d="M60,326L81.3,326M60,335L80.2,335M60,344L67.9,344"/>
+<path d="M60,430L78.7,430M60,439L78.5,439M60,448L73,448"/>
+<path d="M60,534L81.3,534M60,543L78.2,543M60,552L67.8,552"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="names">
+<text x="112" y="116" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CLAUDE CODE</text>
+<text x="112" y="220" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CODEX</text>
+<text x="112" y="324" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPENCLAW</text>
+<text x="112" y="428" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HERMES</text>
+<text x="112" y="532" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANTIGRAVITY</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="homes">
+<text x="112" y="142" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">~/.claude</text>
+<text x="112" y="246" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">~/.codex</text>
+<text x="112" y="350" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">~/.openclaw</text>
+<text x="112" y="454" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">~/.hermes</text>
+<text x="112" y="558" text-anchor="start" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">~/.gemini/antigravity-cli</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="reads">
+<path d="M392,123Q500,123 590,330"/>
+<path d="M392,227Q500,227 590,330"/>
+<path d="M392,331Q500,331 590,330"/>
+<path d="M392,435Q500,435 590,330"/>
+<path d="M392,539Q500,539 590,330"/>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="reads-head">
+<path d="M568,330L594,330M582.7,334.1L594,330L582.7,325.9"/>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="dial">
+<circle cx="700" cy="330" r="96"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="dial-det">
+<circle cx="700" cy="330" r="87"/>
+<path d="M774,330L787,330M779.6,338.4L786.5,339.1M778.3,346.6L785.1,348.1M776.1,354.7L782.7,356.9M773.1,362.5L779.5,365.4M764.1,367L775.3,373.5M764.7,377L770.4,381.1M759.5,383.5L764.7,388.2M753.5,389.5L758.2,394.7M747,394.7L751.1,400.4M737,394.1L743.5,405.3M732.5,403.1L735.4,409.5M724.7,406.1L726.9,412.7M716.6,408.3L718.1,415.1M708.4,409.6L709.1,416.5M700,404L700,417M691.6,409.6L690.9,416.5M683.4,408.3L681.9,415.1M675.3,406.1L673.1,412.7M667.5,403.1L664.6,409.5M663,394.1L656.5,405.3M653,394.7L648.9,400.4M646.5,389.5L641.8,394.7M640.5,383.5L635.3,388.2M635.3,377L629.6,381.1M635.9,367L624.7,373.5M626.9,362.5L620.5,365.4M623.9,354.7L617.3,356.9M621.7,346.6L614.9,348.1M620.4,338.4L613.5,339.1M626,330L613,330M620.4,321.6L613.5,320.9M621.7,313.4L614.9,311.9M623.9,305.3L617.3,303.1M626.9,297.5L620.5,294.6M635.9,293L624.7,286.5M635.3,283L629.6,278.9M640.5,276.5L635.3,271.8M646.5,270.5L641.8,265.3M653,265.3L648.9,259.6M663,265.9L656.5,254.7M667.5,256.9L664.6,250.5M675.3,253.9L673.1,247.3M683.4,251.7L681.9,244.9M691.6,250.4L690.9,243.5M700,256L700,243M708.4,250.4L709.1,243.5M716.6,251.7L718.1,244.9M724.7,253.9L726.9,247.3M732.5,256.9L735.4,250.5M737,265.9L743.5,254.7M747,265.3L751.1,259.6M753.5,270.5L758.2,265.3M759.5,276.5L764.7,271.8M764.7,283L770.4,278.9M764.1,293L775.3,286.5M773.1,297.5L779.5,294.6M776.1,305.3L782.7,303.1M778.3,313.4L785.1,311.9M779.6,321.6L786.5,320.9"/>
+<circle cx="700" cy="330" r="5"/>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="hand">
+<path d="M700,330L700,266"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="dial-lbl">
+<text x="700" y="208" text-anchor="middle" font-size="19" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WATCHER</text>
+</g>
+<g class="X-lbl" stroke="none" data-key="tick-lbl">
+<text x="700" y="384" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 S</text>
+<text x="700" y="466" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one tick a second</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="grate">
+<path d="M796,330L866,330M854.7,334.1L866,330L854.7,325.9"/>
+<rect x="872" y="236" width="72" height="188" rx="8"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="grate-det">
+<path d="M882,252L934,252M882,267.5L934,267.5M882,283L934,283M882,298.5L934,298.5M882,314L934,314M882,329.5L934,329.5M882,345L934,345M882,360.5L934,360.5M882,376L934,376M882,391.5L934,391.5M882,407L934,407"/>
+</g>
+<g class="X-lbl" stroke="none" data-key="grate-lbl">
+<text x="908" y="456" text-anchor="middle" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REDACTOR</text>
+</g>
+<g class="X-ink" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="kept-arrows">
+<path d="M948,330Q1010,330 1040,234L1070,234M1059.7,237.8L1070,234L1059.7,230.2"/>
+<path d="M948,330Q1010,330 1040,310L1070,310M1059.7,313.8L1070,310L1059.7,306.2"/>
+<path d="M948,330Q1010,330 1040,386L1070,386M1059.7,389.8L1070,386L1059.7,382.2"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="kept-head">
+<text x="1110" y="168" text-anchor="start" font-size="18" letter-spacing="6" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">KEPT</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="kept-rule">
+<line x1="1110" y1="184" x2="1640" y2="184"/>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="check0">
+<path d="M1112,228L1122,238L1140,216"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="kept0">
+<text x="1160" y="240" text-anchor="start" font-size="34" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">tokens</text>
+<text x="1162" y="266" text-anchor="start" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PER TURN, PER MODEL</text>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="check1">
+<path d="M1112,304L1122,314L1140,292"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="kept1">
+<text x="1160" y="316" text-anchor="start" font-size="34" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">tool names</text>
+<text x="1162" y="342" text-anchor="start" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE NAME ONLY, NEVER ITS INPUTS</text>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="check2">
+<path d="M1112,380L1122,390L1140,368"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="kept2">
+<text x="1160" y="392" text-anchor="start" font-size="34" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">touched files</text>
+<text x="1162" y="418" text-anchor="start" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PATHS INSIDE THE PROJECT</text>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="never-head">
+<text x="1110" y="478" text-anchor="start" font-size="18" letter-spacing="6" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NEVER KEPT</text>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="never-rule">
+<line x1="1110" y1="494" x2="1640" y2="494"/>
+</g>
+<g class="X-lbl-ink" stroke="none" data-key="never">
+<text x="1160" y="556" text-anchor="start" font-size="34" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the conversation</text>
+<text x="1162" y="582" text-anchor="start" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PROMPTS, REPLIES, TOOL INPUTS</text>
+</g>
+<g class="X-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" data-key="strike">
+<line x1="1150" y1="546" x2="1426" y2="546"/>
+</g>
+<g class="X-ink2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-key="never-path">
+<path d="M946,410Q990,546 1080,546"/>
+</g>
+<g class="X-acc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-key="never-x">
+<path d="M990,501L1012,523M1012,501L990,523"/>
+</g>
+</svg>

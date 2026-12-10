@@ -1,0 +1,972 @@
+{
+  "10": {
+    "text": "It asks GitHub for every quirq-ai repository, keeps the public ones, and clones each, one commit deep.",
+    "said": "It asks GitHub for every kwirk A I repository, keeps the public ones, and clones each, one commit deep.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.655,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "asks",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "GitHub",
+        "start": 0.56,
+        "end": 1.2
+      },
+      {
+        "text": "for",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "every",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "quirq-ai",
+        "start": 1.44,
+        "end": 2.48
+      },
+      {
+        "text": "repository,",
+        "start": 2.48,
+        "end": 3.6
+      },
+      {
+        "text": "keeps",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "the",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "public",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "ones,",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "clones",
+        "start": 5.12,
+        "end": 5.76
+      },
+      {
+        "text": "each,",
+        "start": 5.76,
+        "end": 6.32
+      },
+      {
+        "text": "one",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "commit",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "deep.",
+        "start": 7.2,
+        "end": 7.52
+      }
+    ],
+    "heard": "It asks GitHub for every quirk AI repository, keeps the public ones, and clones each, one commit deep."
+  },
+  "11": {
+    "text": "Each folder becomes one page, every file described by fixed rules, not a language model.",
+    "said": "Each folder becomes one page, every file described by fixed rules, not a language model.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.827,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "folder",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "becomes",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "one",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "page,",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "every",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "file",
+        "start": 2.8,
+        "end": 3.36
+      },
+      {
+        "text": "described",
+        "start": 3.36,
+        "end": 3.92
+      },
+      {
+        "text": "by",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "fixed",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "rules,",
+        "start": 4.64,
+        "end": 5.36
+      },
+      {
+        "text": "not",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "a",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "language",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "model.",
+        "start": 6.24,
+        "end": 6.72
+      }
+    ],
+    "heard": "Each folder becomes one page, every file described by fixed rules, not a language model."
+  },
+  "12": {
+    "text": "A snapshot commit rebuilds the site: static pages, a search index, and no database.",
+    "said": "A snapshot commit rebuilds the site: static pages, a search index, and no database.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.503,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "snapshot",
+        "start": 0.16,
+        "end": 0.8
+      },
+      {
+        "text": "commit",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "rebuilds",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "text": "the",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "site:",
+        "start": 2,
+        "end": 2.72
+      },
+      {
+        "text": "static",
+        "start": 2.72,
+        "end": 3.36
+      },
+      {
+        "text": "pages,",
+        "start": 3.36,
+        "end": 4.16
+      },
+      {
+        "text": "a",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "search",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "index,",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "and",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "no",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "database.",
+        "start": 5.6,
+        "end": 6.4
+      }
+    ],
+    "heard": "A snapshot commit rebuilds the site, static pages, a search index and no database."
+  },
+  "13": {
+    "text": "Fifty-seven repositories, read again each day. Quirq Wiki: built from the source, open for everyone.",
+    "said": "Fifty-seven repositories, read again each day. Kwirk Wiki: built from the source, open for everyone.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 7.655,
+    "words": [
+      {
+        "text": "Fifty-seven",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "repositories,",
+        "start": 0.8,
+        "end": 1.92
+      },
+      {
+        "text": "read",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "again",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "each",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "day.",
+        "start": 2.96,
+        "end": 3.68
+      },
+      {
+        "text": "Quirq",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "Wiki:",
+        "start": 4.24,
+        "end": 5.04
+      },
+      {
+        "text": "built",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "from",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "the",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "source,",
+        "start": 5.76,
+        "end": 6.4
+      },
+      {
+        "text": "open",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "for",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "everyone.",
+        "start": 6.88,
+        "end": 7.44
+      }
+    ],
+    "heard": "57 repositories, read again each day. Quirk Wiki, built from the source, open for everyone."
+  },
+  "01": {
+    "text": "Fifty-seven repositories, seventeen hundred and sixty articles, every file traced back to its source.",
+    "said": "Fifty-seven repositories, seventeen hundred and sixty articles, every file traced back to its source.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.381,
+    "words": [
+      {
+        "text": "Fifty-seven",
+        "start": 0,
+        "end": 0.88
+      },
+      {
+        "text": "repositories,",
+        "start": 0.88,
+        "end": 2.24
+      },
+      {
+        "text": "seventeen",
+        "start": 2.24,
+        "end": 2.88
+      },
+      {
+        "text": "hundred",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "and",
+        "start": 3.2,
+        "end": 3.28
+      },
+      {
+        "text": "sixty",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "articles,",
+        "start": 3.84,
+        "end": 4.8
+      },
+      {
+        "text": "every",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "file",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "traced",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "back",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "to",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "its",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "source.",
+        "start": 6.8,
+        "end": 7.28
+      }
+    ],
+    "heard": "fifty seven repositories, seventeen hundred and sixty articles, every file traced back to its source."
+  },
+  "02": {
+    "text": "This is Quirq Wiki: a self-evolving knowledge base, written daily by a bot from quirq-ai's public code.",
+    "said": "This is Kwirk Wiki: a self-evolving knowledge base, written daily by a bot from kwirk A I's public code.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.634,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "Quirq",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "Wiki:",
+        "start": 0.8,
+        "end": 1.68
+      },
+      {
+        "text": "a",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "self-evolving",
+        "start": 1.84,
+        "end": 2.8
+      },
+      {
+        "text": "knowledge",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "base,",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "written",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "daily",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "by",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "a",
+        "start": 4.8,
+        "end": 4.88
+      },
+      {
+        "text": "bot",
+        "start": 4.88,
+        "end": 5.28
+      },
+      {
+        "text": "from",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "quirq-ai's",
+        "start": 5.44,
+        "end": 6.72
+      },
+      {
+        "text": "public",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "code.",
+        "start": 7.04,
+        "end": 7.52
+      }
+    ],
+    "heard": "This is Quirk Wiki, a self evolving knowledge base written daily by a bot from Quirk, a I's public code."
+  },
+  "04": {
+    "text": "The directory lists all fifty-seven: language, articles, files, and a link to each one's source.",
+    "said": "The directory lists all fifty-seven: language, articles, files, and a link to each one's source.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 6.912,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "directory",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "text": "lists",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "all",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "fifty-seven:",
+        "start": 1.36,
+        "end": 2.72
+      },
+      {
+        "text": "language,",
+        "start": 2.72,
+        "end": 3.52
+      },
+      {
+        "text": "articles,",
+        "start": 3.52,
+        "end": 4.32
+      },
+      {
+        "text": "files,",
+        "start": 4.32,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "a",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "link",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "to",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "each",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "one's",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "source.",
+        "start": 6.32,
+        "end": 6.88
+      }
+    ],
+    "heard": "The directory lists all fifty seven language, articles, files, and a link to each one's source."
+  },
+  "05": {
+    "text": "Each source folder gets one article. Here, galileo's: four files, a few lines each.",
+    "said": "Each source folder gets one article. Here, galileo's: four files, a few lines each.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.523,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "source",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "folder",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "gets",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "one",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "article.",
+        "start": 1.6,
+        "end": 2.48
+      },
+      {
+        "text": "Here,",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "galileo's:",
+        "start": 3.04,
+        "end": 4.16
+      },
+      {
+        "text": "four",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "files,",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "a",
+        "start": 5.36,
+        "end": 5.44
+      },
+      {
+        "text": "few",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "lines",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "each.",
+        "start": 6,
+        "end": 6.4
+      }
+    ],
+    "heard": "Each source folder gets one article. Here, Galileo's four files a few lines each."
+  },
+  "06": {
+    "text": "This text was read from the file itself: its opening comment, its exports, and a link back.",
+    "said": "This text was read from the file itself: its opening comment, its exports, and a link back.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.443,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "text",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "was",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "read",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "from",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "file",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "itself:",
+        "start": 1.92,
+        "end": 2.8
+      },
+      {
+        "text": "its",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "opening",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "comment,",
+        "start": 3.68,
+        "end": 4.4
+      },
+      {
+        "text": "its",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "exports,",
+        "start": 4.64,
+        "end": 5.36
+      },
+      {
+        "text": "and",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "a",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "link",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "back.",
+        "start": 6,
+        "end": 6.32
+      }
+    ],
+    "heard": "This text was read from the file itself, its opening comment, its exports, and a link back."
+  },
+  "07": {
+    "text": "Its history is public: a bot snapshot almost every day since October, as twelve repositories grew to fifty-seven.",
+    "said": "Its history is public: a bot snapshot almost every day since October, as twelve repositories grew to fifty-seven.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 8.575,
+    "words": [
+      {
+        "text": "Its",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "history",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "public:",
+        "start": 1.12,
+        "end": 1.84
+      },
+      {
+        "text": "a",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "bot",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "snapshot",
+        "start": 2.64,
+        "end": 3.44
+      },
+      {
+        "text": "almost",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "every",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "day",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "since",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "October,",
+        "start": 4.56,
+        "end": 5.44
+      },
+      {
+        "text": "as",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "twelve",
+        "start": 5.68,
+        "end": 6.32
+      },
+      {
+        "text": "repositories",
+        "start": 6.32,
+        "end": 7.04
+      },
+      {
+        "text": "grew",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "to",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "fifty-seven.",
+        "start": 7.68,
+        "end": 8.48
+      }
+    ],
+    "heard": "Its history is public. A bot snapshot almost every day since October, as twelve repositories grew to fifty seven."
+  },
+  "09": {
+    "text": "Once a day, a scheduled GitHub workflow tests the generator, then runs it across the organization.",
+    "said": "Once a day, a scheduled GitHub workflow tests the generator, then runs it across the organization.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.144,
+    "words": [
+      {
+        "text": "Once",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "day,",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "scheduled",
+        "start": 1.28,
+        "end": 1.92
+      },
+      {
+        "text": "GitHub",
+        "start": 1.92,
+        "end": 2.64
+      },
+      {
+        "text": "workflow",
+        "start": 2.64,
+        "end": 3.2
+      },
+      {
+        "text": "tests",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "the",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "generator,",
+        "start": 3.76,
+        "end": 4.72
+      },
+      {
+        "text": "then",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "runs",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "it",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "across",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "the",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "organization.",
+        "start": 6.24,
+        "end": 7.04
+      }
+    ],
+    "heard": "Once a day, a scheduled GitHub workflow tests the generator, then runs it across the organization."
+  }
+}

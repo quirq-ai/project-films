@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="deploy" aria-label="From a push to the live site: GitHub Actions builds and tests, Vercel deploys">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="50" y1="128" x2="1560" y2="128"/>
+<path d="M50,128L50,118.5M75.2,128L75.2,123M100.3,128L100.3,123M125.5,128L125.5,123M150.7,128L150.7,123M175.8,128L175.8,118.5M201,128L201,123M226.2,128L226.2,123M251.3,128L251.3,123M276.5,128L276.5,123M301.7,128L301.7,118.5M326.8,128L326.8,123M352,128L352,123M377.2,128L377.2,123M402.3,128L402.3,123M427.5,128L427.5,118.5M452.7,128L452.7,123M477.8,128L477.8,123M503,128L503,123M528.2,128L528.2,123M553.3,128L553.3,118.5M578.5,128L578.5,123M603.7,128L603.7,123M628.8,128L628.8,123M654,128L654,123M679.2,128L679.2,118.5M704.3,128L704.3,123M729.5,128L729.5,123M754.7,128L754.7,123M779.8,128L779.8,123M805,128L805,118.5M830.2,128L830.2,123M855.3,128L855.3,123M880.5,128L880.5,123M905.7,128L905.7,123M930.8,128L930.8,118.5M956,128L956,123M981.2,128L981.2,123M1006.3,128L1006.3,123M1031.5,128L1031.5,123M1056.7,128L1056.7,118.5M1081.8,128L1081.8,123M1107,128L1107,123M1132.2,128L1132.2,123M1157.3,128L1157.3,123M1182.5,128L1182.5,118.5M1207.7,128L1207.7,123M1232.8,128L1232.8,123M1258,128L1258,123M1283.2,128L1283.2,123M1308.3,128L1308.3,118.5M1333.5,128L1333.5,123M1358.7,128L1358.7,123M1383.8,128L1383.8,123M1409,128L1409,123M1434.2,128L1434.2,118.5M1459.3,128L1459.3,123M1484.5,128L1484.5,123M1509.7,128L1509.7,123M1534.8,128L1534.8,123M1560,128L1560,118.5"/>
+<path d="M360,140L360,166M360,172L360,176M360,182L360,208M360,214L360,218M360,224L360,250M360,256L360,260M360,266L360,292M360,298L360,302M360,308L360,334M360,340L360,344M360,350L360,376M360,382L360,386M360,392L360,418M360,424L360,428M360,434L360,460M360,466L360,470M360,476L360,502M360,508L360,512M360,518L360,544M360,550L360,554M360,560L360,586M360,592L360,596M360,602L360,628M360,634L360,638M360,644L360,670M360,676L360,680M360,686L360,712M360,718L360,722M360,728L360,754"/>
+<path d="M380,268L406,268M412,268L416,268M422,268L448,268M454,268L458,268M464,268L490,268M496,268L500,268M506,268L532,268M538,268L542,268M548,268L574,268M580,268L584,268M590,268L616,268M622,268L626,268M632,268L658,268M664,268L668,268M674,268L700,268M706,268L710,268M716,268L742,268M748,268L752,268M758,268L784,268M790,268L794,268M800,268L826,268M832,268L836,268M842,268L868,268M874,268L878,268M884,268L910,268M916,268L920,268M926,268L952,268M958,268L962,268M968,268L994,268M1000,268L1004,268M1010,268L1036,268M1042,268L1046,268M1052,268L1078,268M1084,268L1088,268M1094,268L1120,268M1126,268L1130,268M1136,268L1162,268M1168,268L1172,268M1178,268L1204,268M1210,268L1214,268M1220,268L1246,268M1252,268L1256,268M1262,268L1288,268M1294,268L1298,268M1304,268L1330,268M1336,268L1340,268M1346,268L1372,268M1378,268L1382,268M1388,268L1414,268M1420,268L1424,268M1430,268L1456,268M1462,268L1466,268M1472,268L1498,268M1504,268L1508,268M1514,268L1540,268"/>
+<path d="M380,600L406,600M412,600L416,600M422,600L448,600M454,600L458,600M464,600L490,600M496,600L500,600M506,600L532,600M538,600L542,600M548,600L574,600M580,600L584,600M590,600L616,600M622,600L626,600M632,600L658,600M664,600L668,600M674,600L700,600M706,600L710,600M716,600L742,600M748,600L752,600M758,600L784,600M790,600L794,600M800,600L826,600M832,600L836,600M842,600L868,600M874,600L878,600M884,600L910,600M916,600L920,600M926,600L952,600M958,600L962,600M968,600L994,600M1000,600L1004,600M1010,600L1036,600M1042,600L1046,600M1052,600L1078,600M1084,600L1088,600M1094,600L1120,600M1126,600L1130,600M1136,600L1162,600M1168,600L1172,600M1178,600L1204,600M1210,600L1214,600M1220,600L1246,600M1252,600L1256,600M1262,600L1288,600M1294,600L1298,600M1304,600L1330,600M1336,600L1340,600M1346,600L1372,600M1378,600L1382,600M1388,600L1414,600M1420,600L1424,600M1430,600L1456,600M1462,600L1466,600M1472,600L1498,600M1504,600L1508,600M1514,600L1540,600"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="120" y1="190" x2="120" y2="700"/>
+<rect x="400" y="236" width="150" height="64" rx="12"/>
+<rect x="580" y="236" width="270" height="64" rx="12"/>
+<rect x="880" y="236" width="180" height="64" rx="12"/>
+<rect x="1090" y="236" width="170" height="64" rx="12"/>
+<rect x="1290" y="236" width="170" height="64" rx="12"/>
+<rect x="400" y="510" width="380" height="170" rx="12"/>
+<rect x="860" y="556" width="250" height="88" rx="12"/>
+<circle cx="1340" cy="600" r="58"/>
+<line x1="400" y1="812" x2="1540" y2="812"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="120" cy="190" r="13"/>
+<circle cx="120" cy="275" r="9"/>
+<circle cx="120" cy="360" r="9"/>
+<circle cx="120" cy="445" r="9"/>
+<circle cx="120" cy="530" r="9"/>
+<circle cx="120" cy="615" r="9"/>
+<circle cx="120" cy="700" r="9"/>
+<line x1="420" y1="556" x2="760" y2="556"/>
+<path d="M1282,600L1398,600"/>
+<path d="M1340,542Q1380,600 1340,658M1340,542Q1300,600 1340,658"/>
+<path d="M1290,572Q1340,582 1390,572M1290,628Q1340,618 1390,628"/>
+<path d="M400,812L400,821M514,812L514,821M628,812L628,821M742,812L742,821M856,812L856,821M970,812L970,821M1084,812L1084,821M1198,812L1198,821M1312,812L1312,821M1426,812L1426,821M1540,812L1540,821"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1112,600L1272,600M1259.8,604.5L1272,600L1259.8,595.5"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="50" y="112" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 · A PUSH</text>
+<text x="400" y="112" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2 · BUILT AND TESTED</text>
+<text x="400" y="444" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 · LIVE</text>
+<text x="116" y="160" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">main</text>
+<text x="150" y="196" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">d2f2306</text>
+<text x="150" y="222" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">14 OCT 2026</text>
+<text x="150" y="706" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">48a073c</text>
+<text x="150" y="732" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5 OCT 2026</text>
+<text x="400" y="172" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GITHUB ACTIONS · qq website-postsubmit</text>
+<text x="400" y="206" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">generated from quirq-ai/infra-config, on every push to main</text>
+<text x="1300" y="340" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">deploys nothing</text>
+<text x="400" y="488" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VERCEL GITHUB APP</text>
+<text x="420" y="542" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">vercel.json</text>
+<text x="400" y="716" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">each pull request gets a preview</text>
+<text x="400" y="842" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5 OCT</text>
+<text x="1540" y="842" text-anchor="end" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">15 OCT 2026</text>
+</g>
+<g class="K K-1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="120" cy="190" r="19"/>
+<path d="M130,204C170,280 260,268 392,268M380.7,272.1L392,268L380.7,263.9"/>
+<path d="M128,208C200,330 260,600 392,600M380.7,604.1L392,600L380.7,595.9"/>
+</g>
+<g class="K K-2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="475" y="274" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">drift check</text>
+<path d="M550,268L578,268M569.5,271.1L578,268L569.5,264.9"/>
+<text x="715" y="266" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">pnpm install</text>
+<text x="715" y="288" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">frozen lockfile</text>
+<path d="M850,268L878,268M869.5,271.1L878,268L869.5,264.9"/>
+<text x="970" y="274" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">pnpm build</text>
+<text x="880" y="340" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">prebuild: apps:check,</text>
+<text x="880" y="366" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">projects:check</text>
+</g>
+<g class="K K-3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1060,268L1088,268M1079.5,271.1L1088,268L1079.5,264.9"/>
+<text x="1175" y="274" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">pnpm test</text>
+<path d="M1260,268L1288,268M1279.5,271.1L1288,268L1279.5,264.9"/>
+<text x="1375" y="274" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">result sink</text>
+<text x="400" y="360" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">25 RUNS FOR 24 PUSHES</text>
+<text x="400" y="386" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ALL PASSED</text>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="420" y="588" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"framework": "gatsby",</text>
+<text x="420" y="618" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"buildCommand": "pnpm build",</text>
+<text x="420" y="648" text-anchor="start" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"outputDirectory": "public"</text>
+<path d="M780,600L856,600M845.7,603.8L856,600L845.7,596.2"/>
+<text x="985" y="592" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PRODUCTION</text>
+<text x="985" y="620" text-anchor="middle" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">by vercel[bot]</text>
+</g>
+<g class="K K-5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="1340" y="690" text-anchor="middle" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">www.quirq.dev</text>
+<text x="1340" y="720" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">quirq.dev answers 308 to www</text>
+</g>
+<g class="K K-6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M457.9,812L457.9,786"/>
+<path d="M486.5,812L486.5,786"/>
+<path d="M491.5,812L491.5,786"/>
+<path d="M595.1,812L595.1,786"/>
+<path d="M596.1,812L596.1,786"/>
+<path d="M633.1,812L633.1,786"/>
+<path d="M715.5,812L715.5,786"/>
+<path d="M818,812L818,786"/>
+<path d="M831.5,812L831.5,786"/>
+<path d="M840.1,812L840.1,786"/>
+<path d="M843.8,812L843.8,786"/>
+<path d="M861.1,812L861.1,786"/>
+<path d="M902.6,812L902.6,786"/>
+<path d="M917,812L917,786"/>
+<path d="M942.6,812L942.6,786"/>
+<path d="M951.2,812L951.2,786"/>
+<path d="M963.8,812L963.8,786"/>
+<path d="M1014.5,812L1014.5,786"/>
+<path d="M1247.9,812L1247.9,786"/>
+<path d="M1356.1,812L1356.1,786"/>
+<path d="M1372.8,812L1372.8,786"/>
+<path d="M1385,812L1385,786"/>
+<path d="M1385.5,812L1385.5,786"/>
+<path d="M1426.6,812L1426.6,786"/>
+<path d="M1430.3,812L1430.3,786"/>
+<text x="400" y="776" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">25</text>
+<text x="456" y="770" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PRODUCTION DEPLOYS, ONE PER PUSH TO main</text>
+</g>
+</svg>
