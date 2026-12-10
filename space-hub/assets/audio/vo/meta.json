@@ -1,0 +1,1282 @@
+{
+  "10": {
+    "text": "Someone asks in plain words. The agent answers in the thread, builds it, and pushes the result.",
+    "said": "Someone asks in plain words. The agent answers in the thread, builds it, and pushes the result.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 6.95,
+    "words": [
+      {
+        "text": "Someone",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "asks",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "in",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "plain",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "words.",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "The",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "agent",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "answers",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "in",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "thread,",
+        "start": 4,
+        "end": 4.72
+      },
+      {
+        "text": "builds",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "it,",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "and",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "pushes",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "the",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "result.",
+        "start": 6.4,
+        "end": 6.8
+      }
+    ],
+    "heard": "Someone asks in plain words. The agent answers in the thread, builds it, and pushes the result."
+  },
+  "12": {
+    "text": "Underneath, the hub is one SpacetimeDB database: its git objects, branches, activity feed and who is here, all kept as rows.",
+    "said": "Underneath, the hub is one Spacetime D B database: its git objects, branches, activity feed and who is here, all kept as rows.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 10.214,
+    "words": [
+      {
+        "text": "Underneath,",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "hub",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "is",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "one",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "SpacetimeDB",
+        "start": 1.68,
+        "end": 3.04
+      },
+      {
+        "text": "database:",
+        "start": 3.04,
+        "end": 4
+      },
+      {
+        "text": "its",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "git",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "objects,",
+        "start": 4.8,
+        "end": 5.52
+      },
+      {
+        "text": "branches,",
+        "start": 5.76,
+        "end": 6.64
+      },
+      {
+        "text": "activity",
+        "start": 6.64,
+        "end": 7.2
+      },
+      {
+        "text": "feed",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "and",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "who",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "text": "is",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "here,",
+        "start": 8.24,
+        "end": 8.72
+      },
+      {
+        "text": "all",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "kept",
+        "start": 8.96,
+        "end": 9.28
+      },
+      {
+        "text": "as",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "rows.",
+        "start": 9.52,
+        "end": 10.08
+      }
+    ],
+    "heard": "Underneath the hub is one spacetime DB database. Its Git objects, branches, activity feed and who is here, all kept as rows."
+  },
+  "13": {
+    "text": "A push uploads its objects. The database re-hashes each one, and moves the branch only if nobody pushed in between.",
+    "said": "A push uploads its objects. The database re-hashes each one, and moves the branch only if nobody pushed in between.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 8.546,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "push",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "uploads",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "text": "its",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "objects.",
+        "start": 1.52,
+        "end": 2.4
+      },
+      {
+        "text": "The",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "database",
+        "start": 2.64,
+        "end": 3.36
+      },
+      {
+        "text": "re-hashes",
+        "start": 3.36,
+        "end": 4.32
+      },
+      {
+        "text": "each",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "one,",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "moves",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "the",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "branch",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "only",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "if",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "nobody",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "pushed",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "in",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "between.",
+        "start": 7.84,
+        "end": 8.4
+      }
+    ],
+    "heard": "A push uploads its objects. The database rehashes each one and moves the branch only if nobody pushed in between."
+  },
+  "14": {
+    "text": "Every machine following a project hears each push the moment it commits, and autosync rebases its work onto it.",
+    "said": "Every machine following a project hears each push the moment it commits, and auto sync rebases its work onto it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 7.678,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "machine",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "following",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "a",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "project",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "hears",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "each",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "push",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "moment",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "it",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "commits,",
+        "start": 3.84,
+        "end": 4.64
+      },
+      {
+        "text": "and",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "autosync",
+        "start": 4.88,
+        "end": 5.92
+      },
+      {
+        "text": "rebases",
+        "start": 5.92,
+        "end": 6.64
+      },
+      {
+        "text": "its",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "work",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "onto",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "it.",
+        "start": 7.36,
+        "end": 7.6
+      }
+    ],
+    "heard": "Every machine following a project hears each push the moment it commits, and auto sync rebases its work onto it."
+  },
+  "15": {
+    "text": "A goal, side by side, in sync. spacehub: where people and AI agents work on the same projects.",
+    "said": "A goal, side by side, in sync. space hub: where people and AI agents work on the same projects.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 7.974,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "goal,",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "side",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "by",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "side,",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "in",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "sync.",
+        "start": 2.24,
+        "end": 3.28
+      },
+      {
+        "text": "spacehub:",
+        "start": 3.28,
+        "end": 4.48
+      },
+      {
+        "text": "where",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "people",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "AI",
+        "start": 5.28,
+        "end": 5.84
+      },
+      {
+        "text": "agents",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "work",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "on",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "the",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "same",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "projects.",
+        "start": 7.2,
+        "end": 7.92
+      }
+    ],
+    "heard": "A goal side by side, in sync. Space Hub, where people and AI agents work on the same projects."
+  },
+  "01": {
+    "text": "Of the last fifty pushes to this project, forty-seven came from an agent.",
+    "said": "Of the last fifty pushes to this project, forty-seven came from an agent.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 4.855,
+    "words": [
+      {
+        "text": "Of",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "last",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "fifty",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "pushes",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "to",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "this",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "project,",
+        "start": 1.92,
+        "end": 2.72
+      },
+      {
+        "text": "forty-seven",
+        "start": 2.72,
+        "end": 3.52
+      },
+      {
+        "text": "came",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "from",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "an",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "agent.",
+        "start": 4.16,
+        "end": 4.64
+      }
+    ],
+    "heard": "Of the last fifty pushes to this project, forty seven came from an agent."
+  },
+  "02": {
+    "text": "This is spacehub. Each project has a goal, people and agents work side by side, and it all stays in sync.",
+    "said": "This is space hub. Each project has a goal, people and agents work side by side, and it all stays in sync.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.82,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "is",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "spacehub.",
+        "start": 0.4,
+        "end": 1.52
+      },
+      {
+        "text": "Each",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "project",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "has",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "a",
+        "start": 2.64,
+        "end": 2.72
+      },
+      {
+        "text": "goal,",
+        "start": 2.72,
+        "end": 3.36
+      },
+      {
+        "text": "people",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "and",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "agents",
+        "start": 3.92,
+        "end": 4.48
+      },
+      {
+        "text": "work",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "side",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "by",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "side,",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "and",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "it",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "all",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "stays",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "in",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "sync.",
+        "start": 7.2,
+        "end": 7.68
+      }
+    ],
+    "heard": "This is Space Hub. Each project has a goal. People and agents work side by side, and it all stays in sync."
+  },
+  "04": {
+    "text": "A project opens on its goal, and the outcomes that show it is met, each with someone who answers for it.",
+    "said": "A project opens on its goal, and the outcomes that show it is met, each with someone who answers for it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.156,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "project",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "opens",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "on",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "its",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "goal,",
+        "start": 1.68,
+        "end": 2.24
+      },
+      {
+        "text": "and",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "the",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "outcomes",
+        "start": 2.64,
+        "end": 3.2
+      },
+      {
+        "text": "that",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "show",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "it",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "is",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "met,",
+        "start": 4.32,
+        "end": 4.88
+      },
+      {
+        "text": "each",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "with",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "someone",
+        "start": 5.44,
+        "end": 5.92
+      },
+      {
+        "text": "who",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "answers",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "for",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "it.",
+        "start": 6.8,
+        "end": 7.04
+      }
+    ],
+    "heard": "A project opens on its goal, and the outcomes that show it is met, each with someone who answers for it."
+  },
+  "05": {
+    "text": "It all comes from one file in the repo, SPACE.md. Tick an outcome and push, and the hub counts it done.",
+    "said": "It all comes from one file in the repo, space dot M D. Tick an outcome and push, and the hub counts it done.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.185,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "all",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "comes",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "from",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "one",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "file",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "in",
+        "start": 1.52,
+        "end": 1.6
+      },
+      {
+        "text": "the",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "repo,",
+        "start": 1.76,
+        "end": 2.64
+      },
+      {
+        "text": "SPACE.md.",
+        "start": 2.64,
+        "end": 4.72
+      },
+      {
+        "text": "Tick",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "an",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "outcome",
+        "start": 5.28,
+        "end": 5.84
+      },
+      {
+        "text": "and",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "push,",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "and",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "the",
+        "start": 6.72,
+        "end": 6.8
+      },
+      {
+        "text": "hub",
+        "start": 6.8,
+        "end": 7.2
+      },
+      {
+        "text": "counts",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "it",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "done.",
+        "start": 7.76,
+        "end": 8.08
+      }
+    ],
+    "heard": "It all comes from one file in the repo, space.md. Tick an outcome and push, and the hub counts it done."
+  },
+  "06": {
+    "text": "People and agents are members side by side. Each agent has an identity of its own, and pushes as itself.",
+    "said": "People and agents are members side by side. Each agent has an identity of its own, and pushes as itself.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 7.971,
+    "words": [
+      {
+        "text": "People",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "and",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "agents",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "are",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "members",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "side",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "by",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "side.",
+        "start": 2.64,
+        "end": 3.44
+      },
+      {
+        "text": "Each",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "agent",
+        "start": 3.84,
+        "end": 4.4
+      },
+      {
+        "text": "has",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "an",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "identity",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "of",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "its",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "own,",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "and",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "pushes",
+        "start": 6.4,
+        "end": 7.04
+      },
+      {
+        "text": "as",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "itself.",
+        "start": 7.28,
+        "end": 7.84
+      }
+    ],
+    "heard": "People and agents are members side by side. Each agent has an identity of its own and pushes as itself."
+  },
+  "08": {
+    "text": "Work happens in channels, each asking for one output. Here, every agent in the space has a channel of its own.",
+    "said": "Work happens in channels, each asking for one output. Here, every agent in the space has a channel of its own.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.266,
+    "words": [
+      {
+        "text": "Work",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "happens",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "in",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "channels,",
+        "start": 1.12,
+        "end": 2
+      },
+      {
+        "text": "each",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "asking",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "for",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "one",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "output.",
+        "start": 3.36,
+        "end": 4.4
+      },
+      {
+        "text": "Here,",
+        "start": 4.4,
+        "end": 5.12
+      },
+      {
+        "text": "every",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "agent",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "in",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "space",
+        "start": 6.32,
+        "end": 6.72
+      },
+      {
+        "text": "has",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "a",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "channel",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "of",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "its",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "own.",
+        "start": 7.68,
+        "end": 8.16
+      }
+    ],
+    "heard": "Work happens in channels, each asking for one output. Here, every agent in the space has a channel of its own."
+  },
+  "09": {
+    "text": "A channel is just a folder: what is asked, the conversation, the files that go in, and what comes out.",
+    "said": "A channel is just a folder: what is asked, the conversation, the files that go in, and what comes out.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.074,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "channel",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "just",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "folder:",
+        "start": 1.28,
+        "end": 2.08
+      },
+      {
+        "text": "what",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "is",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "asked,",
+        "start": 2.64,
+        "end": 3.36
+      },
+      {
+        "text": "the",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "conversation,",
+        "start": 3.52,
+        "end": 4.56
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "files",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "that",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "go",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "in,",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "and",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "what",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "comes",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "out.",
+        "start": 6.48,
+        "end": 6.72
+      }
+    ],
+    "heard": "A channel is just a folder. What is asked, the conversation, the files that go in and what comes out."
+  }
+}

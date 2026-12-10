@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="steps" aria-label="Stepping the years: half-hour steps while you watch, 1,216,667 steps for a thousand years">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="330" y1="214" x2="1470" y2="214"/>
+<line x1="330" y1="312" x2="1470" y2="312"/>
+<line x1="330" y1="412" x2="1470" y2="412"/>
+<line x1="330" y1="512" x2="1470" y2="512"/>
+<line x1="330" y1="622" x2="1470" y2="622"/>
+<line x1="330" y1="896" x2="900" y2="896"/>
+<path d="M598.6,896L598.6,890M598.6,884L598.6,878M598.6,872L598.6,866M598.6,860L598.6,854M598.6,848L598.6,842M598.6,836L598.6,830M598.6,824L598.6,818M598.6,812L598.6,806M598.6,800L598.6,794M598.6,788L598.6,782M598.6,776L598.6,772"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="330,875.2 337.8,874.3 345.6,873 353.4,871.4 361.2,869.5 369,867.3 376.8,864.8 384.7,862 392.5,859 400.3,855.7 408.1,852.2 415.9,848.6 423.7,844.8 431.5,840.9 439.3,836.8 447.1,832.7 454.9,828.6 462.7,824.5 470.5,820.4 478.4,816.3 486.2,812.4 494,808.5 501.8,804.8 509.6,801.3 517.4,798 525.2,794.9 533,792 540.8,789.4 548.6,787.1 556.4,785.1 564.2,783.4 572.1,782 579.9,781 587.7,780.3 595.5,780 603.3,780.1 611.1,780.5 618.9,781.2 626.7,782.3 634.5,783.7 642.3,785.5 650.1,787.5 657.9,789.9 665.8,792.6 673.6,795.5 681.4,798.6 689.2,802 697,805.6 704.8,809.3 712.6,813.2 720.4,817.1 728.2,821.2 736,825.3 743.8,829.4 751.6,833.6 759.5,837.6 767.3,841.6 775.1,845.6 782.9,849.3 790.7,852.9 798.5,856.4 806.3,859.6 814.1,862.6 821.9,865.3 829.7,867.8 837.5,869.9 845.3,871.8 853.2,873.3 861,874.5 868.8,875.4 876.6,875.9 884.4,876 892.2,875.8 900,875.2"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M330,214L330,202.6M377.5,214L377.5,208M425,214L425,208M472.5,214L472.5,208M520,214L520,208M567.5,214L567.5,208M615,214L615,202.6M662.5,214L662.5,208M710,214L710,208M757.5,214L757.5,208M805,214L805,208M852.5,214L852.5,208M900,214L900,202.6M947.5,214L947.5,208M995,214L995,208M1042.5,214L1042.5,208M1090,214L1090,208M1137.5,214L1137.5,208M1185,214L1185,202.6M1232.5,214L1232.5,208M1280,214L1280,208M1327.5,214L1327.5,208M1375,214L1375,208M1422.5,214L1422.5,208M1470,214L1470,202.6"/>
+<path d="M330,412Q358.5,382 387,412M387,412Q415.5,382 444,412M444,412Q472.5,382 501,412M501,412Q529.5,382 558,412M558,412Q586.5,382 615,412M615,412Q643.5,382 672,412M672,412Q700.5,382 729,412M729,412Q757.5,382 786,412M786,412Q814.5,382 843,412M843,412Q871.5,382 900,412M900,412Q928.5,382 957,412M957,412Q985.5,382 1014,412M1014,412Q1042.5,382 1071,412M1071,412Q1099.5,382 1128,412M1128,412Q1156.5,382 1185,412M1185,412Q1213.5,382 1242,412M1242,412Q1270.5,382 1299,412M1299,412Q1327.5,382 1356,412M1356,412Q1384.5,382 1413,412M1413,412Q1441.5,382 1470,412"/>
+<path d="M330,512Q398.4,466 466.8,512M466.8,512Q535.2,466 603.6,512M603.6,512Q672,466 740.4,512M740.4,512Q808.8,466 877.2,512M877.2,512Q945.6,466 1014,512M1014,512Q1082.4,466 1150.8,512M1150.8,512Q1219.2,466 1287.6,512M1287.6,512Q1356,466 1424.4,512M1424.4,512Q1447.2,466 1470,512"/>
+<path d="M330,896L330,907.4M377.5,896L377.5,902M425,896L425,902M472.5,896L472.5,907.4M520,896L520,902M567.5,896L567.5,902M615,896L615,907.4M662.5,896L662.5,902M710,896L710,902M757.5,896L757.5,907.4M805,896L805,902M852.5,896L852.5,902M900,896L900,907.4"/>
+<path d="M330,873.8L337.8,874.9M345.6,875.6L353.4,876M361.2,876L369,875.6M376.8,874.9L384.7,873.8M392.5,872.4L400.3,870.7M408.1,868.6L415.9,866.3M423.7,863.6L431.5,860.7M439.3,857.5L447.1,854.2M454.9,850.6L462.7,846.8M470.5,843L478.4,838.9M486.2,834.9L494,830.7M501.8,826.6L509.6,822.4M517.4,818.3L525.2,814.2M533,810.3L540.8,806.5M548.6,802.8L556.4,799.3M564.2,796L572.1,793M579.9,790.2L587.7,787.7M595.5,785.5L603.3,783.6M611.1,782L618.9,780.8M626.7,779.9L634.5,779.4M642.3,779.2L650.1,779.4M657.9,779.9L665.8,780.8M673.6,782L681.4,783.6M689.2,785.5L697,787.7M704.8,790.2L712.6,793M720.4,796L728.2,799.3M736,802.8L743.8,806.5M751.6,810.3L759.5,814.2M767.3,818.3L775.1,822.4M782.9,826.6L790.7,830.7M798.5,834.9L806.3,838.9M814.1,843L821.9,846.8M829.7,850.6L837.5,854.2M845.3,857.5L853.2,860.7M861,863.6L868.8,866.3M876.6,868.6L884.4,870.7M892.2,872.4L900,873.8"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M330,622Q501,552 672,622M672,622Q843,552 1014,622M1014,622Q1185,552 1356,622M1356,622Q1413,552 1470,622"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="330" y="192" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0 H</text>
+<text x="615" y="192" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6 H</text>
+<text x="900" y="192" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">12 H</text>
+<text x="1185" y="192" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">18 H</text>
+<text x="1470" y="192" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">24 H</text>
+<text x="330" y="150" text-anchor="start" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE DAY</text>
+<text x="330" y="362" text-anchor="start" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">+1 YR · +10 YR</text>
+<text x="1470" y="364" text-anchor="end" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">0.05 day: 1.2 hours</text>
+<text x="330" y="462" text-anchor="start" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">+100 YR</text>
+<text x="1470" y="464" text-anchor="end" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">0.12 day: 2.9 hours</text>
+<text x="330" y="556" text-anchor="start" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">+1000 YR</text>
+<text x="1470" y="558" text-anchor="end" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">0.3 day: 7.2 hours</text>
+<text x="330" y="736" text-anchor="start" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EACH STEP READS ITS DATE</text>
+<text x="924" y="826" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">day length, 8 to 16 hours</text>
+<text x="924" y="866" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">mean temperature, 1 to 23 °C (dashed)</text>
+<text x="610.6" y="764" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DAY 172</text>
+</g>
+<g class="K K-watch t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M330,312Q341.4,296 352.8,312M352.8,312Q364.2,296 375.6,312M375.6,312Q387,296 398.4,312M398.4,312Q409.8,296 421.2,312M421.2,312Q432.6,296 444,312M444,312Q455.4,296 466.8,312M466.8,312Q478.2,296 489.6,312M489.6,312Q501,296 512.4,312M512.4,312Q523.8,296 535.2,312M535.2,312Q546.6,296 558,312M558,312Q569.4,296 580.8,312M580.8,312Q592.2,296 603.6,312M603.6,312Q615,296 626.4,312M626.4,312Q637.8,296 649.2,312M649.2,312Q660.6,296 672,312M672,312Q683.4,296 694.8,312M694.8,312Q706.2,296 717.6,312M717.6,312Q729,296 740.4,312M740.4,312Q751.8,296 763.2,312M763.2,312Q774.6,296 786,312M786,312Q797.4,296 808.8,312M808.8,312Q820.2,296 831.6,312M831.6,312Q843,296 854.4,312M854.4,312Q865.8,296 877.2,312M877.2,312Q888.6,296 900,312M900,312Q911.4,296 922.8,312M922.8,312Q934.2,296 945.6,312M945.6,312Q957,296 968.4,312M968.4,312Q979.8,296 991.2,312M991.2,312Q1002.6,296 1014,312M1014,312Q1025.4,296 1036.8,312M1036.8,312Q1048.2,296 1059.6,312M1059.6,312Q1071,296 1082.4,312M1082.4,312Q1093.8,296 1105.2,312M1105.2,312Q1116.6,296 1128,312M1128,312Q1139.4,296 1150.8,312M1150.8,312Q1162.2,296 1173.6,312M1173.6,312Q1185,296 1196.4,312M1196.4,312Q1207.8,296 1219.2,312M1219.2,312Q1230.6,296 1242,312M1242,312Q1253.4,296 1264.8,312M1264.8,312Q1276.2,296 1287.6,312M1287.6,312Q1299,296 1310.4,312M1310.4,312Q1321.8,296 1333.2,312M1333.2,312Q1344.6,296 1356,312M1356,312Q1367.4,296 1378.8,312M1378.8,312Q1390.2,296 1401.6,312M1401.6,312Q1413,296 1424.4,312M1424.4,312Q1435.8,296 1447.2,312M1447.2,312Q1458.6,296 1470,312"/>
+<g class="K-lbl" stroke="none"><text x="330" y="262" text-anchor="start" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WATCHING</text><text x="1470" y="264" text-anchor="end" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">0.02 day: about half an hour</text></g>
+</g>
+<g class="K K-count t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+<g class="K-lbl" stroke="none"><text x="1470" y="700" text-anchor="end" font-size="60" class="display" font-family="Instrument Serif, serif" fill="currentColor">1,216,667 steps</text><text x="1470" y="740" text-anchor="end" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">365,000 DAYS ÷ 0.3</text></g>
+</g>
+</svg>

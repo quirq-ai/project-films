@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="sync" aria-label="Every machine following a project hears a push as it commits; autosync rebases onto it">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="110" y1="800" x2="1490" y2="800"/>
+<path d="M110,800L110,809.5M140,800L140,805M170,800L170,805M200,800L200,805M230,800L230,805M260,800L260,809.5M290,800L290,805M320,800L320,805M350,800L350,805M380,800L380,805M410,800L410,809.5M440,800L440,805M470,800L470,805M500,800L500,805M530,800L530,805M560,800L560,809.5M590,800L590,805M620,800L620,805M650,800L650,805M680,800L680,805M710,800L710,809.5M740,800L740,805M770,800L770,805M800,800L800,805M830,800L830,805M860,800L860,809.5M890,800L890,805M920,800L920,805M950,800L950,805M980,800L980,805M1010,800L1010,809.5M1040,800L1040,805M1070,800L1070,805M1100,800L1100,805M1130,800L1130,805M1160,800L1160,809.5M1190,800L1190,805M1220,800L1220,805M1250,800L1250,805M1280,800L1280,805M1310,800L1310,809.5M1340,800L1340,805M1370,800L1370,805M1400,800L1400,805M1430,800L1430,805M1460,800L1460,809.5M1490,800L1490,805"/>
+<path d="M800,50L800,76M800,82L800,86M800,92L800,118M800,124L800,128M800,134L800,160M800,166L800,170M800,176L800,202M800,208L800,212M800,218L800,244M800,250L800,254M800,260L800,286M800,292L800,296M800,302L800,328M800,334L800,338M800,344L800,370M800,376L800,380M800,386L800,412M800,418L800,422M800,428L800,454M800,460L800,464M800,470L800,496M800,502L800,506M800,512L800,538M800,544L800,548M800,554L800,560"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M590,112L591.2,108.2L594.6,104.5L600.3,100.9L608.2,97.4L618.1,94L630.1,90.8L643.9,87.9L659.5,85.2L676.6,82.9L695,80.8L714.6,79.1L735.1,77.8L756.3,76.8L778,76.2L800,76L822,76.2L843.7,76.8L864.9,77.8L885.4,79.1L905,80.8L923.4,82.9L940.5,85.2L956.1,87.9L969.9,90.8L981.9,94L991.8,97.4L999.7,100.9L1005.4,104.5L1008.8,108.2L1010,112"/>
+<path d="M1010,112L1008.8,115.8L1005.4,119.5L999.7,123.1L991.8,126.6L981.9,130L969.9,133.2L956.1,136.1L940.5,138.8L923.4,141.1L905,143.2L885.4,144.9L864.9,146.2L843.7,147.2L822,147.8L800,148L778,147.8L756.3,147.2L735.1,146.2L714.6,144.9L695,143.2L676.6,141.1L659.5,138.8L643.9,136.1L630.1,133.2L618.1,130L608.2,126.6L600.3,123.1L594.6,119.5L591.2,115.8L590,112"/>
+<line x1="590" y1="112" x2="590" y2="300"/>
+<line x1="1010" y1="112" x2="1010" y2="300"/>
+<path d="M1010,300L1008.8,303.8L1005.4,307.5L999.7,311.1L991.8,314.6L981.9,318L969.9,321.2L956.1,324.1L940.5,326.8L923.4,329.1L905,331.2L885.4,332.9L864.9,334.2L843.7,335.2L822,335.8L800,336L778,335.8L756.3,335.2L735.1,334.2L714.6,332.9L695,331.2L676.6,329.1L659.5,326.8L643.9,324.1L630.1,321.2L618.1,318L608.2,314.6L600.3,311.1L594.6,307.5L591.2,303.8L590,300"/>
+<rect x="138" y="600" width="184" height="118" rx="9"/>
+<path d="M114,736L346,736L328,718L132,718Z"/>
+<rect x="518" y="600" width="184" height="118" rx="9"/>
+<path d="M494,736L726,736L708,718L512,718Z"/>
+<rect x="890" y="606" width="200" height="128" rx="6"/>
+<line x1="890" y1="634" x2="1090" y2="634"/>
+<rect x="1274" y="600" width="192" height="136" rx="9"/>
+<line x1="1274" y1="626" x2="1466" y2="626"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M986,162.9L988.8,158M986,174.9L995.8,158M986,186.9L1002.7,158M986,198.9L1006,164.3M986,210.9L1006,176.3M986,222.9L1006,188.3M986,234.9L1006,200.3M986,246.9L1006,212.3M986,258.9L1006,224.3M986,270.9L1006,236.3M986,282.9L1006,248.3M986,294.9L1006,260.3M990,300L1006,272.3M996.9,300L1006,284.3M1003.9,300L1006,296.3"/>
+<path d="M160,634L295.9,634M160,656L295.5,656M160,678L220.1,678"/>
+<path d="M540,634L660.2,634M540,656L673.9,656M540,678L606.6,678"/>
+<line x1="930" y1="646" x2="930" y2="722"/>
+<line x1="970" y1="646" x2="970" y2="722"/>
+<line x1="1010" y1="646" x2="1010" y2="722"/>
+<line x1="1050" y1="646" x2="1050" y2="722"/>
+<circle cx="1290" cy="613" r="3.6"/>
+<circle cx="1304" cy="613" r="3.6"/>
+<circle cx="1318" cy="613" r="3.6"/>
+<path d="M1300,658L1316,672L1300,686"/>
+<rect x="1328" y="678" width="14" height="12" rx="1"/>
+<path d="M1300,712L1345.9,712"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="800" y="119" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE HUB</text>
+<text x="230" y="780" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A LAPTOP</text>
+<text x="610" y="780" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANOTHER LAPTOP</text>
+<text x="990" y="780" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A SANDBOX</text>
+<text x="1370" y="780" text-anchor="middle" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AN AGENT</text>
+</g>
+<g class="K K-1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M230,588L240.4,581.9M248.1,577.4L258.5,571.3M266.2,566.8L276.6,560.7M284.4,556.2L294.7,550.1M302.5,545.5L312.8,539.5M320.6,534.9L331,528.9M338.7,524.3L349.1,518.3M356.8,513.7L367.2,507.6M375,503.1L385.3,497M393.1,492.5L403.4,486.4M411.2,481.9L421.6,475.8M429.3,471.3L439.7,465.2M447.4,460.6L457.8,454.6M465.6,450L475.9,444M483.7,439.4L494,433.3M501.8,428.8L512.2,422.7M519.9,418.2L530.3,412.1M538,407.6L548.4,401.5M556.2,397L566.5,390.9M574.3,386.3L584.6,380.3M592.4,375.7L602.8,369.7M610.5,365.1L620.9,359.1M628.7,354.5L639,348.4M646.8,343.9L650,342"/>
+<path d="M610,588L615.9,577.6M620.4,569.7L626.3,559.3M630.8,551.5L636.7,541.1M641.2,533.2L647.1,522.8M651.5,515L657.5,504.6M661.9,496.7L667.9,486.3M672.3,478.5L678.3,468.1M682.7,460.2L688.6,449.8M693.1,442L699,431.6M703.5,423.7L709.4,413.3M713.9,405.5L719.8,395.1M724.3,387.2L730.2,376.8M734.6,369L740.6,358.6M745,350.7L750,342"/>
+<path d="M990,588L984.1,577.6M979.6,569.7L973.7,559.3M969.2,551.5L963.3,541.1M958.8,533.2L952.9,522.8M948.5,515L942.5,504.6M938.1,496.7L932.1,486.3M927.7,478.5L921.7,468.1M917.3,460.2L911.4,449.8M906.9,442L901,431.6M896.5,423.7L890.6,413.3M886.1,405.5L880.2,395.1M875.7,387.2L869.8,376.8M865.4,369L859.4,358.6M855,350.7L850,342"/>
+<path d="M1370,588L1359.6,581.9M1351.9,577.4L1341.5,571.3M1333.8,566.8L1323.4,560.7M1315.6,556.2L1305.3,550.1M1297.5,545.5L1287.2,539.5M1279.4,534.9L1269,528.9M1261.3,524.3L1250.9,518.3M1243.2,513.7L1232.8,507.6M1225,503.1L1214.7,497M1206.9,492.5L1196.6,486.4M1188.8,481.9L1178.4,475.8M1170.7,471.3L1160.3,465.2M1152.6,460.6L1142.2,454.6M1134.4,450L1124.1,444M1116.3,439.4L1106,433.3M1098.2,428.8L1087.8,422.7M1080.1,418.2L1069.7,412.1M1062,407.6L1051.6,401.5M1043.8,397L1033.5,390.9M1025.7,386.3L1015.4,380.3M1007.6,375.7L997.2,369.7M989.5,365.1L979.1,359.1M971.3,354.5L961,348.4M953.2,343.9L950,342"/>
+<text x="800" y="556" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FOLLOWING THE PROJECT</text>
+</g>
+<g class="K K-2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M256,582L672,354M663.7,364L672,354L659.2,356.3"/>
+<text x="470" y="520" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A PUSH</text>
+</g>
+<g class="K K-3" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="800" cy="220" r="30"/>
+<path d="M786,221L797,233L816,207"/>
+<path d="M724,344L584,578M586.4,565.2L584,578L594.1,569.8"/>
+<path d="M876,344L1016,578M1005.9,569.8L1016,578L1013.6,565.2"/>
+<path d="M976,344L1396,578M1383.2,575.9L1396,578L1387.5,568.1"/>
+<text x="1050" y="232" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">HEARD AS IT COMMITS · NO POLLING</text>
+</g>
+<g class="K K-4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1489.5,388.9L1497.2,391.9L1504.4,395.7L1511.2,400.4L1517.3,405.9L1522.6,412.2L1527.2,419L1530.8,426.4L1533.5,434.1L1535.3,442.1L1536,450.3L1535.7,458.5L1534.4,466.6M1533.1,456.7L1534.4,466.6L1539.8,458.2"/>
+<path d="M1514.9,500.4L1508.5,505.6L1501.5,510L1494.1,513.4L1486.3,516L1478.2,517.5L1470,518L1461.8,517.5L1453.7,516L1445.9,513.4L1438.5,510L1431.5,505.6L1425.1,500.4M1434.4,504.3L1425.1,500.4L1429.7,509.3"/>
+<path d="M1405.6,466.6L1404.3,458.5L1404,450.3L1404.7,442.1L1406.5,434.1L1409.2,426.4L1412.8,419L1417.4,412.2L1422.7,405.9L1428.8,400.4L1435.6,395.7L1442.8,391.9L1450.5,388.9M1442.5,395L1450.5,388.9L1440.5,388.4"/>
+<text x="1470" y="450" text-anchor="middle" font-size="15" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AUTOSYNC</text>
+<text x="1470" y="472" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EVERY 3 S</text>
+<text x="1470" y="372" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">COMMIT</text>
+<text x="1526" y="542" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PUSH</text>
+<text x="1408" y="542" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">REBASE</text>
+</g>
+<g class="K K-5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="120" cy="196" r="13"/>
+<circle cx="210" cy="196" r="13"/>
+<line x1="133" y1="196" x2="197" y2="196"/>
+<circle cx="300" cy="196" r="13"/>
+<line x1="223" y1="196" x2="287" y2="196"/>
+<line x1="313" y1="196" x2="377" y2="196"/>
+<circle cx="390" cy="196" r="13"/>
+<circle cx="300" cy="278" r="13"/>
+<line x1="219" y1="205" x2="289" y2="270"/>
+<path d="M316,272Q420,270 468,212M464.3,222.4L468,212L458.5,217.6"/>
+<line x1="403" y1="196" x2="467" y2="196"/>
+<circle cx="480" cy="196" r="13"/>
+<text x="120" y="336" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">its work, replayed on the new push</text>
+</g>
+</svg>

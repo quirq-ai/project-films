@@ -1,0 +1,430 @@
+{
+ "telegraph": [
+  {
+   "x": 491.5,
+   "y": 545.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  }
+ ],
+ "status": [
+  {
+   "x": 18,
+   "y": 928,
+   "w": 196.9,
+   "h": 20,
+   "text": "51 nodes · 2 hopsTightenClear"
+  }
+ ],
+ "active": [
+  {
+   "x": 224.3,
+   "y": 689,
+   "w": 96.2,
+   "h": 26.5,
+   "text": "Writing SystemsWriting Systems · c. 3400–3200 BCE\\nDurable signs externalize accounts, laws, stories, and administrative",
+   "label": "Writing Systems, c. 3400–3200 BCE, Knowledge & Media"
+  },
+  {
+   "x": 131.1,
+   "y": 585.8,
+   "w": 105.9,
+   "h": 26.5,
+   "text": "Alphabetic WritingAlphabetic Writing · c. 1800–1500 BCE\\nSmall sets of phonetic signs lower the symbol inventory needed ",
+   "label": "Alphabetic Writing, c. 1800–1500 BCE, Knowledge & Media"
+  },
+  {
+   "x": 713,
+   "y": 834.3,
+   "w": 143,
+   "h": 26.5,
+   "text": "Widespread Iron MetallurgyWidespread Iron Metallurgy · c. 1200–800 BCE\\nSmelting and forging abundant iron ores expands ",
+   "label": "Widespread Iron Metallurgy, c. 1200–800 BCE, Materials & Making"
+  },
+  {
+   "x": 306.5,
+   "y": 768.5,
+   "w": 139.8,
+   "h": 26.5,
+   "text": "Engineered Road NetworksEngineered Road Networks · from c. 500 BCE\\nStandard routes, bridges, surfaces, and way stations",
+   "label": "Engineered Road Networks, from c. 500 BCE, Transport & Navigation"
+  },
+  {
+   "x": 124.9,
+   "y": 687.5,
+   "w": 52.5,
+   "h": 26.5,
+   "text": "PaperPaper · standardized by c. 105 CE\\nMatted plant fibers create a cheap, foldable, printable surface for records, art",
+   "label": "Paper, standardized by c. 105 CE, Knowledge & Media"
+  },
+  {
+   "x": 528,
+   "y": 697,
+   "w": 168.9,
+   "h": 26.5,
+   "text": "Weight-Driven Mechanical ClocksWeight-Driven Mechanical Clocks · late 13th century CE\\nEscapements divide continuous fal",
+   "label": "Weight-Driven Mechanical Clocks, late 13th century CE, Knowledge & Media"
+  },
+  {
+   "x": 327.5,
+   "y": 590.8,
+   "w": 160.3,
+   "h": 26.5,
+   "text": "Mechanized Alphabetic PrintingMechanized Alphabetic Printing · c. 1450 CE\\nReusable metal type, oil-based ink, paper, an",
+   "label": "Mechanized Alphabetic Printing, c. 1450 CE, Knowledge & Media"
+  },
+  {
+   "x": 370.6,
+   "y": 776.5,
+   "w": 154.8,
+   "h": 26.5,
+   "text": "Integrated Oceanic NavigationIntegrated Oceanic Navigation · 15th century CE\\nCompass, charts, celestial instruments, sh",
+   "label": "Integrated Oceanic Navigation, 15th century CE, Transport & Navigation"
+  },
+  {
+   "x": 325.1,
+   "y": 629.4,
+   "w": 180,
+   "h": 24.2,
+   "text": "Regular International Postal NetworksRegular International Postal Networks · around 1500 CE\\nScheduled routes, relays, a",
+   "label": "Regular International Postal Networks, around 1500 CE, Communication"
+  },
+  {
+   "x": 288.2,
+   "y": 501.1,
+   "w": 121,
+   "h": 24.2,
+   "text": "Periodical NewspapersPeriodical Newspapers · 1605 CE\\nRegular printed reports create recurring public information market",
+   "label": "Periodical Newspapers, 1605 CE, Communication"
+  },
+  {
+   "x": 387.8,
+   "y": 636.4,
+   "w": 133.7,
+   "h": 24.2,
+   "text": "Precision Pendulum ClockPrecision Pendulum Clock · 1656 CE\\nA pendulum regulator greatly improves everyday timekeeping p",
+   "label": "Precision Pendulum Clock, 1656 CE, Knowledge & Media"
+  },
+  {
+   "x": 618.9,
+   "y": 827,
+   "w": 137.5,
+   "h": 26.5,
+   "text": "Atmospheric Steam PumpAtmospheric Steam Pump · 1698–1712 CE\\nSteam-driven atmospheric pressure pumps water from mines an",
+   "label": "Atmospheric Steam Pump, 1698–1712 CE, Energy"
+  },
+  {
+   "x": 515.5,
+   "y": 767,
+   "w": 151.4,
+   "h": 26.5,
+   "text": "Efficient Rotary Steam EngineEfficient Rotary Steam Engine · 1769–1781 CE\\nSeparate condensation and rotary conversion m",
+   "label": "Efficient Rotary Steam Engine, 1769–1781 CE, Energy"
+  },
+  {
+   "x": 672.8,
+   "y": 699.1,
+   "w": 127.9,
+   "h": 26.5,
+   "text": "Precision Machine ToolsPrecision Machine Tools · late 18th–early 19th century CE\\nBoring mills, lathes, planers, gauges,",
+   "label": "Precision Machine Tools, late 18th–early 19th century CE, Industry & Production"
+  },
+  {
+   "x": 716.5,
+   "y": 659.3,
+   "w": 138.7,
+   "h": 26.5,
+   "text": "Integrated Factory SystemIntegrated Factory System · c. 1780–1830 CE\\nCentralized power, machinery, wage labor, schedule",
+   "label": "Integrated Factory System, c. 1780–1830 CE, Industry & Production"
+  },
+  {
+   "x": 484.3,
+   "y": 653.5,
+   "w": 143.2,
+   "h": 26.5,
+   "text": "Continuous Electric BatteryContinuous Electric Battery · 1800 CE\\nStacked electrochemical cells provide a controllable c",
+   "label": "Continuous Electric Battery, 1800 CE, Energy"
+  },
+  {
+   "x": 341.3,
+   "y": 813,
+   "w": 129.9,
+   "h": 26.5,
+   "text": "Commercial SteamshipsCommercial Steamships · commercial service from 1807 CE\\nSteam propulsion makes river and ocean tra",
+   "label": "Commercial Steamships, commercial service from 1807 CE, Transport & Navigation"
+  },
+  {
+   "x": 480.6,
+   "y": 705,
+   "w": 116,
+   "h": 26.5,
+   "text": "Public Steam RailwayPublic Steam Railway · 1825–1830 CE\\nIron rails, locomotives, timetables, stations, and signaling fo",
+   "label": "Public Steam Railway, 1825–1830 CE, Transport & Navigation"
+  },
+  {
+   "x": 480.1,
+   "y": 534.1,
+   "w": 150.4,
+   "h": 39.3,
+   "text": "Electric Telegraph NetworksElectric Telegraph Networks · 1830s–1840s CE\\nCoded electrical pulses move messages faster th",
+   "label": "Electric Telegraph Networks, 1830s–1840s CE, Communication"
+  },
+  {
+   "x": 501.5,
+   "y": 333.7,
+   "w": 207.3,
+   "h": 26.5,
+   "text": "Municipal Sewer and Clean-Water SystemsMunicipal Sewer and Clean-Water Systems · major reforms from the 1850s CE\\nCity-s",
+   "label": "Municipal Sewer and Clean-Water Systems, major reforms from the 1850s CE, Cities & Infrastructure"
+  },
+  {
+   "x": 775.5,
+   "y": 713,
+   "w": 118.5,
+   "h": 26.5,
+   "text": "Mass-Produced SteelMass-Produced Steel · 1850s–1860s CE\\nAir-blown and open-hearth processes make strong steel far cheap",
+   "label": "Mass-Produced Steel, 1850s–1860s CE, Materials & Making"
+  },
+  {
+   "x": 678.3,
+   "y": 789,
+   "w": 184.4,
+   "h": 26.5,
+   "text": "Practical Internal-Combustion EnginePractical Internal-Combustion Engine · 1860s–1880s CE\\nFuel burned inside a cylinder",
+   "label": "Practical Internal-Combustion Engine, 1860s–1880s CE, Energy"
+  },
+  {
+   "x": 392.7,
+   "y": 497.8,
+   "w": 183.3,
+   "h": 24.2,
+   "text": "Commercial Typewriter and KeyboardCommercial Typewriter and Keyboard · patented 1868; commercialized in the 1870s CE\\nA ",
+   "label": "Commercial Typewriter and Keyboard, patented 1868; commercialized in the 1870s CE, Knowledge & Media"
+  },
+  {
+   "x": 448.9,
+   "y": 498.1,
+   "w": 112.7,
+   "h": 26.5,
+   "text": "Telephone NetworksTelephone Networks · 1870s–1880s CE\\nElectrical transducers and switched lines carry voice interactive",
+   "label": "Telephone Networks, 1870s–1880s CE, Communication"
+  },
+  {
+   "x": 574,
+   "y": 582.9,
+   "w": 112.4,
+   "h": 26.5,
+   "text": "Electric Power GridsElectric Power Grids · public networks from 1882 CE\\nGenerators, transformers, meters, wires, and st",
+   "label": "Electric Power Grids, public networks from 1882 CE, Energy"
+  },
+  {
+   "x": 644.9,
+   "y": 422.4,
+   "w": 159.7,
+   "h": 26.5,
+   "text": "Punched-Card Data ProcessingPunched-Card Data Processing · 1890 U.S. census\\nMachine-readable cards, sorters, and tabula",
+   "label": "Punched-Card Data Processing, 1890 U.S. census, Computing & AI"
+  },
+  {
+   "x": 539,
+   "y": 543.7,
+   "w": 120.6,
+   "h": 26.5,
+   "text": "Radio CommunicationRadio Communication · experiments and systems in the 1890s CE\\nModulated electromagnetic waves transm",
+   "label": "Radio Communication, experiments and systems in the 1890s CE, Communication"
+  },
+  {
+   "x": 564.5,
+   "y": 789.5,
+   "w": 135.6,
+   "h": 26.5,
+   "text": "Controlled Powered FlightControlled Powered Flight · 1903 CE\\nPowered aircraft integrate lift, propulsion, structural co",
+   "label": "Controlled Powered Flight, 1903 CE, Transport & Navigation"
+  },
+  {
+   "x": 643.5,
+   "y": 388,
+   "w": 136,
+   "h": 26.5,
+   "text": "Vacuum-Tube ElectronicsVacuum-Tube Electronics · 1904–1906 CE\\nThermionic valves rectify and amplify electrical signals,",
+   "label": "Vacuum-Tube Electronics, 1904–1906 CE, Computing & AI"
+  },
+  {
+   "x": 859.8,
+   "y": 701.8,
+   "w": 121,
+   "h": 26.5,
+   "text": "Moving Assembly LineMoving Assembly Line · 1913 CE\\nSequenced tasks and moving workpieces sharply increase throughput fo",
+   "label": "Moving Assembly Line, 1913 CE, Industry & Production"
+  },
+  {
+   "x": 441.6,
+   "y": 400.5,
+   "w": 96.5,
+   "h": 26.5,
+   "text": "Broadcast RadioBroadcast Radio · regular broadcasting from 1920 CE\\nTransmitters, receivers, schedules, and licensing di",
+   "label": "Broadcast Radio, regular broadcasting from 1920 CE, Communication"
+  },
+  {
+   "x": 578.9,
+   "y": 648.5,
+   "w": 52.5,
+   "h": 26.5,
+   "text": "RadarRadar · operational development from 1935 CE\\nRadio pulses and timed echoes locate distant objects and measure rang",
+   "label": "Radar, operational development from 1935 CE, Communication"
+  },
+  {
+   "x": 682,
+   "y": 495.3,
+   "w": 210.8,
+   "h": 26.5,
+   "text": "Programmable Electronic Digital ComputersProgrammable Electronic Digital Computers · 1943–1946 CE\\nElectronic switching ",
+   "label": "Programmable Electronic Digital Computers, 1943–1946 CE, Computing & AI"
+  },
+  {
+   "x": 543,
+   "y": 629.2,
+   "w": 155.6,
+   "h": 26.5,
+   "text": "Intermodal Container ShippingIntermodal Container Shipping · commercial service from 1956 CE\\nStandard boxes transfer be",
+   "label": "Intermodal Container Shipping, commercial service from 1956 CE, Transport & Navigation"
+  },
+  {
+   "x": 764.4,
+   "y": 553.2,
+   "w": 98.4,
+   "h": 26.5,
+   "text": "Artificial SatelliteArtificial Satellite · Sputnik 1, 1957 CE\\nLaunch vehicles place instruments and relays into sustain",
+   "label": "Artificial Satellite, Sputnik 1, 1957 CE, Space"
+  },
+  {
+   "x": 944,
+   "y": 601.2,
+   "w": 94,
+   "h": 26.5,
+   "text": "Industrial RobotIndustrial Robot · first factory installation in 1961 CE\\nReprogrammable manipulators automate hazardous",
+   "label": "Industrial Robot, first factory installation in 1961 CE, Industry & Production"
+  },
+  {
+   "x": 744.4,
+   "y": 359.2,
+   "w": 149.2,
+   "h": 26.5,
+   "text": "Packet-Switched NetworkingPacket-Switched Networking · concepts and tests in the 1960s CE\\nDigital messages split into a",
+   "label": "Packet-Switched Networking, concepts and tests in the 1960s CE, Computing & AI"
+  },
+  {
+   "x": 810.2,
+   "y": 470,
+   "w": 66.6,
+   "h": 26.5,
+   "text": "ARPANETARPANET · first link in 1969 CE\\nA multi-site packet network operationalizes host protocols, routing, remote acce",
+   "label": "ARPANET, first link in 1969 CE, Computing & AI"
+  },
+  {
+   "x": 593.4,
+   "y": 537.2,
+   "w": 189.3,
+   "h": 26.5,
+   "text": "Low-Loss Fiber-Optic CommunicationLow-Loss Fiber-Optic Communication · low-loss fiber demonstrated in 1970 CE\\nGlass fib",
+   "label": "Low-Loss Fiber-Optic Communication, low-loss fiber demonstrated in 1970 CE, Communication"
+  },
+  {
+   "x": 847.7,
+   "y": 402.9,
+   "w": 156.6,
+   "h": 26.5,
+   "text": "Personal Computer EcosystemPersonal Computer Ecosystem · from 1975 CE; mass adoption in the 1980s\\nAffordable microproce",
+   "label": "Personal Computer Ecosystem, from 1975 CE; mass adoption in the 1980s, Computing & AI"
+  },
+  {
+   "x": 706.5,
+   "y": 526.3,
+   "w": 118.1,
+   "h": 26.5,
+   "text": "Cellular Mobile PhoneCellular Mobile Phone · networks from 1979; handheld service from 1983 CE\\nCells, frequency reuse, ",
+   "label": "Cellular Mobile Phone, networks from 1979; handheld service from 1983 CE, Communication"
+  },
+  {
+   "x": 813.3,
+   "y": 628.2,
+   "w": 136.3,
+   "h": 26.5,
+   "text": "Global Positioning SystemGlobal Positioning System · first satellite 1978; full service 1995 CE\\nPrecisely timed satelli",
+   "label": "Global Positioning System, first satellite 1978; full service 1995 CE, Space"
+  },
+  {
+   "x": 656.3,
+   "y": 458.3,
+   "w": 98.5,
+   "h": 26.5,
+   "text": "World Wide WebWorld Wide Web · proposal 1989; public release 1991 CE\\nURLs, HTTP, and HTML connect documents across the ",
+   "label": "World Wide Web, proposal 1989; public release 1991 CE, Computing & AI"
+  },
+  {
+   "x": 502.2,
+   "y": 583.5,
+   "w": 162.6,
+   "h": 26.5,
+   "text": "Commercial Lithium-Ion BatteryCommercial Lithium-Ion Battery · commercialized in 1991 CE\\nReversible lithium intercalati",
+   "label": "Commercial Lithium-Ion Battery, commercialized in 1991 CE, Energy"
+  },
+  {
+   "x": 861,
+   "y": 312.5,
+   "w": 177.2,
+   "h": 26.5,
+   "text": "Open-Source Software EcosystemsOpen-Source Software Ecosystems · major ecosystem milestone in 1991 CE\\nPublicly inspecta",
+   "label": "Open-Source Software Ecosystems, major ecosystem milestone in 1991 CE, Computing & AI"
+  },
+  {
+   "x": 607.2,
+   "y": 436.3,
+   "w": 159.8,
+   "h": 26.5,
+   "text": "Commercial and Public InternetCommercial and Public Internet · public expansion in the early 1990s CE\\nOpen internetwork",
+   "label": "Commercial and Public Internet, public expansion in the early 1990s CE, Computing & AI"
+  },
+  {
+   "x": 432,
+   "y": 635.7,
+   "w": 127.6,
+   "h": 26.5,
+   "text": "Secure Web CommerceSecure Web Commerce · mass-market services from the mid-1990s CE\\nWeb storefronts, encrypted payments",
+   "label": "Secure Web Commerce, mass-market services from the mid-1990s CE, Knowledge & Media"
+  },
+  {
+   "x": 720.7,
+   "y": 302.9,
+   "w": 131.1,
+   "h": 26.5,
+   "text": "Large-Scale Web SearchLarge-Scale Web Search · late 1990s CE\\nCrawling, indexing, ranking, and distributed serving make ",
+   "label": "Large-Scale Web Search, late 1990s CE, Computing & AI"
+  },
+  {
+   "x": 524.5,
+   "y": 279.9,
+   "w": 51.2,
+   "h": 26.5,
+   "text": "Wi-FiWi-Fi · 802.11b and Wi-Fi branding in 1999 CE\\nShared radio standards connect local devices to packet networks with",
+   "label": "Wi-Fi, 802.11b and Wi-Fi branding in 1999 CE, Communication"
+  },
+  {
+   "x": 494.8,
+   "y": 454.6,
+   "w": 158.6,
+   "h": 26.5,
+   "text": "Mass Social-Network PlatformsMass Social-Network Platforms · rapid expansion from 2004 CE\\nPersistent profiles, social g",
+   "label": "Mass Social-Network Platforms, rapid expansion from 2004 CE, Communication"
+  },
+  {
+   "x": 779.5,
+   "y": 424.8,
+   "w": 128.7,
+   "h": 26.5,
+   "text": "Utility Cloud ComputingUtility Cloud Computing · public infrastructure services from 2006 CE\\nVirtualized data centers e",
+   "label": "Utility Cloud Computing, public infrastructure services from 2006 CE, Computing & AI"
+  }
+ ]
+}

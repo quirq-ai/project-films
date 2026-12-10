@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="sections" aria-label="Files to sections: folder and file names suggest a section">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="90" y1="153" x2="1510" y2="153"/>
+<line x1="90" y1="239" x2="1510" y2="239"/>
+<line x1="90" y1="325" x2="1510" y2="325"/>
+<line x1="90" y1="411" x2="1510" y2="411"/>
+<line x1="90" y1="497" x2="1510" y2="497"/>
+<line x1="90" y1="583" x2="1510" y2="583"/>
+<line x1="90" y1="669" x2="1510" y2="669"/>
+<line x1="90" y1="755" x2="1510" y2="755"/>
+<line x1="90" y1="841" x2="1510" y2="841"/>
+<path d="M662,140L662,166M662,172L662,176M662,182L662,208M662,214L662,218M662,224L662,250M662,256L662,260M662,266L662,292M662,298L662,302M662,308L662,334M662,340L662,344M662,350L662,376M662,382L662,386M662,392L662,418M662,424L662,428M662,434L662,460M662,466L662,470M662,476L662,502M662,508L662,512M662,518L662,544M662,550L662,554M662,560L662,586M662,592L662,596M662,602L662,628M662,634L662,638M662,644L662,670M662,676L662,680M662,686L662,712M662,718L662,722M662,728L662,754M662,760L662,764M662,770L662,796M662,802L662,806M662,812L662,838M662,844L662,848"/>
+<path d="M968,140L968,166M968,172L968,176M968,182L968,208M968,214L968,218M968,224L968,250M968,256L968,260M968,266L968,292M968,298L968,302M968,308L968,334M968,340L968,344M968,350L968,376M968,382L968,386M968,392L968,418M968,424L968,428M968,434L968,460M968,466L968,470M968,476L968,502M968,508L968,512M968,518L968,544M968,550L968,554M968,560L968,586M968,592L968,596M968,602L968,628M968,634L968,638M968,644L968,670M968,676L968,680M968,686L968,712M968,718L968,722M968,728L968,754M968,760L968,764M968,770L968,796M968,802L968,806M968,812L968,838M968,844L968,848"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="90" y1="136" x2="1510" y2="136"/>
+<rect x="990" y="148" width="530" height="698" rx="14"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1350" y1="160" x2="1350" y2="834"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="704" y1="132" x2="854" y2="132"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="620" y="120" text-anchor="end" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A FILE IN XO-SPACE</text>
+<text x="704" y="120" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SUGGESTS</text>
+<text x="1020" y="120" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SECTION</text>
+<text x="1500" y="120" text-anchor="end" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FILES ON MAIN</text>
+</g>
+<g class="K K-1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="620" y="204" text-anchor="end" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">space_ui/index.html</text>
+<path d="M638,196L684,196M674.6,199.4L684,196L674.6,192.6"/>
+<text x="704" y="207" text-anchor="start" font-size="33" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">interface</text>
+<path d="M918,196L1000,196M990.6,199.4L1000,196L990.6,192.6"/>
+<text x="1020" y="211" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">Interface</text>
+<text x="1500" y="204" text-anchor="end" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">48</text>
+</g>
+<g class="K K-2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="620" y="290" text-anchor="end" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">routers/auth/auth.py</text>
+<path d="M638,282L684,282M674.6,285.4L684,282L674.6,278.6"/>
+<text x="704" y="293" text-anchor="start" font-size="33" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">API</text>
+<path d="M918,282L1000,282M990.6,285.4L1000,282L990.6,278.6"/>
+<text x="1020" y="297" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">Exchange</text>
+<text x="1500" y="290" text-anchor="end" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">59</text>
+</g>
+<g class="K K-3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="620" y="376" text-anchor="end" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">server.py</text>
+<path d="M638,368L684,368M674.6,371.4L684,368L674.6,364.6"/>
+<text x="704" y="379" text-anchor="start" font-size="33" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">core</text>
+<path d="M918,368L1000,368M990.6,371.4L1000,368L990.6,364.6"/>
+<text x="1020" y="383" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">Engine</text>
+<text x="1500" y="376" text-anchor="end" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">316</text>
+</g>
+<g class="K K-4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="620" y="462" text-anchor="end" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">services/storage/migrations.py</text>
+<path d="M638,454L684,454M674.6,457.4L684,454L674.6,450.6"/>
+<text x="704" y="465" text-anchor="start" font-size="33" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">data</text>
+<path d="M918,454L1000,454M990.6,457.4L1000,454L990.6,450.6"/>
+<text x="1020" y="469" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">Memory</text>
+<text x="1500" y="462" text-anchor="end" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">22</text>
+</g>
+<g class="K K-5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="620" y="548" text-anchor="end" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tests/test_theme.py</text>
+<path d="M638,540L684,540M674.6,543.4L684,540L674.6,536.6"/>
+<text x="704" y="551" text-anchor="start" font-size="33" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">tests</text>
+<path d="M918,540L1000,540M990.6,543.4L1000,540L990.6,536.6"/>
+<text x="1020" y="555" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">Quality</text>
+<text x="1500" y="548" text-anchor="end" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">212</text>
+</g>
+<g class="K K-6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="620" y="634" text-anchor="end" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Dockerfile</text>
+<path d="M638,626L684,626M674.6,629.4L684,626L674.6,622.6"/>
+<text x="704" y="637" text-anchor="start" font-size="33" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">infrastructure</text>
+<path d="M918,626L1000,626M990.6,629.4L1000,626L990.6,622.6"/>
+<text x="1020" y="641" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">Delivery</text>
+<text x="1500" y="634" text-anchor="end" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">63</text>
+</g>
+<g class="K K-7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="620" y="720" text-anchor="end" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">README.md</text>
+<path d="M638,712L684,712M674.6,715.4L684,712L674.6,708.6"/>
+<text x="704" y="723" text-anchor="start" font-size="33" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">docs</text>
+<path d="M918,712L1000,712M990.6,715.4L1000,712L990.6,708.6"/>
+<text x="1020" y="727" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">Library</text>
+<text x="1500" y="720" text-anchor="end" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">38</text>
+</g>
+<g class="K K-8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="620" y="806" text-anchor="end" font-size="22" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">brand/xo-logo.svg</text>
+<path d="M638,798L684,798M674.6,801.4L684,798L674.6,794.6"/>
+<text x="704" y="809" text-anchor="start" font-size="33" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">assets</text>
+<path d="M918,798L1000,798M990.6,801.4L1000,798L990.6,794.6"/>
+<text x="1020" y="813" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">Materials</text>
+<text x="1500" y="806" text-anchor="end" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">38</text>
+</g>
+</svg>

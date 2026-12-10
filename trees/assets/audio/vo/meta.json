@@ -1,0 +1,1092 @@
+{
+  "10": {
+    "text": "Sugar is banked as starch. Breathing and new leaves come first; the surplus becomes wood and roots.",
+    "said": "Sugar is banked as starch. Breathing and new leaves come first; the surplus becomes wood and roots.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.164,
+    "words": [
+      {
+        "text": "Sugar",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "is",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "banked",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "text": "as",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "starch.",
+        "start": 1.28,
+        "end": 2.24
+      },
+      {
+        "text": "Breathing",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "text": "and",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "new",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "leaves",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "come",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "first;",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "surplus",
+        "start": 4.8,
+        "end": 5.52
+      },
+      {
+        "text": "becomes",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "wood",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "and",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "roots.",
+        "start": 6.48,
+        "end": 7.04
+      }
+    ],
+    "heard": "Sugar is banked as starch. Breathing and new leaves come first, the surplus becomes wood and roots."
+  },
+  "11": {
+    "text": "Pick deciduous, evergreen or redwood. The redwood starts slow, but can carry twenty times the leaves.",
+    "said": "Pick deciduous, evergreen or redwood. The redwood starts slow, but can carry twenty times the leaves.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.465,
+    "words": [
+      {
+        "text": "Pick",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "deciduous,",
+        "start": 0.32,
+        "end": 1.36
+      },
+      {
+        "text": "evergreen",
+        "start": 1.36,
+        "end": 2
+      },
+      {
+        "text": "or",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "redwood.",
+        "start": 2.32,
+        "end": 3.36
+      },
+      {
+        "text": "The",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "redwood",
+        "start": 3.52,
+        "end": 4.24
+      },
+      {
+        "text": "starts",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "slow,",
+        "start": 4.56,
+        "end": 5.12
+      },
+      {
+        "text": "but",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "can",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "carry",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "twenty",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "times",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "the",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "leaves.",
+        "start": 6.8,
+        "end": 7.36
+      }
+    ],
+    "heard": "Pick deciduous evergreen or redwood. The redwood starts slow, but can carry twenty times the leaves."
+  },
+  "12": {
+    "text": "Watching, a step is half an hour. A thousand-year jump takes 1.2 million steps.",
+    "said": "Watching, a step is half an hour. A thousand-year jump takes 1.2 million steps.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 6.037,
+    "words": [
+      {
+        "text": "Watching,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "a",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "step",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "is",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "half",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "an",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "hour.",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "A",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "thousand-year",
+        "start": 2.64,
+        "end": 3.44
+      },
+      {
+        "text": "jump",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "takes",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "1.2",
+        "start": 4.16,
+        "end": 4.96
+      },
+      {
+        "text": "million",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "steps.",
+        "start": 5.36,
+        "end": 5.76
+      }
+    ],
+    "heard": "Watching a step is half an hour. A thousand year jump takes one, two million steps."
+  },
+  "13": {
+    "text": "A thousand years on, the redwood weighs about four hundred tonnes. It drew in over six thousand tonnes of CO₂.",
+    "said": "A thousand years on, the redwood weighs about four hundred tonnes. It drew in over six thousand tonnes of C O two.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 8.31,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "thousand",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "years",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "on,",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "redwood",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "weighs",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "about",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "four",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "hundred",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "tonnes.",
+        "start": 3.84,
+        "end": 4.72
+      },
+      {
+        "text": "It",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "drew",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "in",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "over",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "six",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "thousand",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "tonnes",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "of",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "CO₂.",
+        "start": 7.28,
+        "end": 8.08
+      }
+    ],
+    "heard": "A thousand years on, the redwood weighs about four hundred tons. It drew in over six thousand tons of CO2."
+  },
+  "14": {
+    "text": "How a Tree Eats Air: watch a tree build itself from air, water and light.",
+    "said": "How a Tree Eats Air: watch a tree build itself from air, water and light.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 4.909,
+    "words": [
+      {
+        "text": "How",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "Tree",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "Eats",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "Air:",
+        "start": 0.88,
+        "end": 1.52
+      },
+      {
+        "text": "watch",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "a",
+        "start": 1.92,
+        "end": 2
+      },
+      {
+        "text": "tree",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "build",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "itself",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "from",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "air,",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "water",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "and",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "light.",
+        "start": 4.32,
+        "end": 4.64
+      }
+    ],
+    "heard": "How a tree eats air. Watch a tree build itself from air, water, and light."
+  },
+  "01": {
+    "text": "Where does a tree's weight come from? Half its dry weight is carbon, pulled from the air.",
+    "said": "Where does a tree's weight come from? Half its dry weight is carbon, pulled from the air.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 5.353,
+    "words": [
+      {
+        "text": "Where",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "does",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "tree's",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "weight",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "come",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "from?",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "Half",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "its",
+        "start": 2.4,
+        "end": 2.48
+      },
+      {
+        "text": "dry",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "weight",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "is",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "carbon,",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "text": "pulled",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "from",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "the",
+        "start": 4.72,
+        "end": 4.8
+      },
+      {
+        "text": "air.",
+        "start": 4.8,
+        "end": 5.2
+      }
+    ],
+    "heard": "Where does a tree's weight come from? Half its dry weight is carbon, pulled from the air."
+  },
+  "02": {
+    "text": "How a Tree Eats Air follows that carbon through a leaf and into wood.",
+    "said": "How a Tree Eats Air follows that carbon through a leaf and into wood.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 4.495,
+    "words": [
+      {
+        "text": "How",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "Tree",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "Eats",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "Air",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "follows",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "that",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "carbon",
+        "start": 1.92,
+        "end": 2.48
+      },
+      {
+        "text": "through",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "a",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "leaf",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "and",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "into",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "wood.",
+        "start": 3.92,
+        "end": 4.4
+      }
+    ],
+    "heard": "How a tree eats air follows that carbon through a leaf and into wood."
+  },
+  "04": {
+    "text": "Light splits water and releases O₂, and the Calvin cycle fixes CO₂ into sugar.",
+    "said": "Light splits water and releases O two, and the Calvin cycle fixes C O two into sugar.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 6.13,
+    "words": [
+      {
+        "text": "Light",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "splits",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "water",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "and",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "releases",
+        "start": 1.36,
+        "end": 1.92
+      },
+      {
+        "text": "O₂,",
+        "start": 1.92,
+        "end": 2.8
+      },
+      {
+        "text": "and",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "the",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "Calvin",
+        "start": 3.12,
+        "end": 3.76
+      },
+      {
+        "text": "cycle",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "fixes",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "CO₂",
+        "start": 4.64,
+        "end": 5.44
+      },
+      {
+        "text": "into",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "sugar.",
+        "start": 5.6,
+        "end": 6
+      }
+    ],
+    "heard": "Light splits water and releases O two, and the Calvin cycle fixes CO two into sugar."
+  },
+  "05": {
+    "text": "Its pace is a light curve that levels off, scaled by CO₂, temperature and water.",
+    "said": "Its pace is a light curve that levels off, scaled by C O two, temperature and water.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.101,
+    "words": [
+      {
+        "text": "Its",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "pace",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "a",
+        "start": 0.8,
+        "end": 0.88
+      },
+      {
+        "text": "light",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "curve",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "that",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "levels",
+        "start": 1.68,
+        "end": 2.24
+      },
+      {
+        "text": "off,",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "text": "scaled",
+        "start": 2.8,
+        "end": 3.36
+      },
+      {
+        "text": "by",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "CO₂,",
+        "start": 3.6,
+        "end": 4.72
+      },
+      {
+        "text": "temperature",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "and",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "water.",
+        "start": 5.52,
+        "end": 6
+      }
+    ],
+    "heard": "Its pace is a light curve that levels off, scaled by CO two, temperature and water."
+  },
+  "06": {
+    "text": "Dim the sun to a fifth: a fifth slower. Dry soil nearly stops it, heat halves it, more CO₂ adds a third.",
+    "said": "Dim the sun to a fifth: a fifth slower. Dry soil nearly stops it, heat halves it, more C O two adds a third.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.544,
+    "words": [
+      {
+        "text": "Dim",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "sun",
+        "start": 0.56,
+        "end": 0.64
+      },
+      {
+        "text": "to",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "a",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "fifth:",
+        "start": 1.12,
+        "end": 1.76
+      },
+      {
+        "text": "a",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "fifth",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "slower.",
+        "start": 2.4,
+        "end": 3.44
+      },
+      {
+        "text": "Dry",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "soil",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "text": "nearly",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "stops",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "it,",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "heat",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "halves",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "it,",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "more",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "CO₂",
+        "start": 6.56,
+        "end": 7.52
+      },
+      {
+        "text": "adds",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "a",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "third.",
+        "start": 7.92,
+        "end": 8.4
+      }
+    ],
+    "heard": "Dim the sun to a fifth, a fifth slower. Dry soil nearly stops it, heat halves it, more CO2 adds a third."
+  },
+  "07": {
+    "text": "The books: twelve grams of carbon fixed means forty-four of CO₂ in, thirty-two of O₂ out.",
+    "said": "The books: twelve grams of carbon fixed means forty-four of C O two in, thirty-two of O two out.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.467,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "books:",
+        "start": 0.24,
+        "end": 0.96
+      },
+      {
+        "text": "twelve",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "grams",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "of",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "carbon",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "fixed",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "means",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "forty-four",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "of",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "CO₂",
+        "start": 4.16,
+        "end": 5.12
+      },
+      {
+        "text": "in,",
+        "start": 5.12,
+        "end": 5.68
+      },
+      {
+        "text": "thirty-two",
+        "start": 5.68,
+        "end": 6.32
+      },
+      {
+        "text": "of",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "O₂",
+        "start": 6.48,
+        "end": 7.12
+      },
+      {
+        "text": "out.",
+        "start": 7.12,
+        "end": 7.36
+      }
+    ],
+    "heard": "The books. 12 grams of carbon fixed means 44 of CO2 in, 32 of O2 out."
+  },
+  "09": {
+    "text": "At night nothing is fixed, but the tree still breathes, burning sugar into CO₂.",
+    "said": "At night nothing is fixed, but the tree still breathes, burning sugar into C O two.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 5.717,
+    "words": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "night",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "nothing",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "is",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "fixed,",
+        "start": 1.04,
+        "end": 1.76
+      },
+      {
+        "text": "but",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.08
+      },
+      {
+        "text": "tree",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "still",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "breathes,",
+        "start": 2.72,
+        "end": 3.6
+      },
+      {
+        "text": "burning",
+        "start": 3.6,
+        "end": 4.08
+      },
+      {
+        "text": "sugar",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "into",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "CO₂.",
+        "start": 4.72,
+        "end": 5.6
+      }
+    ],
+    "heard": "At night nothing is fixed, but the tree still breathes, burning sugar into CO two."
+  }
+}

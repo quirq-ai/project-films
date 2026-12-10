@@ -1,0 +1,122 @@
+[
+ {
+  "wait": 2500
+ },
+ {
+  "boxes": "foot",
+  "sels": {
+   "footer": "footer.app-footer",
+   "ps": "footer.app-footer p"
+  }
+ },
+ {
+  "click": "details.filter-menu > summary"
+ },
+ {
+  "wait": 700
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(1)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(2)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(3)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(5)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(6)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(7)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(8)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(9)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(10)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(11)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(12)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "click": ".domain-options label.filter-option:nth-of-type(13)"
+ },
+ {
+  "wait": 250
+ },
+ {
+  "wait": 1500
+ },
+ {
+  "move": [
+   1300,
+   860
+  ]
+ },
+ {
+  "wait": 600
+ },
+ {
+  "shot": "dom-comp-open"
+ },
+ {
+  "boxes": "dom-comp-open",
+  "sels": {
+   "pop": ".filter-popover",
+   "opts": ".domain-options label.filter-option",
+   "checked": ".domain-options input:checked",
+   "summary": "details.filter-menu > summary",
+   "visible": ".visible-count",
+   "status": ".graph-status span",
+   "era": "label.compact-select:not(.relationship-select)",
+   "nodes": "g.graph-node circle.node-core"
+  }
+ },
+ {
+  "text": "dom-comp-open",
+  "sel": ".graph-status span"
+ }
+]

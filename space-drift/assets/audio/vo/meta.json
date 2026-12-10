@@ -1,0 +1,1117 @@
+{
+  "10": {
+    "text": "Press E beside an atom, and the file opens in a read-only reader, straight from your disk.",
+    "said": "Press E beside an atom, and the file opens in a read-only reader, straight from your disk.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 6.308,
+    "words": [
+      {
+        "text": "Press",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "E",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "beside",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "an",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "atom,",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "text": "and",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "file",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "opens",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "in",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "a",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "read-only",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "reader,",
+        "start": 4.32,
+        "end": 4.96
+      },
+      {
+        "text": "straight",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "from",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "your",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "disk.",
+        "start": 5.76,
+        "end": 6.08
+      }
+    ],
+    "heard": "Press E beside an atom, and the file opens in a read only reader, straight from your disk."
+  },
+  "11": {
+    "text": "The map reads names and sizes, never what files hold. While we filmed, every network request fetched only the app itself.",
+    "said": "The map reads names and sizes, never what files hold. While we filmed, every network request fetched only the app itself.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 9.173,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "map",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "reads",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "names",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "and",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "sizes,",
+        "start": 1.6,
+        "end": 2.48
+      },
+      {
+        "text": "never",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "what",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "files",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "hold.",
+        "start": 3.76,
+        "end": 4.56
+      },
+      {
+        "text": "While",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "we",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "filmed,",
+        "start": 5.2,
+        "end": 5.84
+      },
+      {
+        "text": "every",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "network",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "request",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "text": "fetched",
+        "start": 7.28,
+        "end": 7.76
+      },
+      {
+        "text": "only",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "the",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "app",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "itself.",
+        "start": 8.48,
+        "end": 8.88
+      }
+    ],
+    "heard": "The map reads names and sizes, never what files hold. While we filmed, every network request fetched only the app itself."
+  },
+  "12": {
+    "text": "Its header credits agents, and all eleven merged pull requests came from Codex or Cursor branches, or from quirqy.",
+    "said": "Its header credits agents, and all eleven merged pull requests came from Codex or Cursor branches, or from kwirky.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 8.374,
+    "words": [
+      {
+        "text": "Its",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "header",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "credits",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "agents,",
+        "start": 1.12,
+        "end": 1.84
+      },
+      {
+        "text": "and",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "all",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "eleven",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "merged",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "pull",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "requests",
+        "start": 3.76,
+        "end": 4.32
+      },
+      {
+        "text": "came",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "from",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "Codex",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "or",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "Cursor",
+        "start": 5.76,
+        "end": 6.32
+      },
+      {
+        "text": "branches,",
+        "start": 6.32,
+        "end": 7.12
+      },
+      {
+        "text": "or",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "from",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "quirqy.",
+        "start": 7.52,
+        "end": 8.24
+      }
+    ],
+    "heard": "It's header credits agents, and all 11 merged pull requests came from codex or cursor branches, or from Quirky."
+  },
+  "13": {
+    "text": "Space Drift. Your files, in orbit, and still on your own device.",
+    "said": "Space Drift. Your files, in orbit, and still on your own device.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 4.655,
+    "words": [
+      {
+        "text": "Space",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "Drift.",
+        "start": 0.56,
+        "end": 1.44
+      },
+      {
+        "text": "Your",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "files,",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "in",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "orbit,",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "and",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "still",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "on",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "your",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "own",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "device.",
+        "start": 4,
+        "end": 4.48
+      }
+    ],
+    "heard": "Space drift, your files in orbit, and still on your own device."
+  },
+  "01": {
+    "text": "That planet is a folder of code. Its size comes from its bytes, and we are about to land on it.",
+    "said": "That planet is a folder of code. Its size comes from its bytes, and we are about to land on it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.549,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "planet",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "folder",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "of",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "code.",
+        "start": 1.76,
+        "end": 2.56
+      },
+      {
+        "text": "Its",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "size",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "comes",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "from",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "its",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "bytes,",
+        "start": 4.08,
+        "end": 4.8
+      },
+      {
+        "text": "and",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "we",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "are",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "about",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "to",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "land",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "on",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "it.",
+        "start": 6.16,
+        "end": 6.48
+      }
+    ],
+    "heard": "That planet is a folder of code. Its size comes from its bites, and we are about to land on it."
+  },
+  "02": {
+    "text": "This is Space Drift. It turns a folder on your own device into a universe of planets, molecules and atoms.",
+    "said": "This is Space Drift. It turns a folder on your own device into a universe of planets, molecules and atoms.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.765,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "Space",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "Drift.",
+        "start": 0.96,
+        "end": 1.84
+      },
+      {
+        "text": "It",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "turns",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "folder",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "on",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "your",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "own",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "device",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "into",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "a",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "universe",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "of",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "planets,",
+        "start": 5.2,
+        "end": 6
+      },
+      {
+        "text": "molecules",
+        "start": 6,
+        "end": 6.88
+      },
+      {
+        "text": "and",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "atoms.",
+        "start": 7.04,
+        "end": 7.68
+      }
+    ],
+    "heard": "This is space drift. It turns a folder on your own device into a universe of planets, molecules, and atoms."
+  },
+  "04": {
+    "text": "Choose a folder, or try the built-in sample. Ours holds six public repositories, Space Drift's own among them.",
+    "said": "Choose a folder, or try the built-in sample. Ours holds six public repositories, Space Drift's own among them.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 8.439,
+    "words": [
+      {
+        "text": "Choose",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.48
+      },
+      {
+        "text": "folder,",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "or",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "try",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "the",
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "text": "built-in",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "sample.",
+        "start": 2.4,
+        "end": 3.28
+      },
+      {
+        "text": "Ours",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "holds",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "six",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "public",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "repositories,",
+        "start": 5.04,
+        "end": 6.32
+      },
+      {
+        "text": "Space",
+        "start": 6.32,
+        "end": 6.8
+      },
+      {
+        "text": "Drift's",
+        "start": 6.8,
+        "end": 7.52
+      },
+      {
+        "text": "own",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "among",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "them.",
+        "start": 8.08,
+        "end": 8.32
+      }
+    ],
+    "heard": "Choose a folder or try the built in sample. Ours holds six public repositories, space drifts own among them."
+  },
+  "05": {
+    "text": "Every Git repository inside becomes a planet, and its width grows with the logarithm of its bytes.",
+    "said": "Every Git repository inside becomes a planet, and its width grows with the logarithm of its bytes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.125,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "Git",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "repository",
+        "start": 0.72,
+        "end": 1.6
+      },
+      {
+        "text": "inside",
+        "start": 1.6,
+        "end": 2.24
+      },
+      {
+        "text": "becomes",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "a",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "planet,",
+        "start": 2.96,
+        "end": 3.68
+      },
+      {
+        "text": "and",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "its",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "width",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "grows",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "with",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "the",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "logarithm",
+        "start": 5.36,
+        "end": 6.16
+      },
+      {
+        "text": "of",
+        "start": 6.16,
+        "end": 6.24
+      },
+      {
+        "text": "its",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "bytes.",
+        "start": 6.48,
+        "end": 6.96
+      }
+    ],
+    "heard": "Every git repository inside becomes a planet, and its width grows with the logarithm of its bites."
+  },
+  "06": {
+    "text": "The atlas ranks them by weight. Press Land, and the ship flies itself through the landing ring and down.",
+    "said": "The atlas ranks them by weight. Press Land, and the ship flies itself through the landing ring and down.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 7.037,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "atlas",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "ranks",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "them",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "by",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "weight.",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "Press",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "Land,",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "and",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "the",
+        "start": 3.68,
+        "end": 3.76
+      },
+      {
+        "text": "ship",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "flies",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "itself",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "through",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "landing",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "text": "ring",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "and",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "down.",
+        "start": 6.4,
+        "end": 6.8
+      }
+    ],
+    "heard": "The atlas ranks them by weight. Press land, and the ship flies itself through the landing ring and down."
+  },
+  "08": {
+    "text": "Each folder is a molecule. Its files are atoms in rings, largest first, bonded to near neighbours and coloured by kind.",
+    "said": "Each folder is a molecule. Its files are atoms in rings, largest first, bonded to near neighbours and coloured by kind.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.955,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "folder",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "a",
+        "start": 0.96,
+        "end": 1.04
+      },
+      {
+        "text": "molecule.",
+        "start": 1.04,
+        "end": 2.08
+      },
+      {
+        "text": "Its",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "files",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "are",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "atoms",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "in",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "rings,",
+        "start": 3.92,
+        "end": 4.64
+      },
+      {
+        "text": "largest",
+        "start": 4.64,
+        "end": 5.28
+      },
+      {
+        "text": "first,",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "bonded",
+        "start": 5.92,
+        "end": 6.4
+      },
+      {
+        "text": "to",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "near",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "neighbours",
+        "start": 6.88,
+        "end": 7.36
+      },
+      {
+        "text": "and",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "coloured",
+        "start": 7.52,
+        "end": 8.08
+      },
+      {
+        "text": "by",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "kind.",
+        "start": 8.32,
+        "end": 8.8
+      }
+    ],
+    "heard": "Each folder is a molecule. Its files are atoms in rings, largest first, bonded to near neighbors and colored by kind."
+  },
+  "09": {
+    "text": "Here is Space Drift's own planet: twelve molecules, a hundred and forty-three atoms, mostly source code.",
+    "said": "Here is Space Drift's own planet: twelve molecules, a hundred and forty-three atoms, mostly source code.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.488,
+    "words": [
+      {
+        "text": "Here",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "Space",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "Drift's",
+        "start": 0.8,
+        "end": 1.52
+      },
+      {
+        "text": "own",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "planet:",
+        "start": 1.76,
+        "end": 2.56
+      },
+      {
+        "text": "twelve",
+        "start": 2.56,
+        "end": 3.12
+      },
+      {
+        "text": "molecules,",
+        "start": 3.12,
+        "end": 4.08
+      },
+      {
+        "text": "a",
+        "start": 4.08,
+        "end": 4.135
+      },
+      {
+        "text": "hundred",
+        "start": 4.135,
+        "end": 4.516
+      },
+      {
+        "text": "and",
+        "start": 4.516,
+        "end": 4.68
+      },
+      {
+        "text": "forty-three",
+        "start": 4.68,
+        "end": 5.28
+      },
+      {
+        "text": "atoms,",
+        "start": 5.28,
+        "end": 6
+      },
+      {
+        "text": "mostly",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "source",
+        "start": 6.48,
+        "end": 6.96
+      },
+      {
+        "text": "code.",
+        "start": 6.96,
+        "end": 7.36
+      }
+    ],
+    "heard": "Here is space drift's own planet. Twelve molecules, 143 atoms, mostly source code."
+  }
+}

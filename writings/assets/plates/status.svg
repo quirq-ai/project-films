@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="status" aria-label="Status in the markup: a pill on a figure, a badge on a paragraph, a closing footnote">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="110" y1="196" x2="540" y2="196"/>
+<line x1="585" y1="196" x2="1015" y2="196"/>
+<line x1="1060" y1="196" x2="1490" y2="196"/>
+<line x1="555" y1="170" x2="555" y2="830"/>
+<line x1="1030" y1="170" x2="1030" y2="830"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="110" y="236" width="430" height="96" rx="10"/>
+<path d="M134,270L240,270"/>
+<path d="M134,300L330,300"/>
+<rect x="1060" y="236" width="430" height="560" rx="10"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="110" y1="332" x2="540" y2="332"/>
+<path d="M134,366L496.2,366M134,390L331.3,390"/>
+<path d="M735,252L854.6,252"/>
+<path d="M585,288L993.3,288M585,314L1014.6,314M585,340L979.1,340M585,366L761.5,366"/>
+<path d="M735,472L909.5,472"/>
+<path d="M585,508L952.3,508M585,534L968.7,534M585,560L991.4,560M585,586L744.8,586"/>
+<path d="M1086,276L1405,276M1086,302L1459.5,302M1086,328L1434.6,328M1086,354L1451.7,354M1086,380L1423.5,380M1086,406L1304.1,406"/>
+<line x1="1086" y1="448" x2="1220" y2="448"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="110" y="176" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ON A FIGURE</text>
+<text x="585" y="176" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ON A PARAGRAPH</text>
+<text x="1060" y="176" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AT THE END</text>
+<text x="110" y="470" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">span.figure-status</text>
+<text x="110" y="760" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the claim ledger</text>
+<text x="585" y="400" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">span.src</text>
+<text x="705" y="400" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">sourced</text>
+<text x="585" y="620" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">span.recon</text>
+<text x="729" y="620" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the author's reconstruction</text>
+<text x="585" y="700" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">as in the Codex teardown</text>
+<text x="1086" y="482" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.footnote</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="390" y="258" width="126" height="40" rx="20"/>
+<path d="M412,278L494,278"/>
+<rect x="110" y="520" width="170" height="40" rx="20"/>
+<text x="195" y="547" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DERIVED</text>
+<rect x="110" y="584" width="220" height="40" rx="20"/>
+<text x="220" y="611" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ILLUSTRATIVE</text>
+<rect x="110" y="648" width="120" height="40" rx="20"/>
+<text x="170" y="675" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPEN</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="585" y="240" width="130" height="34" rx="17"/>
+<text x="650" y="263" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">DOCUMENTED</text>
+<rect x="585" y="460" width="130" height="34" rx="17"/>
+<rect x="590" y="465" width="120" height="24" rx="12"/>
+<text x="650" y="482" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OS DESIGN</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1100" cy="540" r="11"/>
+<path d="M1094,540L1099,545L1107,535"/>
+<text x="1128" y="547" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SOURCED</text>
+<circle cx="1100" cy="610" r="11"/>
+<path d="M1094,610L1106,610"/>
+<text x="1128" y="617" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE AUTHOR'S OWN</text>
+</g>
+<g class="K K-4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1100" cy="680" r="11"/>
+<path d="M1100,674L1100,681M1100,686L1100,687"/>
+<text x="1128" y="687" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NOT VERIFIED</text>
+</g>
+</svg>

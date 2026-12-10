@@ -1,0 +1,63 @@
+{
+ "telegraph": [
+  {
+   "x": 994.7,
+   "y": 330.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  }
+ ],
+ "status": [
+  {
+   "x": 18,
+   "y": 928,
+   "w": 181.8,
+   "h": 20,
+   "text": "4 nodes · 1 hopExpandClear"
+  }
+ ],
+ "active": [
+  {
+   "x": 984.9,
+   "y": 320.9,
+   "w": 148.8,
+   "h": 36,
+   "text": "Electric Telegraph NetworksElectric Telegraph Networks · 1830s–1840s CE\\nCoded electrical pulses move messages faster th",
+   "label": "Electric Telegraph Networks, 1830s–1840s CE, Communication"
+  },
+  {
+   "x": 1045.5,
+   "y": 603.7,
+   "w": 183.3,
+   "h": 24.2,
+   "text": "Commercial Typewriter and KeyboardCommercial Typewriter and Keyboard · patented 1868; commercialized in the 1870s CE\\nA ",
+   "label": "Commercial Typewriter and Keyboard, patented 1868; commercialized in the 1870s CE, Knowledge & Media"
+  },
+  {
+   "x": 1285.9,
+   "y": 384,
+   "w": 149.2,
+   "h": 26.5,
+   "text": "Packet-Switched NetworkingPacket-Switched Networking · concepts and tests in the 1960s CE\\nDigital messages split into a",
+   "label": "Packet-Switched Networking, concepts and tests in the 1960s CE, Computing & AI"
+  },
+  {
+   "x": 1384.8,
+   "y": 374.8,
+   "w": 159.8,
+   "h": 26.5,
+   "text": "Commercial and Public InternetCommercial and Public Internet · public expansion in the early 1990s CE\\nOpen internetwork",
+   "label": "Commercial and Public Internet, public expansion in the early 1990s CE, Computing & AI"
+  }
+ ],
+ "rel": [
+  {
+   "x": 378.1,
+   "y": 73,
+   "w": 202.5,
+   "h": 38,
+   "text": "RelationshipAll relationshipsCombined WithEnabledImprovedInspiredReplacedScaled"
+  }
+ ]
+}

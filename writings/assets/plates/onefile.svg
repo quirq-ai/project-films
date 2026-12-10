@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="onefile" aria-label="One file: a post's style, body and script in one HTML file, and what it leaves out">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M98,150L107.5,150M98,165L103,165M98,180L103,180M98,195L103,195M98,210L103,210M98,225L107.5,225M98,240L103,240M98,255L103,255M98,270L103,270M98,285L103,285M98,300L107.5,300M98,315L103,315M98,330L103,330M98,345L103,345M98,360L103,360M98,375L107.5,375M98,390L103,390M98,405L103,405M98,420L103,420M98,435L103,435M98,450L107.5,450M98,465L103,465M98,480L103,480M98,495L103,495M98,510L103,510M98,525L107.5,525M98,540L103,540M98,555L103,555M98,570L103,570M98,585L103,585M98,600L107.5,600M98,615L103,615M98,630L103,630M98,645L103,645M98,660L103,660M98,675L107.5,675M98,690L103,690M98,705L103,705M98,720L103,720M98,735L103,735M98,750L107.5,750M98,765L103,765M98,780L103,780M98,795L103,795M98,810L103,810M98,825L107.5,825M98,840L103,840"/>
+<line x1="1030" y1="572" x2="1470" y2="572"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M130,150L553,150L600,197L600,840L130,840ZM553,150L553,197L600,197"/>
+<rect x="1030" y="608" width="440" height="222" rx="12"/>
+<line x1="1030" y1="644" x2="1470" y2="644"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M164,360L497.3,360M164,382L518.2,382M164,404L516.1,404M164,426L416.9,426"/>
+<rect x="164" y="446" width="400" height="88" rx="6"/>
+<line x1="164" y1="468" x2="564" y2="468"/>
+<circle cx="220" cy="502" r="12"/>
+<circle cx="310" cy="502" r="12"/>
+<circle cx="400" cy="502" r="12"/>
+<circle cx="490" cy="502" r="12"/>
+<path d="M232,502L298,502M322,502L388,502M412,502L478,502"/>
+<rect x="164" y="552" width="400" height="88" rx="6"/>
+<line x1="164" y1="574" x2="564" y2="574"/>
+<path d="M190,626L270,602L350,614L430,588L540,596"/>
+<line x1="190" y1="630" x2="540" y2="630"/>
+<path d="M574,540L628,540"/>
+<circle cx="1050" cy="626" r="5"/>
+<circle cx="1068" cy="626" r="5"/>
+<circle cx="1086" cy="626" r="5"/>
+<rect x="1110" y="617" width="300" height="18" rx="9"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="130" y="128" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">what-is-quirq/index.html</text>
+<text x="600" y="128" text-anchor="end" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">822,400 B</text>
+<text x="640" y="532" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&lt;body&gt;</text>
+<text x="640" y="568" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">prose and 29 figures,</text>
+<text x="640" y="600" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">drawn by hand</text>
+<text x="1250" y="712" text-anchor="middle" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">file://  or  http://</text>
+<text x="1250" y="758" text-anchor="middle" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">opens straight from disk</text>
+<text x="1250" y="802" text-anchor="middle" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONE REQUEST ON LOAD</text>
+<text x="1030" y="164" text-anchor="start" font-size="19" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LEFT OUT</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="156" y="190" width="418" height="132" rx="6"/>
+<path d="M156,200.1L168,190M156,218.4L189.8,190M156,236.6L211.6,190M156,254.9L233.4,190M156,273.2L255.1,190M156,291.5L276.9,190M156,309.7L298.7,190M163.2,322L320.5,190M185,322L342.3,190M206.7,322L364,190M228.5,322L385.8,190M250.3,322L407.6,190M272.1,322L429.4,190M293.9,322L451.2,190M315.6,322L472.9,190M337.4,322L494.7,190M359.2,322L516.5,190M381,322L538.3,190M402.8,322L560.1,190M424.5,322L574,196.6M446.3,322L574,214.9M468.1,322L574,233.1M489.9,322L574,251.4M511.7,322L574,269.7M533.4,322L574,288M555.2,322L574,306.2"/>
+<path d="M574,256L628,256"/>
+<text x="640" y="250" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&lt;style&gt;  inline</text>
+<text x="640" y="282" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">204,947 B</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="156" y="700" width="418" height="96" rx="6"/>
+<path d="M194,722Q178,722 178,738L178,742Q178,748 170,748Q178,748 178,754L178,758Q178,774 194,774"/>
+<path d="M214,732L485.4,732M214,748L482.8,748M214,764L403.8,764"/>
+<path d="M574,748L628,748"/>
+<text x="640" y="742" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&lt;script&gt; x2  inline</text>
+<text x="640" y="774" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">12,629 B</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1030" y="186" width="440" height="78" rx="39"/>
+<text x="1250" y="232" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WEB FONTS</text>
+<path class="strike" d="M1008,252L1492,198"/>
+</g>
+<g class="K K-4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1030" y="318" width="440" height="78" rx="39"/>
+<text x="1250" y="364" text-anchor="middle" font-size="19" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXTERNAL JS · LIBRARIES</text>
+<path class="strike" d="M1008,384L1492,330"/>
+</g>
+<g class="K K-5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1030" y="450" width="440" height="78" rx="39"/>
+<text x="1250" y="496" text-anchor="middle" font-size="21" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">BUILD STEP</text>
+<path class="strike" d="M1008,516L1492,462"/>
+</g>
+</svg>

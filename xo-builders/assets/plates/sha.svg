@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="sha" aria-label="Same SHA, same snapshot: three branches lined up commit for commit">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1200,236L1200,262M1200,268L1200,272M1200,278L1200,304M1200,310L1200,314M1200,320L1200,346M1200,352L1200,356M1200,362L1200,388M1200,394L1200,398M1200,404L1200,430M1200,436L1200,440M1200,446L1200,472M1200,478L1200,482M1200,488L1200,514M1200,520L1200,524M1200,530L1200,556M1200,562L1200,566M1200,572L1200,598M1200,604L1200,608M1200,614L1200,640M1200,646L1200,650M1200,656L1200,682M1200,688L1200,692M1200,698L1200,724M1200,730L1200,734M1200,740L1200,766M1200,772L1200,776M1200,782L1200,800"/>
+<path d="M1278,236L1278,262M1278,268L1278,272M1278,278L1278,304M1278,310L1278,314M1278,320L1278,346M1278,352L1278,356M1278,362L1278,388M1278,394L1278,398M1278,404L1278,430M1278,436L1278,440M1278,446L1278,472M1278,478L1278,482M1278,488L1278,514M1278,520L1278,524M1278,530L1278,556M1278,562L1278,566M1278,572L1278,598M1278,604L1278,608M1278,614L1278,640M1278,646L1278,650M1278,656L1278,682M1278,688L1278,692M1278,698L1278,724M1278,730L1278,734M1278,740L1278,766M1278,772L1278,776M1278,782L1278,800"/>
+<line x1="390" y1="840" x2="1308" y2="840"/>
+<line x1="420" y1="834" x2="420" y2="846"/>
+<line x1="498" y1="834" x2="498" y2="846"/>
+<line x1="576" y1="834" x2="576" y2="846"/>
+<line x1="654" y1="834" x2="654" y2="846"/>
+<line x1="732" y1="834" x2="732" y2="846"/>
+<line x1="810" y1="834" x2="810" y2="846"/>
+<line x1="888" y1="834" x2="888" y2="846"/>
+<line x1="966" y1="834" x2="966" y2="846"/>
+<line x1="1044" y1="834" x2="1044" y2="846"/>
+<line x1="1122" y1="834" x2="1122" y2="846"/>
+<line x1="1200" y1="834" x2="1200" y2="846"/>
+<line x1="1278" y1="834" x2="1278" y2="846"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="390" y1="330" x2="1278" y2="330"/>
+<circle cx="1278" cy="330" r="15"/>
+<line x1="390" y1="530" x2="1200" y2="530"/>
+<circle cx="1200" cy="530" r="15"/>
+<line x1="390" y1="730" x2="1278" y2="730"/>
+<circle cx="1278" cy="730" r="15"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="420" cy="330" r="8"/>
+<circle cx="498" cy="330" r="8"/>
+<circle cx="576" cy="330" r="8"/>
+<circle cx="654" cy="330" r="8"/>
+<circle cx="732" cy="330" r="8"/>
+<circle cx="810" cy="330" r="8"/>
+<circle cx="888" cy="330" r="8"/>
+<circle cx="966" cy="330" r="8"/>
+<circle cx="1044" cy="330" r="8"/>
+<circle cx="1122" cy="330" r="8"/>
+<circle cx="1200" cy="330" r="8"/>
+<circle cx="1278" cy="330" r="6"/>
+<circle cx="420" cy="530" r="8"/>
+<circle cx="498" cy="530" r="8"/>
+<circle cx="576" cy="530" r="8"/>
+<circle cx="654" cy="530" r="8"/>
+<circle cx="732" cy="530" r="8"/>
+<circle cx="810" cy="530" r="8"/>
+<circle cx="888" cy="530" r="8"/>
+<circle cx="966" cy="530" r="8"/>
+<circle cx="1044" cy="530" r="8"/>
+<circle cx="1122" cy="530" r="8"/>
+<circle cx="1200" cy="530" r="6"/>
+<circle cx="420" cy="730" r="8"/>
+<circle cx="498" cy="730" r="8"/>
+<circle cx="576" cy="730" r="8"/>
+<circle cx="654" cy="730" r="8"/>
+<circle cx="732" cy="730" r="8"/>
+<circle cx="810" cy="730" r="8"/>
+<circle cx="888" cy="730" r="8"/>
+<circle cx="966" cy="730" r="8"/>
+<circle cx="1044" cy="730" r="8"/>
+<circle cx="1122" cy="730" r="8"/>
+<circle cx="1200" cy="730" r="8"/>
+<circle cx="1278" cy="730" r="6"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1278" cy="330" r="24"/>
+<circle cx="1200" cy="530" r="24"/>
+<circle cx="1278" cy="730" r="24"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="110" y="344" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">main</text>
+<text x="110" y="382" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">12 COMMITS</text>
+<text x="110" y="544" text-anchor="start" font-size="34" class="display" font-family="Instrument Serif, serif" fill="currentColor">channels/canary</text>
+<text x="110" y="582" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">11 COMMITS</text>
+<text x="110" y="744" text-anchor="start" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">lkgr</text>
+<text x="110" y="782" text-anchor="start" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">12 COMMITS</text>
+<text x="1200" y="222" text-anchor="middle" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3bb8687</text>
+<text x="1278" y="202" text-anchor="middle" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">577850b</text>
+<text x="390" y="878" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OLDEST</text>
+<text x="1308" y="878" text-anchor="end" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NEWEST</text>
+</g>
+<g class="K K-same" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1308,330L1342,330L1342,730L1308,730"/>
+<line x1="1342" y1="530" x2="1368" y2="530"/>
+<text x="1382" y="522" text-anchor="start" font-size="21" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SAME SHA</text>
+<text x="1382" y="560" text-anchor="start" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">same snapshot</text>
+</g>
+<g class="K K-short" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1293,530A15 15 0 0 1 1292.5,533.9M1291,537.5A15 15 0 0 1 1288.6,540.6M1285.5,543A15 15 0 0 1 1281.9,544.5M1278,545A15 15 0 0 1 1274.1,544.5M1270.5,543A15 15 0 0 1 1267.4,540.6M1265,537.5A15 15 0 0 1 1263.5,533.9M1263,530A15 15 0 0 1 1263.5,526.1M1265,522.5A15 15 0 0 1 1267.4,519.4M1270.5,517A15 15 0 0 1 1274.1,515.5M1278,515A15 15 0 0 1 1281.9,515.5M1285.5,517A15 15 0 0 1 1288.6,519.4M1291,522.5A15 15 0 0 1 1292.5,526.1"/>
+<text x="1294" y="588" text-anchor="end" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one commit short</text>
+</g>
+</svg>

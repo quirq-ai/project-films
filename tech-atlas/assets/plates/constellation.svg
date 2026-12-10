@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="constellation" aria-label="The constellation layout: domain seeds on a golden-angle spiral, then forces">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70,470L96,470M102,470L106,470M112,470L138,470M144,470L148,470M154,470L180,470M186,470L190,470M196,470L222,470M228,470L232,470M238,470L264,470M270,470L274,470M280,470L306,470M312,470L316,470M322,470L348,470M354,470L358,470M364,470L390,470M396,470L400,470M406,470L432,470M438,470L442,470M448,470L474,470M480,470L484,470M490,470L516,470M522,470L526,470M532,470L558,470M564,470L568,470M574,470L600,470M606,470L610,470M616,470L642,470M648,470L652,470M658,470L684,470M690,470L694,470M700,470L726,470M732,470L736,470M742,470L768,470M774,470L778,470M784,470L810,470M816,470L820,470M826,470L852,470M858,470L862,470M868,470L894,470M900,470L904,470M910,470L936,470M942,470L946,470"/>
+<path d="M486,200L486,226M486,232L486,236M486,242L486,268M486,274L486,278M486,284L486,310M486,316L486,320M486,326L486,352M486,358L486,362M486,368L486,394M486,400L486,404M486,410L486,436M486,442L486,446M486,452L486,478M486,484L486,488M486,494L486,520M486,526L486,530M486,536L486,562M486,568L486,572M486,578L486,604M486,610L486,614M486,620L486,646M486,652L486,656M486,662L486,688M486,694L486,698M486,704L486,730"/>
+<path d="M70,744L70,734.5M97.5,744L97.5,739M125,744L125,739M152.5,744L152.5,739M180,744L180,734.5M207.5,744L207.5,739M235,744L235,739M262.5,744L262.5,739M290,744L290,734.5M317.5,744L317.5,739M345,744L345,739M372.5,744L372.5,739M400,744L400,734.5M427.5,744L427.5,739M455,744L455,739M482.5,744L482.5,739M510,744L510,734.5M537.5,744L537.5,739M565,744L565,739M592.5,744L592.5,739M620,744L620,734.5M647.5,744L647.5,739M675,744L675,739M702.5,744L702.5,739M730,744L730,734.5M757.5,744L757.5,739M785,744L785,739M812.5,744L812.5,739M840,744L840,734.5M867.5,744L867.5,739M895,744L895,739M922.5,744L922.5,739M950,744L950,734.5"/>
+<line x1="486" y1="470" x2="486" y2="412.4"/>
+<line x1="486" y1="470" x2="597.7" y2="530.1"/>
+<line x1="486" y1="470" x2="284.2" y2="461.3"/>
+<line x1="486" y1="470" x2="671.6" y2="399.9"/>
+<line x1="486" y1="470" x2="440.5" y2="596.9"/>
+<line x1="486" y1="470" x2="332.3" y2="350.9"/>
+<line x1="486" y1="470" x2="784.8" y2="509.6"/>
+<line x1="486" y1="470" x2="192.5" y2="545.1"/>
+<line x1="486" y1="470" x2="606.3" y2="307.6"/>
+<line x1="486" y1="470" x2="627.1" y2="638.5"/>
+<line x1="486" y1="470" x2="134.7" y2="389"/>
+<line x1="486" y1="470" x2="872.5" y2="410.2"/>
+<line x1="486" y1="470" x2="274.6" y2="649.8"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="1000" y1="130" x2="1000" y2="850"/>
+<line x1="1040" y1="284" x2="1530" y2="284"/>
+<line x1="1040" y1="486" x2="1530" y2="486"/>
+<line x1="1040" y1="640" x2="1530" y2="640"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="300.9" cy="456.7" r="5.7"/>
+<circle cx="251.8" cy="422.8" r="5.7"/>
+<circle cx="257.8" cy="407.6" r="6.5"/>
+<circle cx="242.1" cy="477.9" r="6.5"/>
+<circle cx="320.7" cy="409.7" r="6.5"/>
+<circle cx="252.9" cy="409.6" r="6.5"/>
+<circle cx="316.2" cy="407.2" r="6.5"/>
+<circle cx="253.4" cy="489.5" r="6.5"/>
+<circle cx="282.8" cy="488.3" r="6.5"/>
+<circle cx="243" cy="439.9" r="6.5"/>
+<circle cx="289.9" cy="494.3" r="6.5"/>
+<circle cx="283.4" cy="396.1" r="6.5"/>
+<circle cx="263.4" cy="487" r="6.5"/>
+<circle cx="298.6" cy="454.8" r="6.5"/>
+<path d="M1372,560L1388,560M1380,552L1380,568"/>
+<circle cx="1180" cy="568" r="11"/>
+<line x1="1080" y1="812" x2="1510" y2="812"/>
+<line x1="1080" y1="812" x2="1080" y2="708"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="284.2" cy="461.3" r="15.3"/>
+<circle cx="284.2" cy="461.3" r="76.5"/>
+<path d="M1196,566L1364,561M1354.7,564.7L1364,561L1354.5,557.9"/>
+<path d="M1080,812L1080,819.6M1108.7,812L1108.7,816M1137.3,812L1137.3,816M1166,812L1166,816M1194.7,812L1194.7,816M1223.3,812L1223.3,819.6M1252,812L1252,816M1280.7,812L1280.7,816M1309.3,812L1309.3,816M1338,812L1338,816M1366.7,812L1366.7,819.6M1395.3,812L1395.3,816M1424,812L1424,816M1452.7,812L1452.7,816M1481.3,812L1481.3,816M1510,812L1510,819.6"/>
+<path d="M1080,708L1510,796.5"/>
+<line x1="1510" y1="796.5" x2="1510" y2="812"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="70" y="150" text-anchor="start" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">13 DOMAIN SEEDS · LIVE STAGE 1600 x 843, DRAWN AT 0.85</text>
+<text x="70" y="790" text-anchor="start" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">each node starts 18 to 90 px from its seed, at an angle hashed from its id</text>
+<text x="1040" y="520" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">DRIFT · EVERY NODE</text>
+<text x="1530" y="520" text-anchor="end" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">0.0035 · 0.0008</text>
+<text x="1040" y="608" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">toward its domain's seed, and a little toward the centre</text>
+<text x="1040" y="676" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">150 ROUNDS</text>
+<text x="1530" y="676" text-anchor="end" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">cooling = 1 - i / 175</text>
+<text x="1070" y="713" text-anchor="end" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">1</text>
+<text x="1070" y="817" text-anchor="end" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">0</text>
+<text x="1510" y="838" text-anchor="end" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">ROUND 150</text>
+<text x="1080" y="838" text-anchor="start" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">ROUND 1</text>
+<text x="1502" y="784.5485714285714" text-anchor="end" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">0.15</text>
+<text x="1510" y="718" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">forces fade; speed keeps 0.78 a round</text>
+</g>
+<g class="K K-seed" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M478,412.4L494,412.4M486,404.4L486,420.4"/>
+<circle cx="486" cy="412.4" r="3"/>
+<text x="486" y="394.36678828724774" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">1 FOOD 8</text>
+<path d="M589.7,530.1L605.7,530.1M597.7,522.1L597.7,538.1"/>
+<circle cx="597.7" cy="530.1" r="3"/>
+<text x="611.7025370506592" y="554.0997441832699" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">2 BIOTECH 6</text>
+<path d="M276.2,461.3L292.2,461.3M284.2,453.3L284.2,469.3"/>
+<circle cx="284.2" cy="461.3" r="3"/>
+<text x="314.24539050047713" y="376.27284498275975" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">3 COMMUNICATION 14</text>
+<path d="M663.6,399.9L679.6,399.9M671.6,391.9L671.6,407.9"/>
+<circle cx="671.6" cy="399.9" r="3"/>
+<text x="671.5927436114315" y="383.86742861401564" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">4 COMPUTING &amp; AI 24</text>
+<path d="M432.5,596.9L448.5,596.9M440.5,588.9L440.5,604.9"/>
+<circle cx="440.5" cy="596.9" r="3"/>
+<text x="440.45747796401474" y="626.9017788094999" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">5 ENERGY 12</text>
+<path d="M324.3,350.9L340.3,350.9M332.3,342.9L332.3,358.9"/>
+<circle cx="332.3" cy="350.9" r="3"/>
+<text x="318.2699225240856" y="338.8854104937121" text-anchor="end" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">6 CLIMATE 2</text>
+<path d="M776.8,509.6L792.8,509.6M784.8,501.6L784.8,517.6"/>
+<circle cx="784.8" cy="509.6" r="3"/>
+<text x="800.7630997233575" y="514.5852809583922" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">7 INDUSTRY 6</text>
+<path d="M184.5,545.1L200.5,545.1M192.5,537.1L192.5,553.1"/>
+<circle cx="192.5" cy="545.1" r="3"/>
+<text x="192.49395890058202" y="573.1330714178258" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">8 KNOWLEDGE 21</text>
+<path d="M598.3,307.6L614.3,307.6M606.3,299.6L606.3,315.6"/>
+<circle cx="606.3" cy="307.6" r="3"/>
+<text x="620.3353459455092" y="312.59169057437" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">9 INFRASTRUCTURE 7</text>
+<path d="M619.1,638.5L635.1,638.5M627.1,630.5L627.1,646.5"/>
+<circle cx="627.1" cy="638.5" r="3"/>
+<text x="643.0872207665259" y="660.4640276784689" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">10 MATERIALS 18</text>
+<path d="M126.7,389L142.7,389M134.7,381L134.7,397"/>
+<circle cx="134.7" cy="389" r="3"/>
+<text x="134.74212452757206" y="370.98279653308055" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">11 HEALTH 15</text>
+<path d="M864.5,410.2L880.5,410.2M872.5,402.2L872.5,418.2"/>
+<circle cx="872.5" cy="410.2" r="3"/>
+<text x="872.4938882464417" y="392.2487839373325" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">12 SPACE 4</text>
+<path d="M266.6,649.8L282.6,649.8M274.6,641.8L274.6,657.8"/>
+<circle cx="274.6" cy="649.8" r="3"/>
+<text x="258.6065638778301" y="673.7904568169411" text-anchor="end" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">13 TRANSPORT 13</text>
+</g>
+<g class="K K-angle" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M486,436A34 34 0 0 1 509,495.1"/>
+<line x1="486" y1="470" x2="486" y2="412.4"/>
+<line x1="486" y1="470" x2="597.7" y2="530.1"/>
+<text x="526" y="452" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">137.5°</text>
+<text x="70" y="826" text-anchor="start" font-size="15" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">seed i: angle = i × 2.3999632297 - π/2 · radius = √((i + 1) / 13)</text>
+</g>
+<g class="K K-push" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<text x="1040" y="150" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">PUSH · EVERY PAIR</text>
+<text x="1530" y="150" text-anchor="end" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">1450 / d²</text>
+<circle cx="1230" cy="200" r="13"/>
+<circle cx="1340" cy="200" r="13"/>
+<path d="M1212,200L1152,200M1161.4,196.6L1152,200L1161.4,203.4"/>
+<path d="M1358,200L1418,200M1408.6,203.4L1418,200L1408.6,196.6"/>
+<text x="1040" y="252" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">closer pairs push harder; d² is held at 64 or more</text>
+</g>
+<g class="K K-pull" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="1040" y="320" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">PULL · EVERY LINK</text>
+<text x="1530" y="320" text-anchor="end" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">(d - 78) × 0.006</text>
+<circle cx="1160" cy="368" r="13"/>
+<circle cx="1410" cy="368" r="13"/>
+<path d="M1173,368L1200,368L1206.1,357L1218.2,379L1230.4,357L1242.5,379L1254.6,357L1266.8,379L1278.9,357L1291.1,379L1303.2,357L1315.4,379L1327.5,357L1339.6,379L1351.8,357L1363.9,379L1370,368L1397,368"/>
+<path d="M1160,398L1410,398M1401.5,401.1L1410,398L1401.5,394.9M1168.5,394.9L1160,398L1168.5,401.1"/>
+<text x="1285" y="420" text-anchor="middle" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">REST LENGTH 78 PX</text>
+<text x="1040" y="456" text-anchor="start" font-size="20" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">only links still visible after the filters pull</text>
+</g>
+</svg>

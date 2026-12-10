@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="longarc" aria-label="The long arc: the bent time scale, the eras on it, and the order of the timeline">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="100" y1="392" x2="1500" y2="392"/>
+<line x1="100" y1="578" x2="1500" y2="578"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="100" y1="636" x2="1500" y2="636"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="100" y1="262" x2="1500" y2="262"/>
+<line x1="100" y1="250" x2="100" y2="274"/>
+<line x1="1500" y1="250" x2="1500" y2="274"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="101.5" y="348" width="165" height="26" rx="3"/>
+<rect x="269.5" y="348" width="129" height="26" rx="3"/>
+<rect x="401.5" y="348" width="226.1" height="26" rx="3"/>
+<rect x="630.6" y="348" width="92.3" height="26" rx="3"/>
+<rect x="725.9" y="348" width="154.3" height="26" rx="3"/>
+<rect x="883.2" y="348" width="195.3" height="26" rx="3"/>
+<rect x="1081.5" y="348" width="112.9" height="26" rx="3"/>
+<rect x="1197.4" y="348" width="141.5" height="26" rx="3"/>
+<rect x="1341.9" y="348" width="81" height="26" rx="3"/>
+<rect x="1425.9" y="348" width="72.6" height="26" rx="3"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="100" y="240" text-anchor="start" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">3.3M BCE</text>
+<text x="268" y="240" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">10,000 BCE</text>
+<text x="408" y="240" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">3000 BCE</text>
+<text x="562" y="240" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">1 CE</text>
+<text x="730" y="240" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">1500</text>
+<text x="912" y="240" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">1800</text>
+<text x="1080" y="240" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">1900</text>
+<text x="1206" y="240" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">1950</text>
+<text x="1374" y="240" text-anchor="middle" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">2000</text>
+<text x="1500" y="240" text-anchor="end" font-size="14" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">2025</text>
+<text x="280" y="320" text-anchor="start" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">yearPosition(year) · src/lib/time.ts</text>
+<text x="184" y="366" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">1</text>
+<text x="100" y="420" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor"> 1  DEEP PREHISTORY · 3.3M TO 10,000 BCE · 10</text>
+<text x="334" y="366" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">2</text>
+<text x="100" y="450" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor"> 2  NEOLITHIC TRANSITIONS · 10,000 TO 3401 BCE · 10</text>
+<text x="514.5663775850567" y="366" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">3</text>
+<text x="100" y="480" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor"> 3  ANCIENT NETWORKS · 3400 BCE TO 600 CE · 17</text>
+<text x="676.7645096731155" y="366" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">4</text>
+<text x="100" y="510" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor"> 4  MEDIEVAL EXCHANGE · 600 TO 1450 · 14</text>
+<text x="803.0314654213921" y="366" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">5</text>
+<text x="100" y="540" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor"> 5  PRINT &amp; EXPERIMENT · 1450 TO 1750 · 15</text>
+<text x="980.8333333333334" y="366" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">6</text>
+<text x="830" y="420" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor"> 6  INDUSTRIAL TRANSFORMATION · 1750 TO 1900 · 26</text>
+<text x="1137.96" y="366" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">7</text>
+<text x="830" y="450" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor"> 7  MACHINE AGE · 1900 TO 1946 · 15</text>
+<text x="1268.16" y="366" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">8</text>
+<text x="830" y="480" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor"> 8  INFORMATION AGE · 1946 TO 1990 · 20</text>
+<text x="1382.4" y="366" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">9</text>
+<text x="830" y="510" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor"> 9  NETWORKED WORLD · 1990 TO 2010 · 13</text>
+<text x="1462.2" y="366" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">10</text>
+<text x="830" y="540" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">10  CONVERGENT FRONTIERS · 2010 TO 2025 · 10</text>
+</g>
+<g class="K K-order" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<text x="100" y="612" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">ORDER</text>
+<text x="200" y="612" text-anchor="start" font-size="16" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">sort((a, b) =&gt; a.year - b.year || b.impact - a.impact)</text>
+<text x="1500" y="612" text-anchor="end" font-size="13" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">TimelineView.tsx:39</text>
+<line x1="100" y1="680" x2="1500" y2="680"/>
+<text x="100" y="669" text-anchor="start" font-size="12" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">COMMUNICATION</text>
+<circle cx="730" cy="680" r="4.5"/>
+<circle cx="793.7" cy="680" r="4.5"/>
+<circle cx="974.2" cy="680" r="4.5"/>
+<circle cx="1039.7" cy="680" r="4.5"/>
+<circle cx="1071.6" cy="680" r="4.5"/>
+<circle cx="1130.4" cy="680" r="4.5"/>
+<circle cx="1148" cy="680" r="4.5"/>
+<circle cx="1168.2" cy="680" r="4.5"/>
+<circle cx="1239.6" cy="680" r="4.5"/>
+<circle cx="1273.2" cy="680" r="4.5"/>
+<circle cx="1303.4" cy="680" r="4.5"/>
+<circle cx="1370.6" cy="680" r="4.5"/>
+<circle cx="1394.2" cy="680" r="4.5"/>
+<circle cx="1409.3" cy="680" r="4.5"/>
+<line x1="100" y1="722" x2="1500" y2="722"/>
+<text x="100" y="711" text-anchor="start" font-size="12" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">COMPUTING &amp; AI</text>
+<circle cx="556.8" cy="722" r="4.5"/>
+<circle cx="799.2" cy="722" r="4.5"/>
+<circle cx="816.1" cy="722" r="4.5"/>
+<circle cx="833.1" cy="722" r="4.5"/>
+<circle cx="1063.2" cy="722" r="4.5"/>
+<circle cx="1090.1" cy="722" r="4.5"/>
+<circle cx="1193.4" cy="722" r="4.5"/>
+<circle cx="1198.4" cy="722" r="4.5"/>
+<circle cx="1232.9" cy="722" r="4.5"/>
+<circle cx="1256.4" cy="722" r="4.5"/>
+<circle cx="1269.8" cy="722" r="4.5"/>
+<circle cx="1276.6" cy="722" r="4.5"/>
+<circle cx="1290" cy="722" r="4.5"/>
+<circle cx="1337" cy="722" r="4.5"/>
+<circle cx="1343.8" cy="722" r="4.5"/>
+<circle cx="1350.5" cy="722" r="4.5"/>
+<circle cx="1367.3" cy="722" r="4.5"/>
+<circle cx="1370.6" cy="716.5" r="5.5"/>
+<circle cx="1370.6" cy="727.5" r="4.5"/>
+<circle cx="1404.2" cy="722" r="4.5"/>
+<circle cx="1434.5" cy="722" r="4.5"/>
+<circle cx="1454.6" cy="722" r="4.5"/>
+<circle cx="1459.7" cy="722" r="4.5"/>
+<circle cx="1474.8" cy="722" r="4.5"/>
+<line x1="100" y1="764" x2="1500" y2="764"/>
+<text x="100" y="753" text-anchor="start" font-size="12" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">ENERGY</text>
+<circle cx="141.4" cy="764" r="4.5"/>
+<circle cx="546.6" cy="764" r="4.5"/>
+<circle cx="662.8" cy="764" r="4.5"/>
+<circle cx="850.1" cy="764" r="4.5"/>
+<circle cx="893.2" cy="764" r="4.5"/>
+<circle cx="912" cy="764" r="4.5"/>
+<circle cx="1012.8" cy="764" r="4.5"/>
+<circle cx="1049.8" cy="764" r="4.5"/>
+<circle cx="1175.8" cy="764" r="4.5"/>
+<circle cx="1219.4" cy="764" r="4.5"/>
+<circle cx="1343.8" cy="764" r="4.5"/>
+<circle cx="1484.9" cy="764" r="4.5"/>
+<path d="M1378.6,732L1396.6,784"/>
+<text x="1500" y="804" text-anchor="end" font-size="18" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">same domain, same year: stacked 7 px apart, higher impact first</text>
+<text x="100" y="834" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">ONE LANE PER DOMAIN, 13 · REPLAY STEPS THROUGH 128 DISTINCT YEARS, ONE EVERY 320 MS</text>
+</g>
+<g class="K K-bend" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<line x1="268" y1="252" x2="268" y2="272"/>
+<line x1="408" y1="252" x2="408" y2="272"/>
+<line x1="562" y1="252" x2="562" y2="272"/>
+<line x1="730" y1="252" x2="730" y2="272"/>
+<line x1="912" y1="252" x2="912" y2="272"/>
+<line x1="1080" y1="252" x2="1080" y2="272"/>
+<line x1="1206" y1="252" x2="1206" y2="272"/>
+<line x1="1374" y1="252" x2="1374" y2="272"/>
+<text x="184" y="294" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">12%</text>
+<text x="184" y="314" text-anchor="middle" font-size="12" letter-spacing="2" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">LOG SCALE</text>
+<line x1="134.6" y1="256" x2="134.6" y2="268"/>
+<line x1="201.3" y1="256" x2="201.3" y2="268"/>
+<text x="338" y="294" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">10%</text>
+<path d="M268,262L268,269.6M282,262L282,266M296,262L296,266M310,262L310,266M324,262L324,266M338,262L338,269.6M352,262L352,266M366,262L366,266M380,262L380,266M394,262L394,266M408,262L408,269.6"/>
+<text x="485.00000000000006" y="294" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">11%</text>
+<path d="M408,262L408,269.6M423.4,262L423.4,266M438.8,262L438.8,266M454.2,262L454.2,266M469.6,262L469.6,266M485,262L485,269.6M500.4,262L500.4,266M515.8,262L515.8,266M531.2,262L531.2,266M546.6,262L546.6,266M562,262L562,269.6"/>
+<text x="646" y="294" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">12%</text>
+<path d="M562,262L562,269.6M578.8,262L578.8,266M595.6,262L595.6,266M612.4,262L612.4,266M629.2,262L629.2,266M646,262L646,269.6M662.8,262L662.8,266M679.6,262L679.6,266M696.4,262L696.4,266M713.2,262L713.2,266M730,262L730,269.6"/>
+<text x="821" y="294" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">13%</text>
+<path d="M730,262L730,269.6M748.2,262L748.2,266M766.4,262L766.4,266M784.6,262L784.6,266M802.8,262L802.8,266M821,262L821,269.6M839.2,262L839.2,266M857.4,262L857.4,266M875.6,262L875.6,266M893.8,262L893.8,266M912,262L912,269.6"/>
+<text x="995.9999999999999" y="294" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">12%</text>
+<path d="M912,262L912,269.6M928.8,262L928.8,266M945.6,262L945.6,266M962.4,262L962.4,266M979.2,262L979.2,266M996,262L996,269.6M1012.8,262L1012.8,266M1029.6,262L1029.6,266M1046.4,262L1046.4,266M1063.2,262L1063.2,266M1080,262L1080,269.6"/>
+<text x="1143" y="294" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">9%</text>
+<path d="M1080,262L1080,269.6M1092.6,262L1092.6,266M1105.2,262L1105.2,266M1117.8,262L1117.8,266M1130.4,262L1130.4,266M1143,262L1143,269.6M1155.6,262L1155.6,266M1168.2,262L1168.2,266M1180.8,262L1180.8,266M1193.4,262L1193.4,266M1206,262L1206,269.6"/>
+<text x="1290.0000000000002" y="294" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">12%</text>
+<path d="M1206,262L1206,269.6M1222.8,262L1222.8,266M1239.6,262L1239.6,266M1256.4,262L1256.4,266M1273.2,262L1273.2,266M1290,262L1290,269.6M1306.8,262L1306.8,266M1323.6,262L1323.6,266M1340.4,262L1340.4,266M1357.2,262L1357.2,266M1374,262L1374,269.6"/>
+<text x="1437" y="294" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">9%</text>
+<path d="M1374,262L1374,269.6M1386.6,262L1386.6,266M1399.2,262L1399.2,266M1411.8,262L1411.8,266M1424.4,262L1424.4,266M1437,262L1437,269.6M1449.6,262L1449.6,266M1462.2,262L1462.2,266M1474.8,262L1474.8,266M1487.4,262L1487.4,266M1500,262L1500,269.6"/>
+<text x="1500" y="320" text-anchor="end" font-size="19" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">on a straight scale, 1950 to 2000 would be 0.02 px of this line</text>
+</g>
+<g class="K K-deep" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M102,226L102,212L266,212L266,226"/>
+<text x="184" y="186" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">3,290,000 YEARS</text>
+<text x="184" y="204" text-anchor="middle" font-size="12" letter-spacing="2" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">0.12 OF THE WIDTH</text>
+</g>
+<g class="K K-late" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1208,226L1208,212L1372,212L1372,226"/>
+<text x="1290" y="186" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">50 YEARS</text>
+<text x="1290" y="204" text-anchor="middle" font-size="12" letter-spacing="2" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">0.12 OF THE WIDTH</text>
+<path d="M184,158Q772,112 1290,158M1280.3,160.6L1290,158L1280.9,153.8"/>
+<text x="772" y="116" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the same width</text>
+</g>
+</svg>

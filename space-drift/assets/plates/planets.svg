@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="planets" aria-label="Repositories become planets: width grows with the logarithm of bytes">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="110" y1="560" x2="1500" y2="560"/>
+<path d="M110,560L110,569.5M134.8,560L134.8,565M159.6,560L159.6,565M184.5,560L184.5,565M209.3,560L209.3,569.5M234.1,560L234.1,565M258.9,560L258.9,565M283.8,560L283.8,565M308.6,560L308.6,569.5M333.4,560L333.4,565M358.2,560L358.2,565M383,560L383,565M407.9,560L407.9,569.5M432.7,560L432.7,565M457.5,560L457.5,565M482.3,560L482.3,565M507.1,560L507.1,569.5M532,560L532,565M556.8,560L556.8,565M581.6,560L581.6,565M606.4,560L606.4,569.5M631.3,560L631.3,565M656.1,560L656.1,565M680.9,560L680.9,565M705.7,560L705.7,569.5M730.5,560L730.5,565M755.4,560L755.4,565M780.2,560L780.2,565M805,560L805,569.5M829.8,560L829.8,565M854.6,560L854.6,565M879.5,560L879.5,565M904.3,560L904.3,569.5M929.1,560L929.1,565M953.9,560L953.9,565M978.8,560L978.8,565M1003.6,560L1003.6,569.5M1028.4,560L1028.4,565M1053.2,560L1053.2,565M1078,560L1078,565M1102.9,560L1102.9,569.5M1127.7,560L1127.7,565M1152.5,560L1152.5,565M1177.3,560L1177.3,565M1202.1,560L1202.1,569.5M1227,560L1227,565M1251.8,560L1251.8,565M1276.6,560L1276.6,565M1301.4,560L1301.4,569.5M1326.3,560L1326.3,565M1351.1,560L1351.1,565M1375.9,560L1375.9,565M1400.7,560L1400.7,569.5M1425.5,560L1425.5,565M1450.4,560L1450.4,565M1475.2,560L1475.2,565M1500,560L1500,569.5"/>
+<path d="M230,244L230,254M230,261L230,271M230,278L230,288M230,295L230,305M230,312L230,322M230,329L230,339M230,346L230,356M230,363L230,373M230,380L230,390M230,397L230,406.9"/>
+<path d="M460,244L460,254M460,261L460,271M460,278L460,288M460,295L460,305M460,312L460,322M460,329L460,339M460,346L460,356M460,363L460,373M460,380L460,389.7"/>
+<path d="M690,244L690,254M690,261L690,271M690,278L690,288M690,295L690,305M690,312L690,322M690,329L690,339M690,346L690,354.5"/>
+<path d="M920,244L920,254M920,261L920,271M920,278L920,288M920,295L920,305M920,312L920,322M920,329L920,339M920,346L920,356M920,363L920,373"/>
+<path d="M1150,244L1150,254M1150,261L1150,271M1150,278L1150,288M1150,295L1150,305M1150,312L1150,322M1150,329L1150,339M1150,346L1150,356M1150,363L1150,366.5"/>
+<path d="M1380,244L1380,254M1380,261L1380,271M1380,278L1380,288M1380,295L1380,305M1380,312L1380,322M1380,329L1380,339"/>
+<line x1="250" y1="820" x2="250" y2="680.1"/>
+<line x1="433.3" y1="820" x2="433.3" y2="680.1"/>
+<line x1="616.7" y1="820" x2="616.7" y2="680.1"/>
+<line x1="800" y1="820" x2="800" y2="680.1"/>
+<line x1="983.3" y1="820" x2="983.3" y2="680.1"/>
+<line x1="1166.7" y1="820" x2="1166.7" y2="680.1"/>
+<line x1="1350" y1="820" x2="1350" y2="680.1"/>
+<line x1="250" y1="798.5" x2="1350" y2="798.5"/>
+<line x1="250" y1="771.6" x2="1350" y2="771.6"/>
+<line x1="250" y1="744.7" x2="1350" y2="744.7"/>
+<line x1="250" y1="717.8" x2="1350" y2="717.8"/>
+<line x1="250" y1="690.9" x2="1350" y2="690.9"/>
+<path d="M250,680.1L262,680.1M270,680.1L282,680.1M290,680.1L302,680.1M310,680.1L322,680.1M330,680.1L342,680.1M350,680.1L362,680.1M370,680.1L382,680.1M390,680.1L402,680.1M410,680.1L422,680.1M430,680.1L442,680.1M450,680.1L462,680.1M470,680.1L482,680.1M490,680.1L502,680.1M510,680.1L522,680.1M530,680.1L542,680.1M550,680.1L562,680.1M570,680.1L582,680.1M590,680.1L602,680.1M610,680.1L622,680.1M630,680.1L642,680.1M650,680.1L662,680.1M670,680.1L682,680.1M690,680.1L702,680.1M710,680.1L722,680.1M730,680.1L742,680.1M750,680.1L762,680.1M770,680.1L782,680.1M790,680.1L802,680.1M810,680.1L822,680.1M830,680.1L842,680.1M850,680.1L862,680.1M870,680.1L882,680.1M890,680.1L902,680.1M910,680.1L922,680.1M930,680.1L942,680.1M950,680.1L962,680.1M970,680.1L982,680.1M990,680.1L1002,680.1M1010,680.1L1022,680.1M1030,680.1L1042,680.1M1050,680.1L1062,680.1M1070,680.1L1082,680.1M1090,680.1L1102,680.1M1110,680.1L1122,680.1M1130,680.1L1142,680.1M1150,680.1L1162,680.1M1170,680.1L1182,680.1M1190,680.1L1202,680.1M1210,680.1L1222,680.1M1230,680.1L1242,680.1M1250,680.1L1262,680.1M1270,680.1L1282,680.1M1290,680.1L1302,680.1M1310,680.1L1322,680.1M1330,680.1L1342,680.1"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M762,76.7L762,126L838,126L838,76.7L793,76.7L786.3,70L770,70Q762,70 762,78Z"/>
+<path d="M800,130L800,156"/>
+<path d="M230,156L1380,156"/>
+<path d="M230,156L230,184"/>
+<path d="M197,191.8L197,234L263,234L263,191.8L223.9,191.8L218.1,186L205,186Q197,186 197,194Z"/>
+<path d="M460,156L460,184"/>
+<path d="M427,191.8L427,234L493,234L493,191.8L453.9,191.8L448.1,186L435,186Q427,186 427,194Z"/>
+<path d="M690,156L690,184"/>
+<path d="M657,191.8L657,234L723,234L723,191.8L683.9,191.8L678.1,186L665,186Q657,186 657,194Z"/>
+<path d="M920,156L920,184"/>
+<path d="M887,191.8L887,234L953,234L953,191.8L913.9,191.8L908.1,186L895,186Q887,186 887,194Z"/>
+<path d="M1150,156L1150,184"/>
+<path d="M1117,191.8L1117,234L1183,234L1183,191.8L1143.9,191.8L1138.1,186L1125,186Q1117,186 1117,194Z"/>
+<path d="M1380,156L1380,184"/>
+<path d="M1347,191.8L1347,234L1413,234L1413,191.8L1373.9,191.8L1368.1,186L1355,186Q1347,186 1347,194Z"/>
+<path d="M250,672.1L250,820L1360,820"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="208" y1="216" x2="252" y2="216"/>
+<line x1="438" y1="216" x2="482" y2="216"/>
+<line x1="668" y1="216" x2="712" y2="216"/>
+<line x1="898" y1="216" x2="942" y2="216"/>
+<line x1="1128" y1="216" x2="1172" y2="216"/>
+<line x1="1358" y1="216" x2="1402" y2="216"/>
+<line x1="250" y1="820" x2="250" y2="828"/>
+<line x1="433.3" y1="820" x2="433.3" y2="828"/>
+<line x1="616.7" y1="820" x2="616.7" y2="828"/>
+<line x1="800" y1="820" x2="800" y2="828"/>
+<line x1="983.3" y1="820" x2="983.3" y2="828"/>
+<line x1="1166.7" y1="820" x2="1166.7" y2="828"/>
+<line x1="1350" y1="820" x2="1350" y2="828"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="852" y="106" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">public-repos/</text>
+<text x="250" y="846" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 KB</text>
+<text x="800" y="846" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 MB</text>
+<text x="1350" y="846" text-anchor="middle" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 GB</text>
+<text x="238" y="825" text-anchor="end" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">12</text>
+<text x="238" y="685.1" text-anchor="end" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">64</text>
+<text x="1350" y="670.1" text-anchor="end" font-size="14" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AT MOST 64</text>
+<text x="238" y="749.7" text-anchor="end" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">r</text>
+<text x="1368" y="825" text-anchor="start" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">bytes</text>
+</g>
+<g class="K K-git t-acc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="270" y="196" width="58" height="26" rx="7"/>
+<rect x="500" y="196" width="58" height="26" rx="7"/>
+<rect x="730" y="196" width="58" height="26" rx="7"/>
+<rect x="960" y="196" width="58" height="26" rx="7"/>
+<rect x="1190" y="196" width="58" height="26" rx="7"/>
+<rect x="1420" y="196" width="58" height="26" rx="7"/>
+<g class="K-lbl" stroke="none"><text x="299" y="214" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.git</text><text x="529" y="214" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.git</text><text x="759" y="214" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.git</text><text x="989" y="214" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.git</text><text x="1219" y="214" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.git</text><text x="1449" y="214" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">.git</text><text x="90" y="112" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a .git entry marks a repository</text><text x="90" y="142" text-anchor="start" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">searched 3 levels down, at most 64 planets</text></g>
+</g>
+<g class="K K-planets t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="230" cy="488.5" r="71.5"/>
+<circle cx="460" cy="479.9" r="80.1"/>
+<circle cx="690" cy="462.3" r="97.7"/>
+<circle cx="920" cy="472.9" r="87.1"/>
+<circle cx="1150" cy="468.2" r="91.8"/>
+<circle cx="1380" cy="456.9" r="103.1"/>
+<g class="K-lbl" stroke="none"><text x="230" y="594" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">book</text><text x="230" y="620" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">455 KB · r 33.3</text><text x="460" y="594" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">monitoring</text><text x="460" y="620" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1.4 MB · r 37.3</text><text x="690" y="594" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">quirq-orbit</text><text x="690" y="620" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">15 MB · r 45.5</text><text x="920" y="594" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">research</text><text x="920" y="620" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3.6 MB · r 40.5</text><text x="1150" y="594" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">space-drift</text><text x="1150" y="620" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">6.7 MB · r 42.7</text><text x="1380" y="594" text-anchor="middle" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">wiki</text><text x="1380" y="620" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">30 MB · r 47.9</text></g>
+</g>
+<g class="K K-globes t-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="230" cy="488.5" rx="71.5" ry="19.3"/>
+<ellipse cx="230" cy="488.5" rx="30" ry="71.5"/>
+<path d="M163.5,462.7Q230,451.3 296.5,462.7"/>
+<path d="M163.5,514.2Q230,502.8 296.5,514.2"/>
+<ellipse cx="460" cy="479.9" rx="80.1" ry="21.6"/>
+<ellipse cx="460" cy="479.9" rx="33.7" ry="80.1"/>
+<path d="M385.5,451Q460,438.2 534.5,451"/>
+<path d="M385.5,508.7Q460,495.9 534.5,508.7"/>
+<ellipse cx="690" cy="462.3" rx="97.7" ry="26.4"/>
+<ellipse cx="690" cy="462.3" rx="41.1" ry="97.7"/>
+<path d="M599.1,427.1Q690,411.4 780.9,427.1"/>
+<path d="M599.1,497.4Q690,481.8 780.9,497.4"/>
+<ellipse cx="920" cy="472.9" rx="87.1" ry="23.5"/>
+<ellipse cx="920" cy="472.9" rx="36.6" ry="87.1"/>
+<path d="M839,441.5Q920,427.5 1001,441.5"/>
+<path d="M839,504.2Q920,490.3 1001,504.2"/>
+<ellipse cx="1150" cy="468.2" rx="91.8" ry="24.8"/>
+<ellipse cx="1150" cy="468.2" rx="38.5" ry="91.8"/>
+<path d="M1064.6,435.2Q1150,420.5 1235.4,435.2"/>
+<path d="M1064.6,501.3Q1150,486.6 1235.4,501.3"/>
+<ellipse cx="1380" cy="456.9" rx="103.1" ry="27.8"/>
+<ellipse cx="1380" cy="456.9" rx="43.3" ry="103.1"/>
+<path d="M1284.1,419.8Q1380,403.3 1475.9,419.8"/>
+<path d="M1284.1,494Q1380,477.5 1475.9,494"/>
+<g class="K-lbl" stroke="none"></g>
+</g>
+<g class="K K-curve t-acc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M250,813.6L259.2,813.1L268.3,812.5L277.5,811.9L286.7,811.3L295.8,810.6L305,809.9L314.2,809.2L323.3,808.4L332.5,807.6L341.7,806.8L350.8,806L360,805.2L369.2,804.3L378.3,803.4L387.5,802.5L396.7,801.6L405.8,800.7L415,799.7L424.2,798.8L433.3,797.8L442.5,796.8L451.7,795.8L460.8,794.8L470,793.8L479.2,792.8L488.3,791.8L497.5,790.8L506.7,789.7L515.8,788.7L525,787.6L534.2,786.6L543.3,785.6L552.5,784.5L561.7,783.4L570.8,782.4L580,781.3L589.2,780.3L598.3,779.2L607.5,778.2L616.7,777.1L625.8,776L635,775L644.2,773.9L653.3,772.8L662.5,771.7L671.7,770.7L680.8,769.6L690,768.5L699.2,767.5L708.3,766.4L717.5,765.3L726.7,764.2L735.8,763.2L745,762.1L754.2,761L763.3,760L772.5,758.9L781.7,757.8L790.8,756.7L800,755.7L809.2,754.6L818.3,753.5L827.5,752.4L836.7,751.4L845.8,750.3L855,749.2L864.2,748.1L873.3,747L882.5,746L891.7,744.9L900.8,743.8L910,742.7L919.2,741.7L928.3,740.6L937.5,739.5L946.7,738.4L955.8,737.4L965,736.3L974.2,735.2L983.3,734.1L992.5,733.1L1001.7,732L1010.8,730.9L1020,729.8L1029.2,728.8L1038.3,727.7L1047.5,726.6L1056.7,725.5L1065.8,724.5L1075,723.4L1084.2,722.3L1093.3,721.2L1102.5,720.2L1111.7,719.1L1120.8,718L1130,716.9L1139.2,715.8L1148.3,714.8L1157.5,713.7L1166.7,712.6L1175.8,711.5L1185,710.5L1194.2,709.4L1203.3,708.3L1212.5,707.2L1221.7,706.2L1230.8,705.1L1240,704L1249.2,702.9L1258.3,701.9L1267.5,700.8L1276.7,699.7L1285.8,698.6L1295,697.6L1304.2,696.5L1313.3,695.4L1322.5,694.3L1331.7,693.3L1340.8,692.2L1350,691.1"/>
+<circle cx="739.2" cy="762.8" r="6"/>
+<circle cx="831" cy="752" r="6"/>
+<circle cx="1018.7" cy="730" r="6"/>
+<circle cx="905.7" cy="743.3" r="6"/>
+<circle cx="955.1" cy="737.5" r="6"/>
+<circle cx="1075.7" cy="723.3" r="6"/>
+<path d="M739.2,782.8L1075.7,782.8M1067.3,785.9L1075.7,782.8L1067.3,779.7M747.7,779.7L739.2,782.8L747.7,785.9"/>
+<path d="M1105.7,723.3L1105.7,762.8M1102.6,754.3L1105.7,762.8L1108.8,754.3M1108.8,731.8L1105.7,723.3L1102.6,731.8"/>
+<g class="K-lbl" stroke="none"><text x="270" y="704.3" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">r = 12 + 8 · log10(1 + bytes / 1024)</text><text x="270" y="728.3" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">bodies.js:12</text><text x="727.2" y="750.8" text-anchor="end" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">book</text><text x="1065.7" y="709.3" text-anchor="end" font-size="15" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">wiki</text><text x="907.5" y="805.8" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">× 68 the bytes</text><text x="1119.7" y="749" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">× 1.44 the width</text></g>
+</g>
+</svg>

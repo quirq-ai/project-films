@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="served" aria-label="Served as files: the repo as it is, on Vercel, on Caddy, or on your own machine">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="560" y1="180" x2="560" y2="820"/>
+<path d="M110,790L110,799.5M130,790L130,795M150,790L150,795M170,790L170,799.5M190,790L190,795M210,790L210,795M230,790L230,799.5M250,790L250,795M270,790L270,795M290,790L290,799.5M310,790L310,795M330,790L330,795M350,790L350,799.5M370,790L370,795M390,790L390,795M410,790L410,799.5M430,790L430,795M450,790L450,795M470,790L470,799.5"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110,302.4L110,760L470,760L470,302.4L302,302.4L239.6,240L118,240Q110,240 110,248Z"/>
+<rect x="690" y="640" width="790" height="180" rx="12"/>
+<path d="M486,730L674,730M662.7,734.1L674,730L662.7,725.9"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M146,320L167,320L176,329L176,360L146,360ZM167,320L167,329L176,329"/>
+<path d="M146,406L167,406L176,415L176,446L146,446ZM167,406L167,415L176,415"/>
+<path d="M146,492L167,492L176,501L176,532L146,532ZM167,492L167,501L176,501"/>
+<path d="M146,578L167,578L176,587L176,618L146,618ZM167,578L167,587L176,587"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="110" y="210" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE REPO, AS IS</text>
+<text x="192" y="350" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">index.html</text>
+<text x="192" y="436" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">posts.json</text>
+<text x="192" y="522" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&lt;slug&gt;/index.html</text>
+<text x="192" y="608" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">vercel.json</text>
+<text x="110" y="840" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no build step to run</text>
+<text x="722" y="684" text-anchor="start" font-size="20" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ON YOUR MACHINE</text>
+<text x="722" y="734" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">python3 -m http.server 8000</text>
+<text x="722" y="784" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and a post opens straight from file://</text>
+</g>
+<g class="K K-1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="690" y="170" width="790" height="220" rx="12"/>
+<path d="M486,280L674,280M662.7,284.1L674,280L662.7,275.9"/>
+<text x="722" y="214" text-anchor="start" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VERCEL  ·  vercel.json</text>
+<text x="722" y="266" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"framework": null</text>
+<text x="722" y="360" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"outputDirectory": "."</text>
+</g>
+<g class="K K-2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<text x="722" y="313" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">"buildCommand": ""</text>
+<path d="M720,324L980,324"/>
+<text x="1020" y="313" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">builds nothing</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="690" y="420" width="790" height="190" rx="12"/>
+<path d="M486,515L674,515M662.7,519.1L674,515L662.7,510.9"/>
+<text x="722" y="464" text-anchor="start" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE LIVE COPY  ·  10 DEC 2026</text>
+<text x="722" y="516" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">server: Caddy</text>
+<text x="722" y="566" text-anchor="start" font-size="21" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cache-control: no-cache</text>
+</g>
+</svg>

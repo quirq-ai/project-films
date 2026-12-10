@@ -1,0 +1,4 @@
+[
+  {"wait": 2500},
+  {"boxes": "stage", "sels": {"stage": "section.graph-stage", "svg": "svg.knowledge-graph", "nodes": "g.graph-node", "cores": "g.graph-node circle.node-core"}}
+]

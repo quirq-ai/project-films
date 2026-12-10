@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="index" aria-label="One list: posts.json, one fetch, and the index it renders; search loads its word list on first use">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M100,830L100,839.5M125,830L125,835M150,830L150,835M175,830L175,835M200,830L200,839.5M225,830L225,835M250,830L250,835M275,830L275,835M300,830L300,839.5M325,830L325,835M350,830L350,835M375,830L375,835M400,830L400,839.5M425,830L425,835M450,830L450,835M475,830L475,835M500,830L500,839.5M525,830L525,835M550,830L550,835M575,830L575,835M600,830L600,839.5M625,830L625,835M650,830L650,835M675,830L675,835M700,830L700,839.5M725,830L725,835M750,830L750,835M775,830L775,835M800,830L800,839.5M825,830L825,835M850,830L850,835M875,830L875,835M900,830L900,839.5M925,830L925,835M950,830L950,835M975,830L975,835M1000,830L1000,839.5M1025,830L1025,835M1050,830L1050,835M1075,830L1075,835M1100,830L1100,839.5M1125,830L1125,835M1150,830L1150,835M1175,830L1175,835M1200,830L1200,839.5M1225,830L1225,835M1250,830L1250,835M1275,830L1275,835M1300,830L1300,839.5M1325,830L1325,835M1350,830L1350,835M1375,830L1375,835M1400,830L1400,839.5M1425,830L1425,835M1450,830L1450,835M1475,830L1475,835M1500,830L1500,839.5"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100,200L332.2,200L370,237.8L370,700L100,700ZM332.2,200L332.2,237.8L370,237.8"/>
+<rect x="580" y="160" width="380" height="640" rx="12"/>
+<rect x="602" y="186" width="336" height="34" rx="17"/>
+<rect x="602" y="284" width="336" height="132" rx="8"/>
+<path d="M554,454L554,764M549.9,752.7L554,764L558.1,752.7"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M130,264L140,264L140,312L130,312"/>
+<path d="M156,274L308.2,274M156,296L230.6,296"/>
+<path d="M130,334L140,334L140,382L130,382"/>
+<path d="M156,344L320.7,344M156,366L243,366"/>
+<path d="M130,404L140,404L140,452L130,452"/>
+<path d="M156,414L300.2,414M156,436L221.2,436"/>
+<path d="M130,474L140,474L140,522L130,522"/>
+<path d="M156,484L320.4,484M156,506L217.3,506"/>
+<path d="M130,544L140,544L140,592L130,592"/>
+<path d="M156,554L298.7,554M156,576L261.6,576"/>
+<path d="M130,614L140,614L140,662L130,662"/>
+<path d="M156,624L325.2,624M156,646L225.9,646"/>
+<circle cx="624" cy="201" r="7"/>
+<path d="M629,206L635,212"/>
+<path d="M648,203L705.3,203"/>
+<rect x="602" y="236" width="60" height="24" rx="12"/>
+<rect x="672" y="236" width="74" height="24" rx="12"/>
+<rect x="756" y="236" width="52" height="24" rx="12"/>
+<rect x="818" y="236" width="66" height="24" rx="12"/>
+<path d="M898,248L910,248M904,242L904,254"/>
+<path d="M948,248L974,248"/>
+<path d="M620,318L759.4,318M620,342L763.2,342M620,366L700.4,366"/>
+<rect x="812" y="296" width="114" height="108" rx="6"/>
+<path d="M812,308.7L830.2,296M812,323.4L851.1,296M812,338L872,296M812,352.7L892.9,296M812,367.3L913.8,296M812,382L926,302.1M812,396.6L926,316.8M822.4,404L926,331.4M843.3,404L926,346.1M864.2,404L926,360.7M885.1,404L926,375.4M906,404L926,390"/>
+<path d="M938,350L974,350"/>
+<line x1="602" y1="444" x2="938" y2="444"/>
+<path d="M618,468L668,468"/>
+<path d="M690,468L883.5,468M690,488L789.8,488"/>
+<line x1="602" y1="508" x2="938" y2="508"/>
+<path d="M618,532L668,532"/>
+<path d="M690,532L911.4,532M690,552L824.4,552"/>
+<line x1="602" y1="572" x2="938" y2="572"/>
+<path d="M618,596L668,596"/>
+<path d="M690,596L915.4,596M690,616L796.6,616"/>
+<line x1="602" y1="636" x2="938" y2="636"/>
+<path d="M618,660L668,660"/>
+<path d="M690,660L892.3,660M690,680L822.6,680"/>
+<line x1="602" y1="700" x2="938" y2="700"/>
+<path d="M618,724L668,724"/>
+<path d="M690,724L899.6,724M690,744L834.5,744"/>
+<path d="M938,588L974,588"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="100" y="176" text-anchor="start" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">posts.json</text>
+<text x="100" y="744" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one entry per post:</text>
+<text x="100" y="780" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">slug · title · published</text>
+<text x="100" y="808" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">kind · topics · featured</text>
+<text x="580" y="136" text-anchor="start" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">index.html</text>
+<text x="984" y="254" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">?q=  ?topic=  ?kind=</text>
+<text x="984" y="356" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">FEATURED</text>
+<text x="984" y="594" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NEWEST FIRST</text>
+<text x="984" y="630" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">dates sort as text</text>
+</g>
+<g class="K K-1" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M384,330L566,330M553.8,334.5L566,330L553.8,325.5"/>
+<text x="475" y="310" text-anchor="middle" font-size="17" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">fetch("posts.json")</text>
+</g>
+<g class="K K-2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1250,150L1443.2,150L1480,186.8L1480,440L1250,440ZM1443.2,150L1443.2,186.8L1480,186.8"/>
+<path d="M1280,206L1428.9,206M1280,224L1344,224"/>
+<path d="M1280,254L1449.6,254M1280,272L1373.8,272"/>
+<path d="M1280,302L1442.2,302M1280,320L1349.9,320"/>
+<path d="M1280,350L1437.2,350M1280,368L1353.3,368"/>
+<path d="M1280,398L1433.2,398M1280,416L1373.5,416"/>
+<path d="M1236,203L974,203M986.2,198.5L974,203L986.2,207.5"/>
+<text x="1250" y="126" text-anchor="start" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">search-index.json</text>
+<text x="1105" y="185" text-anchor="middle" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">fetch("search-index.json")</text>
+<text x="1250" y="484" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a word list per post</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1250,542L1486,542"/>
+<text x="1250" y="528" text-anchor="start" font-size="19" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONLY ON FIRST USE</text>
+</g>
+</svg>

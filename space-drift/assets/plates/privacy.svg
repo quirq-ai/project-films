@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="privacy" aria-label="Nothing uploaded: names and sizes in, the app's files in, nothing out">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="300" y="90" width="830" height="630" rx="26"/>
+<path d="M360,201L360,282L488,282L488,201L412,201L401,190L368,190Q360,190 360,198Z"/>
+<path d="M350,360L397.4,360L414,376.6L414,442L350,442ZM397.4,360L397.4,376.6L414,376.6"/>
+<path d="M400,372L447.4,372L464,388.6L464,454L400,454ZM447.4,372L447.4,388.6L464,388.6"/>
+<path d="M450,384L497.4,384L514,400.6L514,466L450,466ZM497.4,384L497.4,400.6L514,400.6"/>
+<rect x="760" y="170" width="320" height="300" rx="12"/>
+<line x1="760" y1="210" x2="1080" y2="210"/>
+<circle cx="870" cy="330" r="62"/>
+<circle cx="1000" cy="350" r="9"/>
+<circle cx="1026" cy="365" r="8"/>
+<circle cx="1026" cy="395" r="7"/>
+<circle cx="1000" cy="410" r="7"/>
+<circle cx="974" cy="395" r="6"/>
+<circle cx="974" cy="365" r="5"/>
+<circle cx="1000" cy="380" r="10"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="310" y="100" width="810" height="610" rx="18"/>
+<line x1="374" y1="238" x2="474" y2="238"/>
+<path d="M360,386L393.3,386M360,400L395.4,400M360,414L378,414"/>
+<path d="M410,398L445.8,398M410,412L444.9,412M410,426L434.8,426"/>
+<path d="M460,410L498.7,410M460,424L496.7,424M460,438L474.4,438"/>
+<circle cx="782" cy="190" r="5"/>
+<circle cx="799" cy="190" r="5"/>
+<circle cx="816" cy="190" r="5"/>
+<rect x="844" y="180" width="216" height="20" rx="10"/>
+<ellipse cx="870" cy="330" rx="62" ry="17.4"/>
+<ellipse cx="870" cy="330" rx="26" ry="62"/>
+<circle cx="1000" cy="380" r="46"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M700,710L700,694Q700,676 715,676Q730,676 730,694L730,710"/>
+<rect x="691" y="708" width="48" height="36" rx="6"/>
+<circle cx="715" cy="724" r="4"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="334" y="140" text-anchor="start" font-size="19" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THIS DEVICE</text>
+<text x="424" y="318" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">public-repos/</text>
+<text x="920" y="510" text-anchor="middle" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the map, in a browser tab</text>
+<text x="340" y="538" text-anchor="start" font-size="17" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">showDirectoryPicker({ mode: "read" })</text>
+<text x="340" y="562" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">main.js:994</text>
+<text x="340" y="612" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">skipped: dot-names, node_modules, build,</text>
+<text x="340" y="634" text-anchor="start" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">key files (.pem .key .p12 ...)</text>
+<text x="340" y="658" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">folder-source.js:6</text>
+</g>
+<g class="K K-names t-acc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M506,236L744,236M731.8,240.5L744,236L731.8,231.5"/>
+<g class="K-lbl" stroke="none"><text x="625" y="222" text-anchor="middle" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">names, sizes</text><text x="625" y="262" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">folder-source.js:150</text></g>
+</g>
+<g class="K K-never t-det" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M522,410L536,410M545,410L559,410M568,410L582,410M591,410L605,410M614,410L628,410M637,410L651,410M660,410L674,410M683,410L697,410M706,410L720,410M729,410L743,410"/>
+<path d="M732,403L744,410L732,417"/>
+<path d="M618,392L650,428M650,392L618,428"/>
+<g class="K-lbl" stroke="none"><text x="634" y="378" text-anchor="middle" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">what files hold</text><text x="634" y="454" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">no bytes read to map</text></g>
+</g>
+<g class="K K-host t-main" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1270" y="200" width="200" height="38" rx="8"/>
+<circle cx="1292" cy="219" r="4"/>
+<line x1="1390" y1="219" x2="1450" y2="219"/>
+<rect x="1270" y="246" width="200" height="38" rx="8"/>
+<circle cx="1292" cy="265" r="4"/>
+<line x1="1390" y1="265" x2="1450" y2="265"/>
+<rect x="1270" y="292" width="200" height="38" rx="8"/>
+<circle cx="1292" cy="311" r="4"/>
+<line x1="1390" y1="311" x2="1450" y2="311"/>
+<path d="M1262,262L1094,262M1106.2,257.5L1094,262L1106.2,266.5"/>
+<g class="K-lbl" stroke="none"><text x="1370" y="376" text-anchor="middle" font-size="17" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">the app's own host</text><text x="1148" y="248" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">app files</text><text x="1148" y="290" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GET</text></g>
+</g>
+<g class="K K-out t-acc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1094,420L1262,420M1249.8,424.5L1262,420L1249.8,415.5"/>
+<path d="M1182,402L1214,438M1214,402L1182,438"/>
+<g class="K-lbl" stroke="none"><text x="1148" y="392" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">your files</text><text x="1148" y="466" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">none sent</text><text x="1196" y="560" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the project's own test:</text><text x="1196" y="590" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no API calls, no uploads</text><text x="1196" y="616" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">verify-sample.mjs:183</text></g>
+</g>
+</svg>

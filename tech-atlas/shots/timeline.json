@@ -1,0 +1,24 @@
+[
+  {"wait": 2500},
+  {"click": "[data-testid='view-timeline']"},
+  {"wait": 2000},
+  {"shot": "timeline"},
+  {"boxes": "timeline", "sels": {
+    "title": "#timeline-title",
+    "eyebrow": ".timeline-intro .eyebrow",
+    "play": ".play-button",
+    "player": ".timeline-player strong",
+    "playersmall": ".timeline-player small",
+    "window": ".timeline-window-heading",
+    "decades": ".decade-button",
+    "scrubber": ".timeline-scrubber input",
+    "ticks": ".timeline-grid > g text",
+    "lanes": ".timeline-lane text",
+    "chart": "svg.timeline-chart",
+    "marks": ".timeline-node circle.timeline-dot"
+  }},
+  {"record": "replay", "ms": 46000, "during": [{"wait": 1000}, {"click": ".play-button"}]},
+  {"wait": 1000},
+  {"shot": "timeline-end"},
+  {"text": "timeline-end", "sel": ".timeline-player small"}
+]

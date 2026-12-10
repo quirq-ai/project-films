@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="push" aria-label="A push: objects uploaded in batches, re-hashed, and the branch moved by compare-and-swap">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="110" y1="520" x2="1490" y2="520"/>
+<path d="M110,520L110,529.5M140,520L140,525M170,520L170,525M200,520L200,525M230,520L230,525M260,520L260,529.5M290,520L290,525M320,520L320,525M350,520L350,525M380,520L380,525M410,520L410,529.5M440,520L440,525M470,520L470,525M500,520L500,525M530,520L530,525M560,520L560,529.5M590,520L590,525M620,520L620,525M650,520L650,525M680,520L680,525M710,520L710,529.5M740,520L740,525M770,520L770,525M800,520L800,525M830,520L830,525M860,520L860,529.5M890,520L890,525M920,520L920,525M950,520L950,525M980,520L980,525M1010,520L1010,529.5M1040,520L1040,525M1070,520L1070,525M1100,520L1100,525M1130,520L1130,525M1160,520L1160,529.5M1190,520L1190,525M1220,520L1220,525M1250,520L1250,525M1280,520L1280,525M1310,520L1310,529.5M1340,520L1340,525M1370,520L1370,525M1400,520L1400,525M1430,520L1430,525M1460,520L1460,529.5M1490,520L1490,525"/>
+<path d="M270,70L270,96M270,102L270,106M270,112L270,138M270,144L270,148M270,154L270,180M270,186L270,190M270,196L270,222M270,228L270,232M270,238L270,264M270,270L270,274M270,280L270,306M270,312L270,316M270,322L270,348M270,354L270,358M270,364L270,390M270,396L270,400M270,406L270,432M270,438L270,442M270,448L270,470"/>
+<path d="M1290,70L1290,96M1290,102L1290,106M1290,112L1290,138M1290,144L1290,148M1290,154L1290,180M1290,186L1290,190M1290,196L1290,222M1290,228L1290,232M1290,238L1290,264M1290,270L1290,274M1290,280L1290,306M1290,312L1290,316M1290,322L1290,348M1290,354L1290,358M1290,364L1290,390M1290,396L1290,400M1290,406L1290,432M1290,438L1290,442M1290,448L1290,470"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="150" y="150" width="240" height="156" rx="10"/>
+<path d="M118,328L422,328L400,306L140,306Z"/>
+<path d="M1100,150L1101,146.4L1104.2,142.9L1109.3,139.5L1116.4,136.2L1125.5,133L1136.3,130L1148.8,127.2L1162.9,124.7L1178.3,122.5L1195,120.6L1212.7,118.9L1231.3,117.7L1250.5,116.7L1270.1,116.2L1290,116L1309.9,116.2L1329.5,116.7L1348.7,117.7L1367.3,118.9L1385,120.6L1401.7,122.5L1417.1,124.7L1431.2,127.2L1443.7,130L1454.5,133L1463.6,136.2L1470.7,139.5L1475.8,142.9L1479,146.4L1480,150"/>
+<path d="M1480,150L1479,153.6L1475.8,157.1L1470.7,160.5L1463.6,163.8L1454.5,167L1443.7,170L1431.2,172.8L1417.1,175.3L1401.7,177.5L1385,179.4L1367.3,181.1L1348.7,182.3L1329.5,183.3L1309.9,183.8L1290,184L1270.1,183.8L1250.5,183.3L1231.3,182.3L1212.7,181.1L1195,179.4L1178.3,177.5L1162.9,175.3L1148.8,172.8L1136.3,170L1125.5,167L1116.4,163.8L1109.3,160.5L1104.2,157.1L1101,153.6L1100,150"/>
+<line x1="1100" y1="150" x2="1100" y2="360"/>
+<line x1="1480" y1="150" x2="1480" y2="360"/>
+<path d="M1480,360L1479,363.6L1475.8,367.1L1470.7,370.5L1463.6,373.8L1454.5,377L1443.7,380L1431.2,382.8L1417.1,385.3L1401.7,387.5L1385,389.4L1367.3,391.1L1348.7,392.3L1329.5,393.3L1309.9,393.8L1290,394L1270.1,393.8L1250.5,393.3L1231.3,392.3L1212.7,391.1L1195,389.4L1178.3,387.5L1162.9,385.3L1148.8,382.8L1136.3,380L1125.5,377L1116.4,373.8L1109.3,370.5L1104.2,367.1L1101,363.6L1100,360"/>
+<circle cx="300" cy="690" r="17"/>
+<circle cx="470" cy="690" r="17"/>
+<line x1="317" y1="690" x2="453" y2="690"/>
+<circle cx="640" cy="690" r="17"/>
+<line x1="487" y1="690" x2="623" y2="690"/>
+<circle cx="810" cy="690" r="17"/>
+<line x1="657" y1="690" x2="793" y2="690"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M176,196L190,208L176,220"/>
+<path d="M200,220L257.1,220"/>
+<path d="M176,252L320.2,252M176,272L241.2,272"/>
+<path d="M1456,202.1L1459.5,196M1456,214.1L1466.5,196M1456,226.1L1473.4,196M1456,238.1L1476,203.5M1456,250.1L1476,215.5M1456,262.1L1476,227.5M1456,274.1L1476,239.5M1456,286.1L1476,251.5M1456,298.1L1476,263.5M1456,310.1L1476,275.5M1456,322.1L1476,287.5M1456,334.1L1476,299.5M1456,346.1L1476,311.5M1456,358.1L1476,323.5M1461.8,360L1476,335.5M1468.8,360L1476,347.5M1475.7,360L1476,359.5"/>
+<path d="M810,666L810,586L894,586L908,603L894,620L810,620"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="270" y="382" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR MACHINE</text>
+<text x="1290" y="96" text-anchor="middle" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE HUB · SPACETIMEDB</text>
+<text x="822" y="610" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MAIN</text>
+<text x="300" y="760" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the branch on the hub</text>
+</g>
+<g class="K K-1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="500" y="186" width="96" height="72" rx="7"/>
+<rect x="512" y="198" width="20" height="20" rx="3"/>
+<rect x="538" y="198" width="20" height="20" rx="3"/>
+<rect x="564" y="198" width="20" height="20" rx="3"/>
+<rect x="512" y="224" width="20" height="20" rx="3"/>
+<rect x="538" y="224" width="20" height="20" rx="3"/>
+<rect x="564" y="224" width="20" height="20" rx="3"/>
+<rect x="640" y="186" width="96" height="72" rx="7"/>
+<rect x="652" y="198" width="20" height="20" rx="3"/>
+<rect x="678" y="198" width="20" height="20" rx="3"/>
+<rect x="704" y="198" width="20" height="20" rx="3"/>
+<rect x="652" y="224" width="20" height="20" rx="3"/>
+<rect x="678" y="224" width="20" height="20" rx="3"/>
+<rect x="704" y="224" width="20" height="20" rx="3"/>
+<rect x="780" y="186" width="96" height="72" rx="7"/>
+<rect x="792" y="198" width="20" height="20" rx="3"/>
+<rect x="818" y="198" width="20" height="20" rx="3"/>
+<rect x="844" y="198" width="20" height="20" rx="3"/>
+<rect x="792" y="224" width="20" height="20" rx="3"/>
+<rect x="818" y="224" width="20" height="20" rx="3"/>
+<rect x="844" y="224" width="20" height="20" rx="3"/>
+<path d="M440,300L1080,300M1066.8,304.8L1080,300L1066.8,295.2"/>
+<text x="760" y="344" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">UPLOADS THE OBJECTS IN BATCHES OF ABOUT 4 MIB</text>
+</g>
+<g class="K K-2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1196" y="214" width="46" height="46" rx="5"/>
+<path d="M1207,238L1216,247L1232,227"/>
+<rect x="1262" y="214" width="46" height="46" rx="5"/>
+<path d="M1273,238L1282,247L1298,227"/>
+<rect x="1328" y="214" width="46" height="46" rx="5"/>
+<path d="M1339,238L1348,247L1364,227"/>
+<rect x="1196" y="280" width="46" height="46" rx="5"/>
+<path d="M1207,304L1216,313L1232,293"/>
+<rect x="1262" y="280" width="46" height="46" rx="5"/>
+<path d="M1273,304L1282,313L1298,293"/>
+<rect x="1328" y="280" width="46" height="46" rx="5"/>
+<path d="M1339,304L1348,313L1364,293"/>
+<text x="1290" y="440" text-anchor="middle" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SHA-1 OF EACH MUST MATCH ITS ID</text>
+</g>
+<g class="K K-3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="827" y1="690" x2="963" y2="690"/>
+<circle cx="980" cy="690" r="17"/>
+<path d="M908,603Q945,570 972,594M961.8,590L972,594L966.8,584.3"/>
+<path d="M980,666L980,586L1064,586L1078,603L1064,620L980,620"/>
+<text x="992" y="610" text-anchor="start" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MAIN</text>
+<text x="1100" y="700" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">UPDATE_REF MOVES THE BRANCH</text>
+</g>
+<g class="K K-4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="810" cy="690" r="31"/>
+<path d="M832,712L868,760L900,760"/>
+<text x="912" y="767" text-anchor="start" font-size="18" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ONLY IF MAIN STILL HOLDS WHAT THE PUSHER LISTED</text>
+</g>
+<g class="K K-5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M640,707Q660,800 742,814"/>
+<circle cx="758" cy="818" r="15"/>
+<path d="M747,807L769,829M769,807L747,829"/>
+<text x="790" y="826" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">someone pushed in between: refused, fetch first</text>
+</g>
+</svg>

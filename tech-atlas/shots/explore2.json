@@ -1,0 +1,12 @@
+[
+  {"wait": 2500},
+  {"boxes": "x2-tele", "sels": {"tele": "g.graph-node[aria-label^='Electric Telegraph'] circle.node-core", "status": ".graph-status", "filterbar": ".filter-bar"}},
+  {"click": "g.graph-node[aria-label^='Electric Telegraph'] circle.node-hit"},
+  {"wait": 1500},
+  {"shot": "x2-tele-click"},
+  {"boxes": "x2-tele-click", "sels": {"tele": "g.graph-node[aria-label^='Electric Telegraph'] circle.node-core", "status": ".graph-status", "panel": ".detail-panel", "facts": ".detail-facts > div", "relations": ".relation-row", "labels": "g.graph-node.is-active"}},
+  {"dblclick": "g.graph-node[aria-label^='Electric Telegraph'] circle.node-hit"},
+  {"wait": 1500},
+  {"shot": "x2-tele-dbl"},
+  {"boxes": "x2-tele-dbl", "sels": {"tele": "g.graph-node[aria-label^='Electric Telegraph'] circle.node-core", "status": ".graph-status", "active": "g.graph-node.is-active"}}
+]

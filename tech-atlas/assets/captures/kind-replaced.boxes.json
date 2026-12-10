@@ -1,0 +1,47 @@
+{
+ "telegraph": [
+  {
+   "x": 994.7,
+   "y": 330.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  }
+ ],
+ "status": [
+  {
+   "x": 18,
+   "y": 928,
+   "w": 181.3,
+   "h": 20,
+   "text": "2 nodes · 1 hopExpandClear"
+  }
+ ],
+ "active": [
+  {
+   "x": 734.4,
+   "y": 334.6,
+   "w": 180,
+   "h": 24.2,
+   "text": "Regular International Postal NetworksRegular International Postal Networks · around 1500 CE\\nScheduled routes, relays, a",
+   "label": "Regular International Postal Networks, around 1500 CE, Communication"
+  },
+  {
+   "x": 987.9,
+   "y": 323.9,
+   "w": 145.8,
+   "h": 30.1,
+   "text": "Electric Telegraph NetworksElectric Telegraph Networks · 1830s–1840s CE\\nCoded electrical pulses move messages faster th",
+   "label": "Electric Telegraph Networks, 1830s–1840s CE, Communication"
+  }
+ ],
+ "rel": [
+  {
+   "x": 378.1,
+   "y": 73,
+   "w": 202.5,
+   "h": 38,
+   "text": "RelationshipAll relationshipsCombined WithEnabledImprovedInspiredReplacedScaled"
+  }
+ ]
+}

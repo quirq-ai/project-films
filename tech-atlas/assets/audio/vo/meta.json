@@ -1,0 +1,977 @@
+{
+  "10": {
+    "text": "The layout seeds each domain on a golden-angle spiral, then pushes nodes apart and pulls linked ones together.",
+    "said": "The layout seeds each domain on a golden-angle spiral, then pushes nodes apart and pulls linked ones together.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.921,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "layout",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "seeds",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "text": "each",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "domain",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "on",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "a",
+        "start": 2.16,
+        "end": 2.24
+      },
+      {
+        "text": "golden-angle",
+        "start": 2.24,
+        "end": 3.2
+      },
+      {
+        "text": "spiral,",
+        "start": 3.2,
+        "end": 4.08
+      },
+      {
+        "text": "then",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "pushes",
+        "start": 4.4,
+        "end": 5.04
+      },
+      {
+        "text": "nodes",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "apart",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "text": "and",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "pulls",
+        "start": 6.08,
+        "end": 6.64
+      },
+      {
+        "text": "linked",
+        "start": 6.64,
+        "end": 7.12
+      },
+      {
+        "text": "ones",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "together.",
+        "start": 7.36,
+        "end": 7.84
+      }
+    ],
+    "heard": "The layout seeds each domain on a golden angle spiral, then pushes nodes apart and pulls linked ones together."
+  },
+  "11": {
+    "text": "The timeline orders by year, then impact. Its scale bends: over three million years take the width of 1950 to 2000.",
+    "said": "The timeline orders by year, then impact. Its scale bends: over three million years take the width of 1950 to 2000.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 10.85,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "timeline",
+        "start": 0.24,
+        "end": 0.96
+      },
+      {
+        "text": "orders",
+        "start": 0.96,
+        "end": 1.52
+      },
+      {
+        "text": "by",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "year,",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "then",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "impact.",
+        "start": 2.88,
+        "end": 4
+      },
+      {
+        "text": "Its",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "scale",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "bends:",
+        "start": 4.8,
+        "end": 5.68
+      },
+      {
+        "text": "over",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "three",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "million",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "years",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "text": "take",
+        "start": 7.28,
+        "end": 7.6
+      },
+      {
+        "text": "the",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "width",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "text": "of",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "text": "1950",
+        "start": 8.4,
+        "end": 9.68
+      },
+      {
+        "text": "to",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "2000.",
+        "start": 9.92,
+        "end": 10.56
+      }
+    ],
+    "heard": "The timeline orders by year, then impact. Its scale bends. Over three million years take the width of nineteen hundred fifty to two thousand."
+  },
+  "12": {
+    "text": "Fire, writing, the telegraph, the Web: one reading of how they connect. The Technology Atlas.",
+    "said": "Fire, writing, the telegraph, the Web: one reading of how they connect. The Technology Atlas.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 7.024,
+    "words": [
+      {
+        "text": "Fire,",
+        "start": 0.08,
+        "end": 0.72
+      },
+      {
+        "text": "writing,",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "telegraph,",
+        "start": 1.44,
+        "end": 2.08
+      },
+      {
+        "text": "the",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "Web:",
+        "start": 2.4,
+        "end": 3.04
+      },
+      {
+        "text": "one",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "reading",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "of",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "how",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "they",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "connect.",
+        "start": 4.4,
+        "end": 5.28
+      },
+      {
+        "text": "The",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "Technology",
+        "start": 5.52,
+        "end": 6.24
+      },
+      {
+        "text": "Atlas.",
+        "start": 6.24,
+        "end": 6.96
+      }
+    ],
+    "heard": "Fire, writing, the telegraph, the web, one reading of how they connect. The technology atlas."
+  },
+  "01": {
+    "text": "Fire. Writing. The telegraph. The Web. A hundred and fifty breakthroughs, and four hundred and two links.",
+    "said": "Fire. Writing. The telegraph. The Web. A hundred and fifty breakthroughs, and four hundred and two links.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.372,
+    "words": [
+      {
+        "text": "Fire.",
+        "start": 0.08,
+        "end": 0.8
+      },
+      {
+        "text": "Writing.",
+        "start": 0.8,
+        "end": 1.6
+      },
+      {
+        "text": "The",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "telegraph.",
+        "start": 1.84,
+        "end": 2.88
+      },
+      {
+        "text": "The",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "Web.",
+        "start": 3.12,
+        "end": 4
+      },
+      {
+        "text": "A",
+        "start": 4,
+        "end": 4.06
+      },
+      {
+        "text": "hundred",
+        "start": 4.06,
+        "end": 4.48
+      },
+      {
+        "text": "and",
+        "start": 4.48,
+        "end": 4.66
+      },
+      {
+        "text": "fifty",
+        "start": 4.66,
+        "end": 4.96
+      },
+      {
+        "text": "breakthroughs,",
+        "start": 4.96,
+        "end": 5.6
+      },
+      {
+        "text": "and",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "four",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "hundred",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.4,
+        "end": 6.48
+      },
+      {
+        "text": "two",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "links.",
+        "start": 6.8,
+        "end": 7.28
+      }
+    ],
+    "heard": "Fire, writing, the telegraph, the web, 150 breakthroughs and four hundred and two links."
+  },
+  "02": {
+    "text": "This is the Technology Atlas: one curated history of technology, uncertain dates and all.",
+    "said": "This is the Technology Atlas: one curated history of technology, uncertain dates and all.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.719,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "the",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "Technology",
+        "start": 0.56,
+        "end": 1.36
+      },
+      {
+        "text": "Atlas:",
+        "start": 1.36,
+        "end": 2.32
+      },
+      {
+        "text": "one",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "curated",
+        "start": 2.72,
+        "end": 3.44
+      },
+      {
+        "text": "history",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "of",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "technology,",
+        "start": 4.08,
+        "end": 5.04
+      },
+      {
+        "text": "uncertain",
+        "start": 5.04,
+        "end": 5.68
+      },
+      {
+        "text": "dates",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "and",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "all.",
+        "start": 6.32,
+        "end": 6.56
+      }
+    ],
+    "heard": "This is the technology atlas. One curated history of technology, uncertain dates and all."
+  },
+  "04": {
+    "text": "Filter by era: the Industrial Transformation holds twenty-six. Or by domain: Computing and AI, twenty-four.",
+    "said": "Filter by era: the Industrial Transformation holds twenty-six. Or by domain: Computing and AI, twenty-four.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 9.376,
+    "words": [
+      {
+        "text": "Filter",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "by",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "era:",
+        "start": 0.8,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "Industrial",
+        "start": 1.92,
+        "end": 2.56
+      },
+      {
+        "text": "Transformation",
+        "start": 2.56,
+        "end": 3.44
+      },
+      {
+        "text": "holds",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "twenty-six.",
+        "start": 3.92,
+        "end": 5.2
+      },
+      {
+        "text": "Or",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "by",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "domain:",
+        "start": 5.76,
+        "end": 6.72
+      },
+      {
+        "text": "Computing",
+        "start": 6.72,
+        "end": 7.44
+      },
+      {
+        "text": "and",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "AI,",
+        "start": 7.68,
+        "end": 8.32
+      },
+      {
+        "text": "twenty-four.",
+        "start": 8.32,
+        "end": 9.36
+      }
+    ],
+    "heard": "Filter by era, the industrial transformation holds twenty six, or by domain, computing and AI twenty four."
+  },
+  "05": {
+    "text": "Click the telegraph for its date, and how sure that date is. Double-click, and its neighborhood grows to fifty-one.",
+    "said": "Click the telegraph for its date, and how sure that date is. Double-click, and its neighborhood grows to fifty-one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.531,
+    "words": [
+      {
+        "text": "Click",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "the",
+        "start": 0.4,
+        "end": 0.48
+      },
+      {
+        "text": "telegraph",
+        "start": 0.48,
+        "end": 1.12
+      },
+      {
+        "text": "for",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "its",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "date,",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "and",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "how",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "sure",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "that",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "date",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "is.",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "Double-click,",
+        "start": 4,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "its",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "neighborhood",
+        "start": 5.44,
+        "end": 6.08
+      },
+      {
+        "text": "grows",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "to",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "fifty-one.",
+        "start": 6.64,
+        "end": 7.28
+      }
+    ],
+    "heard": "Click the telegraph for its date, and how sure that date is. Double click, and its neighborhood grows to fifty one."
+  },
+  "06": {
+    "text": "Links have kinds. A battery enabled it, the telephone built on its wires, it inspired packet switching, and it replaced urgent mail.",
+    "said": "Links have kinds. A battery enabled it, the telephone built on its wires, it inspired packet switching, and it replaced urgent mail.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 9.963,
+    "words": [
+      {
+        "text": "Links",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "have",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "kinds.",
+        "start": 0.88,
+        "end": 1.84
+      },
+      {
+        "text": "A",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "battery",
+        "start": 2,
+        "end": 2.56
+      },
+      {
+        "text": "enabled",
+        "start": 2.56,
+        "end": 3.12
+      },
+      {
+        "text": "it,",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "the",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "telephone",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "built",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "on",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "its",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "wires,",
+        "start": 4.96,
+        "end": 5.84
+      },
+      {
+        "text": "it",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "inspired",
+        "start": 6.08,
+        "end": 6.72
+      },
+      {
+        "text": "packet",
+        "start": 6.72,
+        "end": 7.28
+      },
+      {
+        "text": "switching,",
+        "start": 7.28,
+        "end": 8
+      },
+      {
+        "text": "and",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "it",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "replaced",
+        "start": 8.4,
+        "end": 8.88
+      },
+      {
+        "text": "urgent",
+        "start": 8.88,
+        "end": 9.44
+      },
+      {
+        "text": "mail.",
+        "start": 9.44,
+        "end": 9.84
+      }
+    ],
+    "heard": "Links have kinds. A battery enabled it, the telephone built on its wires, it inspired packet switching, and it replaced urgent mail."
+  },
+  "07": {
+    "text": "Or replay it all on one timeline, a lane per domain, from stone tools to 2023.",
+    "said": "Or replay it all on one timeline, a lane per domain, from stone tools to 2023.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.191,
+    "words": [
+      {
+        "text": "Or",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "replay",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "it",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "all",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "on",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "one",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "timeline,",
+        "start": 1.68,
+        "end": 2.72
+      },
+      {
+        "text": "a",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "lane",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "per",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "domain,",
+        "start": 3.68,
+        "end": 4.4
+      },
+      {
+        "text": "from",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "stone",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "tools",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "to",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "2023.",
+        "start": 5.84,
+        "end": 7.04
+      }
+    ],
+    "heard": "Or replay it all on one timeline. A lane per domain, from Stone Tools to 2023."
+  },
+  "09": {
+    "text": "Everything lives in one TypeScript file, compiled into the page: thirteen domains, ten eras, six kinds of link.",
+    "said": "Everything lives in one TypeScript file, compiled into the page: thirteen domains, ten eras, six kinds of link.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.279,
+    "words": [
+      {
+        "text": "Everything",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "lives",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "in",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "one",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "TypeScript",
+        "start": 1.36,
+        "end": 2.24
+      },
+      {
+        "text": "file,",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "compiled",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "text": "into",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "the",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "page:",
+        "start": 3.68,
+        "end": 4.48
+      },
+      {
+        "text": "thirteen",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "domains,",
+        "start": 5.04,
+        "end": 5.92
+      },
+      {
+        "text": "ten",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "eras,",
+        "start": 6.32,
+        "end": 7.04
+      },
+      {
+        "text": "six",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "kinds",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "of",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "link.",
+        "start": 7.76,
+        "end": 8.08
+      }
+    ],
+    "heard": "Everything lives in one type script file, compiled into the page. Thirteen domains, ten eras, six kinds of link."
+  }
+}

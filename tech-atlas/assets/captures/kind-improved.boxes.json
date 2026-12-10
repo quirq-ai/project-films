@@ -1,0 +1,55 @@
+{
+ "telegraph": [
+  {
+   "x": 994.7,
+   "y": 330.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  }
+ ],
+ "status": [
+  {
+   "x": 18,
+   "y": 928,
+   "w": 181.5,
+   "h": 20,
+   "text": "3 nodes · 1 hopExpandClear"
+  }
+ ],
+ "active": [
+  {
+   "x": 983.2,
+   "y": 319.2,
+   "w": 150.5,
+   "h": 39.5,
+   "text": "Electric Telegraph NetworksElectric Telegraph Networks · 1830s–1840s CE\\nCoded electrical pulses move messages faster th",
+   "label": "Electric Telegraph Networks, 1830s–1840s CE, Communication"
+  },
+  {
+   "x": 1058.4,
+   "y": 319,
+   "w": 112.7,
+   "h": 26.5,
+   "text": "Telephone NetworksTelephone Networks · 1870s–1880s CE\\nElectrical transducers and switched lines carry voice interactive",
+   "label": "Telephone Networks, 1870s–1880s CE, Communication"
+  },
+  {
+   "x": 1091.9,
+   "y": 327,
+   "w": 120.6,
+   "h": 26.5,
+   "text": "Radio CommunicationRadio Communication · experiments and systems in the 1890s CE\\nModulated electromagnetic waves transm",
+   "label": "Radio Communication, experiments and systems in the 1890s CE, Communication"
+  }
+ ],
+ "rel": [
+  {
+   "x": 378.1,
+   "y": 73,
+   "w": 202.5,
+   "h": 38,
+   "text": "RelationshipAll relationshipsCombined WithEnabledImprovedInspiredReplacedScaled"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="orbit" aria-label="One tilted ring: five globes turning slowly, a drag adding spin that fades within a second">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M518.3,397.1L542.3,397.1M530.3,385.1L530.3,409.1"/>
+<path d="M536.8,382.5L582,280.3M581.4,289.3L582,280.3L575.8,286.8M537.4,373.5L536.8,382.5L543,376"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M863.5,438.6L866.2,445.2L868.5,451.8L870.3,458.5L871.6,465.2L872.3,471.9L872.6,478.6L872.2,485.4L871.4,492.1L869.9,498.7L867.9,505.4L865.2,511.9L862,518.4L858.1,524.9L853.5,531.2L848.4,537.4L842.5,543.4L836,549.4L828.9,555.1L821.1,560.7L812.6,566L803.5,571.1L793.7,576L783.3,580.7L772.3,585L760.6,589.1L748.4,592.9L735.5,596.3L722.1,599.4L708.2,602.1L693.8,604.5L678.9,606.5L663.6,608.1L647.9,609.3L631.8,610.1L615.4,610.4L598.7,610.4L581.9,609.9L564.8,609L547.6,607.7L530.3,605.9L513,603.7L495.7,601.1L478.5,598.1L461.4,594.7L444.5,590.9L427.7,586.8L411.3,582.2L395.2,577.3L379.4,572.1L364,566.6L349.1,560.8L334.7,554.7L320.7,548.3L307.3,541.8L294.5,535L282.3,528L270.6,520.9L259.7,513.6L249.3,506.2L239.7,498.6L230.7,491L222.4,483.4L214.8,475.7L207.9,468L201.7,460.2L196.2,452.5L191.3,444.9L187.1,437.2L183.6,429.7L180.8,422.2L178.6,414.8L177,407.5L176.1,400.4L175.8,393.3L176,386.4L176.9,379.6L178.2,373L180.2,366.6L182.6,360.3L185.5,354.2L188.9,348.3L192.8,342.5L197.2,337L201.9,331.6L207.1,326.4L212.6,321.4L218.6,316.6L224.9,312.1L231.5,307.7L238.4,303.5L245.7,299.5L253.2,295.7L261,292.1L269.1,288.7L277.4,285.6L285.9,282.6L294.7,279.8L303.7,277.2L312.8,274.8L322.2,272.6L331.7,270.6L341.3,268.7L351.1,267.1L361.1,265.7L371.1,264.4L381.3,263.3L391.5,262.4L401.9,261.7L412.3,261.2L422.9,260.8L433.4,260.6L444.1,260.6L454.8,260.8L465.5,261.1L476.3,261.6L487,262.3L497.9,263.2L508.7,264.2L519.5,265.3L530.3,266.7L541.1,268.2L551.9,269.8L562.6,271.6L573.4,273.6L584,275.7L594.7,278L605.3,280.5L615.8,283.1L626.2,285.8L636.6,288.7L646.9,291.8L657.1,295L667.1,298.3L677.1,301.8L687,305.5L696.7,309.3L706.3,313.2L715.7,317.3L725,321.5L734.1,325.9L743.1,330.4L751.8,335L760.4,339.8L768.8,344.7L776.9,349.7L784.8,354.9L792.4,360.2L799.8,365.6L807,371.1L813.8,376.7L820.4,382.5L826.6,388.4L832.5,394.3L838.1,400.4L843.3,406.6L848.1,412.8L852.6,419.1L856.6,425.5L860.3,432L863.5,438.6"/>
+<circle cx="698.9" cy="356.5" r="79.6"/>
+<circle cx="881.6" cy="512.5" r="82.5"/>
+<circle cx="500.7" cy="534.8" r="90.7"/>
+<circle cx="160.2" cy="430.1" r="70.8"/>
+<circle cx="394.8" cy="272.1" r="67.3"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M772.9,327.2L657.8,424.6M775.5,334.9L664.9,428.4M777.3,343.1L672.7,431.6M778.3,352.1L681.4,434.1M778.3,362L691.2,435.7M776.7,373.1L702.4,436M772.6,386.4L716.2,434.1"/>
+<path d="M958.4,482.2L839,583.2M961,489.8L846.1,587M962.9,498L853.9,590.2M964,506.9L862.5,592.8M964.1,516.7L872.1,594.5M962.8,527.6L883,595M959.3,540.3L896.2,593.8M951.1,557.1L914.1,588.4"/>
+<path d="M585,501.5L453.9,612.4M587.6,509.1L460.9,616.3M589.6,517.2L468.6,619.6M590.9,525.9L477,622.3M591.3,535.4L486.3,624.3M590.7,545.8L496.6,625.4M588.5,557.5L508.5,625.1M583.6,571.4L523.1,622.6"/>
+<path d="M226,404L123.6,490.7M228.6,411.7L130.7,494.5M230.3,420.1L138.7,497.6M231,429.3L147.7,499.8M230.3,439.7L158,500.9M227.6,451.9L170.5,500.2M219.8,468.2L187.9,495.3"/>
+<path d="M457.4,247.4L360,329.8M459.9,255L367.2,333.5M461.6,263.5L375.2,336.5M462.1,272.8L384.4,338.6M461.2,283.5L395,339.4M457.6,296.3L408.2,338.1"/>
+<path d="M307.3,585.8Q631.8,694.1 821.1,604.7M811.9,613.9L821.1,604.7L808.1,605.8"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1105,580L1111.7,591.5L1118.3,602.4L1125,612.7L1131.7,622.5L1138.3,631.8L1145,640.5L1151.7,648.9L1158.3,656.8L1165,664.3L1171.7,671.3L1178.3,678.1L1185,684.4L1191.7,690.5L1198.3,696.2L1205,701.6L1211.7,706.8L1218.3,711.6L1225,716.2L1231.7,720.6L1238.3,724.8L1245,728.7L1251.7,732.4L1258.3,735.9L1265,739.3L1271.7,742.5L1278.3,745.5L1285,748.3L1291.7,751L1298.3,753.6L1305,756L1311.7,758.3L1318.3,760.5L1325,762.5L1331.7,764.5L1338.3,766.4L1345,768.1L1351.7,769.8L1358.3,771.4L1365,772.9L1371.7,774.3L1378.3,775.6L1385,776.9L1391.7,778.1L1398.3,779.2L1405,780.3L1411.7,781.4L1418.3,782.3L1425,783.2L1431.7,784.1L1438.3,785L1445,785.7L1451.7,786.5L1458.3,787.2L1465,787.9L1471.7,788.5L1478.3,789.1L1485,789.7L1491.7,790.2L1498.3,790.7L1505,791.2"/>
+<circle cx="1505" cy="791.2" r="6"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="524.3" y="363.1" text-anchor="end" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ORBIT_RADIUS 2.25</text>
+<text x="698.9" y="260.9" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WORK</text>
+<text x="881.6" y="627.1" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PRODUCTS</text>
+<text x="500.7" y="428.1" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SOLUTIONS</text>
+<text x="160.2" y="532.9" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">NOTES</text>
+<text x="394.8" y="188.8" text-anchor="middle" font-size="17" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">VIDEOS</text>
+<text x="631.8" y="722.1" text-anchor="middle" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">autoSpin 0.0016 rad a frame: a turn in about 65 s</text>
+</g>
+<g class="K K-tilt t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100,822L126,822M132,822L136,822M142,822L168,822M174,822L178,822M184,822L210,822M216,822L220,822M226,822L252,822M258,822L262,822M268,822L294,822M300,822L304,822M310,822L336,822M342,822L346,822M352,822L378,822M384,822L388,822M394,822L400,822"/>
+<line x1="100" y1="822" x2="346.8" y2="740.2"/>
+<path d="M230,822A130 130 0 0 0 223.4,781.1"/>
+<g class="K-lbl" stroke="none"><text x="246" y="804" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0.32 RAD</text><text x="430" y="830" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the ring's tilt, with a roll of -0.14</text></g>
+</g>
+<g class="K K-drag t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1083,214L1083,258L1094,248L1102,266L1110,262L1102,245L1116,245Z"/>
+<path d="M1135,236L1333,236M1321.7,240.1L1333,236L1321.7,231.9"/>
+<path d="M1097,290L1097,410M1092.9,398.7L1097,410L1101.1,398.7"/>
+<g class="K-lbl" stroke="none"><text x="1075" y="172" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">A DRAG</text><text x="1345" y="243" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dx</text><text x="1113" y="410" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">dy</text><text x="1155" y="318" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">yawVel = dx × 0.0042</text><text x="1155" y="362" text-anchor="start" font-size="21" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">pitchVel = dy × 0.0018</text><text x="1155" y="404" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">pitch held from -0.25 to 0.3</text></g>
+</g>
+<g class="K K-graph t-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1105" y1="800" x2="1505" y2="800"/>
+<line x1="1105" y1="800" x2="1105" y2="560"/>
+<path d="M1105,800L1105,788.6M1145,800L1145,794M1185,800L1185,794M1225,800L1225,794M1265,800L1265,794M1305,800L1305,788.6M1345,800L1345,794M1385,800L1385,794M1425,800L1425,794M1465,800L1465,794M1505,800L1505,788.6"/>
+<g class="K-lbl" stroke="none"><text x="1075" y="540" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LET GO</text><text x="1105" y="834" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0 S</text><text x="1505" y="834" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1 S</text><text x="1093" y="586" text-anchor="end" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SPIN</text><text x="1225" y="620" text-anchor="start" font-size="25" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">× 0.04 each second</text></g>
+</g>
+<g class="K K-four t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+<g class="K-lbl" stroke="none"><text x="1519" y="777.2" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4%</text></g>
+</g>
+</svg>

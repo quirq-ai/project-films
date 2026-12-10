@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="player" aria-label="The player alone: its options, its messages, and captions off by default">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M30,560L56,560M62,560L66,560M72,560L98,560M104,560L108,560M114,560L140,560M146,560L150,560M156,560L182,560M188,560L192,560M198,560L224,560M230,560L234,560M240,560L266,560M272,560L276,560M282,560L308,560M314,560L318,560M324,560L350,560M356,560L360,560M366,560L392,560M398,560L402,560M408,560L434,560M440,560L444,560M450,560L476,560M482,560L486,560M492,560L518,560M524,560L528,560M534,560L560,560M566,560L570,560M576,560L602,560M608,560L612,560M618,560L644,560M650,560L654,560M660,560L686,560M692,560L696,560M702,560L728,560M734,560L738,560M744,560L770,560M776,560L780,560M786,560L812,560M818,560L822,560M828,560L854,560M860,560L864,560M870,560L896,560M902,560L906,560M912,560L938,560M944,560L948,560M954,560L980,560M986,560L990,560M996,560L1022,560M1028,560L1032,560M1038,560L1064,560M1070,560L1074,560M1080,560L1106,560M1112,560L1116,560M1122,560L1148,560M1154,560L1158,560M1164,560L1190,560M1196,560L1200,560M1206,560L1232,560M1238,560L1242,560M1248,560L1274,560M1280,560L1284,560M1290,560L1316,560M1322,560L1326,560M1332,560L1358,560M1364,560L1368,560M1374,560L1400,560M1406,560L1410,560M1416,560L1442,560M1448,560L1452,560M1458,560L1484,560M1490,560L1494,560M1500,560L1526,560M1532,560L1536,560M1542,560L1568,560"/>
+<path d="M300,350L300,376M300,382L300,386M300,392L300,418M300,424L300,428M300,434L300,460M300,466L300,470M300,476L300,502M300,508L300,512M300,518L300,544M300,550L300,554M300,560L300,586M300,592L300,596M300,602L300,628M300,634L300,638M300,644L300,670M300,676L300,680M300,686L300,712M300,718L300,722M300,728L300,754M300,760L300,764M300,770L300,796M300,802L300,806M300,812L300,820"/>
+<path d="M1270,350L1270,376M1270,382L1270,386M1270,392L1270,418M1270,424L1270,428M1270,434L1270,460M1270,466L1270,470M1270,476L1270,502M1270,508L1270,512M1270,518L1270,544M1270,550L1270,554M1270,560L1270,586M1270,592L1270,596M1270,602L1270,628M1270,634L1270,638M1270,644L1270,670M1270,676L1270,680M1270,686L1270,700"/>
+<path d="M570,820L570,810.5M590,820L590,815M610,820L610,815M630,820L630,815M650,820L650,815M670,820L670,810.5M690,820L690,815M710,820L710,815M730,820L730,815M750,820L750,815M770,820L770,810.5M790,820L790,815M810,820L810,815M830,820L830,815M850,820L850,815M870,820L870,810.5M890,820L890,815M910,820L910,815M930,820L930,815M950,820L950,815M970,820L970,810.5M990,820L990,815"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="40" y="380" width="520" height="390" rx="12"/>
+<line x1="40" y1="414" x2="560" y2="414"/>
+<rect x="80" y="486" width="440" height="247.5" rx="6"/>
+<rect x="1010" y="380" width="540" height="303.8" rx="8"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M210,202L1390.8,202"/>
+<path d="M210,202L210,209.6M224.4,202L224.4,206M238.8,202L238.8,206M253.2,202L253.2,206M267.6,202L267.6,206M282,202L282,209.6M296.4,202L296.4,206M310.8,202L310.8,206M325.2,202L325.2,206M339.6,202L339.6,206M354,202L354,209.6M368.4,202L368.4,206M382.8,202L382.8,206M397.2,202L397.2,206M411.6,202L411.6,206M426,202L426,209.6M440.4,202L440.4,206M454.8,202L454.8,206M469.2,202L469.2,206M483.6,202L483.6,206M498,202L498,209.6M512.4,202L512.4,206M526.8,202L526.8,206M541.2,202L541.2,206M555.6,202L555.6,206M570,202L570,209.6M584.4,202L584.4,206M598.8,202L598.8,206M613.2,202L613.2,206M627.6,202L627.6,206M642,202L642,209.6M656.4,202L656.4,206M670.8,202L670.8,206M685.2,202L685.2,206M699.6,202L699.6,206M714,202L714,209.6M728.4,202L728.4,206M742.8,202L742.8,206M757.2,202L757.2,206M771.6,202L771.6,206M786,202L786,209.6M800.4,202L800.4,206M814.8,202L814.8,206M829.2,202L829.2,206M843.6,202L843.6,206M858,202L858,209.6M872.4,202L872.4,206M886.8,202L886.8,206M901.2,202L901.2,206M915.6,202L915.6,206M930,202L930,209.6M944.4,202L944.4,206M958.8,202L958.8,206M973.2,202L973.2,206M987.6,202L987.6,206M1002,202L1002,209.6M1016.4,202L1016.4,206M1030.8,202L1030.8,206M1045.2,202L1045.2,206M1059.6,202L1059.6,206M1074,202L1074,209.6M1088.4,202L1088.4,206M1102.8,202L1102.8,206M1117.2,202L1117.2,206M1131.6,202L1131.6,206M1146,202L1146,209.6M1160.4,202L1160.4,206M1174.8,202L1174.8,206M1189.2,202L1189.2,206M1203.6,202L1203.6,206M1218,202L1218,209.6M1232.4,202L1232.4,206M1246.8,202L1246.8,206M1261.2,202L1261.2,206M1275.6,202L1275.6,206M1290,202L1290,209.6M1304.4,202L1304.4,206M1318.8,202L1318.8,206M1333.2,202L1333.2,206M1347.6,202L1347.6,206M1362,202L1362,209.6M1376.4,202L1376.4,206M1390.8,202L1390.8,206"/>
+<circle cx="60" cy="397" r="4.2"/>
+<circle cx="76" cy="397" r="4.2"/>
+<circle cx="92" cy="397" r="4.2"/>
+<rect x="116" y="389" width="300" height="16" rx="8"/>
+<path d="M80,446L370.6,446M80,464L233.5,464"/>
+<path d="M86,502.5L99.5,492M86,520.3L122.2,492M86,538L144.9,492M86,555.8L167.7,492M86,573.6L190.4,492M86,591.3L213.2,492M86,609.1L235.9,492M86,626.9L258.6,492M86,644.6L281.4,492M86,662.4L304.1,492M86,680.2L326.9,492M86,697.9L349.6,492M86,715.7L372.3,492M93.6,727.5L395.1,492M116.4,727.5L417.8,492M139.1,727.5L440.6,492M161.9,727.5L463.3,492M184.6,727.5L486,492M207.3,727.5L508.8,492M230.1,727.5L514,505.7M252.8,727.5L514,523.4M275.6,727.5L514,541.2M298.3,727.5L514,559M321,727.5L514,576.7M343.8,727.5L514,594.5M366.5,727.5L514,612.3M389.3,727.5L514,630M412,727.5L514,647.8M434.7,727.5L514,665.6M457.5,727.5L514,683.3M480.2,727.5L514,701.1M503,727.5L514,718.9"/>
+<circle cx="300" cy="609.8" r="26"/>
+<path d="M292,596.8L314,609.8L292,622.8Z"/>
+<rect x="1026" y="394" width="26" height="26" rx="6"/>
+<path d="M1064,407L1240,407"/>
+<circle cx="1280" cy="530" r="38"/>
+<path d="M1269,512L1299,530L1269,548Z"/>
+<path d="M1160,642L1402,642"/>
+<path d="M1206,656L1356,656"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="210" y="232" text-anchor="start" font-size="24" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tube.quirq.dev/embed/&lt;id&gt;?autoplay=1&amp;muted=1&amp;loop=1&amp;start=90&amp;captions=1&amp;controls=0</text>
+<text x="210" y="192" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">OPTIONS, READ FROM THE ADDRESS</text>
+<text x="40" y="362" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANY PAGE</text>
+<text x="300" y="759.5" text-anchor="middle" font-size="15" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&lt;iframe src="…/embed/&lt;id&gt;"&gt;</text>
+<text x="40" y="802" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ANY SITE MAY FRAME IT</text>
+<text x="1534" y="412" text-anchor="end" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">QTUBE</text>
+<text x="1010" y="362" text-anchor="start" font-size="18" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE PLAYER · /embed/&lt;id&gt;</text>
+</g>
+<g class="K K-opt t-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M586.4,244L726.4,244"/>
+<path d="M656.4,248L656.4,272"/>
+<circle cx="656.4" cy="272" r="2.6"/>
+<path d="M744.8,244L841.6,244"/>
+<path d="M793.2,248L793.2,306"/>
+<circle cx="793.2" cy="306" r="2.6"/>
+<path d="M860,244L942.4,244"/>
+<path d="M901.2,248L901.2,272"/>
+<circle cx="901.2" cy="272" r="2.6"/>
+<path d="M960.8,244L1072,244"/>
+<path d="M1016.4,248L1016.4,306"/>
+<circle cx="1016.4" cy="306" r="2.6"/>
+<path d="M1090.4,244L1230.4,244"/>
+<path d="M1160.4,248L1160.4,272"/>
+<circle cx="1160.4" cy="272" r="2.6"/>
+<path d="M1248.8,244L1388.8,244"/>
+<path d="M1318.8,248L1318.8,306"/>
+<circle cx="1318.8" cy="306" r="2.6"/>
+<g class="K-lbl" stroke="none"><text x="656.4" y="296" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">plays at once, muted</text><text x="793.2" y="330" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">starts muted</text><text x="901.2" y="296" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">plays again</text><text x="1016.4" y="330" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">from 1:30, or t=1m30s</text><text x="1160.4" y="296" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">captions on</text><text x="1318.8" y="330" text-anchor="middle" font-size="21" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a click plays and pauses</text></g>
+</g>
+<g class="K K-send t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M574,440L996,440M982.8,444.8L996,440L982.8,435.2"/>
+<g class="K-lbl" stroke="none"><text x="584" y="424" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE PAGE SENDS</text><text x="584" y="474" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{ quirqtube: 'play' }</text><text x="584" y="501" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">'pause'   'mute'   'unmute'</text><text x="584" y="528" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">{ quirqtube: 'seek', time: 42 }</text></g>
+</g>
+<g class="K K-hear t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M996,590L574,590M587.2,585.2L574,590L587.2,594.8"/>
+<g class="K-lbl" stroke="none"><text x="986" y="574" text-anchor="end" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE PLAYER ANSWERS</text><text x="986" y="624" text-anchor="end" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">'ready'   'play'   'pause'   'ended'</text><text x="986" y="651" text-anchor="end" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">each with id, time, duration</text></g>
+</g>
+<g class="K K-cap t-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1142" y="626" width="278" height="46" rx="12"/>
+<path d="M1281,672L1281,748"/>
+<circle cx="1281" cy="748" r="3"/>
+<g class="K-lbl" stroke="none"><text x="1281" y="782" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">every film already shows each spoken line</text><text x="1281" y="818" text-anchor="middle" font-size="14" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SO CAPTIONS START OFF · captions=1 TURNS THEM ON</text></g>
+</g>
+</svg>

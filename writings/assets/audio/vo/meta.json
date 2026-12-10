@@ -1,0 +1,1067 @@
+{
+  "10": {
+    "text": "Figures are hand-made HTML and SVG, in one frame: a label, a status pill, a caption that states the takeaway.",
+    "said": "Figures are hand-made HTML and SVG, in one frame: a label, a status pill, a caption that states the takeaway.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 9.76,
+    "words": [
+      {
+        "text": "Figures",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "are",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "hand-made",
+        "start": 0.72,
+        "end": 1.44
+      },
+      {
+        "text": "HTML",
+        "start": 1.44,
+        "end": 2.48
+      },
+      {
+        "text": "and",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "SVG,",
+        "start": 2.72,
+        "end": 3.6
+      },
+      {
+        "text": "in",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "one",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "frame:",
+        "start": 4.24,
+        "end": 5.2
+      },
+      {
+        "text": "a",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "label,",
+        "start": 5.44,
+        "end": 6.16
+      },
+      {
+        "text": "a",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "status",
+        "start": 6.4,
+        "end": 6.88
+      },
+      {
+        "text": "pill,",
+        "start": 6.88,
+        "end": 7.52
+      },
+      {
+        "text": "a",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "caption",
+        "start": 7.68,
+        "end": 8.24
+      },
+      {
+        "text": "that",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "states",
+        "start": 8.4,
+        "end": 8.8
+      },
+      {
+        "text": "the",
+        "start": 8.8,
+        "end": 8.88
+      },
+      {
+        "text": "takeaway.",
+        "start": 8.88,
+        "end": 9.6
+      }
+    ],
+    "heard": "Figures are handmade HTML and SVG in one frame. A label, a status pill, a caption that states the takeaway."
+  },
+  "11": {
+    "text": "The index is one fetch of posts.json; search loads a word list per piece, only on first use.",
+    "said": "The index is one fetch of posts dot jason; search loads a word list per piece, only on first use.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.443,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "index",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "one",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "fetch",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "of",
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "text": "posts.json;",
+        "start": 1.76,
+        "end": 3.52
+      },
+      {
+        "text": "search",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "loads",
+        "start": 4,
+        "end": 4.4
+      },
+      {
+        "text": "a",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "word",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "list",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "per",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "piece,",
+        "start": 5.36,
+        "end": 6
+      },
+      {
+        "text": "only",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "on",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "first",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "use.",
+        "start": 6.88,
+        "end": 7.2
+      }
+    ],
+    "heard": "The index is one fetch of posts.json. Search loads a word list per piece, only on first use."
+  },
+  "12": {
+    "text": "Status is plain markup: pills on figures, badges on paragraphs, a footnote on what was not verified.",
+    "said": "Status is plain markup: pills on figures, badges on paragraphs, a footnote on what was not verified.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 7.701,
+    "words": [
+      {
+        "text": "Status",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "plain",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "markup:",
+        "start": 1.12,
+        "end": 2.08
+      },
+      {
+        "text": "pills",
+        "start": 2.08,
+        "end": 2.64
+      },
+      {
+        "text": "on",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "figures,",
+        "start": 2.88,
+        "end": 3.6
+      },
+      {
+        "text": "badges",
+        "start": 3.6,
+        "end": 4.24
+      },
+      {
+        "text": "on",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "paragraphs,",
+        "start": 4.4,
+        "end": 5.44
+      },
+      {
+        "text": "a",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "footnote",
+        "start": 5.6,
+        "end": 6.16
+      },
+      {
+        "text": "on",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "what",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "was",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "not",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "verified.",
+        "start": 6.88,
+        "end": 7.52
+      }
+    ],
+    "heard": "Status is plain markup, pills on figures, badges on paragraphs, a footnote on what was not verified."
+  },
+  "13": {
+    "text": "Any static host will do: Vercel is told to build nothing, and the live copy runs on Caddy.",
+    "said": "Any static host will do: Versell is told to build nothing, and the live copy runs on Caddy.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 6.674,
+    "words": [
+      {
+        "text": "Any",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "static",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "host",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "will",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "do:",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "Vercel",
+        "start": 2,
+        "end": 2.88
+      },
+      {
+        "text": "is",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "told",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "to",
+        "start": 3.28,
+        "end": 3.36
+      },
+      {
+        "text": "build",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "nothing,",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "and",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "the",
+        "start": 4.48,
+        "end": 4.56
+      },
+      {
+        "text": "live",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "copy",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "runs",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "on",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "Caddy.",
+        "start": 5.92,
+        "end": 6.56
+      }
+    ],
+    "heard": "Any static host will do. Vercell is told to build nothing, and the live copy runs on Caddy."
+  },
+  "14": {
+    "text": "Drawn by hand, honest about what it knows. This is Writings.",
+    "said": "Drawn by hand, honest about what it knows. This is Writings.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 4.412,
+    "words": [
+      {
+        "text": "Drawn",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "by",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "hand,",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "honest",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "about",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "what",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "it",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "knows.",
+        "start": 2.4,
+        "end": 3.12
+      },
+      {
+        "text": "This",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "is",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "Writings.",
+        "start": 3.52,
+        "end": 4.16
+      }
+    ],
+    "heard": "Drawn by hand, honest about what it knows. This is writings."
+  },
+  "01": {
+    "text": "This figure is drawn by hand, and says how far to trust it.",
+    "said": "This figure is drawn by hand, and says how far to trust it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 3.989,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "figure",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "drawn",
+        "start": 0.88,
+        "end": 1.44
+      },
+      {
+        "text": "by",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "hand,",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "and",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "says",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "how",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "far",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "to",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "trust",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "it.",
+        "start": 3.68,
+        "end": 3.92
+      }
+    ],
+    "heard": "This figure is drawn by hand, and says how far to trust it."
+  },
+  "02": {
+    "text": "This is Writings: research on agentic systems, one self-contained page each.",
+    "said": "This is Writings: research on ajenntick systems, one self-contained page each.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 5.886,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "Writings:",
+        "start": 0.48,
+        "end": 1.44
+      },
+      {
+        "text": "research",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "on",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "agentic",
+        "start": 2.08,
+        "end": 3.04
+      },
+      {
+        "text": "systems,",
+        "start": 3.04,
+        "end": 3.68
+      },
+      {
+        "text": "one",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "self-contained",
+        "start": 4,
+        "end": 5.04
+      },
+      {
+        "text": "page",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "each.",
+        "start": 5.36,
+        "end": 5.76
+      }
+    ],
+    "heard": "This is writings. Research on agentic systems, one self contained page each."
+  },
+  "04": {
+    "text": "On the tenth of December, the index lists eighty-three pieces, searchable in full text, newest first.",
+    "said": "On the tenth of December, the index lists eighty-three pieces, searchable in full text, newest first.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 6.889,
+    "words": [
+      {
+        "text": "On",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "the",
+        "start": 0.16,
+        "end": 0.24
+      },
+      {
+        "text": "tenth",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "of",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "December,",
+        "start": 0.72,
+        "end": 1.36
+      },
+      {
+        "text": "the",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "index",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "lists",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "eighty-three",
+        "start": 2.48,
+        "end": 3.12
+      },
+      {
+        "text": "pieces,",
+        "start": 3.12,
+        "end": 4
+      },
+      {
+        "text": "searchable",
+        "start": 4,
+        "end": 4.64
+      },
+      {
+        "text": "in",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "full",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "text,",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "newest",
+        "start": 5.76,
+        "end": 6.32
+      },
+      {
+        "text": "first.",
+        "start": 6.32,
+        "end": 6.8
+      }
+    ],
+    "heard": "On the tenth of december, the index lists eighty three pieces, searchable in full text newest first."
+  },
+  "05": {
+    "text": "The whitepaper proposes the quirq: an owner's budget, times the weighted share of checks that pass.",
+    "said": "The whitepaper proposes the kwirk: an owner's budget, times the weighted share of checks that pass.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.493,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "whitepaper",
+        "start": 0.16,
+        "end": 0.8
+      },
+      {
+        "text": "proposes",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "quirq:",
+        "start": 1.44,
+        "end": 2.32
+      },
+      {
+        "text": "an",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "owner's",
+        "start": 2.56,
+        "end": 3.12
+      },
+      {
+        "text": "budget,",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "times",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "weighted",
+        "start": 4.24,
+        "end": 4.8
+      },
+      {
+        "text": "share",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "of",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "checks",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "that",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "pass.",
+        "start": 5.92,
+        "end": 6.48
+      }
+    ],
+    "heard": "The white paper proposes the quirk, an owner's budget times the weighted share of checks that pass."
+  },
+  "06": {
+    "text": "Teardowns take real tools apart: pick a Codex operation to see what changes and what stays.",
+    "said": "Teardowns take real tools apart: pick a Codex operation to see what changes and what stays.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.966,
+    "words": [
+      {
+        "text": "Teardowns",
+        "start": 0,
+        "end": 0.96
+      },
+      {
+        "text": "take",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "real",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "tools",
+        "start": 1.6,
+        "end": 2.16
+      },
+      {
+        "text": "apart:",
+        "start": 2.16,
+        "end": 3.04
+      },
+      {
+        "text": "pick",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "a",
+        "start": 3.36,
+        "end": 3.44
+      },
+      {
+        "text": "Codex",
+        "start": 3.44,
+        "end": 4.16
+      },
+      {
+        "text": "operation",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "to",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "see",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "what",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "changes",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "and",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "what",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "stays.",
+        "start": 6.24,
+        "end": 6.8
+      }
+    ],
+    "heard": "Tear downs take real tools apart. Pick a codex operation to see what changes and what stays."
+  },
+  "07": {
+    "text": "And every claim says how it is known: derived, illustrative, documented, or still open.",
+    "said": "And every claim says how it is known: derived, illustrative, documented, or still open.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 6.441,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "every",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "claim",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "says",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "how",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "it",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "is",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "known:",
+        "start": 1.68,
+        "end": 2.48
+      },
+      {
+        "text": "derived,",
+        "start": 2.48,
+        "end": 3.44
+      },
+      {
+        "text": "illustrative,",
+        "start": 3.44,
+        "end": 4.48
+      },
+      {
+        "text": "documented,",
+        "start": 4.48,
+        "end": 5.28
+      },
+      {
+        "text": "or",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "still",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "open.",
+        "start": 5.76,
+        "end": 6.32
+      }
+    ],
+    "heard": "And every claim says how it is known. Derived, illustrative, documented, or still open."
+  },
+  "09": {
+    "text": "By rule, a post is one HTML file: style and script inline, no web fonts, no libraries, no build.",
+    "said": "By rule, a post is one HTML file: style and script inline, no web fonts, no libraries, no build.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.752,
+    "words": [
+      {
+        "text": "By",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "rule,",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "a",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "post",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "is",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "one",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "HTML",
+        "start": 1.68,
+        "end": 2.72
+      },
+      {
+        "text": "file:",
+        "start": 2.72,
+        "end": 3.6
+      },
+      {
+        "text": "style",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "and",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "script",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "inline,",
+        "start": 4.8,
+        "end": 5.68
+      },
+      {
+        "text": "no",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "web",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "fonts,",
+        "start": 6.32,
+        "end": 6.96
+      },
+      {
+        "text": "no",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "libraries,",
+        "start": 7.2,
+        "end": 8
+      },
+      {
+        "text": "no",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "build.",
+        "start": 8.16,
+        "end": 8.64
+      }
+    ],
+    "heard": "By rule, a post is one HTML file. Style and script inline, no web fonts, no libraries, no build."
+  }
+}

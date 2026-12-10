@@ -1,0 +1,55 @@
+{
+ "telegraph": [
+  {
+   "x": 994.7,
+   "y": 330.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  }
+ ],
+ "status": [
+  {
+   "x": 18,
+   "y": 928,
+   "w": 181.5,
+   "h": 20,
+   "text": "3 nodes · 1 hopExpandClear"
+  }
+ ],
+ "active": [
+  {
+   "x": 908.5,
+   "y": 540,
+   "w": 127.9,
+   "h": 26.5,
+   "text": "Precision Machine ToolsPrecision Machine Tools · late 18th–early 19th century CE\\nBoring mills, lathes, planers, gauges,",
+   "label": "Precision Machine Tools, late 18th–early 19th century CE, Industry & Production"
+  },
+  {
+   "x": 924.3,
+   "y": 422.5,
+   "w": 143.2,
+   "h": 26.5,
+   "text": "Continuous Electric BatteryContinuous Electric Battery · 1800 CE\\nStacked electrochemical cells provide a controllable c",
+   "label": "Continuous Electric Battery, 1800 CE, Energy"
+  },
+  {
+   "x": 982.6,
+   "y": 318.6,
+   "w": 151.1,
+   "h": 40.6,
+   "text": "Electric Telegraph NetworksElectric Telegraph Networks · 1830s–1840s CE\\nCoded electrical pulses move messages faster th",
+   "label": "Electric Telegraph Networks, 1830s–1840s CE, Communication"
+  }
+ ],
+ "rel": [
+  {
+   "x": 378.1,
+   "y": 73,
+   "w": 202.5,
+   "h": 38,
+   "text": "RelationshipAll relationshipsCombined WithEnabledImprovedInspiredReplacedScaled"
+  }
+ ]
+}

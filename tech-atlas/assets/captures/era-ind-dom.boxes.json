@@ -1,0 +1,113 @@
+{
+ "pop": [
+  {
+   "x": 18,
+   "y": 120,
+   "w": 290,
+   "h": 493,
+   "text": "Show domainsAll visibleFood & Agriculture8Biology & Biotechnology6Communication14Computing & AI24Energy12Climate & Envir"
+  }
+ ],
+ "opts": [
+  {
+   "x": 27,
+   "y": 162,
+   "w": 272,
+   "h": 34,
+   "text": "Food & Agriculture8"
+  },
+  {
+   "x": 27,
+   "y": 196,
+   "w": 272,
+   "h": 34,
+   "text": "Biology & Biotechnology6"
+  },
+  {
+   "x": 27,
+   "y": 230,
+   "w": 272,
+   "h": 34,
+   "text": "Communication14"
+  },
+  {
+   "x": 27,
+   "y": 264,
+   "w": 272,
+   "h": 34,
+   "text": "Computing & AI24"
+  },
+  {
+   "x": 27,
+   "y": 298,
+   "w": 272,
+   "h": 34,
+   "text": "Energy12"
+  },
+  {
+   "x": 27,
+   "y": 332,
+   "w": 272,
+   "h": 34,
+   "text": "Climate & Environment2"
+  },
+  {
+   "x": 27,
+   "y": 366,
+   "w": 272,
+   "h": 34,
+   "text": "Industry & Production6"
+  },
+  {
+   "x": 27,
+   "y": 400,
+   "w": 272,
+   "h": 34,
+   "text": "Knowledge & Media21"
+  },
+  {
+   "x": 27,
+   "y": 434,
+   "w": 272,
+   "h": 34,
+   "text": "Cities & Infrastructure7"
+  },
+  {
+   "x": 27,
+   "y": 468,
+   "w": 272,
+   "h": 34,
+   "text": "Materials & Making18"
+  },
+  {
+   "x": 27,
+   "y": 502,
+   "w": 272,
+   "h": 34,
+   "text": "Medicine & Public Health15"
+  },
+  {
+   "x": 27,
+   "y": 536,
+   "w": 272,
+   "h": 34,
+   "text": "Space4"
+  },
+  {
+   "x": 27,
+   "y": 570,
+   "w": 272,
+   "h": 34,
+   "text": "Transport & Navigation13"
+  }
+ ],
+ "summary": [
+  {
+   "x": 18,
+   "y": 73,
+   "w": 114.4,
+   "h": 38,
+   "text": "Domains"
+  }
+ ]
+}

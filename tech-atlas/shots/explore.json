@@ -1,0 +1,22 @@
+[
+  {"wait": 2500},
+  {"shot": "x-home"},
+  {"select": ["select[aria-label='Filter by era']", "industrial"]},
+  {"wait": 900},
+  {"shot": "x-era-industrial"},
+  {"click": "details.filter-menu > summary"},
+  {"wait": 600},
+  {"shot": "x-domains-open"},
+  {"click": "details.filter-menu > summary"},
+  {"select": ["select[aria-label='Filter by era']", "all"]},
+  {"wait": 700},
+  {"click": "g.graph-node[aria-label^='Electric Telegraph']"},
+  {"wait": 1200},
+  {"shot": "x-tele-click"},
+  {"dblclick": "g.graph-node[aria-label^='Electric Telegraph']"},
+  {"wait": 1200},
+  {"shot": "x-tele-dbl"},
+  {"click": "[data-testid='view-timeline']"},
+  {"wait": 1500},
+  {"shot": "x-timeline"}
+]

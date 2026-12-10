@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="molecule" aria-label="A folder is a molecule, a file is an atom: rings, bonds and colour by kind">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<path d="M88,500L114,500M120,500L124,500M130,500L156,500M162,500L166,500M172,500L198,500M204,500L208,500M214,500L240,500M246,500L250,500M256,500L282,500M288,500L292,500M298,500L324,500M330,500L334,500M340,500L366,500M372,500L376,500M382,500L408,500M414,500L418,500M424,500L450,500M456,500L460,500M466,500L492,500M498,500L502,500M508,500L534,500M540,500L544,500M550,500L576,500M582,500L586,500M592,500L618,500M624,500L628,500M634,500L660,500M666,500L670,500M676,500L702,500M708,500L712,500M718,500L732,500"/>
+<path d="M410,178L410,204M410,210L410,214M410,220L410,246M410,252L410,256M410,262L410,288M410,294L410,298M410,304L410,330M410,336L410,340M410,346L410,372M410,378L410,382M410,388L410,414M410,420L410,424M410,430L410,456M410,462L410,466M410,472L410,498M410,504L410,508M410,514L410,540M410,546L410,550M410,556L410,582M410,588L410,592M410,598L410,624M410,630L410,634M410,640L410,666M410,672L410,676M410,682L410,708M410,714L410,718M410,724L410,750M410,756L410,760M410,766L410,792M410,798L410,802M410,808L410,822"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="410" cy="500" r="292"/>
+<circle cx="410" cy="500" r="5"/>
+<path d="M96,117.5L96,158L160,158L160,117.5L122,117.5L116.5,112L104,112Q96,112 96,120Z"/>
+<path d="M170,136Q260,120 248,228M245.2,216.3L248,228L253.3,217.3"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M702,500L714,500"/>
+<path d="M699.5,538.1L705.5,538.9"/>
+<path d="M692.1,575.6L697.8,577.1"/>
+<path d="M679.8,611.7L685.3,614"/>
+<path d="M662.9,646L673.3,652"/>
+<path d="M641.7,677.8L646.4,681.4"/>
+<path d="M616.5,706.5L620.7,710.7"/>
+<path d="M587.8,731.7L591.4,736.4"/>
+<path d="M556,752.9L562,763.3"/>
+<path d="M521.7,769.8L524,775.3"/>
+<path d="M485.6,782.1L487.1,787.8"/>
+<path d="M448.1,789.5L448.9,795.5"/>
+<path d="M410,792L410,804"/>
+<path d="M371.9,789.5L371.1,795.5"/>
+<path d="M334.4,782.1L332.9,787.8"/>
+<path d="M298.3,769.8L296,775.3"/>
+<path d="M264,752.9L258,763.3"/>
+<path d="M232.2,731.7L228.6,736.4"/>
+<path d="M203.5,706.5L199.3,710.7"/>
+<path d="M178.3,677.8L173.6,681.4"/>
+<path d="M157.1,646L146.7,652"/>
+<path d="M140.2,611.7L134.7,614"/>
+<path d="M127.9,575.6L122.2,577.1"/>
+<path d="M120.5,538.1L114.5,538.9"/>
+<path d="M118,500L106,500"/>
+<path d="M120.5,461.9L114.5,461.1"/>
+<path d="M127.9,424.4L122.2,422.9"/>
+<path d="M140.2,388.3L134.7,386"/>
+<path d="M157.1,354L146.7,348"/>
+<path d="M178.3,322.2L173.6,318.6"/>
+<path d="M203.5,293.5L199.3,289.3"/>
+<path d="M232.2,268.3L228.6,263.6"/>
+<path d="M264,247.1L258,236.7"/>
+<path d="M298.3,230.2L296,224.7"/>
+<path d="M334.4,217.9L332.9,212.2"/>
+<path d="M371.9,210.5L371.1,204.5"/>
+<path d="M410,208L410,196"/>
+<path d="M448.1,210.5L448.9,204.5"/>
+<path d="M485.6,217.9L487.1,212.2"/>
+<path d="M521.7,230.2L524,224.7"/>
+<path d="M556,247.1L562,236.7"/>
+<path d="M587.8,268.3L591.4,263.6"/>
+<path d="M616.5,293.5L620.7,289.3"/>
+<path d="M641.7,322.2L646.4,318.6"/>
+<path d="M662.9,354L673.3,348"/>
+<path d="M679.8,388.3L685.3,386"/>
+<path d="M692.1,424.4L697.8,422.9"/>
+<path d="M699.5,461.9L705.5,461.1"/>
+<line x1="106" y1="140" x2="150" y2="140"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="96" y="192" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a folder</text>
+<text x="636.2" y="277.8" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">its cage, sized to fit</text>
+</g>
+<g class="K K-rings t-con" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="410" cy="500" r="100"/>
+<circle cx="410" cy="500" r="188"/>
+<circle cx="410" cy="500" r="262"/>
+<g class="K-lbl" stroke="none"></g>
+</g>
+<g class="K K-atoms t-main" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="506.7" cy="474.7" r="28"/>
+<circle cx="468.6" cy="581" r="26"/>
+<circle cx="359.6" cy="586.4" r="25"/>
+<circle cx="312.5" cy="477.7" r="24"/>
+<circle cx="448" cy="315.9" r="22"/>
+<circle cx="552.5" cy="377.3" r="21"/>
+<circle cx="597.9" cy="504.5" r="20"/>
+<circle cx="552.1" cy="623.1" r="20"/>
+<circle cx="431.9" cy="686.7" r="19"/>
+<circle cx="301.6" cy="653.6" r="18"/>
+<circle cx="234.6" cy="567.6" r="17"/>
+<circle cx="237.9" cy="424.3" r="17"/>
+<circle cx="328.8" cy="330.5" r="16"/>
+<circle cx="511.1" cy="258.3" r="14"/>
+<circle cx="610.6" cy="331.5" r="14"/>
+<circle cx="664.2" cy="436.5" r="13"/>
+<circle cx="668.8" cy="541" r="13"/>
+<circle cx="624.4" cy="650.6" r="12"/>
+<circle cx="538.7" cy="728.2" r="12"/>
+<circle cx="424.3" cy="761.6" r="12"/>
+<circle cx="295.2" cy="735.5" r="11"/>
+<circle cx="211.9" cy="671.5" r="11"/>
+<circle cx="158.1" cy="572" r="10"/>
+<circle cx="152" cy="454.6" r="10"/>
+<circle cx="196.5" cy="348.2" r="10"/>
+<circle cx="290.2" cy="267" r="9"/>
+<circle cx="404.5" cy="238.1" r="9"/>
+<circle cx="406" cy="400.1" r="34"/>
+<circle cx="406" cy="383.1" r="7"/>
+<circle cx="422.2" cy="394.8" r="6.5"/>
+<circle cx="416" cy="413.8" r="6"/>
+<circle cx="396" cy="413.8" r="5.5"/>
+<circle cx="389.8" cy="394.8" r="5"/>
+<g class="K-lbl" stroke="none"><text x="410" y="458" text-anchor="middle" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">subfolder</text></g>
+</g>
+<g class="K K-atom t-main" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1000" cy="210" r="54"/>
+<ellipse cx="1000" cy="210" rx="54" ry="20"/>
+<circle cx="1000" cy="210" r="9"/>
+<path d="M951.6,186L984.7,158.2M946.6,201.9L1001.3,156M946.2,214.1L1013.4,157.7M947.9,224.3L1023.1,161.2M951.3,233.3L1031.4,166.1M955.9,241.1L1038.3,172M961.7,248L1044.1,178.9M968.6,253.9L1048.7,186.7M976.9,258.8L1052.1,195.7M986.6,262.3L1053.8,205.9M998.7,264L1053.4,218.1M1015.3,261.8L1048.4,234"/>
+<g class="K-lbl" stroke="none"><text x="930" y="112" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">AN ATOM IS A FILE</text><text x="1080" y="202" text-anchor="start" font-size="20" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">r = 0.9 + 0.24 · log10(1 + bytes)</text><text x="1080" y="230" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">from 0.9 to 2.7 · bodies.js:13</text></g>
+</g>
+<g class="K K-largest t-acc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M410,500L161.1,660.1M168.3,650.6L161.1,660.1L172.8,657.5"/>
+<path d="M321,546.5L330.8,561.7"/>
+<path d="M247,594.1L256.8,609.3"/>
+<path d="M184.8,634.2L194.5,649.3"/>
+<g class="K-lbl" stroke="none"><text x="314" y="542.6" text-anchor="middle" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text><text x="263.8" y="627.2" text-anchor="middle" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text><text x="177.8" y="630.2" text-anchor="middle" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text><text x="60" y="812" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">largest first, ring by ring</text><text x="60" y="838" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">bodies.js:115 · :133</text></g>
+</g>
+<g class="K K-bonds t-det" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M571.3,362.5L597.3,342"/>
+<path d="M318.9,314.2L296.4,277.3"/>
+<path d="M429.7,708.6L425.8,746.7"/>
+<path d="M214.6,568.8L171.1,571.3"/>
+<path d="M573.6,631.3L610.4,645.2"/>
+<path d="M618.4,515L654.6,533.6"/>
+<path d="M300,674.6L296.3,721.6"/>
+<path d="M466.5,299L498.6,269.8"/>
+<path d="M228.4,406.7L202.7,359.6"/>
+<path d="M341.3,607.6L315.3,637.7"/>
+<path d="M435.8,294.1L410.4,248.5"/>
+<path d="M219.1,430.9L164.2,450.3"/>
+<path d="M281,657.7L225.6,668.7"/>
+<path d="M290.6,461.9L254.2,435.9"/>
+<path d="M494.5,594.1L531.5,612.8"/>
+<path d="M614,488L653,447.9"/>
+<path d="M536.2,484.3L576.1,497.4"/>
+<path d="M664.9,452.4L668.1,525"/>
+<path d="M284.1,727L223,680"/>
+<path d="M549.2,645.9L540.6,713.3"/>
+<path d="M230.3,587.2L214.9,657.8"/>
+<path d="M519.9,446.6L542.3,399"/>
+<path d="M494.4,255.1L416.3,240.3"/>
+<path d="M439.6,582.4L387.6,585"/>
+<path d="M459.1,608.4L439.1,665.9"/>
+<path d="M452.4,694.7L524.7,722.8"/>
+<path d="M157,442.6L191.4,360.2"/>
+<path d="M613.3,660.6L549.8,718.1"/>
+<path d="M157.4,559L152.6,467.6"/>
+<path d="M618.3,346.6L656.9,422.2"/>
+<path d="M301.8,264.1L392.9,241"/>
+<path d="M662.8,555.8L630,636.7"/>
+<path d="M348.5,560.7L323.3,502.4"/>
+<path d="M294.9,498.1L247.7,552.5"/>
+<path d="M423.2,318.9L347.6,328.1"/>
+<path d="M524.8,268.4L596.9,321.4"/>
+<path d="M206.3,339.7L281.1,274.9"/>
+<path d="M409.6,758.6L308.9,738.3"/>
+<g class="K-lbl" stroke="none"><text x="651.8" y="691" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">up to 3 bonds per atom,</text><text x="651.8" y="713" text-anchor="start" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">to its nearest siblings</text></g>
+</g>
+<g class="K K-kind t-main" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="948" cy="372" r="14"/>
+<circle cx="948" cy="422" r="14"/>
+<circle cx="948" cy="472" r="14"/>
+<circle cx="948" cy="522" r="14"/>
+<circle cx="948" cy="572" r="14"/>
+<circle cx="948" cy="622" r="14"/>
+<circle cx="948" cy="672" r="14"/>
+<circle cx="948" cy="806" r="14"/>
+<circle cx="1030" cy="806" r="14"/>
+<path d="M970,806L1008,806M999.5,809.1L1008,806L999.5,802.9"/>
+<g class="K-lbl" stroke="none"><text x="930" y="330" text-anchor="start" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ITS COLOUR IS ITS KIND</text><circle class="sw" cx="948" cy="372" r="12.5" fill="#68e4ef"/><text x="980" y="378" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">source</text><text x="1120" y="378" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">js ts py rs go css sh</text><circle class="sw" cx="948" cy="422" r="12.5" fill="#ffad9b"/><text x="980" y="428" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">markup</text><text x="1120" y="428" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">md html txt, README</text><circle class="sw" cx="948" cy="472" r="12.5" fill="#c4a5ff"/><text x="980" y="478" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">data</text><text x="1120" y="478" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">json csv yaml toml log</text><circle class="sw" cx="948" cy="522" r="12.5" fill="#f29bd3"/><text x="980" y="528" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">image</text><text x="1120" y="528" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">png jpg svg webp</text><circle class="sw" cx="948" cy="572" r="12.5" fill="#77b9ff"/><text x="980" y="578" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">media</text><text x="1120" y="578" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">pdf mp3 mp4 webm</text><circle class="sw" cx="948" cy="622" r="12.5" fill="#aab8ff"/><text x="980" y="628" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">binary</text><text x="1120" y="628" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">zip wasm docx jar</text><circle class="sw" cx="948" cy="672" r="12.5" fill="#d0d6e6"/><text x="980" y="678" text-anchor="start" font-size="20" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">other</text><text x="1120" y="678" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">anything else</text><text x="930" y="750" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">universe-core.js:18 · constants.js:14</text><circle class="sw" cx="948" cy="806" r="12.5" fill="#68e4ef"/><circle class="sw" cx="1030" cy="806" r="12.5" fill="#e6f5ff"/><text x="1062" y="801" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">changed lately: toward white,</text><text x="1062" y="823" text-anchor="start" font-size="16" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">fading with a 72 h half-life · light.js:23</text></g>
+</g>
+</svg>

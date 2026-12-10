@@ -1,0 +1,27 @@
+{
+ "footer": [
+  {
+   "x": 0,
+   "y": 962,
+   "w": 1600,
+   "h": 38,
+   "text": "Curated edition 01 · 150 breakthroughs · 402 documented and contextual linksDates can mean earliest evidence, descriptio"
+  }
+ ],
+ "ps": [
+  {
+   "x": 18,
+   "y": 975.5,
+   "w": 339.4,
+   "h": 12,
+   "text": "Curated edition 01 · 150 breakthroughs · 402 documented and contextual links"
+  },
+  {
+   "x": 1071.6,
+   "y": 975.5,
+   "w": 510.4,
+   "h": 12,
+   "text": "Dates can mean earliest evidence, description, demonstration, or adoption. Ranges and uncertainty are shown deliberately"
+  }
+ ]
+}

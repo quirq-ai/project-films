@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="books" aria-label="The books: twelve grams of carbon fixed books 44 g of CO₂ in and 32 g of O₂ out">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="330" y1="262" x2="1470" y2="262"/>
+<line x1="330" y1="700" x2="1470" y2="700"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M770,503L771,502M771.5,510L779.5,502M779.9,510L787.9,502M788.4,510L796.4,502M796.9,510L804.9,502M805.4,510L813.4,502M813.9,510L821.9,502M822.4,510L830.4,502M830.9,510L838.9,502M839.3,510L847.3,502M847.8,510L855.8,502M856.3,510L864.3,502M864.8,510L872.8,502M873.3,510L881.3,502M881.8,510L889.8,502M890.3,510L898.3,502M898.7,510L906.7,502M907.2,510L915.2,502M915.7,510L923.7,502M924.2,510L932.2,502M932.7,510L940.7,502M941.2,510L949.2,502M949.7,510L957.7,502M958.1,510L966.1,502M966.6,510L974.6,502M975.1,510L983.1,502M983.6,510L991.6,502M992.1,510L1000.1,502M1000.6,510L1008.6,502M1009.1,510L1017.1,502M1017.5,510L1025.5,502M1026,510L1030,506"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="760" y="330" width="280" height="190" rx="14"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="900" y="168" text-anchor="middle" font-size="48" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">6 CO₂ + 6 H₂O + light  →  C₆H₁₂O₆ + 6 O₂</text>
+<text x="900" y="222" text-anchor="middle" font-size="20" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">264 G + 108 G  →  180 G GLUCOSE + 192 G</text>
+<text x="900" y="442" text-anchor="middle" font-size="92" class="display" font-family="Instrument Serif, serif" fill="currentColor">12 g</text>
+<text x="900" y="488" text-anchor="middle" font-size="19" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CARBON FIXED</text>
+<text x="330" y="752" text-anchor="start" font-size="22" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CO₂ ABSORBED = GPP·Δt / 12 · 44   G</text>
+<text x="330" y="796" text-anchor="start" font-size="22" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">O₂ RELEASED = GPP·Δt / 12 · 32   G</text>
+<text x="330" y="840" text-anchor="start" font-size="22" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">WATER = GPP·Δt / 3 · (0.6 + 0.4 · STOMA)   KG</text>
+<text x="1470" y="796" text-anchor="end" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">booked every step</text>
+</g>
+<g class="K K-inn t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M400,425L744,425M730.8,429.8L744,425L730.8,420.2"/>
+<g class="K-lbl" stroke="none"><text x="400" y="299" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CO₂ IN</text><text x="400" y="391" text-anchor="start" font-size="76" class="display" font-family="Instrument Serif, serif" fill="currentColor">44 g</text><text x="400" y="473" text-anchor="start" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">from the air</text></g>
+</g>
+<g class="K K-out t-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1056,425L1440,425M1426.8,429.8L1440,425L1426.8,420.2"/>
+<g class="K-lbl" stroke="none"><text x="1440" y="299" text-anchor="end" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">O₂ OUT</text><text x="1440" y="391" text-anchor="end" font-size="76" class="display" font-family="Instrument Serif, serif" fill="currentColor">32 g</text><text x="1440" y="473" text-anchor="end" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">back to the air</text></g>
+</g>
+<g class="K K-wat t-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M560,652L560,572M564.1,583.3L560,572L555.9,583.3"/>
+<g class="K-lbl" stroke="none"><text x="592" y="604" text-anchor="start" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">and 3.7 kg of water, root to sky</text><text x="592" y="642" text-anchor="start" font-size="17" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4 KG × (0.6 + 0.4 × STOMA), AT 75 % SOIL WATER</text></g>
+</g>
+</svg>

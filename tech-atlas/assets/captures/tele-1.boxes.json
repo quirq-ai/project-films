@@ -1,0 +1,369 @@
+{
+ "telegraph": [
+  {
+   "x": 491.5,
+   "y": 545.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  }
+ ],
+ "status": [
+  {
+   "x": 18,
+   "y": 928,
+   "w": 185,
+   "h": 20,
+   "text": "12 nodes · 1 hopExpandClear"
+  }
+ ],
+ "panel": [
+  {
+   "x": 1190,
+   "y": 119,
+   "w": 410,
+   "h": 843,
+   "text": "Communication Industrial TransformationElectric Telegraph NetworksCoded electrical pulses move messages faster than phys"
+  }
+ ],
+ "title": [
+  {
+   "x": 1213,
+   "y": 170,
+   "w": 325,
+   "h": 72,
+   "text": "Electric Telegraph Networks"
+  }
+ ],
+ "kicker": [
+  {
+   "x": 1213,
+   "y": 145,
+   "w": 365,
+   "h": 10,
+   "text": "Communication Industrial Transformation"
+  }
+ ],
+ "facts": [
+  {
+   "x": 1213,
+   "y": 314.8,
+   "w": 177.5,
+   "h": 47.4,
+   "text": "Date1830s–1840s CE"
+  },
+  {
+   "x": 1400.5,
+   "y": 314.8,
+   "w": 177.5,
+   "h": 47.4,
+   "text": "Origin / recordEurope and North America; later worldwide"
+  },
+  {
+   "x": 1213,
+   "y": 375.2,
+   "w": 177.5,
+   "h": 31.2,
+   "text": "Impact5 / 5"
+  },
+  {
+   "x": 1400.5,
+   "y": 375.2,
+   "w": 177.5,
+   "h": 31.2,
+   "text": "Date confidencehigh"
+  }
+ ],
+ "factvals": [
+  {
+   "x": 1213,
+   "y": 337.9,
+   "w": 177.5,
+   "h": 24.3,
+   "text": "1830s–1840s CE"
+  },
+  {
+   "x": 1400.5,
+   "y": 329.8,
+   "w": 177.5,
+   "h": 32.4,
+   "text": "Europe and North America; later worldwide"
+  },
+  {
+   "x": 1213,
+   "y": 390.2,
+   "w": 177.5,
+   "h": 16.2,
+   "text": "5 / 5"
+  },
+  {
+   "x": 1400.5,
+   "y": 390.2,
+   "w": 177.5,
+   "h": 16.2,
+   "text": "high"
+  }
+ ],
+ "actions": [
+  {
+   "x": 1213,
+   "y": 425.3,
+   "w": 150,
+   "h": 38,
+   "text": "Focus in graph"
+  },
+  {
+   "x": 1370,
+   "y": 425.3,
+   "w": 165.3,
+   "h": 38,
+   "text": "Show on timeline"
+  }
+ ],
+ "sections": [
+  {
+   "x": 1213,
+   "y": 503.3,
+   "w": 365,
+   "h": 13,
+   "text": "Why it mattered"
+  },
+  {
+   "x": 1213,
+   "y": 621.4,
+   "w": 365,
+   "h": 13,
+   "text": "Contributors & cultures"
+  },
+  {
+   "x": 1213,
+   "y": 762.4,
+   "w": 365,
+   "h": 13,
+   "text": "Built on"
+  },
+  {
+   "x": 1213,
+   "y": 1196.9,
+   "w": 365,
+   "h": 13,
+   "text": "Helped unlock"
+  },
+  {
+   "x": 1213,
+   "y": 1592.6,
+   "w": 365,
+   "h": 13,
+   "text": "Themes"
+  },
+  {
+   "x": 1213,
+   "y": 1679.6,
+   "w": 365,
+   "h": 13,
+   "text": "Further reading"
+  }
+ ],
+ "relations": [
+  {
+   "x": 1213,
+   "y": 779.4,
+   "w": 365,
+   "h": 68.4,
+   "text": "Regular International Postal NetworksMessages outrun couriers · around 1500 CETelegraphy displaced physical mail for urg"
+  },
+  {
+   "x": 1213,
+   "y": 851.8,
+   "w": 365,
+   "h": 57.2,
+   "text": "Periodical NewspapersRapid news wire · 1605 CETelegraph networks fed distant reports into print distribution."
+  },
+  {
+   "x": 1213,
+   "y": 913,
+   "w": 365,
+   "h": 57.2,
+   "text": "Precision Pendulum ClockNetwork time coordination · 1656 CETelegraph signals synchronized clocks and schedules across di"
+  },
+  {
+   "x": 1213,
+   "y": 974.2,
+   "w": 365,
+   "h": 57.2,
+   "text": "Continuous Electric BatteryCurrent for signaling · 1800 CEEarly telegraph circuits relied on electrochemical sources."
+  },
+  {
+   "x": 1213,
+   "y": 1035.3,
+   "w": 365,
+   "h": 57.2,
+   "text": "Public Steam RailwaySignals along the track · 1825–1830 CERailways and telegraphy co-developed for dispatch, safety, tim"
+  },
+  {
+   "x": 1213,
+   "y": 1096.5,
+   "w": 365,
+   "h": 68.4,
+   "text": "Precision Machine ToolsStandardized instruments and relays · late 18th–early 19th century CETelegraph keys, receivers, s"
+  },
+  {
+   "x": 1213,
+   "y": 1213.9,
+   "w": 365,
+   "h": 68.4,
+   "text": "Telephone NetworksFrom code to live voice · 1870s–1880s CETelephone networks reused wires, poles, exchanges, electrical "
+  },
+  {
+   "x": 1213,
+   "y": 1286.3,
+   "w": 365,
+   "h": 57.2,
+   "text": "Radio CommunicationWireless signaling · experiments and systems in the 1890s CEEarly radio was commonly understood and o"
+  },
+  {
+   "x": 1213,
+   "y": 1347.5,
+   "w": 365,
+   "h": 68.4,
+   "text": "Packet-Switched NetworkingMessages encoded and routed · concepts and tests in the 1960s CEPacket networks automate addre"
+  },
+  {
+   "x": 1213,
+   "y": 1419.8,
+   "w": 365,
+   "h": 68.4,
+   "text": "Commercial and Public InternetGlobal electrical messaging · public expansion in the early 1990s CEThe Internet extends t"
+  },
+  {
+   "x": 1213,
+   "y": 1492.2,
+   "w": 365,
+   "h": 68.4,
+   "text": "Commercial Typewriter and KeyboardOperator-mediated text machinery · patented 1868; commercialized in the 1870s CETelegr"
+  }
+ ],
+ "people": [
+  {
+   "x": 1213,
+   "y": 645.4,
+   "w": 162.9,
+   "h": 24,
+   "text": "Telegraph engineers and operators"
+  },
+  {
+   "x": 1381.9,
+   "y": 645.4,
+   "w": 76.8,
+   "h": 24,
+   "text": "William Cooke"
+  },
+  {
+   "x": 1464.7,
+   "y": 645.4,
+   "w": 102.5,
+   "h": 24,
+   "text": "Charles Wheatstone"
+  },
+  {
+   "x": 1213,
+   "y": 675.4,
+   "w": 76.7,
+   "h": 24,
+   "text": "Samuel Morse"
+  },
+  {
+   "x": 1295.7,
+   "y": 675.4,
+   "w": 59.9,
+   "h": 24,
+   "text": "Alfred Vail"
+  }
+ ],
+ "active": [
+  {
+   "x": 330.1,
+   "y": 634.4,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 293.2,
+   "y": 506.1,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 392.8,
+   "y": 641.4,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 677.8,
+   "y": 704.1,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 489.3,
+   "y": 658.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 485.6,
+   "y": 710,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 491.5,
+   "y": 545.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 397.7,
+   "y": 502.8,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 453.9,
+   "y": 503.1,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 544,
+   "y": 548.7,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 749.4,
+   "y": 364.2,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 612.2,
+   "y": 441.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  }
+ ]
+}

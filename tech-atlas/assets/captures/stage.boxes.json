@@ -1,0 +1,2275 @@
+{
+ "stage": [
+  {
+   "x": 0,
+   "y": 119,
+   "w": 1600,
+   "h": 843,
+   "text": "Historical technology knowledge graphExplore relationships between technological breakthroughs. Select a node to inspect"
+  }
+ ],
+ "svg": [
+  {
+   "x": 0,
+   "y": 119,
+   "w": 1600,
+   "h": 843,
+   "text": "Earliest Known Stone Tool TraditionsEarliest Known Stone Tool Traditions · c. 3.3–2.6 million BCE\\nDeliberately struck s",
+   "label": "Knowledge graph with 150 technology nodes and 402 visible relationships"
+  }
+ ],
+ "nodes": [
+  {
+   "x": 1172.2,
+   "y": 913.3,
+   "w": 178.6,
+   "h": 26.5,
+   "text": "Earliest Known Stone Tool TraditionsEarliest Known Stone Tool Traditions · c. 3.3–2.6 million BCE\\nDeliberately struck s",
+   "label": "Earliest Known Stone Tool Traditions, c. 3.3–2.6 million BCE, Materials & Making"
+  },
+  {
+   "x": 1337.4,
+   "y": 829.8,
+   "w": 125.5,
+   "h": 24.2,
+   "text": "Acheulean Bifacial ToolsAcheulean Bifacial Tools · c. 1.76 million BCE\\nShaped handaxes embody planning, symmetry, teach",
+   "label": "Acheulean Bifacial Tools, c. 1.76 million BCE, Materials & Making"
+  },
+  {
+   "x": 925.5,
+   "y": 743.3,
+   "w": 118.6,
+   "h": 26.5,
+   "text": "Controlled Use of FireControlled Use of Fire · at least c. 790,000 BCE\\nManaged fire supplies heat, protection, light, l",
+   "label": "Controlled Use of Fire, at least c. 790,000 BCE, Energy"
+  },
+  {
+   "x": 1178.2,
+   "y": 796.8,
+   "w": 126.7,
+   "h": 24.2,
+   "text": "Composite Hafted ToolsComposite Hafted Tools · by c. 300,000 BCE\\nBinding stone points to wooden shafts creates modular,",
+   "label": "Composite Hafted Tools, by c. 300,000 BCE, Materials & Making"
+  },
+  {
+   "x": 1219.3,
+   "y": 865.8,
+   "w": 171.7,
+   "h": 24.2,
+   "text": "Tailored Clothing and Hide WorkingTailored Clothing and Hide Working · c. 120,000–40,000 BCE\\nWorked hides and later eye",
+   "label": "Tailored Clothing and Hide Working, c. 120,000–40,000 BCE, Materials & Making"
+  },
+  {
+   "x": 831.1,
+   "y": 848.5,
+   "w": 203.2,
+   "h": 24,
+   "text": "Prepared Pigments and Symbolic MaterialsPrepared Pigments and Symbolic Materials · by c. 100,000 BCE\\nProcessed ochre an",
+   "label": "Prepared Pigments and Symbolic Materials, by c. 100,000 BCE, Materials & Making"
+  },
+  {
+   "x": 964,
+   "y": 916,
+   "w": 165,
+   "h": 24,
+   "text": "Specialized Bone and Antler ToolsSpecialized Bone and Antler Tools · by c. 90,000 BCE\\nOrganic tools add flexible points",
+   "label": "Specialized Bone and Antler Tools, by c. 90,000 BCE, Materials & Making"
+  },
+  {
+   "x": 1054,
+   "y": 833.5,
+   "w": 131.1,
+   "h": 24.2,
+   "text": "Bow-and-Arrow SystemsBow-and-Arrow Systems · possible by c. 64,000 BCE\\nStored mechanical energy propels standardized pr",
+   "label": "Bow-and-Arrow Systems, possible by c. 64,000 BCE, Materials & Making"
+  },
+  {
+   "x": 571.5,
+   "y": 910.2,
+   "w": 127.9,
+   "h": 26.5,
+   "text": "Open-Water WatercraftOpen-Water Watercraft · by c. 50,000 BCE\\nBoats, rafts, and navigation enable planned crossings, fi",
+   "label": "Open-Water Watercraft, by c. 50,000 BCE, Transport & Navigation"
+  },
+  {
+   "x": 975.5,
+   "y": 555.3,
+   "w": 94.9,
+   "h": 24.2,
+   "text": "Ceramic VesselsCeramic Vessels · by c. 18,000 BCE\\nFired clay vessels make heat-resistant storage, cooking, transport, a",
+   "label": "Ceramic Vessels, by c. 18,000 BCE, Materials & Making"
+  },
+  {
+   "x": 987.3,
+   "y": 478.5,
+   "w": 112.5,
+   "h": 26.5,
+   "text": "Plant DomesticationPlant Domestication · from c. 10,000 BCE\\nLong-term cultivation and selection reshape plants and crea",
+   "label": "Plant Domestication, from c. 10,000 BCE, Food & Agriculture"
+  },
+  {
+   "x": 902.2,
+   "y": 539.2,
+   "w": 119.9,
+   "h": 26.5,
+   "text": "Animal DomesticationAnimal Domestication · from c. 10,000 BCE\\nManaged breeding integrates animals into food, fiber, tra",
+   "label": "Animal Domestication, from c. 10,000 BCE, Food & Agriculture"
+  },
+  {
+   "x": 1160,
+   "y": 154.9,
+   "w": 117.8,
+   "h": 24.2,
+   "text": "Modular Earthen BrickModular Earthen Brick · by c. 9000 BCE\\nStandardized mud brick turns local soil and plant fiber int",
+   "label": "Modular Earthen Brick, by c. 9000 BCE, Cities & Infrastructure"
+  },
+  {
+   "x": 777.4,
+   "y": 507.9,
+   "w": 122.6,
+   "h": 24.2,
+   "text": "Managed FermentationManaged Fermentation · by c. 7000 BCE\\nMicrobial processes preserve food and produce bread, dairy pr",
+   "label": "Managed Fermentation, by c. 7000 BCE, Food & Agriculture"
+  },
+  {
+   "x": 1004.6,
+   "y": 712.8,
+   "w": 87.7,
+   "h": 24.2,
+   "text": "Woven TextilesWoven Textiles · by c. 7000 BCE\\nSpinning and interlacing fibers create flexible, repeatable structures fo",
+   "label": "Woven Textiles, by c. 7000 BCE, Materials & Making"
+  },
+  {
+   "x": 930.3,
+   "y": 305,
+   "w": 106.7,
+   "h": 26.5,
+   "text": "Irrigation NetworksIrrigation Networks · from c. 6000 BCE\\nCanals, wells, terraces, and water-sharing rules stabilize an",
+   "label": "Irrigation Networks, from c. 6000 BCE, Food & Agriculture"
+  },
+  {
+   "x": 1238,
+   "y": 765,
+   "w": 103.5,
+   "h": 24.2,
+   "text": "Copper MetallurgyCopper Metallurgy · by c. 5000 BCE\\nSmelting and casting separate useful metal from ore and make object",
+   "label": "Copper Metallurgy, by c. 5000 BCE, Materials & Making"
+  },
+  {
+   "x": 814.7,
+   "y": 411.1,
+   "w": 107.3,
+   "h": 24.2,
+   "text": "Animal-Drawn PlowAnimal-Drawn Plow · c. 3500 BCE\\nTraction plows extend cultivation into heavier soils and couple farmin",
+   "label": "Animal-Drawn Plow, c. 3500 BCE, Food & Agriculture"
+  },
+  {
+   "x": 606.3,
+   "y": 834.5,
+   "w": 140,
+   "h": 26.5,
+   "text": "Wheel-and-Axle TransportWheel-and-Axle Transport · c. 3500 BCE\\nRotating wheels around an axle reduce friction for carts",
+   "label": "Wheel-and-Axle Transport, c. 3500 BCE, Transport & Navigation"
+  },
+  {
+   "x": 371,
+   "y": 832.7,
+   "w": 88.8,
+   "h": 26.5,
+   "text": "Sailing VesselsSailing Vessels · by c. 3500 BCE\\nSails convert wind into sustained propulsion, expanding cargo capacity ",
+   "label": "Sailing Vessels, by c. 3500 BCE, Transport & Navigation"
+  },
+  {
+   "x": 353.6,
+   "y": 648.5,
+   "w": 96.2,
+   "h": 26.5,
+   "text": "Writing SystemsWriting Systems · c. 3400–3200 BCE\\nDurable signs externalize accounts, laws, stories, and administrative",
+   "label": "Writing Systems, c. 3400–3200 BCE, Knowledge & Media"
+  },
+  {
+   "x": 1139.8,
+   "y": 832.5,
+   "w": 102.6,
+   "h": 26.5,
+   "text": "Bronze MetallurgyBronze Metallurgy · from c. 3300 BCE\\nCopper alloys produce harder, castable tools and create long-dist",
+   "label": "Bronze Metallurgy, from c. 3300 BCE, Materials & Making"
+  },
+  {
+   "x": 81.7,
+   "y": 538.9,
+   "w": 165.3,
+   "h": 24.2,
+   "text": "Papyrus and Portable DocumentsPapyrus and Portable Documents · by c. 3000 BCE\\nLightweight writing surfaces make adminis",
+   "label": "Papyrus and Portable Documents, by c. 3000 BCE, Knowledge & Media"
+  },
+  {
+   "x": 566.3,
+   "y": 549.2,
+   "w": 191.3,
+   "h": 26.5,
+   "text": "Formal Mathematics and MeasurementFormal Mathematics and Measurement · from c. 3000 BCE\\nNumerical notation, geometry, t",
+   "label": "Formal Mathematics and Measurement, from c. 3000 BCE, Knowledge & Media"
+  },
+  {
+   "x": 1005,
+   "y": 212.6,
+   "w": 154.8,
+   "h": 26.5,
+   "text": "Urban Drainage and SanitationUrban Drainage and Sanitation · c. 2600 BCE\\nPlanned drains, wells, bathing areas, and stan",
+   "label": "Urban Drainage and Sanitation, c. 2600 BCE, Cities & Infrastructure"
+  },
+  {
+   "x": 243,
+   "y": 584.3,
+   "w": 105.9,
+   "h": 26.5,
+   "text": "Alphabetic WritingAlphabetic Writing · c. 1800–1500 BCE\\nSmall sets of phonetic signs lower the symbol inventory needed ",
+   "label": "Alphabetic Writing, c. 1800–1500 BCE, Knowledge & Media"
+  },
+  {
+   "x": 591.4,
+   "y": 667.2,
+   "w": 124.9,
+   "h": 24.2,
+   "text": "Controlled GlassmakingControlled Glassmaking · by c. 1500 BCE\\nPrecisely heated silica mixtures produce translucent, mol",
+   "label": "Controlled Glassmaking, by c. 1500 BCE, Materials & Making"
+  },
+  {
+   "x": 976.2,
+   "y": 822.3,
+   "w": 143,
+   "h": 26.5,
+   "text": "Widespread Iron MetallurgyWidespread Iron Metallurgy · c. 1200–800 BCE\\nSmelting and forging abundant iron ores expands ",
+   "label": "Widespread Iron Metallurgy, c. 1200–800 BCE, Materials & Making"
+  },
+  {
+   "x": 286.5,
+   "y": 683.6,
+   "w": 117.8,
+   "h": 24.2,
+   "text": "Standardized CoinageStandardized Coinage · c. 650–550 BCE\\nStamped, denominated metal makes value portable and state gua",
+   "label": "Standardized Coinage, c. 650–550 BCE, Knowledge & Media"
+  },
+  {
+   "x": 837.5,
+   "y": 238,
+   "w": 135.6,
+   "h": 24.2,
+   "text": "Long-Distance AqueductsLong-Distance Aqueducts · from c. 600 BCE\\nCarefully graded channels move water by gravity across",
+   "label": "Long-Distance Aqueducts, from c. 600 BCE, Cities & Infrastructure"
+  },
+  {
+   "x": 155.7,
+   "y": 553.7,
+   "w": 140.2,
+   "h": 24.2,
+   "text": "Codified Medical TraditionsCodified Medical Traditions · c. 600 BCE–200 CE\\nWritten case knowledge, materia medica, anat",
+   "label": "Codified Medical Traditions, c. 600 BCE–200 CE, Medicine & Public Health"
+  },
+  {
+   "x": 492.5,
+   "y": 761.5,
+   "w": 139.8,
+   "h": 26.5,
+   "text": "Engineered Road NetworksEngineered Road Networks · from c. 500 BCE\\nStandard routes, bridges, surfaces, and way stations",
+   "label": "Engineered Road Networks, from c. 500 BCE, Transport & Navigation"
+  },
+  {
+   "x": 758.8,
+   "y": 771,
+   "w": 101.5,
+   "h": 26.5,
+   "text": "Rotary WatermillsRotary Watermills · by c. 300 BCE\\nWater wheels convert flowing water into continuous rotary work for g",
+   "label": "Rotary Watermills, by c. 300 BCE, Energy"
+  },
+  {
+   "x": 1034.1,
+   "y": 649.6,
+   "w": 171.9,
+   "h": 24.2,
+   "text": "Geared Astronomical ComputationGeared Astronomical Computation · c. 100 BCE\\nInterlocking bronze gears mechanically mode",
+   "label": "Geared Astronomical Computation, c. 100 BCE, Computing & AI"
+  },
+  {
+   "x": 1016.5,
+   "y": 165.2,
+   "w": 141.1,
+   "h": 24.2,
+   "text": "Durable Hydraulic ConcreteDurable Hydraulic Concrete · c. 100 BCE\\nLime, aggregate, and volcanic ash form structures tha",
+   "label": "Durable Hydraulic Concrete, c. 100 BCE, Cities & Infrastructure"
+  },
+  {
+   "x": 190.8,
+   "y": 633.7,
+   "w": 52.5,
+   "h": 26.5,
+   "text": "PaperPaper · standardized by c. 105 CE\\nMatted plant fibers create a cheap, foldable, printable surface for records, art",
+   "label": "Paper, standardized by c. 105 CE, Knowledge & Media"
+  },
+  {
+   "x": 392.8,
+   "y": 409.3,
+   "w": 150.9,
+   "h": 26.5,
+   "text": "Zero and Decimal Place ValueZero and Decimal Place Value · mature by c. 5th–7th century CE\\nA numeral for zero within po",
+   "label": "Zero and Decimal Place Value, mature by c. 5th–7th century CE, Knowledge & Media"
+  },
+  {
+   "x": 864.2,
+   "y": 321.8,
+   "w": 163.8,
+   "h": 24.2,
+   "text": "Intensive Crop-Rotation SystemsIntensive Crop-Rotation Systems · widespread in parts of Eurasia by c. 750 CE\\nAlternatin",
+   "label": "Intensive Crop-Rotation Systems, widespread in parts of Eurasia by c. 750 CE, Food & Agriculture"
+  },
+  {
+   "x": 74.8,
+   "y": 424.8,
+   "w": 143,
+   "h": 26.5,
+   "text": "Endowed General HospitalsEndowed General Hospitals · early 9th century CE\\nPermanent institutions combine wards, pharmac",
+   "label": "Endowed General Hospitals, early 9th century CE, Medicine & Public Health"
+  },
+  {
+   "x": 500.8,
+   "y": 480,
+   "w": 109.1,
+   "h": 26.5,
+   "text": "Systematic AlgebraSystematic Algebra · c. 820 CE\\nGeneral procedures for unknown quantities turn arithmetic problems int",
+   "label": "Systematic Algebra, c. 820 CE, Knowledge & Media"
+  },
+  {
+   "x": 1338.3,
+   "y": 679.8,
+   "w": 77.2,
+   "h": 26.5,
+   "text": "GunpowderGunpowder · 9th century CE\\nA controlled nitrate, sulfur, and charcoal mixture creates rapidly expanding gas fo",
+   "label": "Gunpowder, 9th century CE, Materials & Making"
+  },
+  {
+   "x": 191.4,
+   "y": 716.8,
+   "w": 109.9,
+   "h": 26.5,
+   "text": "Woodblock PrintingWoodblock Printing · mature by 868 CE\\nCarved relief blocks reproduce complete pages and images at sca",
+   "label": "Woodblock Printing, mature by 868 CE, Knowledge & Media"
+  },
+  {
+   "x": 460.8,
+   "y": 812.8,
+   "w": 111.1,
+   "h": 24.2,
+   "text": "Precision AstrolabesPrecision Astrolabes · refined c. 9th–10th century CE\\nPlanispheric instruments solve time, latitude",
+   "label": "Precision Astrolabes, refined c. 9th–10th century CE, Transport & Navigation"
+  },
+  {
+   "x": 871.5,
+   "y": 670.6,
+   "w": 105.2,
+   "h": 24.2,
+   "text": "Practical WindmillsPractical Windmills · by c. 9th century CE\\nWind-driven rotors provide mechanical power where flowing",
+   "label": "Practical Windmills, by c. 9th century CE, Energy"
+  },
+  {
+   "x": 383.6,
+   "y": 725.8,
+   "w": 133.7,
+   "h": 24.2,
+   "text": "Movable Type in East AsiaMovable Type in East Asia · c. 1040 CE\\nReusable individual characters separate composition fro",
+   "label": "Movable Type in East Asia, c. 1040 CE, Knowledge & Media"
+  },
+  {
+   "x": 286.1,
+   "y": 801.8,
+   "w": 155,
+   "h": 26.5,
+   "text": "Magnetic Compass NavigationMagnetic Compass Navigation · maritime use by c. 11th century CE\\nMagnetized indicators provi",
+   "label": "Magnetic Compass Navigation, maritime use by c. 11th century CE, Transport & Navigation"
+  },
+  {
+   "x": 353,
+   "y": 567.3,
+   "w": 142.3,
+   "h": 26.5,
+   "text": "Durable University SystemsDurable University Systems · from the 11th–12th centuries CE\\nChartered communities of teacher",
+   "label": "Durable University Systems, from the 11th–12th centuries CE, Knowledge & Media"
+  },
+  {
+   "x": 1091.7,
+   "y": 778.5,
+   "w": 167.7,
+   "h": 26.5,
+   "text": "High-Temperature Blast FurnacesHigh-Temperature Blast Furnaces · documented in China by c. 1st century BCE; spread widel",
+   "label": "High-Temperature Blast Furnaces, documented in China by c. 1st century BCE; spread widely by c. 1200 CE, Materials & Making"
+  },
+  {
+   "x": 725.3,
+   "y": 660.3,
+   "w": 168.9,
+   "h": 26.5,
+   "text": "Weight-Driven Mechanical ClocksWeight-Driven Mechanical Clocks · late 13th century CE\\nEscapements divide continuous fal",
+   "label": "Weight-Driven Mechanical Clocks, late 13th century CE, Knowledge & Media"
+  },
+  {
+   "x": 256.7,
+   "y": 524,
+   "w": 117.7,
+   "h": 24.2,
+   "text": "Corrective EyeglassesCorrective Eyeglasses · c. 1280s CE\\nWearable lenses extend close vision and productive reading yea",
+   "label": "Corrective Eyeglasses, c. 1280s CE, Medicine & Public Health"
+  },
+  {
+   "x": 251.5,
+   "y": 335.9,
+   "w": 124,
+   "h": 24.2,
+   "text": "Institutional QuarantineInstitutional Quarantine · 1377 CE\\nTime-limited isolation and port controls turn contagion mana",
+   "label": "Institutional Quarantine, 1377 CE, Medicine & Public Health"
+  },
+  {
+   "x": 414.5,
+   "y": 611.5,
+   "w": 160.3,
+   "h": 26.5,
+   "text": "Mechanized Alphabetic PrintingMechanized Alphabetic Printing · c. 1450 CE\\nReusable metal type, oil-based ink, paper, an",
+   "label": "Mechanized Alphabetic Printing, c. 1450 CE, Knowledge & Media"
+  },
+  {
+   "x": 517.5,
+   "y": 728.8,
+   "w": 154.8,
+   "h": 26.5,
+   "text": "Integrated Oceanic NavigationIntegrated Oceanic Navigation · 15th century CE\\nCompass, charts, celestial instruments, sh",
+   "label": "Integrated Oceanic Navigation, 15th century CE, Transport & Navigation"
+  },
+  {
+   "x": 512.8,
+   "y": 539.3,
+   "w": 138.1,
+   "h": 24.2,
+   "text": "Double-Entry BookkeepingDouble-Entry Bookkeeping · codified in print in 1494 CE\\nLinked debit and credit records make co",
+   "label": "Double-Entry Bookkeeping, codified in print in 1494 CE, Knowledge & Media"
+  },
+  {
+   "x": 474.8,
+   "y": 578.1,
+   "w": 180,
+   "h": 24.2,
+   "text": "Regular International Postal NetworksRegular International Postal Networks · around 1500 CE\\nScheduled routes, relays, a",
+   "label": "Regular International Postal Networks, around 1500 CE, Communication"
+  },
+  {
+   "x": 340.5,
+   "y": 509,
+   "w": 179.7,
+   "h": 26.5,
+   "text": "Reproducible Experimental MethodsReproducible Experimental Methods · consolidated c. 16th–17th centuries CE\\nMeasured ob",
+   "label": "Reproducible Experimental Methods, consolidated c. 16th–17th centuries CE, Knowledge & Media"
+  },
+  {
+   "x": 399.2,
+   "y": 482,
+   "w": 121,
+   "h": 24.2,
+   "text": "Periodical NewspapersPeriodical Newspapers · 1605 CE\\nRegular printed reports create recurring public information market",
+   "label": "Periodical Newspapers, 1605 CE, Communication"
+  },
+  {
+   "x": 495.1,
+   "y": 626.2,
+   "w": 128.2,
+   "h": 26.5,
+   "text": "Astronomical TelescopeAstronomical Telescope · 1608–1609 CE\\nCombined lenses extend sight and make distant celestial str",
+   "label": "Astronomical Telescope, 1608–1609 CE, Knowledge & Media"
+  },
+  {
+   "x": 781.5,
+   "y": 313.9,
+   "w": 124.4,
+   "h": 24.2,
+   "text": "Logarithmic CalculationLogarithmic Calculation · 1614 CE\\nLogarithms turn multiplication and division into addition and ",
+   "label": "Logarithmic Calculation, 1614 CE, Computing & AI"
+  },
+  {
+   "x": 453.9,
+   "y": 449.1,
+   "w": 126.8,
+   "h": 26.5,
+   "text": "Compound MicroscopeCompound Microscope · c. 1590–1620 CE\\nMultiple lenses reveal structures below unaided vision and cre",
+   "label": "Compound Microscope, c. 1590–1620 CE, Medicine & Public Health"
+  },
+  {
+   "x": 1001,
+   "y": 441.6,
+   "w": 122.9,
+   "h": 24.2,
+   "text": "Mechanical CalculatorsMechanical Calculators · 1642 CE\\nGear-driven machines automate arithmetic carries and reduce repe",
+   "label": "Mechanical Calculators, 1642 CE, Computing & AI"
+  },
+  {
+   "x": 463.4,
+   "y": 685.9,
+   "w": 181.1,
+   "h": 24.2,
+   "text": "Barometer and Experimental VacuumBarometer and Experimental Vacuum · 1643–1654 CE\\nPressure instruments make the atmosph",
+   "label": "Barometer and Experimental Vacuum, 1643–1654 CE, Knowledge & Media"
+  },
+  {
+   "x": 554.3,
+   "y": 602.2,
+   "w": 133.7,
+   "h": 24.2,
+   "text": "Precision Pendulum ClockPrecision Pendulum Clock · 1656 CE\\nA pendulum regulator greatly improves everyday timekeeping p",
+   "label": "Precision Pendulum Clock, 1656 CE, Knowledge & Media"
+  },
+  {
+   "x": 786.5,
+   "y": 564.2,
+   "w": 63.8,
+   "h": 26.5,
+   "text": "CalculusCalculus · developed in the 1660s–1680s CE\\nSymbolic methods for change and accumulation make motion, optimizati",
+   "label": "Calculus, developed in the 1660s–1680s CE, Computing & AI"
+  },
+  {
+   "x": 836.2,
+   "y": 782.5,
+   "w": 137.5,
+   "h": 26.5,
+   "text": "Atmospheric Steam PumpAtmospheric Steam Pump · 1698–1712 CE\\nSteam-driven atmospheric pressure pumps water from mines an",
+   "label": "Atmospheric Steam Pump, 1698–1712 CE, Energy"
+  },
+  {
+   "x": 1070.8,
+   "y": 450.6,
+   "w": 104.5,
+   "h": 24,
+   "text": "Precision Seed DrillPrecision Seed Drill · early 18th century CE\\nMetered placement reduces wasted seed and makes spacin",
+   "label": "Precision Seed Drill, early 18th century CE, Food & Agriculture"
+  },
+  {
+   "x": 1306.1,
+   "y": 594.5,
+   "w": 145.5,
+   "h": 26.5,
+   "text": "Mechanized Textile SpinningMechanized Textile Spinning · 1760s–1770s CE\\nMulti-spindle and water-powered machines multip",
+   "label": "Mechanized Textile Spinning, 1760s–1770s CE, Industry & Production"
+  },
+  {
+   "x": 874.5,
+   "y": 709.8,
+   "w": 151.4,
+   "h": 26.5,
+   "text": "Efficient Rotary Steam EngineEfficient Rotary Steam Engine · 1769–1781 CE\\nSeparate condensation and rotary conversion m",
+   "label": "Efficient Rotary Steam Engine, 1769–1781 CE, Energy"
+  },
+  {
+   "x": 955.5,
+   "y": 669.3,
+   "w": 127.9,
+   "h": 26.5,
+   "text": "Precision Machine ToolsPrecision Machine Tools · late 18th–early 19th century CE\\nBoring mills, lathes, planers, gauges,",
+   "label": "Precision Machine Tools, late 18th–early 19th century CE, Industry & Production"
+  },
+  {
+   "x": 436,
+   "y": 308.3,
+   "w": 77.5,
+   "h": 26.5,
+   "text": "VaccinationVaccination · 1796 CE; global practice expanded in the 19th century\\nDeliberate immune priming prevents disea",
+   "label": "Vaccination, 1796 CE; global practice expanded in the 19th century, Medicine & Public Health"
+  },
+  {
+   "x": 1054.4,
+   "y": 608.5,
+   "w": 138.7,
+   "h": 26.5,
+   "text": "Integrated Factory SystemIntegrated Factory System · c. 1780–1830 CE\\nCentralized power, machinery, wage labor, schedule",
+   "label": "Integrated Factory System, c. 1780–1830 CE, Industry & Production"
+  },
+  {
+   "x": 674.5,
+   "y": 626.7,
+   "w": 143.2,
+   "h": 26.5,
+   "text": "Continuous Electric BatteryContinuous Electric Battery · 1800 CE\\nStacked electrochemical cells provide a controllable c",
+   "label": "Continuous Electric Battery, 1800 CE, Energy"
+  },
+  {
+   "x": 638,
+   "y": 780.5,
+   "w": 129.9,
+   "h": 26.5,
+   "text": "Commercial SteamshipsCommercial Steamships · commercial service from 1807 CE\\nSteam propulsion makes river and ocean tra",
+   "label": "Commercial Steamships, commercial service from 1807 CE, Transport & Navigation"
+  },
+  {
+   "x": 751,
+   "y": 695,
+   "w": 116,
+   "h": 26.5,
+   "text": "Public Steam RailwayPublic Steam Railway · 1825–1830 CE\\nIron rails, locomotives, timetables, stations, and signaling fo",
+   "label": "Public Steam Railway, 1825–1830 CE, Transport & Navigation"
+  },
+  {
+   "x": 429,
+   "y": 523.5,
+   "w": 120.1,
+   "h": 26.5,
+   "text": "Practical PhotographyPractical Photography · 1820s–1839 CE\\nLight-sensitive chemistry fixes optical images, creating rep",
+   "label": "Practical Photography, 1820s–1839 CE, Knowledge & Media"
+  },
+  {
+   "x": 690,
+   "y": 494,
+   "w": 144,
+   "h": 26.5,
+   "text": "Electric Telegraph NetworksElectric Telegraph Networks · 1830s–1840s CE\\nCoded electrical pulses move messages faster th",
+   "label": "Electric Telegraph Networks, 1830s–1840s CE, Communication"
+  },
+  {
+   "x": 105.4,
+   "y": 269,
+   "w": 109.7,
+   "h": 26.5,
+   "text": "Surgical AnesthesiaSurgical Anesthesia · public demonstration in 1846 CE\\nControlled drugs suppress pain and awareness, ",
+   "label": "Surgical Anesthesia, public demonstration in 1846 CE, Medicine & Public Health"
+  },
+  {
+   "x": 1035.8,
+   "y": 393.9,
+   "w": 114.4,
+   "h": 26.5,
+   "text": "Reinforced ConcreteReinforced Concrete · patented systems from 1849 CE\\nEmbedded iron or steel lets concrete resist tens",
+   "label": "Reinforced Concrete, patented systems from 1849 CE, Cities & Infrastructure"
+  },
+  {
+   "x": 709.5,
+   "y": 292.5,
+   "w": 207.3,
+   "h": 26.5,
+   "text": "Municipal Sewer and Clean-Water SystemsMunicipal Sewer and Clean-Water Systems · major reforms from the 1850s CE\\nCity-s",
+   "label": "Municipal Sewer and Clean-Water Systems, major reforms from the 1850s CE, Cities & Infrastructure"
+  },
+  {
+   "x": 986.8,
+   "y": 590.2,
+   "w": 123.9,
+   "h": 24.2,
+   "text": "Synthetic Organic DyesSynthetic Organic Dyes · 1856 CE\\nCoal-tar chemistry makes vivid colorants reproducibly and seeds ",
+   "label": "Synthetic Organic Dyes, 1856 CE, Materials & Making"
+  },
+  {
+   "x": 1113.9,
+   "y": 673.8,
+   "w": 118.5,
+   "h": 26.5,
+   "text": "Mass-Produced SteelMass-Produced Steel · 1850s–1860s CE\\nAir-blown and open-hearth processes make strong steel far cheap",
+   "label": "Mass-Produced Steel, 1850s–1860s CE, Materials & Making"
+  },
+  {
+   "x": 484.5,
+   "y": 350.1,
+   "w": 162.2,
+   "h": 26.5,
+   "text": "Germ Theory and PasteurizationGerm Theory and Pasteurization · 1850s–1880s CE\\nMicroorganisms become causal targets for ",
+   "label": "Germ Theory and Pasteurization, 1850s–1880s CE, Medicine & Public Health"
+  },
+  {
+   "x": 1001.7,
+   "y": 762,
+   "w": 184.4,
+   "h": 26.5,
+   "text": "Practical Internal-Combustion EnginePractical Internal-Combustion Engine · 1860s–1880s CE\\nFuel burned inside a cylinder",
+   "label": "Practical Internal-Combustion Engine, 1860s–1880s CE, Energy"
+  },
+  {
+   "x": 162.1,
+   "y": 345.6,
+   "w": 157.9,
+   "h": 26.5,
+   "text": "Antiseptic and Aseptic SurgeryAntiseptic and Aseptic Surgery · from 1867 CE\\nSterilization, clean technique, and microbi",
+   "label": "Antiseptic and Aseptic Surgery, from 1867 CE, Medicine & Public Health"
+  },
+  {
+   "x": 566,
+   "y": 459.2,
+   "w": 183.3,
+   "h": 24.2,
+   "text": "Commercial Typewriter and KeyboardCommercial Typewriter and Keyboard · patented 1868; commercialized in the 1870s CE\\nA ",
+   "label": "Commercial Typewriter and Keyboard, patented 1868; commercialized in the 1870s CE, Knowledge & Media"
+  },
+  {
+   "x": 636,
+   "y": 456.5,
+   "w": 112.7,
+   "h": 26.5,
+   "text": "Telephone NetworksTelephone Networks · 1870s–1880s CE\\nElectrical transducers and switched lines carry voice interactive",
+   "label": "Telephone Networks, 1870s–1880s CE, Communication"
+  },
+  {
+   "x": 764.2,
+   "y": 386.5,
+   "w": 197.3,
+   "h": 26.5,
+   "text": "Mechanical Refrigeration and Cold ChainMechanical Refrigeration and Cold Chain · commercial systems matured in the 1870s",
+   "label": "Mechanical Refrigeration and Cold Chain, commercial systems matured in the 1870s CE, Cities & Infrastructure"
+  },
+  {
+   "x": 848.2,
+   "y": 559,
+   "w": 112.4,
+   "h": 26.5,
+   "text": "Electric Power GridsElectric Power Grids · public networks from 1882 CE\\nGenerators, transformers, meters, wires, and st",
+   "label": "Electric Power Grids, public networks from 1882 CE, Energy"
+  },
+  {
+   "x": 690.3,
+   "y": 897.6,
+   "w": 84.7,
+   "h": 24.2,
+   "text": "Safety BicycleSafety Bicycle · mid-1880s CE\\nChain drive, equal wheels, pneumatic tires, and mass production create effi",
+   "label": "Safety Bicycle, mid-1880s CE, Transport & Navigation"
+  },
+  {
+   "x": 907.8,
+   "y": 350.1,
+   "w": 159.7,
+   "h": 26.5,
+   "text": "Punched-Card Data ProcessingPunched-Card Data Processing · 1890 U.S. census\\nMachine-readable cards, sorters, and tabula",
+   "label": "Punched-Card Data Processing, 1890 U.S. census, Computing & AI"
+  },
+  {
+   "x": 724.8,
+   "y": 525.7,
+   "w": 120.6,
+   "h": 26.5,
+   "text": "Radio CommunicationRadio Communication · experiments and systems in the 1890s CE\\nModulated electromagnetic waves transm",
+   "label": "Radio Communication, experiments and systems in the 1890s CE, Communication"
+  },
+  {
+   "x": 310.8,
+   "y": 427.3,
+   "w": 88.6,
+   "h": 26.5,
+   "text": "X-Ray ImagingX-Ray Imaging · 1895 CE\\nPenetrating electromagnetic radiation makes internal structures visible without su",
+   "label": "X-Ray Imaging, 1895 CE, Medicine & Public Health"
+  },
+  {
+   "x": 827.8,
+   "y": 736.2,
+   "w": 135.6,
+   "h": 26.5,
+   "text": "Controlled Powered FlightControlled Powered Flight · 1903 CE\\nPowered aircraft integrate lift, propulsion, structural co",
+   "label": "Controlled Powered Flight, 1903 CE, Transport & Navigation"
+  },
+  {
+   "x": 292.1,
+   "y": 271.5,
+   "w": 174.1,
+   "h": 26.5,
+   "text": "Blood Groups and Safe TransfusionBlood Groups and Safe Transfusion · 1901–1917 CE\\nBlood typing, cross-matching, anticoa",
+   "label": "Blood Groups and Safe Transfusion, 1901–1917 CE, Medicine & Public Health"
+  },
+  {
+   "x": 837.8,
+   "y": 371.8,
+   "w": 136,
+   "h": 26.5,
+   "text": "Vacuum-Tube ElectronicsVacuum-Tube Electronics · 1904–1906 CE\\nThermionic valves rectify and amplify electrical signals,",
+   "label": "Vacuum-Tube Electronics, 1904–1906 CE, Computing & AI"
+  },
+  {
+   "x": 1226.1,
+   "y": 618.5,
+   "w": 171.8,
+   "h": 26.5,
+   "text": "Mass-Produced Synthetic PlasticsMass-Produced Synthetic Plastics · from 1907 CE\\nDesigned polymers make moldable, insula",
+   "label": "Mass-Produced Synthetic Plastics, from 1907 CE, Materials & Making"
+  },
+  {
+   "x": 966.8,
+   "y": 390,
+   "w": 170,
+   "h": 26.5,
+   "text": "Haber–Bosch Ammonia SynthesisHaber–Bosch Ammonia Synthesis · laboratory 1909; industrial scale 1913 CE\\nHigh-pressure ca",
+   "label": "Haber–Bosch Ammonia Synthesis, laboratory 1909; industrial scale 1913 CE, Food & Agriculture"
+  },
+  {
+   "x": 1205.9,
+   "y": 675.8,
+   "w": 121,
+   "h": 26.5,
+   "text": "Moving Assembly LineMoving Assembly Line · 1913 CE\\nSequenced tasks and moving workpieces sharply increase throughput fo",
+   "label": "Moving Assembly Line, 1913 CE, Industry & Production"
+  },
+  {
+   "x": 636,
+   "y": 700.1,
+   "w": 135.1,
+   "h": 24.2,
+   "text": "Echo-Sounding and SonarEcho-Sounding and Sonar · operational systems by 1917–1918 CE\\nTimed underwater sound echoes reve",
+   "label": "Echo-Sounding and Sonar, operational systems by 1917–1918 CE, Transport & Navigation"
+  },
+  {
+   "x": 618.7,
+   "y": 417.4,
+   "w": 96.5,
+   "h": 26.5,
+   "text": "Broadcast RadioBroadcast Radio · regular broadcasting from 1920 CE\\nTransmitters, receivers, schedules, and licensing di",
+   "label": "Broadcast Radio, regular broadcasting from 1920 CE, Communication"
+  },
+  {
+   "x": 378.3,
+   "y": 350.8,
+   "w": 91,
+   "h": 26.5,
+   "text": "Insulin TherapyInsulin Therapy · first successful treatment in 1922 CE\\nExtracted and later biosynthetic insulin turns t",
+   "label": "Insulin Therapy, first successful treatment in 1922 CE, Medicine & Public Health"
+  },
+  {
+   "x": 1337.3,
+   "y": 532.3,
+   "w": 115,
+   "h": 26.5,
+   "text": "Liquid-Fuel RocketryLiquid-Fuel Rocketry · first successful launch in 1926 CE\\nLiquid propellants, combustion chambers, ",
+   "label": "Liquid-Fuel Rocketry, first successful launch in 1926 CE, Space"
+  },
+  {
+   "x": 559.8,
+   "y": 387.6,
+   "w": 113,
+   "h": 26.5,
+   "text": "Electronic TelevisionElectronic Television · demonstrations in the 1920s; services in the 1930s CE\\nElectronic scanning,",
+   "label": "Electronic Television, demonstrations in the 1920s; services in the 1930s CE, Communication"
+  },
+  {
+   "x": 491.9,
+   "y": 401.1,
+   "w": 109.6,
+   "h": 26.5,
+   "text": "Antibiotic MedicineAntibiotic Medicine · penicillin observed 1928; mass therapy from 1941 CE\\nAntimicrobial drugs select",
+   "label": "Antibiotic Medicine, penicillin observed 1928; mass therapy from 1941 CE, Medicine & Public Health"
+  },
+  {
+   "x": 742.8,
+   "y": 595.8,
+   "w": 52.5,
+   "h": 26.5,
+   "text": "RadarRadar · operational development from 1935 CE\\nRadio pulses and timed echoes locate distant objects and measure rang",
+   "label": "Radar, operational development from 1935 CE, Communication"
+  },
+  {
+   "x": 636.5,
+   "y": 584.8,
+   "w": 137.6,
+   "h": 26.5,
+   "text": "Controlled Nuclear FissionControlled Nuclear Fission · fission identified 1938; chain reaction 1942 CE\\nSplitting heavy ",
+   "label": "Controlled Nuclear Fission, fission identified 1938; chain reaction 1942 CE, Energy"
+  },
+  {
+   "x": 939.2,
+   "y": 437.5,
+   "w": 210.8,
+   "h": 26.5,
+   "text": "Programmable Electronic Digital ComputersProgrammable Electronic Digital Computers · 1943–1946 CE\\nElectronic switching ",
+   "label": "Programmable Electronic Digital Computers, 1943–1946 CE, Computing & AI"
+  },
+  {
+   "x": 1109.6,
+   "y": 486.5,
+   "w": 69.5,
+   "h": 26.5,
+   "text": "TransistorTransistor · 1947 CE\\nSolid-state semiconductor switches and amplifiers replace fragile, power-hungry vacuum t",
+   "label": "Transistor, 1947 CE, Computing & AI"
+  },
+  {
+   "x": 755.3,
+   "y": 458.5,
+   "w": 166.3,
+   "h": 26.5,
+   "text": "Practical Silicon Photovoltaic CellPractical Silicon Photovoltaic Cell · 1954 CE\\nSemiconductor junctions convert sunlig",
+   "label": "Practical Silicon Photovoltaic Cell, 1954 CE, Climate & Environment"
+  },
+  {
+   "x": 805.5,
+   "y": 658.5,
+   "w": 159.7,
+   "h": 26.5,
+   "text": "Grid-Connected Nuclear PowerGrid-Connected Nuclear Power · first grid connection in 1954 CE\\nControlled fission heat dri",
+   "label": "Grid-Connected Nuclear Power, first grid connection in 1954 CE, Energy"
+  },
+  {
+   "x": 827.5,
+   "y": 618.8,
+   "w": 155.6,
+   "h": 26.5,
+   "text": "Intermodal Container ShippingIntermodal Container Shipping · commercial service from 1956 CE\\nStandard boxes transfer be",
+   "label": "Intermodal Container Shipping, commercial service from 1956 CE, Transport & Navigation"
+  },
+  {
+   "x": 1005.2,
+   "y": 514.7,
+   "w": 98.4,
+   "h": 26.5,
+   "text": "Artificial SatelliteArtificial Satellite · Sputnik 1, 1957 CE\\nLaunch vehicles place instruments and relays into sustain",
+   "label": "Artificial Satellite, Sputnik 1, 1957 CE, Space"
+  },
+  {
+   "x": 1220.2,
+   "y": 425.5,
+   "w": 101.7,
+   "h": 26.5,
+   "text": "Integrated CircuitIntegrated Circuit · 1958–1959 CE\\nMultiple electronic components fabricated together on one substrate",
+   "label": "Integrated Circuit, 1958–1959 CE, Computing & AI"
+  },
+  {
+   "x": 939.8,
+   "y": 623.3,
+   "w": 51.1,
+   "h": 26.5,
+   "text": "LaserLaser · first working laser in 1960 CE\\nStimulated emission creates coherent, controllable light for measurement, c",
+   "label": "Laser, first working laser in 1960 CE, Communication"
+  },
+  {
+   "x": 225.6,
+   "y": 406.5,
+   "w": 121.6,
+   "h": 26.5,
+   "text": "Oral Contraceptive PillOral Contraceptive Pill · approved in 1960 CE\\nHormonal control of ovulation gives many people a ",
+   "label": "Oral Contraceptive Pill, approved in 1960 CE, Medicine & Public Health"
+  },
+  {
+   "x": 1257.6,
+   "y": 545.8,
+   "w": 94,
+   "h": 26.5,
+   "text": "Industrial RobotIndustrial Robot · first factory installation in 1961 CE\\nReprogrammable manipulators automate hazardous",
+   "label": "Industrial Robot, first factory installation in 1961 CE, Industry & Production"
+  },
+  {
+   "x": 1008.5,
+   "y": 322.5,
+   "w": 149.2,
+   "h": 26.5,
+   "text": "Packet-Switched NetworkingPacket-Switched Networking · concepts and tests in the 1960s CE\\nDigital messages split into a",
+   "label": "Packet-Switched Networking, concepts and tests in the 1960s CE, Computing & AI"
+  },
+  {
+   "x": 1162.4,
+   "y": 455.8,
+   "w": 66.6,
+   "h": 26.5,
+   "text": "ARPANETARPANET · first link in 1969 CE\\nA multi-site packet network operationalizes host protocols, routing, remote acce",
+   "label": "ARPANET, first link in 1969 CE, Computing & AI"
+  },
+  {
+   "x": 840.7,
+   "y": 510.3,
+   "w": 189.3,
+   "h": 26.5,
+   "text": "Low-Loss Fiber-Optic CommunicationLow-Loss Fiber-Optic Communication · low-loss fiber demonstrated in 1970 CE\\nGlass fib",
+   "label": "Low-Loss Fiber-Optic Communication, low-loss fiber demonstrated in 1970 CE, Communication"
+  },
+  {
+   "x": 1298.8,
+   "y": 412.6,
+   "w": 146.7,
+   "h": 26.5,
+   "text": "Commercial MicroprocessorCommercial Microprocessor · 1971 CE\\nA general-purpose central processor on a chip makes progra",
+   "label": "Commercial Microprocessor, 1971 CE, Computing & AI"
+  },
+  {
+   "x": 599,
+   "y": 309.5,
+   "w": 149.7,
+   "h": 26.5,
+   "text": "Magnetic Resonance ImagingMagnetic Resonance Imaging · imaging demonstrations from 1973 CE\\nMagnetic fields, radio pulse",
+   "label": "Magnetic Resonance Imaging, imaging demonstrations from 1973 CE, Medicine & Public Health"
+  },
+  {
+   "x": 630.8,
+   "y": 501.3,
+   "w": 155.4,
+   "h": 26.5,
+   "text": "Recombinant DNA EngineeringRecombinant DNA Engineering · 1972–1973 CE\\nCutting and joining DNA across organisms makes ge",
+   "label": "Recombinant DNA Engineering, 1972–1973 CE, Biology & Biotech"
+  },
+  {
+   "x": 1121.7,
+   "y": 365.1,
+   "w": 156.6,
+   "h": 26.5,
+   "text": "Personal Computer EcosystemPersonal Computer Ecosystem · from 1975 CE; mass adoption in the 1980s\\nAffordable microproce",
+   "label": "Personal Computer Ecosystem, from 1975 CE; mass adoption in the 1980s, Computing & AI"
+  },
+  {
+   "x": 880,
+   "y": 435.1,
+   "w": 118.1,
+   "h": 26.5,
+   "text": "Cellular Mobile PhoneCellular Mobile Phone · networks from 1979; handheld service from 1983 CE\\nCells, frequency reuse, ",
+   "label": "Cellular Mobile Phone, networks from 1979; handheld service from 1983 CE, Communication"
+  },
+  {
+   "x": 1102.9,
+   "y": 550.8,
+   "w": 136.3,
+   "h": 26.5,
+   "text": "Global Positioning SystemGlobal Positioning System · first satellite 1978; full service 1995 CE\\nPrecisely timed satelli",
+   "label": "Global Positioning System, first satellite 1978; full service 1995 CE, Space"
+  },
+  {
+   "x": 1411.2,
+   "y": 609.3,
+   "w": 123,
+   "h": 24.2,
+   "text": "Additive ManufacturingAdditive Manufacturing · patented systems from 1984 CE\\nDigital models guide material deposition o",
+   "label": "Additive Manufacturing, patented systems from 1984 CE, Industry & Production"
+  },
+  {
+   "x": 917.8,
+   "y": 471,
+   "w": 98.5,
+   "h": 26.5,
+   "text": "World Wide WebWorld Wide Web · proposal 1989; public release 1991 CE\\nURLs, HTTP, and HTML connect documents across the ",
+   "label": "World Wide Web, proposal 1989; public release 1991 CE, Computing & AI"
+  },
+  {
+   "x": 661.8,
+   "y": 546.2,
+   "w": 162.6,
+   "h": 26.5,
+   "text": "Commercial Lithium-Ion BatteryCommercial Lithium-Ion Battery · commercialized in 1991 CE\\nReversible lithium intercalati",
+   "label": "Commercial Lithium-Ion Battery, commercialized in 1991 CE, Energy"
+  },
+  {
+   "x": 1189.6,
+   "y": 280.1,
+   "w": 177.2,
+   "h": 26.5,
+   "text": "Open-Source Software EcosystemsOpen-Source Software Ecosystems · major ecosystem milestone in 1991 CE\\nPublicly inspecta",
+   "label": "Open-Source Software Ecosystems, major ecosystem milestone in 1991 CE, Computing & AI"
+  },
+  {
+   "x": 895.5,
+   "y": 397.8,
+   "w": 159.8,
+   "h": 26.5,
+   "text": "Commercial and Public InternetCommercial and Public Internet · public expansion in the early 1990s CE\\nOpen internetwork",
+   "label": "Commercial and Public Internet, public expansion in the early 1990s CE, Computing & AI"
+  },
+  {
+   "x": 599.3,
+   "y": 621.5,
+   "w": 127.6,
+   "h": 26.5,
+   "text": "Secure Web CommerceSecure Web Commerce · mass-market services from the mid-1990s CE\\nWeb storefronts, encrypted payments",
+   "label": "Secure Web Commerce, mass-market services from the mid-1990s CE, Knowledge & Media"
+  },
+  {
+   "x": 1047.2,
+   "y": 548.3,
+   "w": 147.3,
+   "h": 26.5,
+   "text": "Automated DNA SequencingAutomated DNA Sequencing · high-throughput automation matured in the 1990s CE\\nFluorescent chemi",
+   "label": "Automated DNA Sequencing, high-throughput automation matured in the 1990s CE, Biology & Biotech"
+  },
+  {
+   "x": 1092.3,
+   "y": 326.6,
+   "w": 131.1,
+   "h": 26.5,
+   "text": "Large-Scale Web SearchLarge-Scale Web Search · late 1990s CE\\nCrawling, indexing, ranking, and distributed serving make ",
+   "label": "Large-Scale Web Search, late 1990s CE, Computing & AI"
+  },
+  {
+   "x": 740.3,
+   "y": 235.1,
+   "w": 51.2,
+   "h": 26.5,
+   "text": "Wi-FiWi-Fi · 802.11b and Wi-Fi branding in 1999 CE\\nShared radio standards connect local devices to packet networks with",
+   "label": "Wi-Fi, 802.11b and Wi-Fi branding in 1999 CE, Communication"
+  },
+  {
+   "x": 1297.1,
+   "y": 345.9,
+   "w": 195.9,
+   "h": 26.5,
+   "text": "Programmable Graphics Processing UnitProgrammable Graphics Processing Unit · GPU category emerged in 1999; general-purpo",
+   "label": "Programmable Graphics Processing Unit, GPU category emerged in 1999; general-purpose use expanded in the 2000s CE, Computing & AI"
+  },
+  {
+   "x": 1097.4,
+   "y": 288.4,
+   "w": 99.2,
+   "h": 24.2,
+   "text": "Internet of ThingsInternet of Things · term coined 1999; broad deployment in the 2000s CE\\nCheap sensors, embedded proce",
+   "label": "Internet of Things, term coined 1999; broad deployment in the 2000s CE, Computing & AI"
+  },
+  {
+   "x": 1139.6,
+   "y": 593.5,
+   "w": 127.8,
+   "h": 26.5,
+   "text": "Human Genome ProjectHuman Genome Project · 1990–2003 CE\\nInternational public laboratories produce a reference human gen",
+   "label": "Human Genome Project, 1990–2003 CE, Biology & Biotech"
+  },
+  {
+   "x": 701.3,
+   "y": 407.5,
+   "w": 158.6,
+   "h": 26.5,
+   "text": "Mass Social-Network PlatformsMass Social-Network Platforms · rapid expansion from 2004 CE\\nPersistent profiles, social g",
+   "label": "Mass Social-Network Platforms, rapid expansion from 2004 CE, Communication"
+  },
+  {
+   "x": 1103.1,
+   "y": 418.6,
+   "w": 128.7,
+   "h": 26.5,
+   "text": "Utility Cloud ComputingUtility Cloud Computing · public infrastructure services from 2006 CE\\nVirtualized data centers e",
+   "label": "Utility Cloud Computing, public infrastructure services from 2006 CE, Computing & AI"
+  },
+  {
+   "x": 733.3,
+   "y": 349.3,
+   "w": 152,
+   "h": 26.5,
+   "text": "Modern Smartphone PlatformModern Smartphone Platform · multi-touch platform milestone in 2007 CE\\nA pocket computer comb",
+   "label": "Modern Smartphone Platform, multi-touch platform milestone in 2007 CE, Communication"
+  },
+  {
+   "x": 1200.6,
+   "y": 331.4,
+   "w": 123.8,
+   "h": 26.5,
+   "text": "Deep Learning at ScaleDeep Learning at Scale · breakthrough benchmark in 2012 CE\\nMultilayer neural networks trained on ",
+   "label": "Deep Learning at Scale, breakthrough benchmark in 2012 CE, Computing & AI"
+  },
+  {
+   "x": 888.8,
+   "y": 587.8,
+   "w": 134.7,
+   "h": 26.5,
+   "text": "CRISPR-Cas Gene EditingCRISPR-Cas Gene Editing · programmable editing demonstrated in 2012 CE\\nRNA-guided enzymes make t",
+   "label": "CRISPR-Cas Gene Editing, programmable editing demonstrated in 2012 CE, Biology & Biotech"
+  },
+  {
+   "x": 1339.9,
+   "y": 511.8,
+   "w": 185.4,
+   "h": 26.5,
+   "text": "Reusable Orbital-Class Rocket StagesReusable Orbital-Class Rocket Stages · successful landings in 2015 CE\\nGuidance, thr",
+   "label": "Reusable Orbital-Class Rocket Stages, successful landings in 2015 CE, Space"
+  },
+  {
+   "x": 1355.5,
+   "y": 465.6,
+   "w": 202.5,
+   "h": 24,
+   "text": "Public Quantum-Computing Cloud AccessPublic Quantum-Computing Cloud Access · public access from 2016 CE\\nNetwork service",
+   "label": "Public Quantum-Computing Cloud Access, public access from 2016 CE, Computing & AI"
+  },
+  {
+   "x": 1400.3,
+   "y": 373,
+   "w": 133.5,
+   "h": 26.5,
+   "text": "Transformer ArchitectureTransformer Architecture · 2017 CE\\nAttention-based sequence modeling trains efficiently in para",
+   "label": "Transformer Architecture, 2017 CE, Computing & AI"
+  },
+  {
+   "x": 1165.8,
+   "y": 397.5,
+   "w": 174.1,
+   "h": 26.5,
+   "text": "Foundation and Generative ModelsFoundation and Generative Models · rapid deployment from 2020–2025 CE\\nVery large pretra",
+   "label": "Foundation and Generative Models, rapid deployment from 2020–2025 CE, Computing & AI"
+  },
+  {
+   "x": 835.3,
+   "y": 461.9,
+   "w": 191.7,
+   "h": 26.5,
+   "text": "mRNA Vaccine Platform at Global ScalemRNA Vaccine Platform at Global Scale · first mass authorizations in 2020 CE\\nSynth",
+   "label": "mRNA Vaccine Platform at Global Scale, first mass authorizations in 2020 CE, Biology & Biotech"
+  },
+  {
+   "x": 1232.6,
+   "y": 490.5,
+   "w": 157.3,
+   "h": 26.5,
+   "text": "AI Protein-Structure PredictionAI Protein-Structure Prediction · field-changing accuracy demonstrated in 2020 CE\\nDeep l",
+   "label": "AI Protein-Structure Prediction, field-changing accuracy demonstrated in 2020 CE, Biology & Biotech"
+  },
+  {
+   "x": 689.6,
+   "y": 712,
+   "w": 133.3,
+   "h": 24,
+   "text": "Laboratory Fusion IgnitionLaboratory Fusion Ignition · net target gain demonstrated in 2022 CE\\nLaser-driven inertial co",
+   "label": "Laboratory Fusion Ignition, net target gain demonstrated in 2022 CE, Energy"
+  },
+  {
+   "x": 620.8,
+   "y": 371.1,
+   "w": 227.5,
+   "h": 24.2,
+   "text": "High-Efficiency Perovskite–Silicon Tandem SolarHigh-Efficiency Perovskite–Silicon Tandem Solar · record laboratory cells",
+   "label": "High-Efficiency Perovskite–Silicon Tandem Solar, record laboratory cells in the early 2020s CE, Climate & Environment"
+  }
+ ],
+ "cores": [
+  {
+   "x": 1177.2,
+   "y": 918.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1342.4,
+   "y": 834.8,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 930.5,
+   "y": 748.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1183.2,
+   "y": 801.8,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 1224.3,
+   "y": 870.8,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 837.1,
+   "y": 854.5,
+   "w": 11.9,
+   "h": 11.9,
+   "text": ""
+  },
+  {
+   "x": 970,
+   "y": 922,
+   "w": 11.9,
+   "h": 11.9,
+   "text": ""
+  },
+  {
+   "x": 1059,
+   "y": 838.5,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 576.5,
+   "y": 915.2,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 980.5,
+   "y": 560.3,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 992.3,
+   "y": 483.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 907.2,
+   "y": 544.2,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1165,
+   "y": 159.9,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 782.4,
+   "y": 512.9,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 1009.6,
+   "y": 717.8,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 935.3,
+   "y": 310,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1243,
+   "y": 770,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 819.7,
+   "y": 416.1,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 611.3,
+   "y": 839.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 376,
+   "y": 837.7,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 358.6,
+   "y": 653.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1144.8,
+   "y": 837.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 86.7,
+   "y": 543.9,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 571.3,
+   "y": 554.2,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1010,
+   "y": 217.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 248,
+   "y": 589.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 596.4,
+   "y": 672.2,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 981.2,
+   "y": 827.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 291.5,
+   "y": 688.6,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 842.5,
+   "y": 243,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 160.7,
+   "y": 558.7,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 497.5,
+   "y": 766.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 763.8,
+   "y": 776,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1039.1,
+   "y": 654.6,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 1021.5,
+   "y": 170.2,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 195.8,
+   "y": 638.7,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 397.8,
+   "y": 414.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 869.2,
+   "y": 326.8,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 79.8,
+   "y": 429.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 505.8,
+   "y": 485,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1343.3,
+   "y": 684.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 196.4,
+   "y": 721.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 465.8,
+   "y": 817.8,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 876.5,
+   "y": 675.6,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 388.6,
+   "y": 730.8,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 291.1,
+   "y": 806.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 358,
+   "y": 572.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1096.7,
+   "y": 783.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 730.3,
+   "y": 665.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 261.7,
+   "y": 529,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 256.5,
+   "y": 340.9,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 419.5,
+   "y": 616.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 522.5,
+   "y": 733.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 517.8,
+   "y": 544.3,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 479.8,
+   "y": 583.1,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 345.5,
+   "y": 514,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 404.2,
+   "y": 487,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 500.1,
+   "y": 631.2,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 786.5,
+   "y": 318.9,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 458.9,
+   "y": 454.1,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1006,
+   "y": 446.6,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 468.4,
+   "y": 690.9,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 559.3,
+   "y": 607.2,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 791.5,
+   "y": 569.2,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 841.2,
+   "y": 787.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1076.9,
+   "y": 456.6,
+   "w": 11.9,
+   "h": 11.9,
+   "text": ""
+  },
+  {
+   "x": 1311.1,
+   "y": 599.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 879.5,
+   "y": 714.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 960.5,
+   "y": 674.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 441,
+   "y": 313.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1059.4,
+   "y": 613.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 679.5,
+   "y": 631.7,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 643,
+   "y": 785.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 756,
+   "y": 700,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 434,
+   "y": 528.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 695,
+   "y": 499,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 110.4,
+   "y": 274,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1040.8,
+   "y": 398.9,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 714.5,
+   "y": 297.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 991.8,
+   "y": 595.2,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 1118.9,
+   "y": 678.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 489.5,
+   "y": 355.1,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1006.7,
+   "y": 767,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 167.1,
+   "y": 350.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 571,
+   "y": 464.2,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 641,
+   "y": 461.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 769.2,
+   "y": 391.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 853.2,
+   "y": 564,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 695.3,
+   "y": 902.6,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 912.8,
+   "y": 355.1,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 729.8,
+   "y": 530.7,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 315.8,
+   "y": 432.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 832.8,
+   "y": 741.2,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 297.1,
+   "y": 276.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 842.8,
+   "y": 376.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1231.1,
+   "y": 623.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 971.8,
+   "y": 395,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1210.9,
+   "y": 680.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 641,
+   "y": 705.1,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 623.7,
+   "y": 422.4,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 383.3,
+   "y": 355.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1342.3,
+   "y": 537.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 564.8,
+   "y": 392.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 496.9,
+   "y": 406.1,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 747.8,
+   "y": 600.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 641.5,
+   "y": 589.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 944.2,
+   "y": 442.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1114.6,
+   "y": 491.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 760.3,
+   "y": 463.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 810.5,
+   "y": 663.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 832.5,
+   "y": 623.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1010.2,
+   "y": 519.7,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1225.2,
+   "y": 430.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 944.8,
+   "y": 628.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 230.6,
+   "y": 411.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1262.6,
+   "y": 550.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1013.5,
+   "y": 327.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1167.4,
+   "y": 460.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 845.7,
+   "y": 515.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1303.8,
+   "y": 417.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 604,
+   "y": 314.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 635.8,
+   "y": 506.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1126.7,
+   "y": 370.1,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 885,
+   "y": 440.1,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1107.9,
+   "y": 555.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1416.2,
+   "y": 614.3,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 922.8,
+   "y": 476,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 666.8,
+   "y": 551.2,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1194.6,
+   "y": 285.1,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 900.5,
+   "y": 402.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 604.3,
+   "y": 626.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1052.2,
+   "y": 553.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1097.3,
+   "y": 331.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 745.3,
+   "y": 240.1,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1302.1,
+   "y": 350.9,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1102.4,
+   "y": 293.4,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  },
+  {
+   "x": 1144.6,
+   "y": 598.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 706.3,
+   "y": 412.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1108.1,
+   "y": 423.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 738.3,
+   "y": 354.3,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1205.6,
+   "y": 336.4,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 893.8,
+   "y": 592.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1503.8,
+   "y": 516.8,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1361.6,
+   "y": 471.6,
+   "w": 11.9,
+   "h": 11.9,
+   "text": ""
+  },
+  {
+   "x": 1405.3,
+   "y": 378,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1170.8,
+   "y": 402.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 840.3,
+   "y": 466.9,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 1237.6,
+   "y": 495.5,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  },
+  {
+   "x": 695.6,
+   "y": 718,
+   "w": 11.9,
+   "h": 11.9,
+   "text": ""
+  },
+  {
+   "x": 625.8,
+   "y": 376.1,
+   "w": 14.2,
+   "h": 14.2,
+   "text": ""
+  }
+ ]
+}

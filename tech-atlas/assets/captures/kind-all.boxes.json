@@ -1,0 +1,383 @@
+{
+ "telegraph": [
+  {
+   "x": 994.7,
+   "y": 330.6,
+   "w": 16.5,
+   "h": 16.5,
+   "text": ""
+  }
+ ],
+ "status": [
+  {
+   "x": 18,
+   "y": 928,
+   "w": 185,
+   "h": 20,
+   "text": "12 nodes · 1 hopExpandClear"
+  }
+ ],
+ "active": [
+  {
+   "x": 734.4,
+   "y": 334.6,
+   "w": 180,
+   "h": 24.2,
+   "text": "Regular International Postal NetworksRegular International Postal Networks · around 1500 CE\\nScheduled routes, relays, a",
+   "label": "Regular International Postal Networks, around 1500 CE, Communication"
+  },
+  {
+   "x": 801.3,
+   "y": 322.2,
+   "w": 121,
+   "h": 24.2,
+   "text": "Periodical NewspapersPeriodical Newspapers · 1605 CE\\nRegular printed reports create recurring public information market",
+   "label": "Periodical Newspapers, 1605 CE, Communication"
+  },
+  {
+   "x": 833.8,
+   "y": 610.9,
+   "w": 133.7,
+   "h": 24.2,
+   "text": "Precision Pendulum ClockPrecision Pendulum Clock · 1656 CE\\nA pendulum regulator greatly improves everyday timekeeping p",
+   "label": "Precision Pendulum Clock, 1656 CE, Knowledge & Media"
+  },
+  {
+   "x": 908.5,
+   "y": 540,
+   "w": 127.9,
+   "h": 26.5,
+   "text": "Precision Machine ToolsPrecision Machine Tools · late 18th–early 19th century CE\\nBoring mills, lathes, planers, gauges,",
+   "label": "Precision Machine Tools, late 18th–early 19th century CE, Industry & Production"
+  },
+  {
+   "x": 924.3,
+   "y": 422.5,
+   "w": 143.2,
+   "h": 26.5,
+   "text": "Continuous Electric BatteryContinuous Electric Battery · 1800 CE\\nStacked electrochemical cells provide a controllable c",
+   "label": "Continuous Electric Battery, 1800 CE, Energy"
+  },
+  {
+   "x": 968.5,
+   "y": 876.8,
+   "w": 116,
+   "h": 26.5,
+   "text": "Public Steam RailwayPublic Steam Railway · 1825–1830 CE\\nIron rails, locomotives, timetables, stations, and signaling fo",
+   "label": "Public Steam Railway, 1825–1830 CE, Transport & Navigation"
+  },
+  {
+   "x": 982.6,
+   "y": 318.6,
+   "w": 151.1,
+   "h": 40.6,
+   "text": "Electric Telegraph NetworksElectric Telegraph Networks · 1830s–1840s CE\\nCoded electrical pulses move messages faster th",
+   "label": "Electric Telegraph Networks, 1830s–1840s CE, Communication"
+  },
+  {
+   "x": 1045.5,
+   "y": 603.7,
+   "w": 183.3,
+   "h": 24.2,
+   "text": "Commercial Typewriter and KeyboardCommercial Typewriter and Keyboard · patented 1868; commercialized in the 1870s CE\\nA ",
+   "label": "Commercial Typewriter and Keyboard, patented 1868; commercialized in the 1870s CE, Knowledge & Media"
+  },
+  {
+   "x": 1058.4,
+   "y": 319,
+   "w": 112.7,
+   "h": 26.5,
+   "text": "Telephone NetworksTelephone Networks · 1870s–1880s CE\\nElectrical transducers and switched lines carry voice interactive",
+   "label": "Telephone Networks, 1870s–1880s CE, Communication"
+  },
+  {
+   "x": 1091.9,
+   "y": 327,
+   "w": 120.6,
+   "h": 26.5,
+   "text": "Radio CommunicationRadio Communication · experiments and systems in the 1890s CE\\nModulated electromagnetic waves transm",
+   "label": "Radio Communication, experiments and systems in the 1890s CE, Communication"
+  },
+  {
+   "x": 1285.9,
+   "y": 384,
+   "w": 149.2,
+   "h": 26.5,
+   "text": "Packet-Switched NetworkingPacket-Switched Networking · concepts and tests in the 1960s CE\\nDigital messages split into a",
+   "label": "Packet-Switched Networking, concepts and tests in the 1960s CE, Computing & AI"
+  },
+  {
+   "x": 1384.8,
+   "y": 374.8,
+   "w": 159.8,
+   "h": 26.5,
+   "text": "Commercial and Public InternetCommercial and Public Internet · public expansion in the early 1990s CE\\nOpen internetwork",
+   "label": "Commercial and Public Internet, public expansion in the early 1990s CE, Computing & AI"
+  }
+ ],
+ "rel": [
+  {
+   "x": 378.1,
+   "y": 73,
+   "w": 202.5,
+   "h": 38,
+   "text": "RelationshipAll relationshipsCombined WithEnabledImprovedInspiredReplacedScaled"
+  }
+ ],
+ "ticks": [
+  {
+   "x": 65.4,
+   "y": 145,
+   "w": 39.2,
+   "h": 10,
+   "text": "3.3m BCE"
+  },
+  {
+   "x": 245.1,
+   "y": 145,
+   "w": 32.6,
+   "h": 10,
+   "text": "10k BCE"
+  },
+  {
+   "x": 387.3,
+   "y": 145,
+   "w": 42.2,
+   "h": 10,
+   "text": "3000 BCE"
+  },
+  {
+   "x": 561.7,
+   "y": 145,
+   "w": 16.8,
+   "h": 10,
+   "text": "1 CE"
+  },
+  {
+   "x": 736.4,
+   "y": 145,
+   "w": 20.3,
+   "h": 10,
+   "text": "1500"
+  },
+  {
+   "x": 927.5,
+   "y": 145,
+   "w": 20.2,
+   "h": 10,
+   "text": "1800"
+  },
+  {
+   "x": 1103.8,
+   "y": 145,
+   "w": 20.4,
+   "h": 10,
+   "text": "1900"
+  },
+  {
+   "x": 1236.4,
+   "y": 145,
+   "w": 19.8,
+   "h": 10,
+   "text": "1950"
+  },
+  {
+   "x": 1411.3,
+   "y": 145,
+   "w": 22.9,
+   "h": 10,
+   "text": "2000"
+  },
+  {
+   "x": 1542.7,
+   "y": 145,
+   "w": 24.6,
+   "h": 10,
+   "text": "Today"
+  },
+  {
+   "x": 12,
+   "y": 216.6,
+   "w": 80.4,
+   "h": 9,
+   "text": "Food & Agriculture"
+  },
+  {
+   "x": 12,
+   "y": 272.2,
+   "w": 73.7,
+   "h": 9,
+   "text": "Biology & Biotech"
+  },
+  {
+   "x": 12,
+   "y": 327.8,
+   "w": 63.5,
+   "h": 9,
+   "text": "Communication"
+  },
+  {
+   "x": 12,
+   "y": 383.4,
+   "w": 61.7,
+   "h": 9,
+   "text": "Computing & AI"
+  },
+  {
+   "x": 12,
+   "y": 439,
+   "w": 28.5,
+   "h": 9,
+   "text": "Energy"
+  },
+  {
+   "x": 12,
+   "y": 494.7,
+   "w": 94,
+   "h": 9,
+   "text": "Climate & Environment"
+  },
+  {
+   "x": 12,
+   "y": 550.3,
+   "w": 93.2,
+   "h": 9,
+   "text": "Industry & Production"
+  },
+  {
+   "x": 12,
+   "y": 605.9,
+   "w": 79.6,
+   "h": 9,
+   "text": "Knowledge & Media"
+  },
+  {
+   "x": 12,
+   "y": 661.5,
+   "w": 95.9,
+   "h": 9,
+   "text": "Cities & Infrastructure"
+  },
+  {
+   "x": 12,
+   "y": 717.1,
+   "w": 78.7,
+   "h": 9,
+   "text": "Materials & Making"
+  },
+  {
+   "x": 12,
+   "y": 772.7,
+   "w": 100.8,
+   "h": 9,
+   "text": "Medicine & Public Health"
+  },
+  {
+   "x": 12,
+   "y": 828.3,
+   "w": 23,
+   "h": 9,
+   "text": "Space"
+  },
+  {
+   "x": 12,
+   "y": 884,
+   "w": 97.7,
+   "h": 9,
+   "text": "Transport & Navigation"
+  }
+ ],
+ "lanes": [
+  {
+   "x": 12,
+   "y": 216.6,
+   "w": 80.4,
+   "h": 9,
+   "text": "Food & Agriculture"
+  },
+  {
+   "x": 12,
+   "y": 272.2,
+   "w": 73.7,
+   "h": 9,
+   "text": "Biology & Biotech"
+  },
+  {
+   "x": 12,
+   "y": 327.8,
+   "w": 63.5,
+   "h": 9,
+   "text": "Communication"
+  },
+  {
+   "x": 12,
+   "y": 383.4,
+   "w": 61.7,
+   "h": 9,
+   "text": "Computing & AI"
+  },
+  {
+   "x": 12,
+   "y": 439,
+   "w": 28.5,
+   "h": 9,
+   "text": "Energy"
+  },
+  {
+   "x": 12,
+   "y": 494.7,
+   "w": 94,
+   "h": 9,
+   "text": "Climate & Environment"
+  },
+  {
+   "x": 12,
+   "y": 550.3,
+   "w": 93.2,
+   "h": 9,
+   "text": "Industry & Production"
+  },
+  {
+   "x": 12,
+   "y": 605.9,
+   "w": 79.6,
+   "h": 9,
+   "text": "Knowledge & Media"
+  },
+  {
+   "x": 12,
+   "y": 661.5,
+   "w": 95.9,
+   "h": 9,
+   "text": "Cities & Infrastructure"
+  },
+  {
+   "x": 12,
+   "y": 717.1,
+   "w": 78.7,
+   "h": 9,
+   "text": "Materials & Making"
+  },
+  {
+   "x": 12,
+   "y": 772.7,
+   "w": 100.8,
+   "h": 9,
+   "text": "Medicine & Public Health"
+  },
+  {
+   "x": 12,
+   "y": 828.3,
+   "w": 23,
+   "h": 9,
+   "text": "Space"
+  },
+  {
+   "x": 12,
+   "y": 884,
+   "w": 97.7,
+   "h": 9,
+   "text": "Transport & Navigation"
+  }
+ ]
+}

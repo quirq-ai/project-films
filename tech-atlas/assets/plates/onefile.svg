@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="onefile" aria-label="One file: src/data/technologyGraph.ts and what it holds">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="102" y1="156" x2="102" y2="540"/>
+<path d="M102,156L111.5,156M102,166.7L107,166.7M102,177.3L107,177.3M102,188L107,188M102,198.7L107,198.7M102,209.3L107,209.3M102,220L111.5,220M102,230.7L107,230.7M102,241.3L107,241.3M102,252L107,252M102,262.7L107,262.7M102,273.3L107,273.3M102,284L111.5,284M102,294.7L107,294.7M102,305.3L107,305.3M102,316L107,316M102,326.7L107,326.7M102,337.3L107,337.3M102,348L111.5,348M102,358.7L107,358.7M102,369.3L107,369.3M102,380L107,380M102,390.7L107,390.7M102,401.3L107,401.3M102,412L111.5,412M102,422.7L107,422.7M102,433.3L107,433.3M102,444L107,444M102,454.7L107,454.7M102,465.3L107,465.3M102,476L111.5,476M102,486.7L107,486.7M102,497.3L107,497.3M102,508L107,508M102,518.7L107,518.7M102,529.3L107,529.3M102,540L111.5,540"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+<line x1="560" y1="334" x2="1530" y2="334"/>
+<line x1="560" y1="476" x2="1530" y2="476"/>
+<line x1="560" y1="618" x2="1530" y2="618"/>
+<line x1="560" y1="804" x2="1530" y2="804"/>
+<line x1="80" y1="586" x2="380" y2="586"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80,130L326,130L380,184L380,560L80,560ZM326,130L326,184L380,184"/>
+<path d="M388,160.2L394,160.2L394,167.5L388,167.5"/>
+<path d="M388,168.6L394,168.6L394,174.4L388,174.4"/>
+<path d="M388,189L394,189L394,278.2L388,278.2"/>
+<path d="M388,288.2L394,288.2L394,501.7L388,501.7"/>
+<path d="M388,502.8L394,502.8L394,540L388,540"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170,177.5L295,177.5M170,185.5L238.9,185.5"/>
+<path d="M170,280.3L314.2,280.3M170,288.3L235.2,288.3"/>
+<path d="M160,160.3L160.2,160.2M160,167.2L172.2,160.2M171.5,167.5L184.2,160.2M183.5,167.5L196.2,160.2M195.5,167.5L208.2,160.2M207.5,167.5L220.2,160.2M219.5,167.5L232.2,160.2M231.5,167.5L244.2,160.2M243.5,167.5L256.2,160.2M255.5,167.5L268.2,160.2M267.5,167.5L280.2,160.2M279.5,167.5L292.2,160.2M291.5,167.5L304.2,160.2M303.5,167.5L316.2,160.2M315.5,167.5L328.2,160.2M327.5,167.5L340,160.3M339.5,167.5L340,167.2"/>
+<path d="M394,163.9L430,163.9L538,114L552,114"/>
+<circle cx="394" cy="163.9" r="3.5"/>
+<path d="M160.9,174.4L170.9,168.6M172.9,174.4L182.9,168.6M184.9,174.4L194.9,168.6M196.9,174.4L206.9,168.6M208.9,174.4L218.9,168.6M220.9,174.4L230.9,168.6M232.9,174.4L242.9,168.6M244.9,174.4L254.9,168.6M256.9,174.4L266.9,168.6M268.9,174.4L278.9,168.6M280.9,174.4L290.9,168.6M292.9,174.4L302.9,168.6M304.9,174.4L314.9,168.6M316.9,174.4L326.9,168.6M328.9,174.4L338.9,168.6"/>
+<path d="M394,171.5L430,171.5L538,354L552,354"/>
+<circle cx="394" cy="171.5" r="3.5"/>
+<path d="M160,190.4L162.4,189M160,197.3L174.4,189M160,204.3L186.4,189M160,211.2L198.4,189M160,218.1L210.4,189M160,225L222.4,189M160,232L234.4,189M160,238.9L246.4,189M160,245.8L258.4,189M160,252.8L270.4,189M160,259.7L282.4,189M160,266.6L294.4,189M160,273.5L306.4,189M163.9,278.2L318.4,189M175.9,278.2L330.4,189M187.9,278.2L340,190.4M199.9,278.2L340,197.3M211.9,278.2L340,204.3M223.9,278.2L340,211.2M235.9,278.2L340,218.1M247.9,278.2L340,225M259.9,278.2L340,232M271.9,278.2L340,238.9M283.9,278.2L340,245.8M295.9,278.2L340,252.8M307.9,278.2L340,259.7M319.9,278.2L340,266.6M331.9,278.2L340,273.5"/>
+<path d="M394,233.6L430,233.6L538,492L552,492"/>
+<circle cx="394" cy="233.6" r="3.5"/>
+<path d="M160,292.6L167.6,288.2M160,299.5L179.6,288.2M160,306.5L191.6,288.2M160,313.4L203.6,288.2M160,320.3L215.6,288.2M160,327.3L227.6,288.2M160,334.2L239.6,288.2M160,341.1L251.6,288.2M160,348L263.6,288.2M160,355L275.6,288.2M160,361.9L287.6,288.2M160,368.8L299.6,288.2M160,375.7L311.6,288.2M160,382.7L323.6,288.2M160,389.6L335.6,288.2M160,396.5L340,292.6M160,403.5L340,299.5M160,410.4L340,306.5M160,417.3L340,313.4M160,424.2L340,320.3M160,431.2L340,327.3M160,438.1L340,334.2M160,445L340,341.1M160,452L340,348M160,458.9L340,355M160,465.8L340,361.9M160,472.7L340,368.8M160,479.7L340,375.7M160,486.6L340,382.7M160,493.5L340,389.6M160,500.5L340,396.5M169.8,501.7L340,403.5M181.8,501.7L340,410.4M193.8,501.7L340,417.3M205.8,501.7L340,424.2M217.8,501.7L340,431.2M229.8,501.7L340,438.1M241.8,501.7L340,445M253.8,501.7L340,452M265.8,501.7L340,458.9M277.8,501.7L340,465.8M289.8,501.7L340,472.7M301.8,501.7L340,479.7M313.8,501.7L340,486.6M325.8,501.7L340,493.5M337.8,501.7L340,500.5"/>
+<path d="M394,395L430,395L538,634L552,634"/>
+<circle cx="394" cy="395" r="3.5"/>
+<path d="M160,508.8L170.4,502.8M160,515.7L182.4,502.8M160,522.6L194.4,502.8M160,529.6L206.4,502.8M160,536.5L218.4,502.8M165.9,540L230.4,502.8M177.9,540L242.4,502.8M189.9,540L254.4,502.8M201.9,540L266.4,502.8M213.9,540L278.4,502.8M225.9,540L290.4,502.8M237.9,540L302.4,502.8M249.9,540L314.4,502.8M261.9,540L326.4,502.8M273.9,540L338.4,502.8M285.9,540L340,508.8M297.9,540L340,515.7M309.9,540L340,522.6M321.9,540L340,529.6M333.9,540L340,536.5"/>
+<path d="M394,521.4L430,521.4L538,828L552,828"/>
+<circle cx="394" cy="521.4" r="3.5"/>
+<circle cx="566" cy="542" r="2.6"/>
+<circle cx="585.3" cy="542" r="2.6"/>
+<circle cx="604.6" cy="542" r="2.6"/>
+<circle cx="623.9" cy="542" r="2.6"/>
+<circle cx="643.2" cy="542" r="2.6"/>
+<circle cx="662.5" cy="542" r="2.6"/>
+<circle cx="681.8" cy="542" r="2.6"/>
+<circle cx="701.1" cy="542" r="2.6"/>
+<circle cx="720.4" cy="542" r="2.6"/>
+<circle cx="739.7" cy="542" r="2.6"/>
+<circle cx="759" cy="542" r="2.6"/>
+<circle cx="778.3" cy="542" r="2.6"/>
+<circle cx="797.6" cy="542" r="2.6"/>
+<circle cx="816.9" cy="542" r="2.6"/>
+<circle cx="836.2" cy="542" r="2.6"/>
+<circle cx="855.5" cy="542" r="2.6"/>
+<circle cx="874.8" cy="542" r="2.6"/>
+<circle cx="894.1" cy="542" r="2.6"/>
+<circle cx="913.4" cy="542" r="2.6"/>
+<circle cx="932.7" cy="542" r="2.6"/>
+<circle cx="952" cy="542" r="2.6"/>
+<circle cx="971.3" cy="542" r="2.6"/>
+<circle cx="990.6" cy="542" r="2.6"/>
+<circle cx="1009.9" cy="542" r="2.6"/>
+<circle cx="1029.2" cy="542" r="2.6"/>
+<circle cx="1048.5" cy="542" r="2.6"/>
+<circle cx="1067.8" cy="542" r="2.6"/>
+<circle cx="1087.1" cy="542" r="2.6"/>
+<circle cx="1106.4" cy="542" r="2.6"/>
+<circle cx="1125.7" cy="542" r="2.6"/>
+<circle cx="1145" cy="542" r="2.6"/>
+<circle cx="1164.3" cy="542" r="2.6"/>
+<circle cx="1183.6" cy="542" r="2.6"/>
+<circle cx="1202.9" cy="542" r="2.6"/>
+<circle cx="1222.2" cy="542" r="2.6"/>
+<circle cx="1241.5" cy="542" r="2.6"/>
+<circle cx="1260.8" cy="542" r="2.6"/>
+<circle cx="1280.1" cy="542" r="2.6"/>
+<circle cx="1299.4" cy="542" r="2.6"/>
+<circle cx="1318.7" cy="542" r="2.6"/>
+<circle cx="1338" cy="542" r="2.6"/>
+<circle cx="1357.3" cy="542" r="2.6"/>
+<circle cx="1376.6" cy="542" r="2.6"/>
+<circle cx="1395.9" cy="542" r="2.6"/>
+<circle cx="1415.2" cy="542" r="2.6"/>
+<circle cx="1434.5" cy="542" r="2.6"/>
+<circle cx="1453.8" cy="542" r="2.6"/>
+<circle cx="1473.1" cy="542" r="2.6"/>
+<circle cx="1492.4" cy="542" r="2.6"/>
+<circle cx="1511.7" cy="542" r="2.6"/>
+<circle cx="566" cy="555" r="2.6"/>
+<circle cx="585.3" cy="555" r="2.6"/>
+<circle cx="604.6" cy="555" r="2.6"/>
+<circle cx="623.9" cy="555" r="2.6"/>
+<circle cx="643.2" cy="555" r="2.6"/>
+<circle cx="662.5" cy="555" r="2.6"/>
+<circle cx="681.8" cy="555" r="2.6"/>
+<circle cx="701.1" cy="555" r="2.6"/>
+<circle cx="720.4" cy="555" r="2.6"/>
+<circle cx="739.7" cy="555" r="2.6"/>
+<circle cx="759" cy="555" r="2.6"/>
+<circle cx="778.3" cy="555" r="2.6"/>
+<circle cx="797.6" cy="555" r="2.6"/>
+<circle cx="816.9" cy="555" r="2.6"/>
+<circle cx="836.2" cy="555" r="2.6"/>
+<circle cx="855.5" cy="555" r="2.6"/>
+<circle cx="874.8" cy="555" r="2.6"/>
+<circle cx="894.1" cy="555" r="2.6"/>
+<circle cx="913.4" cy="555" r="2.6"/>
+<circle cx="932.7" cy="555" r="2.6"/>
+<circle cx="952" cy="555" r="2.6"/>
+<circle cx="971.3" cy="555" r="2.6"/>
+<circle cx="990.6" cy="555" r="2.6"/>
+<circle cx="1009.9" cy="555" r="2.6"/>
+<circle cx="1029.2" cy="555" r="2.6"/>
+<circle cx="1048.5" cy="555" r="2.6"/>
+<circle cx="1067.8" cy="555" r="2.6"/>
+<circle cx="1087.1" cy="555" r="2.6"/>
+<circle cx="1106.4" cy="555" r="2.6"/>
+<circle cx="1125.7" cy="555" r="2.6"/>
+<circle cx="1145" cy="555" r="2.6"/>
+<circle cx="1164.3" cy="555" r="2.6"/>
+<circle cx="1183.6" cy="555" r="2.6"/>
+<circle cx="1202.9" cy="555" r="2.6"/>
+<circle cx="1222.2" cy="555" r="2.6"/>
+<circle cx="1241.5" cy="555" r="2.6"/>
+<circle cx="1260.8" cy="555" r="2.6"/>
+<circle cx="1280.1" cy="555" r="2.6"/>
+<circle cx="1299.4" cy="555" r="2.6"/>
+<circle cx="1318.7" cy="555" r="2.6"/>
+<circle cx="1338" cy="555" r="2.6"/>
+<circle cx="1357.3" cy="555" r="2.6"/>
+<circle cx="1376.6" cy="555" r="2.6"/>
+<circle cx="1395.9" cy="555" r="2.6"/>
+<circle cx="1415.2" cy="555" r="2.6"/>
+<circle cx="1434.5" cy="555" r="2.6"/>
+<circle cx="1453.8" cy="555" r="2.6"/>
+<circle cx="1473.1" cy="555" r="2.6"/>
+<circle cx="1492.4" cy="555" r="2.6"/>
+<circle cx="1511.7" cy="555" r="2.6"/>
+<circle cx="566" cy="568" r="2.6"/>
+<circle cx="585.3" cy="568" r="2.6"/>
+<circle cx="604.6" cy="568" r="2.6"/>
+<circle cx="623.9" cy="568" r="2.6"/>
+<circle cx="643.2" cy="568" r="2.6"/>
+<circle cx="662.5" cy="568" r="2.6"/>
+<circle cx="681.8" cy="568" r="2.6"/>
+<circle cx="701.1" cy="568" r="2.6"/>
+<circle cx="720.4" cy="568" r="2.6"/>
+<circle cx="739.7" cy="568" r="2.6"/>
+<circle cx="759" cy="568" r="2.6"/>
+<circle cx="778.3" cy="568" r="2.6"/>
+<circle cx="797.6" cy="568" r="2.6"/>
+<circle cx="816.9" cy="568" r="2.6"/>
+<circle cx="836.2" cy="568" r="2.6"/>
+<circle cx="855.5" cy="568" r="2.6"/>
+<circle cx="874.8" cy="568" r="2.6"/>
+<circle cx="894.1" cy="568" r="2.6"/>
+<circle cx="913.4" cy="568" r="2.6"/>
+<circle cx="932.7" cy="568" r="2.6"/>
+<circle cx="952" cy="568" r="2.6"/>
+<circle cx="971.3" cy="568" r="2.6"/>
+<circle cx="990.6" cy="568" r="2.6"/>
+<circle cx="1009.9" cy="568" r="2.6"/>
+<circle cx="1029.2" cy="568" r="2.6"/>
+<circle cx="1048.5" cy="568" r="2.6"/>
+<circle cx="1067.8" cy="568" r="2.6"/>
+<circle cx="1087.1" cy="568" r="2.6"/>
+<circle cx="1106.4" cy="568" r="2.6"/>
+<circle cx="1125.7" cy="568" r="2.6"/>
+<circle cx="1145" cy="568" r="2.6"/>
+<circle cx="1164.3" cy="568" r="2.6"/>
+<circle cx="1183.6" cy="568" r="2.6"/>
+<circle cx="1202.9" cy="568" r="2.6"/>
+<circle cx="1222.2" cy="568" r="2.6"/>
+<circle cx="1241.5" cy="568" r="2.6"/>
+<circle cx="1260.8" cy="568" r="2.6"/>
+<circle cx="1280.1" cy="568" r="2.6"/>
+<circle cx="1299.4" cy="568" r="2.6"/>
+<circle cx="1318.7" cy="568" r="2.6"/>
+<circle cx="1338" cy="568" r="2.6"/>
+<circle cx="1357.3" cy="568" r="2.6"/>
+<circle cx="1376.6" cy="568" r="2.6"/>
+<circle cx="1395.9" cy="568" r="2.6"/>
+<circle cx="1415.2" cy="568" r="2.6"/>
+<circle cx="1434.5" cy="568" r="2.6"/>
+<circle cx="1453.8" cy="568" r="2.6"/>
+<circle cx="1473.1" cy="568" r="2.6"/>
+<circle cx="1492.4" cy="568" r="2.6"/>
+<circle cx="1511.7" cy="568" r="2.6"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="80" y="110" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/data/technologyGraph.ts</text>
+<text x="80" y="590" text-anchor="start" font-size="15" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">733 LINES · TYPESCRIPT</text>
+<text x="114" y="161" text-anchor="start" font-size="11" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="114" y="265.4" text-anchor="start" font-size="11" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">200</text>
+<text x="114" y="370.3" text-anchor="start" font-size="11" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">400</text>
+<text x="114" y="475.2" text-anchor="start" font-size="11" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">600</text>
+<text x="114" y="545" text-anchor="start" font-size="11" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">733</text>
+<text x="560" y="120" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">domainDefinitions</text>
+<text x="1530" y="130" text-anchor="end" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">13</text>
+<text x="560" y="360" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">eraDefinitions</text>
+<text x="1530" y="370" text-anchor="end" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">10</text>
+<text x="560" y="498" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">technologyNodes</text>
+<text x="1530" y="508" text-anchor="end" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">150</text>
+<text x="560" y="640" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">technologyEdges</text>
+<text x="1530" y="650" text-anchor="end" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">402</text>
+<text x="560" y="834" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">storyTours</text>
+<text x="1530" y="844" text-anchor="end" font-size="46" class="display" font-family="Instrument Serif, serif" fill="currentColor">10</text>
+<text x="560" y="142" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">id · name · color · icon · description</text>
+<text x="560" y="382" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">id · name · startYear · endYear · color · description</text>
+<text x="560" y="520" text-anchor="start" font-size="14" letter-spacing="0.3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">id · title · year · yearLabel · era · domain · impact · confidence · people · sources</text>
+<text x="560" y="596" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">IMPACT 5: 108 · 4: 37 · 3: 5</text>
+<text x="1530" y="596" text-anchor="end" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">CONFIDENCE HIGH 136 · MEDIUM 13 · LOW 1</text>
+<text x="560" y="662" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">source · target · type · label · description</text>
+</g>
+<g class="K K-page" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M230,604L230,652M226.6,642.6L230,652L233.4,642.6"/>
+<text x="246" y="634" text-anchor="start" font-size="13" letter-spacing="3" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">VITE BUILD</text>
+<rect x="110" y="660" width="240" height="48" rx="8"/>
+<text x="230" y="690" text-anchor="middle" font-size="16" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">index.js · 420 KB</text>
+<path d="M230,714L230,756M226.6,746.6L230,756L233.4,746.6"/>
+<text x="230" y="790" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the page's one script:</text>
+<text x="230" y="820" text-anchor="middle" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no API, no database</text>
+</g>
+<g class="K K-dom" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="564" y1="292" x2="1432" y2="292"/>
+<circle cx="578" cy="292" r="11.6"/>
+<text x="582" y="270" transform="rotate(-38 582 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">MATERIALS &amp; MAKING</text>
+<text x="578" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">18</text>
+<circle cx="648" cy="292" r="9"/>
+<text x="652" y="270" transform="rotate(-38 652 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">ENERGY</text>
+<text x="648" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">12</text>
+<circle cx="718" cy="292" r="7.4"/>
+<text x="722" y="270" transform="rotate(-38 722 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">FOOD &amp; AGRICULTURE</text>
+<text x="718" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">8</text>
+<circle cx="788" cy="292" r="10.3"/>
+<text x="792" y="270" transform="rotate(-38 792 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">MEDICINE &amp; PUBLIC HEALTH</text>
+<text x="788" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">15</text>
+<circle cx="858" cy="292" r="6.9"/>
+<text x="862" y="270" transform="rotate(-38 862 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">CITIES &amp; INFRASTRUCTURE</text>
+<text x="858" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">7</text>
+<circle cx="928" cy="292" r="9.5"/>
+<text x="932" y="270" transform="rotate(-38 932 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">TRANSPORT &amp; NAVIGATION</text>
+<text x="928" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">13</text>
+<circle cx="998" cy="292" r="12.8"/>
+<text x="1002" y="270" transform="rotate(-38 1002 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">KNOWLEDGE &amp; MEDIA</text>
+<text x="998" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">21</text>
+<circle cx="1068" cy="292" r="9.9"/>
+<text x="1072" y="270" transform="rotate(-38 1072 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">COMMUNICATION</text>
+<text x="1068" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">14</text>
+<circle cx="1138" cy="292" r="6.5"/>
+<text x="1142" y="270" transform="rotate(-38 1142 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">INDUSTRY &amp; PRODUCTION</text>
+<text x="1138" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">6</text>
+<circle cx="1208" cy="292" r="14.1"/>
+<text x="1212" y="270" transform="rotate(-38 1212 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">COMPUTING &amp; AI</text>
+<text x="1208" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">24</text>
+<circle cx="1278" cy="292" r="6.5"/>
+<text x="1282" y="270" transform="rotate(-38 1282 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">BIOLOGY &amp; BIOTECHNOLOGY</text>
+<text x="1278" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">6</text>
+<circle cx="1348" cy="292" r="5.7"/>
+<text x="1352" y="270" transform="rotate(-38 1352 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">SPACE</text>
+<text x="1348" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">4</text>
+<circle cx="1418" cy="292" r="4.8"/>
+<text x="1422" y="270" transform="rotate(-38 1422 270)" data-layout-allow-overlap="" text-anchor="start" font-size="12" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">CLIMATE &amp; ENVIRONMENT</text>
+<text x="1418" y="324" text-anchor="middle" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">2</text>
+</g>
+<g class="K K-era" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="562" y="399" width="93" height="18" rx="3"/>
+<rect x="659" y="399" width="93" height="18" rx="3"/>
+<rect x="756" y="399" width="93" height="18" rx="3"/>
+<rect x="853" y="399" width="93" height="18" rx="3"/>
+<rect x="950" y="399" width="93" height="18" rx="3"/>
+<rect x="1047" y="399" width="93" height="18" rx="3"/>
+<rect x="1144" y="399" width="93" height="18" rx="3"/>
+<rect x="1241" y="399" width="93" height="18" rx="3"/>
+<rect x="1338" y="399" width="93" height="18" rx="3"/>
+<rect x="1435" y="399" width="93" height="18" rx="3"/>
+<path d="M560,434L1530,434M1521.5,437.1L1530,434L1521.5,430.9M568.5,430.9L560,434L568.5,437.1"/>
+<text x="560" y="458" text-anchor="start" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">-3,300,000</text>
+<text x="1530" y="458" text-anchor="end" font-size="14" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">2025</text>
+<text x="1045" y="458" text-anchor="middle" font-size="13" letter-spacing="2" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">TEN SPANS OF YEARS, END TO END</text>
+</g>
+<g class="K K-kinds" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="710" y="684" width="601.8" height="11" rx="2"/>
+<path d="M712,692.9L718.9,686M719,693L726,686M726.1,693L733.1,686M733.2,693L740.2,686M740.2,693L747.2,686M747.3,693L754.3,686M754.4,693L761.4,686M761.4,693L768.4,686M768.5,693L775.5,686M775.6,693L782.6,686M782.7,693L789.7,686M789.7,693L796.7,686M796.8,693L803.8,686M803.9,693L810.9,686M810.9,693L817.9,686M818,693L825,686M825.1,693L832.1,686M832.1,693L839.1,686M839.2,693L846.2,686M846.3,693L853.3,686M853.4,693L860.4,686M860.4,693L867.4,686M867.5,693L874.5,686M874.6,693L881.6,686M881.6,693L888.6,686M888.7,693L895.7,686M895.8,693L902.8,686M902.9,693L909.9,686M909.9,693L916.9,686M917,693L924,686M924.1,693L931.1,686M931.1,693L938.1,686M938.2,693L945.2,686M945.3,693L952.3,686M952.4,693L959.4,686M959.4,693L966.4,686M966.5,693L973.5,686M973.6,693L980.6,686M980.6,693L987.6,686M987.7,693L994.7,686M994.8,693L1001.8,686M1001.9,693L1008.9,686M1008.9,693L1015.9,686M1016,693L1023,686M1023.1,693L1030.1,686M1030.1,693L1037.1,686M1037.2,693L1044.2,686M1044.3,693L1051.3,686M1051.4,693L1058.4,686M1058.4,693L1065.4,686M1065.5,693L1072.5,686M1072.6,693L1079.6,686M1079.6,693L1086.6,686M1086.7,693L1093.7,686M1093.8,693L1100.8,686M1100.9,693L1107.9,686M1107.9,693L1114.9,686M1115,693L1122,686M1122.1,693L1129.1,686M1129.1,693L1136.1,686M1136.2,693L1143.2,686M1143.3,693L1150.3,686M1150.3,693L1157.3,686M1157.4,693L1164.4,686M1164.5,693L1171.5,686M1171.6,693L1178.6,686M1178.6,693L1185.6,686M1185.7,693L1192.7,686M1192.8,693L1199.8,686M1199.8,693L1206.8,686M1206.9,693L1213.9,686M1214,693L1221,686M1221.1,693L1228.1,686M1228.1,693L1235.1,686M1235.2,693L1242.2,686M1242.3,693L1249.3,686M1249.3,693L1256.3,686M1256.4,693L1263.4,686M1263.5,693L1270.5,686M1270.6,693L1277.6,686M1277.6,693L1284.6,686M1284.7,693L1291.7,686M1291.8,693L1298.8,686M1298.8,693L1305.8,686M1305.9,693L1309.8,689.1"/>
+<text x="696" y="695" text-anchor="end" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">enabled</text>
+<text x="1323.8" y="695" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">177</text>
+<rect x="710" y="704" width="231.2" height="11" rx="2"/>
+<path d="M712,711.9L717.9,706M717.9,713L724.9,706M725,713L732,706M732.1,713L739.1,706M739.2,713L746.2,706M746.2,713L753.2,706M753.3,713L760.3,706M760.4,713L767.4,706M767.4,713L774.4,706M774.5,713L781.5,706M781.6,713L788.6,706M788.6,713L795.6,706M795.7,713L802.7,706M802.8,713L809.8,706M809.9,713L816.9,706M816.9,713L823.9,706M824,713L831,706M831.1,713L838.1,706M838.1,713L845.1,706M845.2,713L852.2,706M852.3,713L859.3,706M859.4,713L866.4,706M866.4,713L873.4,706M873.5,713L880.5,706M880.6,713L887.6,706M887.6,713L894.6,706M894.7,713L901.7,706M901.8,713L908.8,706M908.9,713L915.9,706M915.9,713L922.9,706M923,713L930,706M930.1,713L937.1,706M937.1,713L939.2,710.9"/>
+<text x="696" y="715" text-anchor="end" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">inspired</text>
+<text x="953.2" y="715" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">68</text>
+<rect x="710" y="724" width="204" height="11" rx="2"/>
+<path d="M712,730.4L716.4,726M716.5,733L723.5,726M723.6,733L730.6,726M730.6,733L737.6,726M737.7,733L744.7,726M744.8,733L751.8,726M751.8,733L758.8,726M758.9,733L765.9,726M766,733L773,726M773.1,733L780.1,726M780.1,733L787.1,726M787.2,733L794.2,726M794.3,733L801.3,726M801.3,733L808.3,726M808.4,733L815.4,726M815.5,733L822.5,726M822.6,733L829.6,726M829.6,733L836.6,726M836.7,733L843.7,726M843.8,733L850.8,726M850.8,733L857.8,726M857.9,733L864.9,726M865,733L872,726M872.1,733L879.1,726M879.1,733L886.1,726M886.2,733L893.2,726M893.3,733L900.3,726M900.3,733L907.3,726M907.4,733L912,728.4"/>
+<text x="696" y="735" text-anchor="end" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">combined-with</text>
+<text x="926" y="735" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">60</text>
+<rect x="710" y="744" width="180.2" height="11" rx="2"/>
+<path d="M712,748.3L714.3,746M714.3,753L721.3,746M721.4,753L728.4,746M728.5,753L735.5,746M735.5,753L742.5,746M742.6,753L749.6,746M749.7,753L756.7,746M756.8,753L763.8,746M763.8,753L770.8,746M770.9,753L777.9,746M778,753L785,746M785,753L792,746M792.1,753L799.1,746M799.2,753L806.2,746M806.3,753L813.3,746M813.3,753L820.3,746M820.4,753L827.4,746M827.5,753L834.5,746M834.5,753L841.5,746M841.6,753L848.6,746M848.7,753L855.7,746M855.8,753L862.8,746M862.8,753L869.8,746M869.9,753L876.9,746M877,753L884,746M884,753L888.2,748.8"/>
+<text x="696" y="755" text-anchor="end" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">scaled</text>
+<text x="902.2" y="755" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">53</text>
+<rect x="710" y="764" width="129.2" height="11" rx="2"/>
+<path d="M712,771.7L717.7,766M717.8,773L724.8,766M724.9,773L731.9,766M731.9,773L738.9,766M739,773L746,766M746.1,773L753.1,766M753.1,773L760.1,766M760.2,773L767.2,766M767.3,773L774.3,766M774.4,773L781.4,766M781.4,773L788.4,766M788.5,773L795.5,766M795.6,773L802.6,766M802.6,773L809.6,766M809.7,773L816.7,766M816.8,773L823.8,766M823.9,773L830.9,766M830.9,773L837.2,766.7"/>
+<text x="696" y="775" text-anchor="end" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">improved</text>
+<text x="851.2" y="775" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">38</text>
+<rect x="710" y="784" width="20.4" height="11" rx="2"/>
+<text x="696" y="795" text-anchor="end" font-size="15" letter-spacing="0.5" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">replaced</text>
+<text x="742.4" y="795" text-anchor="start" font-size="15" letter-spacing="1" class="mono" font-family="JetBrains Mono, monospace" fill="currentColor">6</text>
+<text x="1530" y="786" text-anchor="end" font-size="18" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a seventh type, depends-on, is declared but never used</text>
+</g>
+</svg>
