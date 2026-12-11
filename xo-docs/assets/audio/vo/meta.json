@@ -1,0 +1,1032 @@
+{
+  "10": {
+    "text": "One folder of guides makes all of this: the pages, the search box, the markdown, and what Ask AI looks up.",
+    "said": "One folder of guides makes all of this: the pages, the search box, the markdown, and what Ask AI looks up.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.929,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "folder",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "of",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "guides",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "makes",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "all",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "of",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "this:",
+        "start": 2.16,
+        "end": 2.72
+      },
+      {
+        "text": "the",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "pages,",
+        "start": 3.04,
+        "end": 3.92
+      },
+      {
+        "text": "the",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "search",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "box,",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "the",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "markdown,",
+        "start": 5.2,
+        "end": 5.92
+      },
+      {
+        "text": "and",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "what",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "Ask",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "AI",
+        "start": 6.8,
+        "end": 7.2
+      },
+      {
+        "text": "looks",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "up.",
+        "start": 7.6,
+        "end": 7.84
+      }
+    ],
+    "heard": "One folder of guides makes all of this. The pages, the search box, the markdown, and what ask AI looks up."
+  },
+  "11": {
+    "text": "XO Space Docs: the home for your AI agent team, for the people who run it and the agents who read it.",
+    "said": "X O Space Docs: the home for your AI agent team, for the people who run it and the agents who read it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 7.484,
+    "words": [
+      {
+        "text": "XO",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "Space",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "Docs:",
+        "start": 1.12,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "home",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "for",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "your",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "AI",
+        "start": 2.96,
+        "end": 3.52
+      },
+      {
+        "text": "agent",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "team,",
+        "start": 4.08,
+        "end": 4.72
+      },
+      {
+        "text": "for",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "people",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "who",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "run",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "it",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "and",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "agents",
+        "start": 6.32,
+        "end": 6.72
+      },
+      {
+        "text": "who",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "read",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "it.",
+        "start": 7.12,
+        "end": 7.36
+      }
+    ],
+    "heard": "XO Space Docs, the home for your AI agent team, for the people who run it and the agents who read it."
+  },
+  "01": {
+    "text": "184 pages and four tabs on one subject: running AI coding agents, on your own machine or through XO Cloud.",
+    "said": "184 pages and four tabs on one subject: running AI coding agents, on your own machine or through X O Cloud.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 9.786,
+    "words": [
+      {
+        "text": "184",
+        "start": 0.16,
+        "end": 1.28
+      },
+      {
+        "text": "pages",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "and",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "four",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "tabs",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "on",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "one",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "subject:",
+        "start": 3.52,
+        "end": 4.24
+      },
+      {
+        "text": "running",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "AI",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "coding",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "agents,",
+        "start": 6.08,
+        "end": 6.8
+      },
+      {
+        "text": "on",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "your",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "own",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "machine",
+        "start": 7.36,
+        "end": 7.92
+      },
+      {
+        "text": "or",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "through",
+        "start": 8.16,
+        "end": 8.56
+      },
+      {
+        "text": "XO",
+        "start": 8.56,
+        "end": 9.12
+      },
+      {
+        "text": "Cloud.",
+        "start": 9.12,
+        "end": 9.68
+      }
+    ],
+    "heard": "One hundred and eighty-four pages and four tabs on one subject. Running AI coding agents, on your own machine, or through XO Cloud."
+  },
+  "02": {
+    "text": "This is XO Space Docs, laid out for the people who run agents, and readable by the agents themselves.",
+    "said": "This is X O Space Docs, laid out for the people who run agents, and readable by the agents themselves.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.482,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "is",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "XO",
+        "start": 0.48,
+        "end": 1.2
+      },
+      {
+        "text": "Space",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "Docs,",
+        "start": 1.68,
+        "end": 2.56
+      },
+      {
+        "text": "laid",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "out",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "for",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "the",
+        "start": 3.28,
+        "end": 3.36
+      },
+      {
+        "text": "people",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "who",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "run",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "agents,",
+        "start": 4.16,
+        "end": 4.96
+      },
+      {
+        "text": "and",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "readable",
+        "start": 5.2,
+        "end": 5.84
+      },
+      {
+        "text": "by",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "the",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "agents",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "themselves.",
+        "start": 6.64,
+        "end": 7.36
+      }
+    ],
+    "heard": "This is XO space docs, laid out for the people who run agents, and readable by the agents themselves."
+  },
+  "04": {
+    "text": "Three folders of pages make the four tabs: the guides fill two, Guides and Launchpad, and the Space API and research get one each.",
+    "said": "Three folders of pages make the four tabs: the guides fill two, Guides and Launchpad, and the Space API and research get one each.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 10.197,
+    "words": [
+      {
+        "text": "Three",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "folders",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "of",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "pages",
+        "start": 0.96,
+        "end": 1.52
+      },
+      {
+        "text": "make",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "the",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "four",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "tabs:",
+        "start": 2.24,
+        "end": 3.12
+      },
+      {
+        "text": "the",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "guides",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "fill",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "two,",
+        "start": 4.32,
+        "end": 5.04
+      },
+      {
+        "text": "Guides",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "and",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "Launchpad,",
+        "start": 5.76,
+        "end": 6.8
+      },
+      {
+        "text": "and",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "the",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "Space",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "API",
+        "start": 7.68,
+        "end": 8.56
+      },
+      {
+        "text": "and",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "research",
+        "start": 8.72,
+        "end": 9.28
+      },
+      {
+        "text": "get",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "one",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "each.",
+        "start": 9.76,
+        "end": 10.16
+      }
+    ],
+    "heard": "Three folders of pages make the four tabs. The guides fill two, guides and launch pad, and the space API and research get one each."
+  },
+  "05": {
+    "text": "The guides start with ten ways in: run it locally or in the cloud, pick an agent, or fix a problem.",
+    "said": "The guides start with ten ways in: run it locally or in the cloud, pick an agent, or fix a problem.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.232,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "guides",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "start",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "with",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "ten",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "ways",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "in:",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "run",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "it",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "locally",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "or",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "in",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "cloud,",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "text": "pick",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "an",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "agent,",
+        "start": 5.36,
+        "end": 5.92
+      },
+      {
+        "text": "or",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "fix",
+        "start": 6.16,
+        "end": 6.56
+      },
+      {
+        "text": "a",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "problem.",
+        "start": 6.72,
+        "end": 7.12
+      }
+    ],
+    "heard": "The guides start with 10 ways in. Run it locally or in the cloud, pick an agent, or fix a problem."
+  },
+  "06": {
+    "text": "Across the site, 41 pages are written as numbered steps, 220 in all, and more than half of those steps carry a screenshot.",
+    "said": "Across the site, 41 pages are written as numbered steps, 220 in all, and more than half of those steps carry a screenshot.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 9.424,
+    "words": [
+      {
+        "text": "Across",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "site,",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "text": "41",
+        "start": 1.28,
+        "end": 2.08
+      },
+      {
+        "text": "pages",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "are",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "written",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "as",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "numbered",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "steps,",
+        "start": 3.76,
+        "end": 4.56
+      },
+      {
+        "text": "220",
+        "start": 4.56,
+        "end": 5.68
+      },
+      {
+        "text": "in",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "all,",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "and",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "more",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "than",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "half",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "of",
+        "start": 7.2,
+        "end": 7.28
+      },
+      {
+        "text": "those",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "steps",
+        "start": 7.52,
+        "end": 8
+      },
+      {
+        "text": "carry",
+        "start": 8,
+        "end": 8.32
+      },
+      {
+        "text": "a",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "screenshot.",
+        "start": 8.48,
+        "end": 9.28
+      }
+    ],
+    "heard": "Across the site, forty one pages are written as numbered steps, two hundred twenty in all, and more than half of those steps carry a screenshot."
+  },
+  "08": {
+    "text": "A guide page has two buttons: copy it as markdown, or open it straight in Claude, ChatGPT or Cursor.",
+    "said": "A guide page has two buttons: copy it as markdown, or open it straight in Claude, ChatGPT or Cursor.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.269,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "guide",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "page",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "has",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "two",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "buttons:",
+        "start": 1.36,
+        "end": 2.24
+      },
+      {
+        "text": "copy",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "it",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "as",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "markdown,",
+        "start": 3.04,
+        "end": 3.92
+      },
+      {
+        "text": "or",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "open",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "it",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "straight",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "in",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "Claude,",
+        "start": 5.36,
+        "end": 6.16
+      },
+      {
+        "text": "ChatGPT",
+        "start": 6.16,
+        "end": 7.36
+      },
+      {
+        "text": "or",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "Cursor.",
+        "start": 7.52,
+        "end": 8.16
+      }
+    ],
+    "heard": "A guide page has two buttons. Copy it as markdown, or open it straight in Claude, Chat GPT, or cursor."
+  },
+  "09": {
+    "text": "Each guide also answers as plain markdown, and llms-full.txt hands an agent all 136 of them in one file.",
+    "said": "Each guide also answers as plain markdown, and L-L-M-S full dot text hands an agent all 136 of them in one file.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 9.614,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "guide",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "also",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "answers",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "as",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "plain",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "markdown,",
+        "start": 2.32,
+        "end": 3.28
+      },
+      {
+        "text": "and",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "llms-full.txt",
+        "start": 3.52,
+        "end": 5.6
+      },
+      {
+        "text": "hands",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "an",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "agent",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "all",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "136",
+        "start": 7.04,
+        "end": 8.24
+      },
+      {
+        "text": "of",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "them",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "in",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "one",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "file.",
+        "start": 9.04,
+        "end": 9.6
+      }
+    ],
+    "heard": "Each guide also answers as plain markdown, and LLMS full dot text hands an agent all one hundred thirty six of them in one file."
+  }
+}

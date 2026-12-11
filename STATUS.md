@@ -88,6 +88,6 @@ qtube.
 | agents-hub | in progress | | |
 | agency | done, checked | 1:34.8 | 12 frames, two chapters (the client; behind the portal, at night); a private repo, so no code, paths or repository names; every screen from a LOCAL RUN of the two prototypes on loopback with their own made-up example data and the page clock set to 16 Nov 2026, cropped of the preview address, paths, a branch name, an email and real carrier and platform names; three plates of the plan |
 | scorsese | in progress | | |
-| xo-docs | in progress | | |
+| xo-docs | done, checked | 1:37.5 | 11 frames, two chapters (for people; for agents, at night); four live captures of docs.xo.builders taken signed out on 11 Dec, the quickstart's own screenshot cropped above its account box, and the glossary cropped above the row that names a private repository; a code card of setup.mdx and a read-only terminal run against the public site; two plates; counts from the live sitemap and the clone at e2b74c7; no maker credit, as the site names none |
 | xo-swim | in progress | | |
 | xo-coder-templates | in progress | | |

@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="folders" aria-label="Three folders of MDX make the four tabs; one sheet per page, from the live sitemap">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M245,150L245,176M245,182L245,186M245,192L245,218M245,224L245,228M245,234L245,260M245,266L245,270M245,276L245,302M245,308L245,312M245,318L245,344M245,350L245,354M245,360L245,386M245,392L245,396M245,402L245,428M245,434L245,438M245,444L245,470M245,476L245,480M245,486L245,512M245,518L245,522M245,528L245,554M245,560L245,564M245,570L245,596M245,602L245,606M245,612L245,638M245,644L245,648M245,654L245,680M245,686L245,690M245,696L245,722M245,728L245,732M245,738L245,760"/>
+<path d="M662,110L662,136M662,142L662,146M662,152L662,178M662,184L662,188M662,194L662,220M662,226L662,230M662,236L662,262M662,268L662,272M662,278L662,304M662,310L662,314M662,320L662,346M662,352L662,356M662,362L662,388M662,394L662,398M662,404L662,430M662,436L662,440M662,446L662,472M662,478L662,482M662,488L662,514M662,520L662,524M662,530L662,556M662,562L662,566M662,572L662,598M662,604L662,608M662,614L662,640M662,646L662,650M662,656L662,682M662,688L662,692M662,698L662,724"/>
+<path d="M100,760L126,760M132,760L136,760M142,760L168,760M174,760L178,760M184,760L210,760M216,760L220,760M226,760L252,760M258,760L262,760M268,760L294,760M300,760L304,760M310,760L336,760M342,760L346,760M352,760L378,760M384,760L388,760M394,760L420,760M426,760L430,760M436,760L462,760M468,760L472,760M478,760L504,760M510,760L514,760M520,760L546,760M552,760L556,760M562,760L588,760M594,760L598,760M604,760L630,760M636,760L640,760M646,760L662,760"/>
+<path d="M100,760L100,769.5M133.3,760L133.3,765M166.5,760L166.5,765M199.8,760L199.8,765M233,760L233,769.5M266.3,760L266.3,765M299.5,760L299.5,765M332.8,760L332.8,765M366,760L366,769.5M399.3,760L399.3,765M432.5,760L432.5,765M465.8,760L465.8,765M499,760L499,769.5M532.3,760L532.3,765M565.5,760L565.5,765M598.8,760L598.8,765M632,760L632,769.5"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100,220.7L100,402L390,402L390,220.7L217.5,220.7L192.8,196L108,196Q100,196 100,204Z"/>
+<path d="M100,507.4L100,606L390,606L390,507.4L206.2,507.4L192.8,494L108,494Q100,494 100,502Z"/>
+<path d="M100,639.4L100,738L390,738L390,639.4L206.2,639.4L192.8,626L108,626Q100,626 100,634Z"/>
+<rect x="692" y="136" width="831" height="200" rx="10"/>
+<rect x="692" y="388" width="831" height="86" rx="10"/>
+<rect x="692" y="526" width="831" height="48" rx="10"/>
+<rect x="692" y="626" width="831" height="86" rx="10"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="140" y="236" width="58" height="72" rx="4"/>
+<rect x="214" y="236" width="58" height="72" rx="4"/>
+<rect x="288" y="236" width="58" height="72" rx="4"/>
+<path d="M150,256L181.7,256M150,270L183.7,270M150,284L167.1,284"/>
+<path d="M224,256L258,256M224,270L257.2,270M224,284L247.6,284"/>
+<path d="M298,256L334.8,256M298,270L332.8,270M298,284L311.7,284"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="245" y="352" text-anchor="middle" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">content/docs</text>
+<text x="245" y="384" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">136 MDX files</text>
+<text x="245" y="552" text-anchor="middle" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">content/api</text>
+<text x="245" y="584" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">15 MDX files</text>
+<text x="245" y="684" text-anchor="middle" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">content/research</text>
+<text x="245" y="716" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">33 MDX files</text>
+</g>
+<g class="K K-1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M398,262Q540,230 680,236M668.6,239.6L680,236L668.9,231.4"/>
+<rect x="706" y="150" width="26" height="30" rx="2.5"/>
+<rect x="743" y="150" width="26" height="30" rx="2.5"/>
+<rect x="780" y="150" width="26" height="30" rx="2.5"/>
+<rect x="817" y="150" width="26" height="30" rx="2.5"/>
+<rect x="854" y="150" width="26" height="30" rx="2.5"/>
+<rect x="891" y="150" width="26" height="30" rx="2.5"/>
+<rect x="928" y="150" width="26" height="30" rx="2.5"/>
+<rect x="965" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1002" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1039" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1076" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1113" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1150" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1187" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1224" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1261" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1298" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1335" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1372" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1409" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1446" y="150" width="26" height="30" rx="2.5"/>
+<rect x="1483" y="150" width="26" height="30" rx="2.5"/>
+<rect x="706" y="188" width="26" height="30" rx="2.5"/>
+<rect x="743" y="188" width="26" height="30" rx="2.5"/>
+<rect x="780" y="188" width="26" height="30" rx="2.5"/>
+<rect x="817" y="188" width="26" height="30" rx="2.5"/>
+<rect x="854" y="188" width="26" height="30" rx="2.5"/>
+<rect x="891" y="188" width="26" height="30" rx="2.5"/>
+<rect x="928" y="188" width="26" height="30" rx="2.5"/>
+<rect x="965" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1002" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1039" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1076" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1113" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1150" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1187" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1224" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1261" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1298" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1335" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1372" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1409" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1446" y="188" width="26" height="30" rx="2.5"/>
+<rect x="1483" y="188" width="26" height="30" rx="2.5"/>
+<rect x="706" y="226" width="26" height="30" rx="2.5"/>
+<rect x="743" y="226" width="26" height="30" rx="2.5"/>
+<rect x="780" y="226" width="26" height="30" rx="2.5"/>
+<rect x="817" y="226" width="26" height="30" rx="2.5"/>
+<rect x="854" y="226" width="26" height="30" rx="2.5"/>
+<rect x="891" y="226" width="26" height="30" rx="2.5"/>
+<rect x="928" y="226" width="26" height="30" rx="2.5"/>
+<rect x="965" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1002" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1039" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1076" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1113" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1150" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1187" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1224" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1261" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1298" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1335" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1372" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1409" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1446" y="226" width="26" height="30" rx="2.5"/>
+<rect x="1483" y="226" width="26" height="30" rx="2.5"/>
+<rect x="706" y="264" width="26" height="30" rx="2.5"/>
+<rect x="743" y="264" width="26" height="30" rx="2.5"/>
+<rect x="780" y="264" width="26" height="30" rx="2.5"/>
+<rect x="817" y="264" width="26" height="30" rx="2.5"/>
+<rect x="854" y="264" width="26" height="30" rx="2.5"/>
+<rect x="891" y="264" width="26" height="30" rx="2.5"/>
+<rect x="928" y="264" width="26" height="30" rx="2.5"/>
+<rect x="965" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1002" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1039" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1076" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1113" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1150" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1187" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1224" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1261" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1298" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1335" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1372" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1409" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1446" y="264" width="26" height="30" rx="2.5"/>
+<rect x="1483" y="264" width="26" height="30" rx="2.5"/>
+<rect x="706" y="302" width="26" height="30" rx="2.5"/>
+<rect x="743" y="302" width="26" height="30" rx="2.5"/>
+<rect x="780" y="302" width="26" height="30" rx="2.5"/>
+<rect x="817" y="302" width="26" height="30" rx="2.5"/>
+<rect x="854" y="302" width="26" height="30" rx="2.5"/>
+<rect x="891" y="302" width="26" height="30" rx="2.5"/>
+<rect x="928" y="302" width="26" height="30" rx="2.5"/>
+<rect x="965" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1002" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1039" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1076" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1113" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1150" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1187" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1224" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1261" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1298" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1335" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1372" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1409" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1446" y="302" width="26" height="30" rx="2.5"/>
+<rect x="1483" y="302" width="26" height="30" rx="2.5"/>
+<text x="692" y="120" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">GUIDES</text>
+<text x="1523" y="120" text-anchor="end" font-size="22" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">110 PAGES</text>
+<text x="830" y="120" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">five sidebar sections</text>
+</g>
+<g class="K K-2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M398,340Q540,420 680,431M668.4,434.2L680,431L669.1,426"/>
+<rect x="706" y="402" width="26" height="30" rx="2.5"/>
+<rect x="743" y="402" width="26" height="30" rx="2.5"/>
+<rect x="780" y="402" width="26" height="30" rx="2.5"/>
+<rect x="817" y="402" width="26" height="30" rx="2.5"/>
+<rect x="854" y="402" width="26" height="30" rx="2.5"/>
+<rect x="891" y="402" width="26" height="30" rx="2.5"/>
+<rect x="928" y="402" width="26" height="30" rx="2.5"/>
+<rect x="965" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1002" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1039" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1076" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1113" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1150" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1187" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1224" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1261" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1298" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1335" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1372" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1409" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1446" y="402" width="26" height="30" rx="2.5"/>
+<rect x="1483" y="402" width="26" height="30" rx="2.5"/>
+<rect x="706" y="440" width="26" height="30" rx="2.5"/>
+<rect x="743" y="440" width="26" height="30" rx="2.5"/>
+<rect x="780" y="440" width="26" height="30" rx="2.5"/>
+<rect x="817" y="440" width="26" height="30" rx="2.5"/>
+<text x="692" y="372" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LAUNCHPAD</text>
+<text x="1523" y="372" text-anchor="end" font-size="22" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">26 PAGES</text>
+<text x="870" y="372" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">a sidebar of its own</text>
+</g>
+<g class="K K-3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M398,548L680,550M668.7,554L680,550L668.8,545.8"/>
+<rect x="706" y="540" width="26" height="30" rx="2.5"/>
+<rect x="743" y="540" width="26" height="30" rx="2.5"/>
+<rect x="780" y="540" width="26" height="30" rx="2.5"/>
+<rect x="817" y="540" width="26" height="30" rx="2.5"/>
+<rect x="854" y="540" width="26" height="30" rx="2.5"/>
+<rect x="891" y="540" width="26" height="30" rx="2.5"/>
+<rect x="928" y="540" width="26" height="30" rx="2.5"/>
+<rect x="965" y="540" width="26" height="30" rx="2.5"/>
+<rect x="1002" y="540" width="26" height="30" rx="2.5"/>
+<rect x="1039" y="540" width="26" height="30" rx="2.5"/>
+<rect x="1076" y="540" width="26" height="30" rx="2.5"/>
+<rect x="1113" y="540" width="26" height="30" rx="2.5"/>
+<rect x="1150" y="540" width="26" height="30" rx="2.5"/>
+<rect x="1187" y="540" width="26" height="30" rx="2.5"/>
+<rect x="1224" y="540" width="26" height="30" rx="2.5"/>
+<text x="692" y="510" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SPACE API REFERENCE</text>
+<text x="1523" y="510" text-anchor="end" font-size="22" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">15 PAGES</text>
+<text x="1046" y="510" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">with an interactive explorer</text>
+</g>
+<g class="K K-4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M398,682L680,669M668.9,673.6L680,669L668.5,665.4"/>
+<rect x="706" y="640" width="26" height="30" rx="2.5"/>
+<rect x="743" y="640" width="26" height="30" rx="2.5"/>
+<rect x="780" y="640" width="26" height="30" rx="2.5"/>
+<rect x="817" y="640" width="26" height="30" rx="2.5"/>
+<rect x="854" y="640" width="26" height="30" rx="2.5"/>
+<rect x="891" y="640" width="26" height="30" rx="2.5"/>
+<rect x="928" y="640" width="26" height="30" rx="2.5"/>
+<rect x="965" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1002" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1039" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1076" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1113" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1150" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1187" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1224" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1261" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1298" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1335" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1372" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1409" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1446" y="640" width="26" height="30" rx="2.5"/>
+<rect x="1483" y="640" width="26" height="30" rx="2.5"/>
+<rect x="706" y="678" width="26" height="30" rx="2.5"/>
+<rect x="743" y="678" width="26" height="30" rx="2.5"/>
+<rect x="780" y="678" width="26" height="30" rx="2.5"/>
+<rect x="817" y="678" width="26" height="30" rx="2.5"/>
+<rect x="854" y="678" width="26" height="30" rx="2.5"/>
+<rect x="891" y="678" width="26" height="30" rx="2.5"/>
+<rect x="928" y="678" width="26" height="30" rx="2.5"/>
+<rect x="965" y="678" width="26" height="30" rx="2.5"/>
+<rect x="1002" y="678" width="26" height="30" rx="2.5"/>
+<rect x="1039" y="678" width="26" height="30" rx="2.5"/>
+<rect x="1076" y="678" width="26" height="30" rx="2.5"/>
+<text x="692" y="610" text-anchor="start" font-size="22" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RESEARCH</text>
+<text x="1523" y="610" text-anchor="end" font-size="22" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">33 PAGES</text>
+<text x="860" y="610" text-anchor="start" font-size="22" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">32 articles, 3 tracks</text>
+</g>
+<g class="K K-5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M692,782L1523,782M1514.5,785.1L1523,782L1514.5,778.9M700.5,778.9L692,782L700.5,785.1"/>
+<text x="1107.5" y="826" text-anchor="middle" font-size="24" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">184 PAGES · FOUR TABS</text>
+</g>
+</svg>

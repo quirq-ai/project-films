@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="source" aria-label="One folder of MDX through one loader, out four ways: pages, search, markdown, Ask AI">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M90,492L116,492M122,492L126,492M132,492L158,492M164,492L168,492M174,492L200,492M206,492L210,492M216,492L242,492M248,492L252,492M258,492L284,492M290,492L294,492M300,492L326,492M332,492L336,492M342,492L368,492M374,492L378,492M384,492L410,492M416,492L420,492M426,492L452,492M458,492L462,492M468,492L494,492M500,492L504,492M510,492L536,492M542,492L546,492M552,492L578,492M584,492L588,492M594,492L620,492M626,492L630,492M636,492L662,492M668,492L672,492M678,492L704,492M710,492L714,492M720,492L746,492M752,492L756,492M762,492L788,492M794,492L798,492M804,492L830,492M836,492L840,492M846,492L872,492M878,492L882,492M888,492L914,492M920,492L924,492M930,492L940,492"/>
+<path d="M690,300L690,326M690,332L690,336M690,342L690,368M690,374L690,378M690,384L690,410M690,416L690,420M690,426L690,452M690,458L690,462M690,468L690,494M690,500L690,504M690,510L690,536M690,542L690,546M690,552L690,578M690,584L690,588M690,594L690,620M690,626L690,630M690,636L690,662M690,668L690,672M690,678L690,690"/>
+<path d="M1022,130L1022,156M1022,162L1022,166M1022,172L1022,198M1022,204L1022,208M1022,214L1022,240M1022,246L1022,250M1022,256L1022,282M1022,288L1022,292M1022,298L1022,324M1022,330L1022,334M1022,340L1022,366M1022,372L1022,376M1022,382L1022,408M1022,414L1022,418M1022,424L1022,450M1022,456L1022,460M1022,466L1022,492M1022,498L1022,502M1022,508L1022,534M1022,540L1022,544M1022,550L1022,576M1022,582L1022,586M1022,592L1022,618M1022,624L1022,628M1022,634L1022,660M1022,666L1022,670M1022,676L1022,702M1022,708L1022,712M1022,718L1022,744M1022,750L1022,754M1022,760L1022,786M1022,792L1022,796M1022,802L1022,828M1022,834L1022,838M1022,844L1022,850"/>
+<circle cx="690" cy="492" r="162"/>
+<path d="M90,700L90,709.5M110.7,700L110.7,705M131.4,700L131.4,705M152.1,700L152.1,705M172.9,700L172.9,705M193.6,700L193.6,705M214.3,700L214.3,705M235,700L235,709.5M255.7,700L255.7,705M276.4,700L276.4,705M297.1,700L297.1,705M317.9,700L317.9,705M338.6,700L338.6,705M359.3,700L359.3,705M380,700L380,709.5"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M90,411.4L90,598L380,598L380,411.4L208.2,411.4L182.8,386L98,386Q90,386 90,394Z"/>
+<circle cx="690" cy="492" r="128"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="130" y="426" width="58" height="72" rx="4"/>
+<rect x="204" y="426" width="58" height="72" rx="4"/>
+<rect x="278" y="426" width="58" height="72" rx="4"/>
+<path d="M140,446L172.2,446M140,460L171.9,460M140,474L162.5,474"/>
+<path d="M214,446L250.7,446M214,460L245.4,460M214,474L227.6,474"/>
+<path d="M288,446L319.9,446M288,460L325.3,460M288,474L307.5,474"/>
+<path d="M822,492L834,492M820.9,509.2L825.8,509.9M817.5,526.2L822.3,527.5M812,542.5L816.6,544.4M804.3,558L814.7,564M794.7,572.4L798.7,575.4M783.3,585.3L786.9,588.9M770.4,596.7L773.4,600.7M756,606.3L762,616.7M740.5,614L742.4,618.6M724.2,619.5L725.5,624.3M707.2,622.9L707.9,627.8M690,624L690,636M672.8,622.9L672.1,627.8M655.8,619.5L654.5,624.3M639.5,614L637.6,618.6M624,606.3L618,616.7M609.6,596.7L606.6,600.7M596.7,585.3L593.1,588.9M585.3,572.4L581.3,575.4M575.7,558L565.3,564M568,542.5L563.4,544.4M562.5,526.2L557.7,527.5M559.1,509.2L554.2,509.9M558,492L546,492M559.1,474.8L554.2,474.1M562.5,457.8L557.7,456.5M568,441.5L563.4,439.6M575.7,426L565.3,420M585.3,411.6L581.3,408.6M596.7,398.7L593.1,395.1M609.6,387.3L606.6,383.3M624,377.7L618,367.3M639.5,370L637.6,365.4M655.8,364.5L654.5,359.7M672.8,361.1L672.1,356.2M690,360L690,348M707.2,361.1L707.9,356.2M724.2,364.5L725.5,359.7M740.5,370L742.4,365.4M756,377.7L762,367.3M770.4,387.3L773.4,383.3M783.3,398.7L786.9,395.1M794.7,411.6L798.7,408.6M804.3,426L814.7,420M812,441.5L816.6,439.6M817.5,457.8L822.3,456.5M820.9,474.8L825.8,474.1"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M388,492L552,492M539.8,496.5L552,492L539.8,487.5"/>
+<circle cx="690" cy="492" r="98"/>
+</g>
+<g class="L-lbl" stroke="none">
+<text x="235" y="544" text-anchor="middle" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">content/docs</text>
+<text x="235" y="576" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">136 MDX files</text>
+<text x="690" y="486" text-anchor="middle" font-size="24" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SOURCE</text>
+<text x="690" y="520" text-anchor="middle" font-size="23" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one loader</text>
+<text x="690" y="672" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">src/lib/source.ts</text>
+</g>
+<g class="K K-1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M810,430Q868,192 944,192M933.7,195.8L944,192L933.7,188.2"/>
+<rect x="958" y="146" width="128" height="92" rx="8"/>
+<line x1="958" y1="166" x2="1086" y2="166"/>
+<circle cx="971" cy="156" r="3.2"/>
+<circle cx="983" cy="156" r="3.2"/>
+<circle cx="995" cy="156" r="3.2"/>
+<path d="M974,184L1060,184M974,199L1057.8,199M974,214L1033.6,214"/>
+<text x="1116" y="184" text-anchor="start" font-size="24" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PAGES</text>
+<text x="1116" y="220" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">under /docs, for people</text>
+</g>
+<g class="K K-2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M821.1,457Q868,392 944,392M933.7,395.8L944,392L933.7,388.2"/>
+<circle cx="1010" cy="382" r="34"/>
+<path d="M1034,406L1070,442"/>
+<text x="1116" y="384" text-anchor="start" font-size="24" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SEARCH</text>
+<text x="1116" y="420" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the Search box</text>
+</g>
+<g class="K K-3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M821.1,527Q868,592 944,592M933.7,595.8L944,592L933.7,588.2"/>
+<path d="M966,534L1042,534L1070,562L1070,650L966,650Z"/>
+<path d="M986,564L1010,564M986,576L1010,576M994,554L991,586M1005,554L1002,586"/>
+<path d="M986,606L1041.8,606M986,620L1043.3,620M986,634L1018.2,634"/>
+<text x="1116" y="570" text-anchor="start" font-size="24" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MARKDOWN</text>
+<text x="1116" y="606" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&lt;page&gt;.mdx · Accept: text/markdown</text>
+<text x="1116" y="636" text-anchor="start" font-size="19" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">llms.txt · llms-full.txt</text>
+</g>
+<g class="K K-4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M810,554Q868,792 944,792M933.7,795.8L944,792L933.7,788.2"/>
+<path d="M970,752L1074,752Q1086,752 1086,764L1086,808Q1086,820 1074,820L998,820L976,840L980,820L970,820Q958,820 958,808L958,764Q958,752 970,752Z"/>
+<circle cx="998" cy="784" r="13"/>
+<path d="M1007,793L1018,804"/>
+<path d="M1028,776L1066.7,776M1028,790L1048.5,790"/>
+<text x="1116" y="784" text-anchor="start" font-size="24" letter-spacing="5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ASK AI</text>
+<text x="1116" y="820" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">searches the same pages</text>
+</g>
+</svg>
