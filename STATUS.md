@@ -7,7 +7,7 @@ All 38 films done and checked on 10 Dec 2026: 60 min 56 s in all; every web copy
 
 To watch them all: `node scripts/watch.mjs`, then open http://127.0.0.1:8739 (plays every film in order, keeps your place, takes notes per film).
 
-Published as qtube (../quirq-tube, named quirq tube until 10 Dec): https://tube.quirq.dev, all 42 films since release 7 on 10 Dec (rosin, kurukshetra and writings came in release 5, the qtube film in release 7). After re-cutting a film, run `node scripts/stage.mjs` there and redeploy (its README).
+Published as qtube (named quirq tube until 10 Dec): https://tube.quirq.dev, all 61 films since release 8 on 11 Dec (rosin, kurukshetra and writings came in release 5, the qtube film in release 7, the 19 quirq-ai repo films in release 8). After re-cutting a film, restage and redeploy qtube (the steps are in its own README).
 
 | Film | State | Length | Notes |
 | --- | --- | --- | --- |
@@ -73,4 +73,4 @@ Published as qtube (../quirq-tube, named quirq tube until 10 Dec): https://tube.
 | vercel-activity | done, checked | 1:49.0 | 13 frames, two chapters (what gets through; two lists, at night); no live deployment, so both pages from a LOCAL RUN of the code at 89336e0 on loopback against a stand-in Vercel API with made-up data (Example Team, example-site), 10 Dec 22:54 UTC; no Vercel login, token or connector, the real API never called; workspace.json shown as it is (all seven repos public) |
 | library | done, checked | 1:33.3 | 12 frames, two chapters (exact copies; over time, at night); no screen, so LOCAL RUN cards of ./library at 39b1c59 on made-up acme projects with a scratch home, dry runs only, nothing pushed; an anonymous git ls-remote of quirq-ai/library dated 10 Dec 23:42 UTC (main and one other branch, 0 projects); update and retire drawn as plates, never run |
 
-All 19 quirq-ai repo films added on 11 Dec 2026 are done and checked: 32 min 38 s in all; every web copy -16.1 to -16.4 LUFS, true peak -1.2 to -1.5 dB; hearing checks clean; no dashes in any authored file. They are in this repo but not on qtube yet.
+All 19 quirq-ai repo films added on 11 Dec 2026 are done and checked: 32 min 38 s in all; every web copy -16.1 to -16.4 LUFS, true peak -1.2 to -1.5 dB; hearing checks clean; no dashes in any authored file. All 19 are on qtube since release 8 on 11 Dec 2026.

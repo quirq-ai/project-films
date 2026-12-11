@@ -1149,7 +1149,7 @@
       "repo": "quirq-ai/executor",
       "readme": "The sandbox an AI coding agent works in.",
       "target": 60,
-      "note": "Not on the portfolio: the README and the code are the sources. A small repo (about 7 KB). One executor runs for one chat: a container that connects out to an OpenAI Agents API session (a self_hosted environment) and runs the shell commands the agent asks for, in a workspace folder, as an unprivileged user. Name what uses it only as this repo does, and never cite a private repository. Never use an API key or open a real session. Plates, and code cards from the repo.",
+      "note": "Not on the portfolio: the README and the code are the sources. A small repo (about 7 KB). One executor runs for one chat: a container that connects out to an OpenAI Agents API session (a self_hosted environment) and runs the shell commands the agent asks for, in a workspace folder, as an unprivileged user. Name what uses it only as this repo does, and never cite a repository that is not public. Never use an API key or open a real session. Plates, and code cards from the repo.",
       "portfolio": null
     },
     {

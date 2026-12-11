@@ -6,8 +6,8 @@ the Innernet field guide film. Watch them on qtube: https://tube.quirq.dev
 Every film is made with the explainer-film skill (quirq-ai/agent-skills,
 `skills/explainer-film/`), with all sound made locally: the narrator is Kokoro Bella, and the
 music and sound marks are the Innernet film's own. This repo holds 60 finished films: 41 from the
-first set, and 19 made on 11 Dec 2026 for quirq-ai repositories that had no film. Those 19 are
-not on qtube yet.
+first set, and 19 made on 11 Dec 2026 for quirq-ai repositories that had no film. All of them
+are on qtube.
 
 | Path | What it is |
 | --- | --- |
