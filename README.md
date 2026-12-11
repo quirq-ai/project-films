@@ -5,9 +5,9 @@ the Innernet field guide film. Watch them on qtube: https://tube.quirq.dev
 
 Every film is made with the explainer-film skill (quirq-ai/agent-skills,
 `skills/explainer-film/`), with all sound made locally: the narrator is Kokoro Bella, and the
-music and sound marks are the Innernet film's own. This repo holds 60 finished films: 41 from the
-first set, and 19 made on 11 Dec 2026 for quirq-ai repositories that had no film. All of them
-are on qtube.
+music and sound marks are the Innernet film's own. This repo holds 62 finished films: 41 from the
+first set, 19 made on 11 Dec 2026 for quirq-ai repositories that had no film, and xo-docs and
+xo-swim from the local quirq folder batch of 11 to 12 Dec. Every finished film is on qtube.
 
 | Path | What it is |
 | --- | --- |
@@ -26,9 +26,11 @@ Delivered films (web MP4, WebVTT captions, poster) go to `out/<id>/`, which is n
 qtube serves them. Renders, previews, `node_modules` and each film's clone of its project are
 not in git either. `npm install` restores the fonts, GSAP and the grain texture.
 
-Two things are kept out of this public repo: the quirq-voice film's folder (it is about a
-private repository, and its notes and captures come from it) and the qtube film's research
-notes, `tube/FACTS.md` (they cite the site's private source). Both films are on qtube.
+Some things are kept out of this public repo: the folders of the films about private
+repositories (quirq voice, and XO Swarm, Agents Hub, quirq agency, Scorsese and XO Coder
+templates from the local quirq folder batch), because their notes and captures come from
+those repositories, and the qtube film's research notes, `tube/FACTS.md` (they cite the
+site's private source). The films themselves are on qtube.
 
 To rebuild one film from its sources:
 
