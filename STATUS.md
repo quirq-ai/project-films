@@ -7,7 +7,7 @@ All 38 films done and checked on 10 Dec 2026: 60 min 56 s in all; every web copy
 
 To watch them all: `node scripts/watch.mjs`, then open http://127.0.0.1:8739 (plays every film in order, keeps your place, takes notes per film).
 
-Published as qtube (named quirq tube until 10 Dec): https://tube.quirq.dev, 69 films since release 10 on 11 Dec (rosin, kurukshetra and writings came in release 5, the qtube film in release 7, the 19 quirq-ai repo films in release 8, and six films of the local quirq folder batch with Innernet's and qq's in release 10, live at 19:48 UTC). After re-cutting a film, restage and redeploy qtube (the steps are in its own README).
+Published as qtube (named quirq tube until 10 Dec): https://tube.quirq.dev, 70 films since release 12 on 11 Dec (rosin, kurukshetra and writings came in release 5, the qtube film in release 7, the 19 quirq-ai repo films in release 8, six films of the local quirq folder batch with Innernet's and qq's in release 10 at 19:48 UTC, and XO Coder templates in release 12 at 19:53 UTC). After re-cutting a film, restage and redeploy qtube (the steps are in its own README).
 
 | Film | State | Length | Notes |
 | --- | --- | --- | --- |
@@ -80,8 +80,8 @@ All 19 quirq-ai repo films added on 11 Dec 2026 are done and checked: 32 min 38 
 Seven films for repositories in the local quirq folder that had none (see SERIES.md). Five are
 about private repositories: their folders stay out of this repo, and their films name no
 repository and show no code. Innernet's and qq's films, made before this series, join them on
-qtube. Six of the seven, with Innernet and qq, are on qtube since release 10 (19:48 UTC,
-11 Dec 2026); XO Coder templates follows in the next release. qq's web copy is the docs site's
+qtube. All seven are done and checked, and all are on qtube with Innernet and qq: six since
+release 10 (19:48 UTC, 11 Dec 2026) and XO Coder templates since release 12 (19:53 UTC). qq's web copy is the docs site's
 720p copy with its sound brought to -16 LUFS, as its 1080p master is not on this Mac, and its
 captions were transcribed here and checked against the film's own on-screen captions.
 
