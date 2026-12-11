@@ -18,3 +18,11 @@ assets/audio/music/.build-*
 # of the qtube site. Both films are on https://tube.quirq.dev.
 quirq-voice/
 tube/FACTS.md
+
+# The five private-repo films of the local quirq folder batch: their notes and captures come
+# from private repositories. Their films are on https://tube.quirq.dev.
+xo-swarm/
+agents-hub/
+agency/
+scorsese/
+xo-coder-templates/

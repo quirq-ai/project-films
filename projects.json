@@ -1,5 +1,5 @@
 {
-  "about": "The 61 projects that get an explainer film here: 42 from Suraj Sharma's portfolio (claude.ai artifact CANcNA6bdggzhc5fEnsybS, read 2026-12-10; rosin, kurukshetra, tube and writings were added later that day and read at 19:30 IST), and 19 quirq-ai repositories with no film yet, added 11 Dec 2026 (their `portfolio` is null and `readme` is the README's own one-line description, a lead like the portfolio text). Innernet and qq already have films (quirq-ai/innernet film/, and the quirq infra film in quirq-ai/docs). `portfolio` is the page's own text: a lead to verify, never a source on its own. `repo` is owner/name[#branch] on GitHub (clone the default branch, or the named branch, shallow, into the film's .src/). `local` is a checkout on this Mac, read only, often on a feature branch. `target` is the suggested film length in seconds (adjust after reading the product, 60 to 120). `img` is the portfolio screenshot (img/<name>.jpg in the artifact); `orbit` lists larger real screenshots and clips in ClaudeWorkspace/quirq/quirq-orbit/assets/work/.",
+  "about": "The 68 projects that get an explainer film here: 42 from Suraj Sharma's portfolio (claude.ai artifact CANcNA6bdggzhc5fEnsybS, read 2026-12-10; rosin, kurukshetra, tube and writings were added later that day and read at 19:30 IST), and 19 quirq-ai repositories with no film yet, added 11 Dec 2026 (their `portfolio` is null and `readme` is the README's own one-line description, a lead like the portfolio text), and 7 more from the local quirq folder, added later on 11 Dec 2026: xo-docs and xo-swim are public, and the other five are private repositories, whose films are told like quirq voice's (no code, paths or internal names, and no source link). Innernet and qq already have films (quirq-ai/innernet film/, and the quirq infra film in quirq-ai/docs). `portfolio` is the page's own text: a lead to verify, never a source on its own. `repo` is owner/name[#branch] on GitHub (clone the default branch, or the named branch, shallow, into the film's .src/). `local` is a checkout on this Mac, read only, often on a feature branch. `target` is the suggested film length in seconds (adjust after reading the product, 60 to 120). `img` is the portfolio screenshot (img/<name>.jpg in the artifact); `orbit` lists larger real screenshots and clips in ClaudeWorkspace/quirq/quirq-orbit/assets/work/.",
   "projects": [
     {
       "id": "xo-space",
@@ -1172,6 +1172,84 @@
       "readme": "One repo, one branch per GitHub project.",
       "target": 60,
       "note": "Not on the portfolio: the README and the code are the sources. main is the index and the tool; attic keeps the retired projects. For branch counts git ls-remote is enough; date any count on screen. Terminal and plates.",
+      "portfolio": null
+    },
+    {
+      "id": "xo-swarm",
+      "name": "XO Swarm",
+      "cat": "Products",
+      "status": "Built",
+      "readme": "The XO web app where you launch agent workspaces, run them, and ship apps.",
+      "target": 120,
+      "note": "PRIVATE repo: read it for facts, never show its code, paths, hostnames, keys or internal names, and give no source link. Its API is a second private repo, cloned beside it in .src/. Show only public screens: the XO sites signed out, the public XO docs, and the repo's own images with names and private data cropped. Never sign in.",
+      "portfolio": null,
+      "private": true
+    },
+    {
+      "id": "agents-hub",
+      "name": "Agents Hub",
+      "cat": "Products",
+      "status": "Built",
+      "readme": "Your own hub on Launchpad: chat with an agent, and every chat gets its own sandbox.",
+      "target": 90,
+      "note": "PRIVATE repo: read it for facts, never show its code, paths, hostnames, keys or internal names, and give no source link. Siblings: xo-plugins (its Agents Hub chapter) and executor; read their STORYBOARD.md and do not repeat them. Never sign in or create an app.",
+      "portfolio": null,
+      "private": true
+    },
+    {
+      "id": "agency",
+      "name": "quirq agency",
+      "cat": "Products",
+      "status": "Built",
+      "readme": "A software agency that sells outcomes, not hours.",
+      "target": 75,
+      "note": "PRIVATE repo: read it for facts, never show its code, paths, hostnames, keys or internal names, and give no source link. Sibling: quirq-ai (quirqs, the unit of verified agent work); read its STORYBOARD.md and do not repeat it. Never sign in.",
+      "portfolio": null,
+      "private": true
+    },
+    {
+      "id": "scorsese",
+      "name": "Scorsese",
+      "cat": "Developer tools",
+      "status": "Built",
+      "readme": "Videos written as code, rendered to MP4 with HyperFrames.",
+      "target": 90,
+      "note": "PRIVATE repo: read it for facts, never show its code, paths, hostnames, keys or internal names, and give no source link. Its own renders and images are real screens (crop anything private); leave out third-party media. A LOCAL RUN render is fine if it needs no account.",
+      "portfolio": null,
+      "private": true
+    },
+    {
+      "id": "xo-coder-templates",
+      "name": "XO Coder templates",
+      "cat": "Developer tools",
+      "status": "Built",
+      "readme": "Coder workspace templates for the XO platform.",
+      "target": 60,
+      "note": "PRIVATE repo: read it for facts, never show its code, paths, hostnames, keys or internal names, and give no source link. No screen of its own: plates. Never sign in, push a template or start a workspace.",
+      "portfolio": null,
+      "private": true
+    },
+    {
+      "id": "xo-docs",
+      "name": "XO Space Docs",
+      "cat": "Research and sites",
+      "status": "Live",
+      "repo": "sharmasuraj0123/xo-docs",
+      "readme": "Documentation for XO Space: the local control plane for AI coding agents.",
+      "target": 75,
+      "live": "https://docs.xo.builders",
+      "note": "Not on the portfolio: the live site and the repo are the sources. The README has no description, so the line above is the live site's own. Live at https://docs.xo.builders. Sibling: xo-space covers XO Space itself; read its STORYBOARD.md and do not repeat it. This film is the docs.",
+      "portfolio": null
+    },
+    {
+      "id": "xo-swim",
+      "name": "xo-swim",
+      "cat": "Apps and demos",
+      "status": "Prototype",
+      "repo": "dwivedi-ai/xo-swim",
+      "readme": "Codename for XO Space Cowork: Smart Work & Ideas Management.",
+      "target": 60,
+      "note": "Not on the portfolio: the README and the code are the sources. Public repo under dwivedi-ai, not quirq-ai: no MADE BY QuirqAI; credit only what its README, LICENSE or commits name. A web UI for XO Space's projects chat with no live URL: a LOCAL RUN against a local stand-in with made-up data is fine. Sibling: xo-space; read its STORYBOARD.md and do not repeat it.",
       "portfolio": null
     }
   ]

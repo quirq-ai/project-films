@@ -74,3 +74,20 @@ Published as qtube (named quirq tube until 10 Dec): https://tube.quirq.dev, all 
 | library | done, checked | 1:33.3 | 12 frames, two chapters (exact copies; over time, at night); no screen, so LOCAL RUN cards of ./library at 39b1c59 on made-up acme projects with a scratch home, dry runs only, nothing pushed; an anonymous git ls-remote of quirq-ai/library dated 10 Dec 23:42 UTC (main and one other branch, 0 projects); update and retire drawn as plates, never run |
 
 All 19 quirq-ai repo films added on 11 Dec 2026 are done and checked: 32 min 38 s in all; every web copy -16.1 to -16.4 LUFS, true peak -1.2 to -1.5 dB; hearing checks clean; no dashes in any authored file. All 19 are on qtube since release 8 on 11 Dec 2026.
+
+## The local quirq folder batch (11 to 12 Dec 2026)
+
+Seven films for repositories in the local quirq folder that had none (see SERIES.md). Five are
+about private repositories: their folders stay out of this repo, and their films name no
+repository and show no code. Innernet's and qq's films, made before this series, join them on
+qtube.
+
+| Film | State | Length | Notes |
+| --- | --- | --- | --- |
+| xo-swarm | done, checked | 1:55.5 | 15 frames, three chapters (launch; run; ship, at night); a private repo, so no code, paths or repository names; live captures of the app's sign-in page and the public XO docs, signed out, 11 Dec, and screenshots the docs publish, cropped of a demo user's name and email, logs and an app's address; no maker credit, as the site names none |
+| agents-hub | in progress | | |
+| agency | in progress | | |
+| scorsese | in progress | | |
+| xo-docs | in progress | | |
+| xo-swim | in progress | | |
+| xo-coder-templates | in progress | | |

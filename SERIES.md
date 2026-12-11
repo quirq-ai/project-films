@@ -178,6 +178,26 @@ portfolio text. Everything above still applies, plus:
 - Up to six film agents run at once. Do not edit `projects.json`, `SERIES.md` or
   `STATUS.md`: the lead keeps them.
 
+## The local quirq folder batch (11 Dec 2026)
+
+Seven films for repositories in the requester's local quirq folder that had none: `xo-docs`
+and `xo-swim` are public, and `xo-swarm`, `agents-hub`, `agency`, `scorsese` and
+`xo-coder-templates` are private. Everything above, and the quirq-ai repos batch, still
+apply, plus:
+
+- **Private repos.** The requester chose to publish these films on qtube, told like the
+  quirq voice film. Read the repo for facts, and never put its code, file paths,
+  hostnames, keys or internal names on screen or in the narration. Name the product, never
+  the repository. No code cards from it, and no terminal cards of its private commands:
+  plates say how it works in plain words. Real screens are public pages captured signed
+  out, and the repo's own images with names, emails and private data cropped. Run nothing
+  that needs an account. Write what is public in `FACTS.md` as you go, and keep the rest as
+  notes there: the folder stays out of the public repo, but the film does not.
+- **Repos outside quirq-ai** (`xo-docs`, `xo-swim`, `xo-swarm`, `xo-coder-templates`): show a
+  maker credit only if the project's own README, LICENSE or site names one.
+- **The lead's brief** for each film adds what the lead found; `projects.json` keeps only
+  what may be public.
+
 ## Done means
 
 1. `./scripts/finish.sh`, then `npm run check`, passes with 0 errors.
