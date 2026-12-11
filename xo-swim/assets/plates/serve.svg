@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="serve" aria-label="No build step: plain files, and serve.py guarding the API">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70,470L96,470M102,470L106,470M112,470L138,470M144,470L148,470M154,470L180,470M186,470L190,470M196,470L222,470M228,470L232,470M238,470L264,470M270,470L274,470M280,470L306,470M312,470L316,470M322,470L348,470M354,470L358,470M364,470L390,470M396,470L400,470M406,470L432,470M438,470L442,470M448,470L474,470M480,470L484,470M490,470L516,470M522,470L526,470M532,470L558,470M564,470L568,470M574,470L600,470M606,470L610,470M616,470L642,470M648,470L652,470M658,470L684,470M690,470L694,470M700,470L726,470M732,470L736,470M742,470L768,470M774,470L778,470M784,470L810,470M816,470L820,470M826,470L852,470M858,470L862,470M868,470L894,470M900,470L904,470M910,470L936,470M942,470L946,470M952,470L978,470M984,470L988,470M994,470L1020,470M1026,470L1030,470M1036,470L1062,470M1068,470L1072,470M1078,470L1104,470M1110,470L1114,470M1120,470L1146,470M1152,470L1156,470M1162,470L1188,470M1194,470L1198,470M1204,470L1230,470M1236,470L1240,470M1246,470L1272,470M1278,470L1282,470M1288,470L1314,470M1320,470L1324,470M1330,470L1356,470M1362,470L1366,470M1372,470L1398,470M1404,470L1408,470M1414,470L1440,470M1446,470L1450,470M1456,470L1482,470M1488,470L1492,470M1498,470L1524,470"/>
+<path d="M800,110L800,136M800,142L800,146M800,152L800,178M800,184L800,188M800,194L800,220M800,226L800,230M800,236L800,262M800,268L800,272M800,278L800,304M800,310L800,314M800,320L800,346M800,352L800,356M800,362L800,388M800,394L800,398M800,404L800,430M800,436L800,440M800,446L800,472M800,478L800,482M800,488L800,514M800,520L800,524M800,530L800,556M800,562L800,566M800,572L800,598M800,604L800,608M800,614L800,640M800,646L800,650M800,656L800,682M800,688L800,692M800,698L800,724M800,730L800,734M800,740L800,766M800,772L800,776M800,782L800,808M800,814L800,818M800,824L800,850M800,856L800,860"/>
+<path d="M560,800L1040,800M1031.5,803.1L1040,800L1031.5,796.9M568.5,796.9L560,800L568.5,803.1"/>
+<path d="M560,820L560,831.4M580,820L580,826M600,820L600,826M620,820L620,826M640,820L640,831.4M660,820L660,826M680,820L680,826M700,820L700,826M720,820L720,831.4M740,820L740,826M760,820L760,826M780,820L780,826M800,820L800,831.4M820,820L820,826M840,820L840,826M860,820L860,826M880,820L880,831.4M900,820L900,826M920,820L920,826M940,820L940,826M960,820L960,831.4M980,820L980,826M1000,820L1000,826M1020,820L1020,826M1040,820L1040,831.4"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110,235.6L110,570L410,570L410,235.6L305.6,235.6L260,190L118,190Q110,190 110,198Z"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="130" y="234" text-anchor="start" font-size="22" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">xo-swim/</text>
+</g>
+<g class="K K-files" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M142,260L164.2,260L172,267.8L172,298L142,298ZM164.2,260L164.2,267.8L172,267.8"/>
+<path d="M138,333.8L138,362L178,362L178,333.8L154.6,333.8L150.8,330L146,330Q138,330 138,338Z"/>
+<path d="M138,399.8L138,428L178,428L178,399.8L154.6,399.8L150.8,396L146,396Q138,396 138,404Z"/>
+<path d="M142,458L164.2,458L172,465.8L172,496L142,496ZM164.2,458L164.2,465.8L172,465.8"/>
+<text x="198" y="290" text-anchor="start" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">index.html</text>
+<text x="198" y="356" text-anchor="start" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">css/</text>
+<text x="386" y="356" text-anchor="end" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3 FILES</text>
+<text x="198" y="422" text-anchor="start" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">js/</text>
+<text x="386" y="422" text-anchor="end" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">25 FILES</text>
+<text x="198" y="488" text-anchor="start" font-size="22" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">serve.py</text>
+<text x="110" y="646" text-anchor="start" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">no build step, no npm, no CDN</text>
+</g>
+<g class="K K-nob" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110,602L410,602"/>
+</g>
+<g class="K K-srv" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="640" y="120" width="320" height="150" rx="12"/>
+<path d="M640,154L960,154"/>
+<path d="M670,192L890.5,192M670,214L888.4,214M670,236L824.2,236"/>
+<path d="M760,410L760,286M764.1,297.3L760,286L755.9,297.3"/>
+<path d="M840,286L840,410M835.9,398.7L840,410L844.1,398.7"/>
+<rect x="580" y="420" width="440" height="200" rx="16"/>
+<path d="M580,484L1020,484"/>
+<path d="M420,360L566,460M554.4,457L566,460L559,450.2"/>
+<text x="984" y="150" text-anchor="start" font-size="20" letter-spacing="4" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR BROWSER</text>
+<text x="744" y="350" text-anchor="end" font-size="18" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">PAGES</text>
+<text x="856" y="350" text-anchor="start" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/*</text>
+<text x="608" y="464" text-anchor="start" font-size="30" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">serve.py</text>
+<text x="992" y="462" text-anchor="end" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">127.0.0.1:5180</text>
+<text x="608" y="534" text-anchor="start" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">286 lines of Python,</text>
+<text x="608" y="576" text-anchor="start" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">standard library only</text>
+<text x="440" y="330" text-anchor="start" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">SERVES THE FILES</text>
+</g>
+<g class="K K-guard" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M800,626L800,712"/>
+<path d="M720,720L880,720"/>
+<path d="M784,690L816,722M816,690L784,722"/>
+<path d="M720,723.2L722.6,720M720,735.6L733.1,720M730.1,736L743.5,720M740.6,736L754,720M751,736L764.4,720M761.4,736L774.9,720M771.9,736L785.3,720M782.3,736L795.7,720M792.8,736L806.2,720M803.2,736L816.6,720M813.7,736L827.1,720M824.1,736L837.5,720M834.5,736L848,720M845,736L858.4,720M855.4,736L868.9,720M865.9,736L879.3,720M876.3,736L880,731.6"/>
+<text x="800" y="780" text-anchor="middle" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">never forwarded: secrets, raw files, file writes</text>
+<text x="856" y="386" text-anchor="start" font-size="24" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">only from pages it served</text>
+</g>
+<g class="K K-api" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1200" y="420" width="290" height="200" rx="16"/>
+<path d="M1200,484L1490,484"/>
+<circle cx="1456" cy="452" r="9"/>
+<path d="M1034,486L1186,486M1174.7,490.1L1186,486L1174.7,481.9"/>
+<path d="M1186,560L1034,560M1045.3,555.9L1034,560L1045.3,564.1"/>
+<text x="1226" y="464" text-anchor="start" font-size="22" letter-spacing="3" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO SPACE API</text>
+<text x="1226" y="530" text-anchor="start" font-size="20" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">XO_API</text>
+<text x="1226" y="572" text-anchor="start" font-size="26" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">default 127.0.0.1:5002</text>
+<text x="1110" y="470" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">/api/*</text>
+<text x="1110" y="590" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LIVE EVENTS</text>
+<text x="1110" y="612" text-anchor="middle" font-size="16" letter-spacing="2" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">UNBUFFERED</text>
+</g>
+</svg>

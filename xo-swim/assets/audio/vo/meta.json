@@ -1,0 +1,777 @@
+{
+  "10": {
+    "text": "Many agents, one person. xo-swim: only what is worth your time.",
+    "said": "Many agents, one person. X O swim: only what is worth your time.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 5.07,
+    "words": [
+      {
+        "text": "Many",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "agents,",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "one",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "person.",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "xo-swim:",
+        "start": 1.76,
+        "end": 3.28
+      },
+      {
+        "text": "only",
+        "start": 3.52,
+        "end": 3.6
+      },
+      {
+        "text": "what",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "is",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "worth",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "your",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "time.",
+        "start": 4.56,
+        "end": 4.88
+      }
+    ],
+    "heard": "Many agents one person Exo Swim only what is worth your time."
+  },
+  "01": {
+    "text": "Many agents, many projects, one person. The scarce thing isn't compute. It's your attention.",
+    "said": "Many agents, many projects, one person. The scarce thing isn't compute. It's your attention.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.589,
+    "words": [
+      {
+        "text": "Many",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "agents,",
+        "start": 0.4,
+        "end": 1.04
+      },
+      {
+        "text": "many",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "projects,",
+        "start": 1.28,
+        "end": 2
+      },
+      {
+        "text": "one",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "person.",
+        "start": 2.32,
+        "end": 3.04
+      },
+      {
+        "text": "The",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "scarce",
+        "start": 3.28,
+        "end": 3.92
+      },
+      {
+        "text": "thing",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "isn't",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "compute.",
+        "start": 4.56,
+        "end": 5.36
+      },
+      {
+        "text": "It's",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "your",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "attention.",
+        "start": 5.84,
+        "end": 6.48
+      }
+    ],
+    "heard": "Many agents, many projects, one person. The scarce thing isn't compute, it's your attention."
+  },
+  "02": {
+    "text": "xo-swim is XO Space's web UI, built around one idea: protect that attention.",
+    "said": "X O swim is X O Space's web UI, built around one idea: protect that attention.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.778,
+    "words": [
+      {
+        "text": "xo-swim",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "XO",
+        "start": 1.04,
+        "end": 1.307
+      },
+      {
+        "text": "Space's",
+        "start": 1.307,
+        "end": 2.24
+      },
+      {
+        "text": "web",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "UI,",
+        "start": 2.56,
+        "end": 3.28
+      },
+      {
+        "text": "built",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "around",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "one",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "idea:",
+        "start": 4.32,
+        "end": 5.2
+      },
+      {
+        "text": "protect",
+        "start": 5.2,
+        "end": 5.76
+      },
+      {
+        "text": "that",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "attention.",
+        "start": 6,
+        "end": 6.56
+      }
+    ],
+    "heard": "Exo Swim is XOSpace's web UI, built around one idea. Protect that attention."
+  },
+  "04": {
+    "text": "Home shows your next move and what it costs you, then up to two more.",
+    "said": "Home shows your next move and what it costs you, then up to two more.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 4.096,
+    "words": [
+      {
+        "text": "Home",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "shows",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "your",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "next",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "move",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "and",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "what",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "it",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "costs",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "you,",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "then",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "up",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "to",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "two",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "more.",
+        "start": 3.68,
+        "end": 4
+      }
+    ],
+    "heard": "Home shows your next move and what it costs you, then up to two more."
+  },
+  "05": {
+    "text": "Quick asks come first, then whatever unblocks the most agent work per second of yours. Small asks that block nobody wait.",
+    "said": "Quick asks come first, then whatever unblocks the most agent work per second of yours. Small asks that block nobody wait.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 9.023,
+    "words": [
+      {
+        "text": "Quick",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "asks",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "come",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "first,",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "text": "then",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "whatever",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "unblocks",
+        "start": 2.64,
+        "end": 3.36
+      },
+      {
+        "text": "the",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "most",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "agent",
+        "start": 3.76,
+        "end": 4.32
+      },
+      {
+        "text": "work",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "per",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "second",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "of",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "yours.",
+        "start": 5.36,
+        "end": 6.24
+      },
+      {
+        "text": "Small",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "asks",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "text": "that",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "block",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "nobody",
+        "start": 7.92,
+        "end": 8.56
+      },
+      {
+        "text": "wait.",
+        "start": 8.56,
+        "end": 8.96
+      }
+    ],
+    "heard": "Quick asks come first, then whatever unblocks the most agent work per second of yours. Small asks that block nobody wait."
+  },
+  "06": {
+    "text": "One decision at a time, with its evidence. Saying no is as easy as saying yes.",
+    "said": "One decision at a time, with its evidence. Saying no is as easy as saying yes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 5.92,
+    "words": [
+      {
+        "text": "One",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "decision",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "at",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "time,",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "with",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "its",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "evidence.",
+        "start": 2.24,
+        "end": 3.2
+      },
+      {
+        "text": "Saying",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "no",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "is",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "as",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "easy",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "as",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "saying",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "yes.",
+        "start": 5.36,
+        "end": 5.76
+      }
+    ],
+    "heard": "One decision at a time, with its evidence. Saying no is as easy as saying yes."
+  },
+  "07": {
+    "text": "Every decision can be undone for three seconds. Destructive ones must be held down, and always come last.",
+    "said": "Every decision can be undone for three seconds. Destructive ones must be held down, and always come last.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 7.317,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "decision",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "can",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "be",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "undone",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "for",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "three",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "seconds.",
+        "start": 2.32,
+        "end": 3.2
+      },
+      {
+        "text": "Destructive",
+        "start": 3.2,
+        "end": 4.08
+      },
+      {
+        "text": "ones",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "must",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "be",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "held",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "down,",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "and",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "always",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "come",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "last.",
+        "start": 6.72,
+        "end": 7.12
+      }
+    ],
+    "heard": "Every decision can be undone for three seconds. Destructive ones must be held down and always come last."
+  },
+  "08": {
+    "text": "Start new work here, and aim it at a project with an at sign.",
+    "said": "Start new work here, and aim it at a project with an at sign.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 3.894,
+    "words": [
+      {
+        "text": "Start",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "new",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "work",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "here,",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "and",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "aim",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "it",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "at",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.4
+      },
+      {
+        "text": "project",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "with",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "an",
+        "start": 2.88,
+        "end": 2.96
+      },
+      {
+        "text": "at",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "sign.",
+        "start": 3.36,
+        "end": 3.84
+      }
+    ],
+    "heard": "Start new work here, and aim it at a project with an at sign."
+  },
+  "09": {
+    "text": "No build step: plain HTML and modules, and one small Python server guarding the API.",
+    "said": "No build step: plain HTML and modules, and one small Python server guarding the API.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 7.324,
+    "words": [
+      {
+        "text": "No",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "build",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "step:",
+        "start": 0.72,
+        "end": 1.44
+      },
+      {
+        "text": "plain",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "HTML",
+        "start": 1.92,
+        "end": 2.96
+      },
+      {
+        "text": "and",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "modules,",
+        "start": 3.2,
+        "end": 4
+      },
+      {
+        "text": "and",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "one",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "small",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "Python",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "server",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "guarding",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "the",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "API.",
+        "start": 6.4,
+        "end": 7.2
+      }
+    ],
+    "heard": "No build step, plain HTML and modules, and one small Python server guarding the API."
+  }
+}
