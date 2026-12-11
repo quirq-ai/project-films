@@ -81,7 +81,7 @@ Seven films for repositories in the local quirq folder that had none (see SERIES
 about private repositories: their folders stay out of this repo, and their films name no
 repository and show no code. Innernet's and qq's films, made before this series, join them on
 qtube. Six of the seven, with Innernet and qq, are on qtube since release 10 (19:48 UTC,
-11 Dec 2026); XO Coder templates follows when it is done. qq's web copy is the docs site's
+11 Dec 2026); XO Coder templates follows in the next release. qq's web copy is the docs site's
 720p copy with its sound brought to -16 LUFS, as its 1080p master is not on this Mac, and its
 captions were transcribed here and checked against the film's own on-screen captions.
 
@@ -93,4 +93,4 @@ captions were transcribed here and checked against the film's own on-screen capt
 | scorsese | done, checked | 1:57.3 | 15 frames, two chapters (story labs; the kit, at night); a private repo, so no code, paths or repository names; every clip and still cut from videos rendered on this Mac from the repo's own examples (a scratch copy, no account or key, Kokoro only), the lesson clips stopping before a third-party model is named; examples with third-party footage or other products left out; MADE BY QuirqAI |
 | xo-docs | done, checked | 1:37.5 | 11 frames, two chapters (for people; for agents, at night); four live captures of docs.xo.builders taken signed out on 11 Dec, the quickstart's own screenshot cropped above its account box, and the glossary cropped above the row that names a private repository; a code card of setup.mdx and a read-only terminal run against the public site; two plates; counts from the live sitemap and the clone at e2b74c7; no maker credit, as the site names none |
 | xo-swim | done, checked | 1:12.3 | 10 frames, one chapter (your attention); all screens from a LOCAL RUN of HEAD b9181e0 served by its own server on free ports against a read-only stand-in API with made-up data and a scratch home, no real XO Space touched; four plates; the README's API routes and polling numbers left out where the code differs; 12 s over the 60 asked for its six beats; credit BY Ankit Dwivedi, the author of every commit, as the films list allows; no MADE BY QuirqAI |
-| xo-coder-templates | in progress | | |
+| xo-coder-templates | done, checked | 1:13.1 | 9 frames, one chapter (how they work); a private repo with no screen of its own, so every frame is a plate in plain words, naming public products only (Coder, Claude Code, Codex, OpenClaw, Hermes) and no template name, image, registry, server or secret; the Coder server not captured, nothing signed in; the template count left off (the README and the repo disagree); no maker credit and no source link |
