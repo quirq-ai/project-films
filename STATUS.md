@@ -86,7 +86,7 @@ qtube.
 | --- | --- | --- | --- |
 | xo-swarm | done, checked | 1:55.5 | 15 frames, three chapters (launch; run; ship, at night); a private repo, so no code, paths or repository names; live captures of the app's sign-in page and the public XO docs, signed out, 11 Dec, and screenshots the docs publish, cropped of a demo user's name and email, logs and an app's address; no maker credit, as the site names none |
 | agents-hub | in progress | | |
-| agency | in progress | | |
+| agency | done, checked | 1:34.8 | 12 frames, two chapters (the client; behind the portal, at night); a private repo, so no code, paths or repository names; every screen from a LOCAL RUN of the two prototypes on loopback with their own made-up example data and the page clock set to 16 Nov 2026, cropped of the preview address, paths, a branch name, an email and real carrier and platform names; three plates of the plan |
 | scorsese | in progress | | |
 | xo-docs | in progress | | |
 | xo-swim | in progress | | |
