@@ -25,6 +25,10 @@ if [ -f "$f/.hyperframes/stt-report.json" ]; then
 else
   echo "  hearing check: no report"
 fi
+if grep -q 'hud: "WRITINGS' "$f/src/film.mjs"; then
+  grep -lq 'closeHtml("' "$f"/src/scenes/[0-9]*.mjs && cmp -s "$f/src/scenes/_close.mjs" git/src/scenes/_close.mjs \
+    && echo "  closing row: quirq.xyz and the repository" || echo "  closing row: MISSING or changed (src/scenes/_close.mjs)"
+fi
 (cd "$f" && node src/film.mjs | tail -40 | sed 's/^/  /')
 [ -f "$f/.hyperframes/contact.png" ] && echo "  contact: $f/.hyperframes/contact.png"
 if [ -f "$out/$id-explainer.mp4" ]; then

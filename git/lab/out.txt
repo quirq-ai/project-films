@@ -1,0 +1,197 @@
+git version 2.39.5 (Apple Git-154)
+
+=== 1. first commit
+## objects in the store: 0
+$ git add README src/main.c
+## objects in the store: 2
+$ git commit -m First commit
+[main (root-commit) 91c3c7a] First commit
+ 2 files changed, 5 insertions(+)
+ create mode 100644 README
+ create mode 100644 src/main.c
+## objects in the store: 5
+blob 31dbf45bf99c5996ca0ee62cba186d912b08e666 30 bytes
+tree 76ccf780725b6d17ee6f2e0ce0306fde66c9cebd 34 bytes
+commit 91c3c7abc2f8210a10a9cdd71bd3ac440ef60445 155 bytes
+tree 9b32d5e92d7cc77cb62b18ecc74fad7721e576fc 64 bytes
+blob ce013625030ba8dba906f756967f9e9ca394464a 6 bytes
+--- the name, by hand
+ce013625030ba8dba906f756967f9e9ca394464a  -
+$ git hash-object README
+ce013625030ba8dba906f756967f9e9ca394464a
+--- the root tree
+100644 blob ce013625030ba8dba906f756967f9e9ca394464a	README
+040000 tree 76ccf780725b6d17ee6f2e0ce0306fde66c9cebd	src
+--- the src tree
+100644 blob 31dbf45bf99c5996ca0ee62cba186d912b08e666	main.c
+--- the commit
+tree 9b32d5e92d7cc77cb62b18ecc74fad7721e576fc
+author Ada <ada@example.com> 1797411600 +0000
+committer Ada <ada@example.com> 1797411600 +0000
+
+First commit
+
+=== 2. second commit: README only
+$ git commit -m Second commit
+main       91c3c7abc2f8210a10a9cdd71bd3ac440ef60445
+main.lock  7d77d7357c1b90efc9aa92182def387b1f7aa46f
+[main 7d77d73] Second commit
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+## objects in the store: 8
+tree d32a321684a7c85789e82e9241d903cae5a7583e
+parent 91c3c7abc2f8210a10a9cdd71bd3ac440ef60445
+author Ada <ada@example.com> 1797411900 +0000
+committer Ada <ada@example.com> 1797411900 +0000
+
+Second commit
+100644 blob 8048f6bb74884962a84bd2e64e73d20474c29bad	README
+040000 tree 76ccf780725b6d17ee6f2e0ce0306fde66c9cebd	src
+## objects in the shared repository: 8
+
+=== 3. the same history with one letter changed in the first README
+HEAD~1:README    ce01362  ->  e965047
+HEAD~1^{tree}    9b32d5e  ->  d807caa
+HEAD~1           91c3c7a  ->  ef75755
+HEAD:README      8048f6b  ->  8048f6b
+HEAD:src         76ccf78  ->  76ccf78
+HEAD^{tree}      d32a321  ->  d32a321
+HEAD             7d77d73  ->  2886507
+
+=== 4. the pointers
+$ cat .git/HEAD
+ref: refs/heads/main
+$ cat .git/refs/heads/main
+7d77d7357c1b90efc9aa92182def387b1f7aa46f
+$ wc -c .git/refs/heads/main
+      41 .git/refs/heads/main
+$ git ls-files --stage
+100644 8048f6bb74884962a84bd2e64e73d20474c29bad 0	README
+100644 31dbf45bf99c5996ca0ee62cba186d912b08e666 0	src/main.c
+
+=== 5. a lock left behind
+$ git add README
+fatal: Unable to create '.../demo/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.
+## objects in the store: 8
+
+=== 6. two branches
+$ git commit -a -m Return 42
+[fix 683b806] Return 42
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+## objects in the store: 12
+$ git commit -a -m Say it twice
+[main db005cc] Say it twice
+ 1 file changed, 1 insertion(+)
+## objects in the store: 15
+$ git merge-base main fix
+7d77d7357c1b90efc9aa92182def387b1f7aa46f
+README  base 8048f6b  main 9df4243  fix 8048f6b
+src     base 76ccf78  main 76ccf78  fix 9e5b92f
+$ git merge -m Merge fix fix
+Merge made by the 'ort' strategy.
+ src/main.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+## objects in the store: 17
+README  merged 9df4243
+src     merged 9e5b92f
+tree c2330ea4e6f47cfdcc1f4876a14746162d01e433
+parent db005ccbeb6a66d8f740339cfe47f3bed43af73d
+parent 683b806abfeaa3a29f136c38dbdee10375903a4e
+author Ada <ada@example.com> 1797412800 +0000
+committer Ada <ada@example.com> 1797412800 +0000
+
+Merge fix
+$ git log --oneline --graph
+*   1ccbd0c Merge fix
+|\  
+| * 683b806 Return 42
+* | db005cc Say it twice
+|/  
+* 7d77d73 Second commit
+* 91c3c7a First commit
+
+=== 7. a push: the objects it lacks, then its pointer
+shared main: 7d77d73
+$ git push --progress shared main
+Enumerating objects: 13, done.
+Counting objects:   7% (1/13)
+Counting objects:  15% (2/13)
+Counting objects:  23% (3/13)
+Counting objects:  30% (4/13)
+Counting objects:  38% (5/13)
+Counting objects:  46% (6/13)
+Counting objects:  53% (7/13)
+Counting objects:  61% (8/13)
+Counting objects:  69% (9/13)
+Counting objects:  76% (10/13)
+Counting objects:  84% (11/13)
+Counting objects:  92% (12/13)
+Counting objects: 100% (13/13)
+Counting objects: 100% (13/13), done.
+Delta compression using up to 16 threads
+Compressing objects:  16% (1/6)
+Compressing objects:  33% (2/6)
+Compressing objects:  50% (3/6)
+Compressing objects:  66% (4/6)
+Compressing objects:  83% (5/6)
+Compressing objects: 100% (6/6)
+Compressing objects: 100% (6/6), done.
+Writing objects:  11% (1/9)
+Writing objects:  22% (2/9)
+Writing objects:  33% (3/9)
+Writing objects:  44% (4/9)
+Writing objects:  55% (5/9)
+Writing objects:  66% (6/9)
+Writing objects:  77% (7/9)
+Writing objects:  88% (8/9)
+Writing objects: 100% (9/9)
+Writing objects: 100% (9/9), 825 bytes | 825.00 KiB/s, done.
+Total 9 (delta 0), reused 0 (delta 0), pack-reused 0
+To ../shared.git
+   7d77d73..1ccbd0c  main -> main
+shared main: 1ccbd0c
+## objects in the shared repository: 17
+## objects in the store: 17
+
+=== 8. a mistake, and the way back
+$ git reset --hard HEAD~1
+HEAD is now at db005cc Say it twice
+## objects in the store: 17
+$ git log --oneline
+db005cc Say it twice
+7d77d73 Second commit
+91c3c7a First commit
+$ git reflog -3
+db005cc HEAD@{0}: reset: moving to HEAD~1
+1ccbd0c HEAD@{1}: merge fix: Merge made by the 'ort' strategy.
+db005cc HEAD@{2}: commit: Say it twice
+$ git reset --hard HEAD@{1}
+HEAD is now at 1ccbd0c Merge fix
+## objects in the store: 17
+$ git log --oneline -1
+1ccbd0c Merge fix
+
+=== 9. every object, in order of its drawer
+1ccbd0c269a0022c54f7a6d8b9f78c8a4e7cc0cf commit
+30ccd78caab01a9dd2deca24f618101ca49be516 tree
+31dbf45bf99c5996ca0ee62cba186d912b08e666 blob
+683b806abfeaa3a29f136c38dbdee10375903a4e commit
+76ccf780725b6d17ee6f2e0ce0306fde66c9cebd tree
+7d77d7357c1b90efc9aa92182def387b1f7aa46f commit
+8048f6bb74884962a84bd2e64e73d20474c29bad blob
+913c2257521c7caf1974244a88983b8c58b7f3cf blob
+91c3c7abc2f8210a10a9cdd71bd3ac440ef60445 commit
+9b32d5e92d7cc77cb62b18ecc74fad7721e576fc tree
+9df4243d3045526b7e261880574bb6dfcc7a7d96 blob
+9e5b92fe669ccab2ea20a9a0764e8c3997bf2339 tree
+c2330ea4e6f47cfdcc1f4876a14746162d01e433 tree
+ce013625030ba8dba906f756967f9e9ca394464a blob
+d32a321684a7c85789e82e9241d903cae5a7583e tree
+db005ccbeb6a66d8f740339cfe47f3bed43af73d commit
+df4c0a032725555088f16ea0c3ce0adde6958f7e tree
+fsck: clean

@@ -94,3 +94,15 @@ captions were transcribed here and checked against the film's own on-screen capt
 | xo-docs | done, checked | 1:37.5 | 11 frames, two chapters (for people; for agents, at night); four live captures of docs.xo.builders taken signed out on 11 Dec, the quickstart's own screenshot cropped above its account box, and the glossary cropped above the row that names a private repository; a code card of setup.mdx and a read-only terminal run against the public site; two plates; counts from the live sitemap and the clone at e2b74c7; no maker credit, as the site names none |
 | xo-swim | done, checked | 1:12.3 | 10 frames, one chapter (your attention); all screens from a LOCAL RUN of HEAD b9181e0 served by its own server on free ports against a read-only stand-in API with made-up data and a scratch home, no real XO Space touched; four plates; the README's API routes and polling numbers left out where the code differs; 12 s over the 60 asked for its six beats; credit BY Ankit Dwivedi, the author of every commit, as the films list allows; no MADE BY QuirqAI |
 | xo-coder-templates | done, checked | 1:13.1 | 9 frames, one chapter (how they work); a private repo with no screen of its own, so every frame is a plate in plain words, naming public products only (Coder, Claude Code, Codex, OpenClaw, Hermes) and no template name, image, registry, server or secret; the Coder server not captured, nothing signed in; the template count left off (the README and the repo disagree); no maker credit and no source link |
+
+## The writings batch (asked 16 Dec 2026)
+
+One film for each topic of github.com/sharmasuraj0123/writings: 42 films of 2 to 4 minutes,
+where a series of articles is one topic. Git came first and was shown to the requester, who
+asked for the other 41, ten at a time, with "Read more on quirq.xyz" beside the GitHub link on
+every closing slide. The rules are in SERIES.md, "The writings batch": the lead reads each
+script before anything is drawn, then checks each film.
+
+| Film | State | Length | Notes |
+| --- | --- | --- | --- |
+| git | done, checked | 3:30.4 | the pattern for the batch; 21 frames, three chapters (what it buys you, at night); one small repository followed from its first commit to a merge, a push and a reset undone, all from a LOCAL RUN (git 2.39.5, pinned dates, a scratch home), and the conflict labelled EXAMPLE; the 8.46 GB to 328 MB measured on git.git; claims read in the source at v2.56.1; cabinet, name, commits, graph and limits plates |

@@ -1,0 +1,2547 @@
+{
+  "10": {
+    "text": "So what is a branch? One tiny file, forty-one bytes long. It holds the name of a commit, and nothing else.",
+    "said": "So what is a branch? One tiny file, forty-one bytes long. It holds the name of a commit, and nothing else.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 7.637,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "what",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "is",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "a",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "branch?",
+        "start": 0.72,
+        "end": 1.52
+      },
+      {
+        "text": "One",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "tiny",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "file,",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "forty-one",
+        "start": 2.96,
+        "end": 3.6
+      },
+      {
+        "text": "bytes",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "long.",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "It",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "holds",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.44
+      },
+      {
+        "text": "name",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "of",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "a",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "commit,",
+        "start": 6,
+        "end": 6.56
+      },
+      {
+        "text": "and",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "nothing",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "else.",
+        "start": 7.12,
+        "end": 7.52
+      }
+    ],
+    "heard": "So what is a branch? One tiny file 41 bytes long. It holds the name of a commit and nothing else."
+  },
+  "11": {
+    "text": "A file called HEAD says which branch you're on, and the index lists what your next commit will hold. A handful of files like these are all that ever changes.",
+    "said": "A file called head says which branch you're on, and the index lists what your next commit will hold. A handful of files like these are all that ever changes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 10.569,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "file",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "called",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "HEAD",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "says",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "which",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "branch",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "you're",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "on,",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "and",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "the",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "index",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "lists",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "what",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "your",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "next",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "commit",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "will",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "hold.",
+        "start": 6,
+        "end": 6.88
+      },
+      {
+        "text": "A",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "handful",
+        "start": 7.12,
+        "end": 7.6
+      },
+      {
+        "text": "of",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "files",
+        "start": 7.76,
+        "end": 8.24
+      },
+      {
+        "text": "like",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "these",
+        "start": 8.48,
+        "end": 8.8
+      },
+      {
+        "text": "are",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "all",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "that",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "ever",
+        "start": 9.52,
+        "end": 9.84
+      },
+      {
+        "text": "changes.",
+        "start": 9.84,
+        "end": 10.48
+      }
+    ],
+    "heard": "A file called head says which branch you're on, and the index lists what your next commit will hold. A handful of files like these are all that ever changes."
+  },
+  "12": {
+    "text": "Git never writes over them. It writes a new copy beside the old one, then renames it into place. A reader sees the old commit or the new one, never half.",
+    "said": "Git never writes over them. It writes a new copy beside the old one, then renames it into place. A reader sees the old commit or the new one, never half.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 10.835,
+    "words": [
+      {
+        "text": "Git",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "never",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "writes",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "over",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "them.",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "It",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "writes",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "a",
+        "start": 2.56,
+        "end": 2.64
+      },
+      {
+        "text": "new",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "copy",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "beside",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "the",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "old",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "one,",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "then",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "renames",
+        "start": 4.88,
+        "end": 5.44
+      },
+      {
+        "text": "it",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "into",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "place.",
+        "start": 6,
+        "end": 6.64
+      },
+      {
+        "text": "A",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "reader",
+        "start": 6.88,
+        "end": 7.36
+      },
+      {
+        "text": "sees",
+        "start": 7.36,
+        "end": 7.68
+      },
+      {
+        "text": "the",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "old",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "commit",
+        "start": 8.16,
+        "end": 8.64
+      },
+      {
+        "text": "or",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "the",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "new",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "one,",
+        "start": 9.44,
+        "end": 9.84
+      },
+      {
+        "text": "never",
+        "start": 9.84,
+        "end": 10.24
+      },
+      {
+        "text": "half.",
+        "start": 10.24,
+        "end": 10.64
+      }
+    ],
+    "heard": "Git never writes over them. It writes a new copy beside the old one, then renames it into place. A reader sees the old commit or the new one, never half."
+  },
+  "13": {
+    "text": "That copy is also a lock. When Git says index.lock exists, another Git is at work, or one crashed and left it behind.",
+    "said": "That copy is also a lock. When Git says index dot lock exists, another Git is at work, or one crashed and left it behind.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 9.344,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "copy",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "also",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "a",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "lock.",
+        "start": 1.36,
+        "end": 2.16
+      },
+      {
+        "text": "When",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "Git",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "says",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "index.lock",
+        "start": 3.2,
+        "end": 4.4
+      },
+      {
+        "text": "exists,",
+        "start": 4.56,
+        "end": 5.2
+      },
+      {
+        "text": "another",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "Git",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "is",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "at",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "work,",
+        "start": 6.4,
+        "end": 6.96
+      },
+      {
+        "text": "or",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "one",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "crashed",
+        "start": 7.52,
+        "end": 8.08
+      },
+      {
+        "text": "and",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "left",
+        "start": 8.24,
+        "end": 8.56
+      },
+      {
+        "text": "it",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "behind.",
+        "start": 8.72,
+        "end": 9.2
+      }
+    ],
+    "heard": "That copy is also a lock. When git says index.lock exists, another git is at work, or one crashed and left it behind."
+  },
+  "15": {
+    "text": "First, merging gets cheap. When two branches have both moved on, Git walks back from each tip to the commit they share.",
+    "said": "First, merging gets cheap. When two branches have both moved on, Git walks back from each tip to the commit they share.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 8.093,
+    "words": [
+      {
+        "text": "First,",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "merging",
+        "start": 0.56,
+        "end": 1.2
+      },
+      {
+        "text": "gets",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "cheap.",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "text": "When",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "two",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "branches",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "have",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "both",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "moved",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "text": "on,",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "Git",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "walks",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "back",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "from",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "each",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "tip",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "to",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "the",
+        "start": 6.88,
+        "end": 6.96
+      },
+      {
+        "text": "commit",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "they",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "share.",
+        "start": 7.6,
+        "end": 8
+      }
+    ],
+    "heard": "First, merging gets cheap. When two branches have both moved on, Git walks back from each tip to the commit they share."
+  },
+  "16": {
+    "text": "Then it compares three versions by name. Where only one side changed something, it takes that side. If both changed the same lines, it asks you.",
+    "said": "Then it compares three versions by name. Where only one side changed something, it takes that side. If both changed the same lines, it asks you.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 10.643,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "it",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "compares",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "three",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "versions",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "by",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "name.",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "Where",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "only",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "one",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "side",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "changed",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "something,",
+        "start": 4.72,
+        "end": 5.44
+      },
+      {
+        "text": "it",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "takes",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "that",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "side.",
+        "start": 6.48,
+        "end": 7.28
+      },
+      {
+        "text": "If",
+        "start": 7.28,
+        "end": 7.6
+      },
+      {
+        "text": "both",
+        "start": 7.6,
+        "end": 8
+      },
+      {
+        "text": "changed",
+        "start": 8,
+        "end": 8.48
+      },
+      {
+        "text": "the",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "text": "same",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "lines,",
+        "start": 8.88,
+        "end": 9.52
+      },
+      {
+        "text": "it",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "asks",
+        "start": 9.68,
+        "end": 10.08
+      },
+      {
+        "text": "you.",
+        "start": 10.08,
+        "end": 10.56
+      }
+    ],
+    "heard": "Then it compares three versions by name. Where only one side changed something, it takes that side. If both changed the same lines, it asks you."
+  },
+  "17": {
+    "text": "The merge adds just two objects: a list, and a note with two parents. Everything else was already there.",
+    "said": "The merge adds just two objects: a list, and a note with two parents. Everything else was already there.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 7.115,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "merge",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "adds",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "just",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "two",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "objects:",
+        "start": 1.44,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "list,",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "and",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "a",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "note",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "with",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "two",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "parents.",
+        "start": 4.16,
+        "end": 5.2
+      },
+      {
+        "text": "Everything",
+        "start": 5.2,
+        "end": 5.76
+      },
+      {
+        "text": "else",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "was",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "already",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "there.",
+        "start": 6.64,
+        "end": 6.96
+      }
+    ],
+    "heard": "The merge adds just two objects, a list, and a note with two parents. Everything else was already there."
+  },
+  "18": {
+    "text": "A push is the same two steps on another machine: send the objects it doesn't have, then ask it to move its pointer.",
+    "said": "A push is the same two steps on another machine: send the objects it doesn't have, then ask it to move its pointer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 7.846,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "push",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "the",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "same",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "two",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "steps",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "on",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "another",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "machine:",
+        "start": 2.48,
+        "end": 3.36
+      },
+      {
+        "text": "send",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "objects",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "it",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "doesn't",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "have,",
+        "start": 5.12,
+        "end": 5.76
+      },
+      {
+        "text": "then",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "ask",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "it",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "to",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "move",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "its",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "pointer.",
+        "start": 7.12,
+        "end": 7.76
+      }
+    ],
+    "heard": "A push is the same two steps on another machine. Send the objects it doesn't have, then ask it to move its pointer."
+  },
+  "19": {
+    "text": "And mistakes? Throw the merge away, and Git just points the branch back a step. The commit is still in the store, and a log, the reflog, remembers its name for thirty days. One command brings it back.",
+    "said": "And mistakes? Throw the merge away, and Git just points the branch back a step. The commit is still in the store, and a log, the ref-log, remembers its name for thirty days. One command brings it back.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/19.mp3",
+    "duration": 14.386,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "mistakes?",
+        "start": 0.32,
+        "end": 1.12
+      },
+      {
+        "text": "Throw",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.6
+      },
+      {
+        "text": "merge",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "away,",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "and",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "Git",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "just",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "points",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "the",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "branch",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "back",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "a",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "step.",
+        "start": 4.8,
+        "end": 5.44
+      },
+      {
+        "text": "The",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "commit",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "is",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "still",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "in",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "the",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "store,",
+        "start": 6.96,
+        "end": 7.52
+      },
+      {
+        "text": "and",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "a",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "log,",
+        "start": 8,
+        "end": 8.48
+      },
+      {
+        "text": "the",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "text": "reflog,",
+        "start": 8.64,
+        "end": 9.76
+      },
+      {
+        "text": "remembers",
+        "start": 9.76,
+        "end": 10.24
+      },
+      {
+        "text": "its",
+        "start": 10.24,
+        "end": 10.48
+      },
+      {
+        "text": "name",
+        "start": 10.48,
+        "end": 10.8
+      },
+      {
+        "text": "for",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "text": "thirty",
+        "start": 10.96,
+        "end": 11.52
+      },
+      {
+        "text": "days.",
+        "start": 11.52,
+        "end": 12.4
+      },
+      {
+        "text": "One",
+        "start": 12.4,
+        "end": 12.8
+      },
+      {
+        "text": "command",
+        "start": 12.8,
+        "end": 13.36
+      },
+      {
+        "text": "brings",
+        "start": 13.36,
+        "end": 13.76
+      },
+      {
+        "text": "it",
+        "start": 13.76,
+        "end": 13.92
+      },
+      {
+        "text": "back.",
+        "start": 13.92,
+        "end": 14.16
+      }
+    ],
+    "heard": "And mistakes, throw the merge away and git just points the branch back a step. The commit is still in the store, and a log, the ref log, remembers its name for thirty days. One command brings it back."
+  },
+  "20": {
+    "text": "Two limits. Work you never added was never stored, so Git can't bring it back. And by default it doesn't wait for the disk, so a power cut can lose your newest commits.",
+    "said": "Two limits. Work you never added was never stored, so Git can't bring it back. And by default it doesn't wait for the disk, so a power cut can lose your newest commits.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/20.mp3",
+    "duration": 11.503,
+    "words": [
+      {
+        "text": "Two",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "limits.",
+        "start": 0.4,
+        "end": 1.12
+      },
+      {
+        "text": "Work",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "you",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "never",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "added",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "was",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "never",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "stored,",
+        "start": 2.96,
+        "end": 3.6
+      },
+      {
+        "text": "so",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "Git",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "can't",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "bring",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "it",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "back.",
+        "start": 5.28,
+        "end": 5.84
+      },
+      {
+        "text": "And",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "by",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "default",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "it",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "doesn't",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "wait",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "for",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "the",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "disk,",
+        "start": 7.92,
+        "end": 8.48
+      },
+      {
+        "text": "so",
+        "start": 8.48,
+        "end": 8.8
+      },
+      {
+        "text": "a",
+        "start": 8.8,
+        "end": 8.88
+      },
+      {
+        "text": "power",
+        "start": 8.88,
+        "end": 9.28
+      },
+      {
+        "text": "cut",
+        "start": 9.28,
+        "end": 9.68
+      },
+      {
+        "text": "can",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "lose",
+        "start": 9.84,
+        "end": 10.16
+      },
+      {
+        "text": "your",
+        "start": 10.16,
+        "end": 10.32
+      },
+      {
+        "text": "newest",
+        "start": 10.32,
+        "end": 10.8
+      },
+      {
+        "text": "commits.",
+        "start": 10.8,
+        "end": 11.36
+      }
+    ],
+    "heard": "Two limits. Work you never added was never stored, so Git can't bring it back. And by default it doesn't wait for the disc, so a power cut can lose your newest commits."
+  },
+  "21": {
+    "text": "So that is a commit: a few new files that never change, and one small pointer, moved. Add, then point.",
+    "said": "So that is a commit: a few new files that never change, and one small pointer, moved. Add, then point.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/21.mp3",
+    "duration": 7.402,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "that",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "is",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "a",
+        "start": 0.56,
+        "end": 0.64
+      },
+      {
+        "text": "commit:",
+        "start": 0.64,
+        "end": 1.36
+      },
+      {
+        "text": "a",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "few",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "new",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "files",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "that",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "never",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "change,",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "and",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "one",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "small",
+        "start": 4,
+        "end": 4.4
+      },
+      {
+        "text": "pointer,",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "text": "moved.",
+        "start": 5.04,
+        "end": 5.92
+      },
+      {
+        "text": "Add,",
+        "start": 5.92,
+        "end": 6.4
+      },
+      {
+        "text": "then",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "point.",
+        "start": 6.8,
+        "end": 7.28
+      }
+    ],
+    "heard": "So that is a commit. A few new files that never change and one small pointer moved. Add then point."
+  },
+  "01": {
+    "text": "You type git commit, and your work is saved. But what did Git just write?",
+    "said": "You type git commit, and your work is saved. But what did Git just write?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 4.776,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "type",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "git",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "commit,",
+        "start": 0.88,
+        "end": 1.44
+      },
+      {
+        "text": "and",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "your",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "work",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "is",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "saved.",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "But",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "what",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "did",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "Git",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "just",
+        "start": 4.08,
+        "end": 4.16
+      },
+      {
+        "text": "write?",
+        "start": 4.16,
+        "end": 4.72
+      }
+    ],
+    "heard": "You type git commit, and your work is saved. But what did Git just right?"
+  },
+  "02": {
+    "text": "Two ideas run all of it. Git adds files that never change, then moves a small pointer to them.",
+    "said": "Two ideas run all of it. Git adds files that never change, then moves a small pointer to them.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 6.972,
+    "words": [
+      {
+        "text": "Two",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "ideas",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "run",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "all",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "of",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "it.",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "Git",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "adds",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "files",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "that",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "never",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "change,",
+        "start": 4.08,
+        "end": 4.8
+      },
+      {
+        "text": "then",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "moves",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "a",
+        "start": 5.52,
+        "end": 5.6
+      },
+      {
+        "text": "small",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "pointer",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "to",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "them.",
+        "start": 6.56,
+        "end": 6.88
+      }
+    ],
+    "heard": "Two ideas run all of it. Git adds files that never change, then moves a small pointer to them."
+  },
+  "04": {
+    "text": "Take a README that says hello. Git turns its contents into a forty-digit name, and stores it under that name. Same contents, same name, on every computer.",
+    "said": "Take a read-me that says hello. Git turns its contents into a forty-digit name, and stores it under that name. Same contents, same name, on every computer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 11.564,
+    "words": [
+      {
+        "text": "Take",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "README",
+        "start": 0.32,
+        "end": 1.04
+      },
+      {
+        "text": "that",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "says",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "hello.",
+        "start": 1.52,
+        "end": 2.48
+      },
+      {
+        "text": "Git",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "turns",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "its",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "contents",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "into",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "a",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "forty-digit",
+        "start": 4.4,
+        "end": 5.44
+      },
+      {
+        "text": "name,",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "and",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "stores",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "it",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "under",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "that",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "name.",
+        "start": 7.36,
+        "end": 8.16
+      },
+      {
+        "text": "Same",
+        "start": 8.16,
+        "end": 8.72
+      },
+      {
+        "text": "contents,",
+        "start": 8.72,
+        "end": 9.52
+      },
+      {
+        "text": "same",
+        "start": 9.52,
+        "end": 9.92
+      },
+      {
+        "text": "name,",
+        "start": 9.92,
+        "end": 10.24
+      },
+      {
+        "text": "on",
+        "start": 10.32,
+        "end": 10.48
+      },
+      {
+        "text": "every",
+        "start": 10.48,
+        "end": 10.8
+      },
+      {
+        "text": "computer.",
+        "start": 10.8,
+        "end": 11.36
+      }
+    ],
+    "heard": "Take a readme that says hello. Git turns its contents into a 40 digit name and stores it under that name. Same contents, same name on every computer."
+  },
+  "05": {
+    "text": "A folder is stored as a list of names, called a tree. The commit is a short note: who, when, why, and which tree. Two files, two folders, one note: five objects.",
+    "said": "A folder is stored as a list of names, called a tree. The commit is a short note: who, when, why, and which tree. Two files, two folders, one note: five objects.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 12.086,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "folder",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "stored",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "as",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "a",
+        "start": 1.28,
+        "end": 1.36
+      },
+      {
+        "text": "list",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "of",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "names,",
+        "start": 1.76,
+        "end": 2.24
+      },
+      {
+        "text": "called",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "a",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "tree.",
+        "start": 2.88,
+        "end": 3.6
+      },
+      {
+        "text": "The",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "commit",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "is",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "a",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "short",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "note:",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "who,",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "when,",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "why,",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "and",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "which",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "tree.",
+        "start": 7.68,
+        "end": 8.4
+      },
+      {
+        "text": "Two",
+        "start": 8.4,
+        "end": 8.8
+      },
+      {
+        "text": "files,",
+        "start": 8.8,
+        "end": 9.44
+      },
+      {
+        "text": "two",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "folders,",
+        "start": 9.68,
+        "end": 10.32
+      },
+      {
+        "text": "one",
+        "start": 10.32,
+        "end": 10.56
+      },
+      {
+        "text": "note:",
+        "start": 10.56,
+        "end": 11.04
+      },
+      {
+        "text": "five",
+        "start": 11.04,
+        "end": 11.36
+      },
+      {
+        "text": "objects.",
+        "start": 11.36,
+        "end": 12
+      }
+    ],
+    "heard": "A folder is stored as a list of names called a tree. The commit is a short note, who, when, why, and which tree. Two files, two folders, one note, five objects."
+  },
+  "06": {
+    "text": "Change the README and commit again, and Git adds three more: the new file, a new list, a new note. The source folder didn't change, so the new list points at the old one.",
+    "said": "Change the read-me and commit again, and Git adds three more: the new file, a new list, a new note. The source folder didn't change, so the new list points at the old one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 11.776,
+    "words": [
+      {
+        "text": "Change",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "the",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "README",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "and",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "commit",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "again,",
+        "start": 1.76,
+        "end": 2.24
+      },
+      {
+        "text": "and",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "Git",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "adds",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "three",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "more:",
+        "start": 3.84,
+        "end": 4.48
+      },
+      {
+        "text": "the",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "new",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "file,",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "a",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "new",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "list,",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "a",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "new",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "note.",
+        "start": 6.8,
+        "end": 7.44
+      },
+      {
+        "text": "The",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "source",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "folder",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "text": "didn't",
+        "start": 8.56,
+        "end": 8.96
+      },
+      {
+        "text": "change,",
+        "start": 8.96,
+        "end": 9.6
+      },
+      {
+        "text": "so",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "text": "the",
+        "start": 9.84,
+        "end": 9.92
+      },
+      {
+        "text": "new",
+        "start": 9.92,
+        "end": 10.24
+      },
+      {
+        "text": "list",
+        "start": 10.24,
+        "end": 10.48
+      },
+      {
+        "text": "points",
+        "start": 10.48,
+        "end": 10.8
+      },
+      {
+        "text": "at",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "text": "the",
+        "start": 10.96,
+        "end": 11.12
+      },
+      {
+        "text": "old",
+        "start": 11.12,
+        "end": 11.36
+      },
+      {
+        "text": "one.",
+        "start": 11.36,
+        "end": 11.68
+      }
+    ],
+    "heard": "Change the read me and commit again, and git adds three more. The new file, a new list, a new note. The source folder didn't change, so the new list points at the old one."
+  },
+  "07": {
+    "text": "Each commit also names the one before it. Change a letter in the first file, and every commit after it gets a new name. You can't edit the past, only replace it.",
+    "said": "Each commit also names the one before it. Change a letter in the first file, and every commit after it gets a new name. You can't edit the past, only replace it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 11.134,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "commit",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "also",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "names",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "one",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "before",
+        "start": 1.92,
+        "end": 2.48
+      },
+      {
+        "text": "it.",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "Change",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "a",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "letter",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "in",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "first",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "file,",
+        "start": 4.64,
+        "end": 5.2
+      },
+      {
+        "text": "and",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "every",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "commit",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "after",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "it",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "gets",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "a",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "new",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "name.",
+        "start": 7.44,
+        "end": 8.08
+      },
+      {
+        "text": "You",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "can't",
+        "start": 8.24,
+        "end": 8.64
+      },
+      {
+        "text": "edit",
+        "start": 8.64,
+        "end": 9.04
+      },
+      {
+        "text": "the",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "past,",
+        "start": 9.28,
+        "end": 9.92
+      },
+      {
+        "text": "only",
+        "start": 9.92,
+        "end": 10.24
+      },
+      {
+        "text": "replace",
+        "start": 10.24,
+        "end": 10.8
+      },
+      {
+        "text": "it.",
+        "start": 10.8,
+        "end": 11.04
+      }
+    ],
+    "heard": "Each commit also names the one before it. Change a letter in the first file, and every commit after it gets a new name. You can't edit the past, only replace it."
+  },
+  "08": {
+    "text": "Keeping everything sounds expensive. But Git stores close versions as differences, and twenty-one years of its own history shrink from eight gigabytes to about a third of one.",
+    "said": "Keeping everything sounds expensive. But Git stores close versions as differences, and twenty-one years of its own history shrink from eight gigabytes to about a third of one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 11.925,
+    "words": [
+      {
+        "text": "Keeping",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "everything",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "sounds",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "expensive.",
+        "start": 1.6,
+        "end": 2.8
+      },
+      {
+        "text": "But",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "Git",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "stores",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "close",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "versions",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "as",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "differences,",
+        "start": 5.36,
+        "end": 6.32
+      },
+      {
+        "text": "and",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "twenty-one",
+        "start": 6.56,
+        "end": 7.28
+      },
+      {
+        "text": "years",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "of",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "its",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "own",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "history",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "text": "shrink",
+        "start": 8.56,
+        "end": 9.04
+      },
+      {
+        "text": "from",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "eight",
+        "start": 9.2,
+        "end": 9.52
+      },
+      {
+        "text": "gigabytes",
+        "start": 9.52,
+        "end": 10.4
+      },
+      {
+        "text": "to",
+        "start": 10.4,
+        "end": 10.64
+      },
+      {
+        "text": "about",
+        "start": 10.64,
+        "end": 10.88
+      },
+      {
+        "text": "a",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "third",
+        "start": 11.04,
+        "end": 11.36
+      },
+      {
+        "text": "of",
+        "start": 11.36,
+        "end": 11.52
+      },
+      {
+        "text": "one.",
+        "start": 11.52,
+        "end": 11.84
+      }
+    ],
+    "heard": "Keeping everything sounds expensive, but Git stores close versions as differences, and twenty one years of its own history shrink from eight gigabytes to about a third of one."
+  }
+}

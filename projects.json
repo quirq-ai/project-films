@@ -1,5 +1,5 @@
 {
-  "about": "The 68 projects that get an explainer film here: 42 from Suraj Sharma's portfolio (claude.ai artifact CANcNA6bdggzhc5fEnsybS, read 2026-12-10; rosin, kurukshetra, tube and writings were added later that day and read at 19:30 IST), and 19 quirq-ai repositories with no film yet, added 11 Dec 2026 (their `portfolio` is null and `readme` is the README's own one-line description, a lead like the portfolio text), and 7 more from the local quirq folder, added later on 11 Dec 2026: xo-docs and xo-swim are public, and the other five are private repositories, whose films are told like quirq voice's (no code, paths or internal names, and no source link). Innernet and qq already have films (quirq-ai/innernet film/, and the quirq infra film in quirq-ai/docs). `portfolio` is the page's own text: a lead to verify, never a source on its own. `repo` is owner/name[#branch] on GitHub (clone the default branch, or the named branch, shallow, into the film's .src/). `local` is a checkout on this Mac, read only, often on a feature branch. `target` is the suggested film length in seconds (adjust after reading the product, 60 to 120). `img` is the portfolio screenshot (img/<name>.jpg in the artifact); `orbit` lists larger real screenshots and clips in ClaudeWorkspace/quirq/quirq-orbit/assets/work/.",
+  "about": "The 110 films made here. 68 projects: 42 from Suraj Sharma's portfolio (claude.ai artifact CANcNA6bdggzhc5fEnsybS, read 2026-12-10; rosin, kurukshetra, tube and writings were added later that day and read at 19:30 IST), and 19 quirq-ai repositories with no film yet, added 11 Dec 2026 (their `portfolio` is null and `readme` is the README's own one-line description, a lead like the portfolio text), and 7 more from the local quirq folder, added later on 11 Dec 2026: xo-docs and xo-swim are public, and the other five are private repositories, whose films are told like quirq voice's (no code, paths or internal names, and no source link). Innernet and qq already have films (quirq-ai/innernet film/, and the quirq infra film in quirq-ai/docs). `portfolio` is the page's own text: a lead to verify, never a source on its own. `repo` is owner/name[#branch] on GitHub (clone the default branch, or the named branch, shallow, into the film's .src/). `local` is a checkout on this Mac, read only, often on a feature branch. `target` is the suggested film length in seconds (adjust after reading the product, 60 to 120). `img` is the portfolio screenshot (img/<name>.jpg in the artifact); `orbit` lists larger real screenshots and clips in ClaudeWorkspace/quirq/quirq-orbit/assets/work/. And 42 topics of github.com/sharmasuraj0123/writings (cat Writings, 16 Dec 2026): one film per topic, a series of articles being one topic; `articles` lists the parts and `readme` is the one-line answer the film set out with.",
   "projects": [
     {
       "id": "xo-space",
@@ -1250,6 +1250,654 @@
       "readme": "Codename for XO Space Cowork: Smart Work & Ideas Management.",
       "target": 60,
       "note": "Not on the portfolio: the README and the code are the sources. Public repo under dwivedi-ai, not quirq-ai: no MADE BY QuirqAI; credit only what its README, LICENSE or commits name. A web UI for XO Space's projects chat with no live URL: a LOCAL RUN against a local stand-in with made-up data is fine. Sibling: xo-space; read its STORYBOARD.md and do not repeat it.",
+      "portfolio": null
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "git",
+        "git/commit-and-objects",
+        "git/state-and-wire",
+        "git/merge-and-upkeep"
+      ],
+      "readme": "Git is an append-only store of content-addressed objects, surrounded by a handful of small mutable files: the index, the refs, a few caches.",
+      "target": 195,
+      "note": "A writings topic film (SERIES.md, the writings batch): one film for the three-part series \"Git, taken apart\". The articles read git v2.55.0; newer releases exist, so check each claim against the newest one too. The sibling git-worktrees article gets its own film.",
+      "portfolio": null
+    },
+    {
+      "id": "jepa",
+      "name": "JEPA",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "jepa/the-idea",
+        "jepa/i-jepa",
+        "jepa/collapse",
+        "jepa/video",
+        "jepa/world-models",
+        "jepa/beyond-vision"
+      ],
+      "readme": "It guesses what the hidden part means, not what it looks like.",
+      "target": 215,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "harnesses",
+      "name": "The harness",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "harnesses/landscape",
+        "harnesses/opencode",
+        "harnesses/pi-and-pie",
+        "harnesses/codex-and-gemini",
+        "harnesses/the-field",
+        "harnesses/side-by-side"
+      ],
+      "readme": "The model answers; the harness decides what it sees, what it may do and what you pay.",
+      "target": 205,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "html/origins",
+        "html/bytes-to-dom",
+        "html/page-parts",
+        "html/to-the-screen",
+        "html/practice"
+      ],
+      "readme": "HTML has no wrong pages: one set of rules turns any bytes into the same page, and most of that page is defaults nobody wrote.",
+      "target": 210,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "perplexity-space",
+      "name": "Perplexity SPACE",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "perplexity-space/control-plane",
+        "perplexity-space/worker-and-vm",
+        "perplexity-space/command-and-network",
+        "perplexity-space/trust-and-adoption"
+      ],
+      "readme": "In a small computer made for it, paused when idle and thrown away after; what lasts is a row and a snapshot.",
+      "target": 200,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "pierre",
+      "name": "Pierre's diffs",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "pierre/diffs",
+        "pierre/trees",
+        "pierre/diffshub",
+        "pierre/monorepo"
+      ],
+      "readme": "Don't draw it. Count it, and draw only the part you can see.",
+      "target": 200,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "coder",
+      "name": "Coder",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "coder/control-plane",
+        "coder/provisioning",
+        "coder/agent-and-network",
+        "coder/using-a-workspace",
+        "coder/identity-and-scale",
+        "coder/ai-and-project"
+      ],
+      "readme": "One program and one database: every step is a row that somebody picks up.",
+      "target": 205,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "fabric",
+      "name": "Hyperledger Fabric",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "fabric/private-networks",
+        "fabric/nodes",
+        "fabric/privacy",
+        "fabric/security",
+        "fabric/in-production"
+      ],
+      "readme": "They agree on who must sign. The ledger is the easy part.",
+      "target": 215,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "platonic-representations",
+      "name": "Platonic representations",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "platonic-representations/the-hypothesis",
+        "platonic-representations/measuring-it",
+        "platonic-representations/using-it",
+        "platonic-representations/where-it-stands"
+      ],
+      "readme": "A little, and for real; how much you see depends on the ruler you hold.",
+      "target": 205,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "llvm",
+      "name": "LLVM",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "llvm/ir",
+        "llvm/clang",
+        "llvm/optimizer",
+        "llvm/isel",
+        "llvm/machine-code",
+        "llvm/project"
+      ],
+      "readme": "It rewrites them again and again, each time closer to the machine, until only bytes are left.",
+      "target": 215,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "pubsub",
+      "name": "Publish and subscribe",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "pubsub/one-publish",
+        "pubsub/inside-the-transaction",
+        "pubsub/keeping-the-messages",
+        "pubsub/leases-and-acks",
+        "pubsub/no-broker"
+      ],
+      "readme": "Somebody has to hold the messages and somebody has to pay. Every system is its answer to that.",
+      "target": 220,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "harbor/shape",
+        "harbor/artifacts",
+        "harbor/jobs",
+        "harbor/trust"
+      ],
+      "readme": "Harbor writes every push down twice, as files and as rows, and only the digest joins the two.",
+      "target": 195,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "kafka",
+      "name": "Kafka",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "kafka/the-log",
+        "kafka/the-wire",
+        "kafka/replication",
+        "kafka/clients",
+        "kafka/transactions"
+      ],
+      "readme": "That enough machines hold it in memory. The rest follows from a log you only add to.",
+      "target": 215,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "terraform/language-and-front-end",
+        "terraform/engine-and-providers",
+        "terraform/state-and-features",
+        "terraform/three-clouds"
+      ],
+      "readme": "It turns your files into a map of what needs what, then asks other people's programs to do the work.",
+      "target": 205,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "docker/run-path",
+        "docker/images",
+        "docker/builds",
+        "docker/network-and-lifecycle"
+      ],
+      "readme": "An ordinary process that can see very little. docker run is five programs passing it along.",
+      "target": 205,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "blink",
+      "name": "Blink",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "chromium/blink"
+      ],
+      "readme": "Through one fixed line of steps, where each step reads only what the one before it finished.",
+      "target": 200,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "chromium-deps",
+      "name": "Building Chromium",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "chromium/deps-and-goma"
+      ],
+      "readme": "Write every version down in one file, and never compile the same thing twice.",
+      "target": 185,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "chromium-ci",
+      "name": "Shipping Chrome",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "chromium/ci-cd-and-releases"
+      ],
+      "readme": "The code carries its own rules: the tests, the machines and the release are written down next to it.",
+      "target": 190,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "sea-of-nodes",
+      "name": "The Sea of Nodes",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "chromium/sea-of-nodes",
+        "chromium/sea-of-nodes-paper"
+      ],
+      "readme": "Keep only what depends on what, and the order becomes something you choose at the end.",
+      "target": 200,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "git-worktrees",
+      "name": "Git worktrees",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "git-worktrees"
+      ],
+      "readme": "Give each one its own desk: three things belong to a checkout, and everything else can be shared.",
+      "target": 165,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "bash-parsing",
+      "name": "Parsing bash",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "bash-parsing"
+      ],
+      "readme": "It reads the line twice: once to find its shape, and again, word by word, just before it runs.",
+      "target": 190,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "nextjs-routing",
+      "name": "Next.js routing",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "nextjs-routing"
+      ],
+      "readme": "Almost everything was decided before you clicked: the folders became a table when the app was built.",
+      "target": 180,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "gh-cli",
+      "name": "GitHub CLI",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "gh-cli"
+      ],
+      "readme": "The tool on your machine only asks. git moves the code, and GitHub owns the result.",
+      "target": 165,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "what-each-file-wants",
+      "name": "What each file wants",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "what-each-file-wants"
+      ],
+      "readme": "None. The best one matches what the file is and how it will be read.",
+      "target": 185,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "what-compression-keeps",
+      "name": "What compression keeps",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "what-compression-keeps"
+      ],
+      "readme": "Compression keeps every bit and says it in fewer. Compaction keeps only the present and lets the past go.",
+      "target": 205,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "what-the-parser-hears",
+      "name": "What the parser hears",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "what-the-parser-hears"
+      ],
+      "readme": "A configuration file has two readers, and they don't always hear the same thing.",
+      "target": 180,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "toml-files",
+      "name": "TOML",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "toml-files"
+      ],
+      "readme": "The text becomes a tree, the program checks the tree, and only then does it act. TOML settles the first step and nothing after it.",
+      "target": 150,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "claude-code-mods",
+      "name": "Claude Code mods",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "claude-code-mods"
+      ],
+      "readme": "A mod is a small program that sits on every event: it can watch, change or stop what happens next.",
+      "target": 190,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "codex-session",
+      "name": "A Codex session",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "codex-session",
+        "codex-session/codex-json"
+      ],
+      "readme": "In a file on your own disk: a thread of turns, made of items. The window only shows it.",
+      "target": 170,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "claude-code-session",
+      "name": "A Claude Code session",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "claude-code-session"
+      ],
+      "readme": "Nothing that was said. The session is a file with a name, and the program is only borrowing it.",
+      "target": 185,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "turborepo-vs-nx",
+      "name": "Turborepo or Nx",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "turborepo-vs-nx"
+      ],
+      "readme": "One remembers work. The other understands the project.",
+      "target": 180,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "where-the-json-lives",
+      "name": "Where the JSON lives",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "where-the-json-lives"
+      ],
+      "readme": "Ask what your reads look like, what a lost write costs and who owns the licence. Then the choice is mostly made.",
+      "target": 195,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "game-timers",
+      "name": "Game timers",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "game-timers"
+      ],
+      "readme": "Nothing. A timer is one number on one row, and the same number brings you back.",
+      "target": 140,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "markov-processes",
+      "name": "The state is enough",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "markov-processes"
+      ],
+      "readme": "None, if you describe now well enough. That is the bet.",
+      "target": 200,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "page-registries",
+      "name": "A table with two columns",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "page-registries"
+      ],
+      "readme": "It looks it up: the name of the shape on the left, the code allowed to draw it on the right.",
+      "target": 160,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "liveblocks-for-xo-space",
+      "name": "One live room",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "liveblocks-for-xo-space"
+      ],
+      "readme": "Give them a room to watch in, and keep the truth in one place: the room is a mirror, never a second writer.",
+      "target": 170,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "hardest-problems",
+      "name": "The ten hardest problems",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "hardest-problems"
+      ],
+      "readme": "Rank them by how much else moves when they fall.",
+      "target": 240,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "xo-space-architecture",
+      "name": "A small operating system",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "xo-space-architecture"
+      ],
+      "readme": "One watcher looks once a second and writes down what it sees. Everything on screen is drawn from those files.",
+      "target": 185,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "agent-control-plane",
+      "name": "One door, four agents",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "xo-space"
+      ],
+      "readme": "The core never learns their names. Each agent is described as data, and one door leads to whichever is plugged in.",
+      "target": 190,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "j-space",
+      "name": "The J-Space",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "j-space"
+      ],
+      "readme": "About twenty-five things at a time, in a small space you can read, and even write to.",
+      "target": 200,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "personal-memory-engine",
+      "name": "A memory of your own",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "personal-memory-engine"
+      ],
+      "readme": "Keep every word, encrypted, on your own machine, and let the night sort it out.",
+      "target": 195,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
+      "portfolio": null
+    },
+    {
+      "id": "unit-of-work",
+      "name": "The quirq",
+      "cat": "Writings",
+      "status": "Live",
+      "repo": "sharmasuraj0123/writings",
+      "articles": [
+        "what-is-quirq",
+        "whitepaper"
+      ],
+      "readme": "A unit of work: one owner, one meaning of done, and a check that it is done.",
+      "target": 195,
+      "note": "A writings topic film (SERIES.md, the writings batch).",
       "portfolio": null
     }
   ]

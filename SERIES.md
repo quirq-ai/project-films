@@ -198,6 +198,126 @@ apply, plus:
 - **The lead's brief** for each film adds what the lead found; `projects.json` keeps only
   what may be public.
 
+## The writings batch (16 Dec 2026)
+
+One film for each topic of github.com/sharmasuraj0123/writings: 42 films, where a series of
+articles becomes one film. They play on qtube and then on YouTube. The requester's words: "make
+sure that the content is well thought through, high quality and makes sense end to end". So the
+script comes first, and the lead reads it before any picture is made.
+
+`git/` is the pattern. Read its `BRIEF.md`, `FACTS.md`, `src/script.mjs`, `STORYBOARD.md` and
+contact sheet (`git/.hyperframes/contact.png`) before you start. Everything above still applies,
+with the differences below.
+
+### What changes
+
+- **The film explains an idea, not a product.** It is for someone who will not read the
+  articles. No tour of the article, no "in this series", no version numbers in the voice.
+- **Length:** 2 to 4 minutes, 300 to 480 spoken words, sized by the idea. Short is fine.
+- **Three to five chapters** counting the open and the close. One may be at night.
+- **The articles** are in `.src/writings/<slug>/index.html` (`.src/writings` is a link to one
+  shared clone: never write in it, never run git in it), and as plain text in
+  `../.sources/text/<slug with _ for />.txt`. Read every part of your topic in full, including the
+  tables and the limits, and look at the figures in the HTML. `articles` in `projects.json` lists
+  them. The same pages are public at quirq.xyz/<slug>/.
+- **HUD line** `WRITINGS · <NAME>` (the starter sets it).
+- **Close:** the answer, then the shared last row: `Read more on quirq.xyz` beside
+  github.com/sharmasuraj0123/writings, and under it WRITTEN BY Suraj Sharma · XO Labs. It is
+  ready-made in `src/scenes/_close.mjs`; use it unchanged, as `git/src/scenes/21-close.mjs` does,
+  and give the closing frame a `hold` of 4 or more. No QuirqAI credit. The voice does not read
+  the addresses out.
+- **Frame names are chapter titles** on qtube and YouTube. Read down the list: it should tell
+  the story on its own.
+
+### Stage 1: the treatment. Stop after it.
+
+Write `BRIEF.md`, `FACTS.md` and `src/script.mjs`, record the voice, and make the hearing check
+clean. No plates and no scenes yet. The script has to pass these tests:
+
+1. **The question.** The film opens on one question a viewer could already have, in plain
+   words. It is never "what is X, part by part".
+2. **The answer.** One sentence a viewer can repeat the next day. The last line says it, in
+   words that echo the first line. If you cannot write it, you have not found the film yet.
+3. **One example, all the way.** One real thing (a file, a message, a request, a command, a
+   picture) enters in the first chapter and is still on screen in the last. Each frame moves it
+   one step. Explain nothing that does not happen to it.
+4. **Because, but, so.** Each line follows from the one before. If two frames could swap places,
+   the story is a list: find the reason that orders them.
+5. **Earned words.** Show a thing before you name it, and name at most four new things in the
+   film. Say "a list of names, called a tree", not "tree objects".
+6. **One surprise** with a number that was really measured, and **one honest limit** near the
+   end: where the idea stops working, or what it costs.
+7. **Two readers.** Someone who has never used it follows every line. An expert finds nothing
+   wrong. Where a simple line hides an exception that matters, put the exception on screen.
+
+Say it in short sentences of 8 to 22 words, as a person would say them. Never list more than
+three things in the voice. Round numbers in the voice and show them exactly on screen.
+
+**Facts.** An article is a lead, like the portfolio text. Trace each claim to the article and
+then to its source: the code at the tag, the paper, the standard, the project's own docs. Check
+the newest release too, and say what is true now. When an article is wrong or out of date, the
+film says the true thing; note it in `FACTS.md` and in your report, and change nothing there.
+Best of all is a run on this Mac, as `git/lab/run.sh` is: scratch folder, scratch `HOME`,
+made-up data, pinned dates, output kept in `lab/out.txt` with local paths cut. Use tools already
+installed here. Do not install, download or build programs, and do not run anything that needs
+an account, a key or a server of someone else's. Read source files on the web instead. A number only the article measured is shown as the
+article's, with its date: the fig line says MEASURED FOR THE ARTICLE, OCT 2026.
+
+**Then stop and report** (under 600 words, plus the script): the question; the answer; the
+example; the outline, one line a frame, saying what the viewer knows after it and what they see;
+the full script; what you left out and why; what you are unsure of; anything in the articles
+that is wrong or out of date. The lead answers with notes or a go.
+
+### Stage 2: the film
+
+Build it as SKILL.md says. What the first film taught:
+
+- **Draw the idea, not a decoration.** At least three engraved plates made for this film. A
+  machine, a cabinet, a map, a graph: something whose parts are the parts of the idea. When the
+  idea comes back, the drawing comes back (git draws two icons in frame 02 and uses them again in
+  frame 18).
+- **Real names on screen.** The names, numbers and output are your lab's or the source's. Cut
+  with "...", never retype from memory, and label an invented case EXAMPLE.
+- **Mount plates at** `PL` (`git/src/scenes/_mount.mjs`: 0.9 scale, y 114) and keep every mark
+  between plate y 100 and y 850, so that nothing meets the fig line above or the captions below.
+  Labels must not touch a ring, a rule or a heading.
+- **`motion` runs on its own:** it is turned into text, so module constants and imports do not
+  exist inside it. Define what it needs inside it.
+- **Run `node scripts/scene-lint.mjs <id>`** from `project-films` before you look at any
+  preview. One missing word or id stops the timeline and every scene shows at once.
+- **Keyed groups with a CSS fill** (a drawer, a bolt) show before they draw: fade the group in.
+- **`npm run check` counts overlapping text boxes,** not ink. Give blocks their own room, and
+  mark an overlap you mean with `data-layout-allow-overlap`.
+- **Every mark lands on its word.** The label, the ring or the number comes in as the voice says
+  it, and the last one stays readable for at least a second: give the frame a `hold` if the line
+  ends there. Underline a thing already on screen when the voice names it again.
+- **No frame waits half empty.** Show the frame's parts (headings, the first state) in its first
+  second, and let the words fill them in. Look at the film at 2-second steps to find the gaps:
+  `ffmpeg -ss 1 -i out/<id>/<id>-explainer.mp4 -vf "fps=1/2,scale=480:-1,tile=4x9" dense-%d.png`.
+- **A chapter's first line says where it belongs** ("First, merging gets cheap."), because the
+  viewer has just heard the chapter's name.
+- **The HUD counter counts something true in your example,** and the badge says one thing that
+  stays true all the way through.
+- **Render through the queue,** from `project-films`, as a tracked background job:
+  `scripts/render.sh <id> <poster second>`. It waits for a free place, renders, delivers to
+  `out/<id>/`, makes the contact sheet (`.hyperframes/contact.png`) and the 2-second sheets
+  (`.hyperframes/dense-N.png`), and runs `verify.sh`. Other films are made beside yours, so
+  never call `npm run render` yourself and never render before `npm run check` passes. Then look
+  at every sheet and the last frame, fix what you see, and render again.
+- **Write `PUBLISH.md`** for YouTube and qtube: `title:` (under 70 characters, with the topic's
+  name in it, saying what the viewer learns, no clickbait), `description:` (two or three plain
+  sentences), `tags:` (five to eight). Links and chapters are added later by a script.
+
+### Never on screen or in the voice
+
+- Names of repositories, hosts or products that are not public, even if an article names one.
+  If you are unsure whether a name is public, leave it out and say so in your report.
+- Emails, logins, tokens, keys, local paths (`~/git-ref/...`, `/Users/...`), the articles'
+  footers and bylines other than the credit.
+- Logos that are not ours. Names in text are fine. Say "they" for a person whose pronouns are
+  not stated.
+- A claim that a company or person did wrong, unless the source itself says so and is named.
+
 ## Done means
 
 1. `./scripts/finish.sh`, then `npm run check`, passes with 0 errors.

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="graph" aria-label="Two branches and the commit they share">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M760,260L786,260M792,260L796,260M802,260L828,260M834,260L838,260M844,260L870,260M876,260L880,260M886,260L912,260M918,260L922,260M928,260L954,260M960,260L964,260M970,260L996,260M1002,260L1006,260M1012,260L1038,260M1044,260L1048,260M1054,260L1080,260M1086,260L1090,260M1096,260L1122,260M1128,260L1132,260M1138,260L1164,260M1170,260L1174,260M1180,260L1206,260M1212,260L1216,260M1222,260L1248,260M1254,260L1258,260M1264,260L1290,260M1296,260L1300,260M1306,260L1332,260M1338,260L1342,260M1348,260L1374,260M1380,260L1384,260M1390,260L1416,260M1422,260L1426,260M1432,260L1458,260M1464,260L1468,260M1474,260L1500,260M1506,260L1510,260M1516,260L1542,260M1548,260L1552,260M1558,260L1560,260"/>
+<path d="M60,450L86,450M92,450L96,450M102,450L128,450M134,450L138,450M144,450L170,450M176,450L180,450M186,450L212,450M218,450L222,450M228,450L254,450M260,450L264,450M270,450L296,450M302,450L306,450M312,450L338,450M344,450L348,450M354,450L380,450M386,450L390,450M396,450L422,450M428,450L432,450M438,450L464,450M470,450L474,450M480,450L506,450M512,450L516,450M522,450L548,450M554,450L558,450M564,450L590,450M596,450L600,450M606,450L632,450M638,450L642,450M648,450L674,450M680,450L684,450M690,450L716,450M722,450L726,450M732,450L758,450M764,450L768,450M774,450L800,450M806,450L810,450M816,450L842,450M848,450L852,450M858,450L884,450M890,450L894,450M900,450L926,450M932,450L936,450M942,450L968,450M974,450L978,450M984,450L1010,450M1016,450L1020,450M1026,450L1052,450M1058,450L1062,450M1068,450L1094,450M1100,450L1104,450M1110,450L1136,450M1142,450L1146,450M1152,450L1178,450M1184,450L1188,450M1194,450L1220,450M1226,450L1230,450M1236,450L1262,450M1268,450L1272,450M1278,450L1304,450M1310,450L1314,450M1320,450L1346,450M1352,450L1356,450M1362,450L1388,450M1394,450L1398,450M1404,450L1430,450M1436,450L1440,450M1446,450L1472,450M1478,450L1482,450M1488,450L1514,450M1520,450L1524,450M1530,450L1556,450"/>
+<path d="M640,640L666,640M672,640L676,640M682,640L708,640M714,640L718,640M724,640L750,640M756,640L760,640M766,640L792,640M798,640L802,640M808,640L834,640M840,640L844,640M850,640L876,640M882,640L886,640M892,640L918,640M924,640L928,640M934,640L960,640M966,640L970,640M976,640L1002,640M1008,640L1012,640M1018,640L1044,640M1050,640L1054,640M1060,640L1086,640M1092,640L1096,640M1102,640L1128,640M1134,640L1138,640M1144,640L1170,640M1176,640L1180,640M1186,640L1212,640M1218,640L1222,640M1228,640L1254,640M1260,640L1264,640M1270,640L1296,640M1302,640L1306,640M1312,640L1338,640M1344,640L1348,640M1354,640L1380,640M1386,640L1390,640M1396,640L1422,640M1428,640L1432,640M1438,640L1464,640M1470,640L1474,640M1480,640L1506,640M1512,640L1516,640M1522,640L1548,640M1554,640L1558,640"/>
+<line x1="190" y1="792" x2="190" y2="812"/>
+<line x1="520" y1="792" x2="520" y2="812"/>
+<line x1="900" y1="792" x2="900" y2="812"/>
+<line x1="1010" y1="792" x2="1010" y2="812"/>
+<line x1="1370" y1="792" x2="1370" y2="812"/>
+<line x1="60" y1="802" x2="1540" y2="802"/>
+<path d="M60,802L60,811.5M80,802L80,807M100,802L100,807M120,802L120,807M140,802L140,807M160,802L160,811.5M180,802L180,807M200,802L200,807M220,802L220,807M240,802L240,807M260,802L260,811.5M280,802L280,807M300,802L300,807M320,802L320,807M340,802L340,807M360,802L360,811.5M380,802L380,807M400,802L400,807M420,802L420,807M440,802L440,807M460,802L460,811.5M480,802L480,807M500,802L500,807M520,802L520,807M540,802L540,807M560,802L560,811.5M580,802L580,807M600,802L600,807M620,802L620,807M640,802L640,807M660,802L660,811.5M680,802L680,807M700,802L700,807M720,802L720,807M740,802L740,807M760,802L760,811.5M780,802L780,807M800,802L800,807M820,802L820,807M840,802L840,807M860,802L860,811.5M880,802L880,807M900,802L900,807M920,802L920,807M940,802L940,807M960,802L960,811.5M980,802L980,807M1000,802L1000,807M1020,802L1020,807M1040,802L1040,807M1060,802L1060,811.5M1080,802L1080,807M1100,802L1100,807M1120,802L1120,807M1140,802L1140,807M1160,802L1160,811.5M1180,802L1180,807M1200,802L1200,807M1220,802L1220,807M1240,802L1240,807M1260,802L1260,811.5M1280,802L1280,807M1300,802L1300,807M1320,802L1320,807M1340,802L1340,807M1360,802L1360,811.5M1380,802L1380,807M1400,802L1400,807M1420,802L1420,807M1440,802L1440,807M1460,802L1460,811.5M1480,802L1480,807M1500,802L1500,807M1520,802L1520,807M1540,802L1540,807"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="190" cy="450" r="46"/>
+<circle cx="520" cy="450" r="46"/>
+<path d="M468,450L246,450M260.1,444.9L246,450L260.1,455.1"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="190" cy="450" r="35"/>
+<path d="M157.5,440.1L180.1,417.5M156.1,452.8L192.8,416.1M158.2,462L202,418.2M162.1,469.4L209.4,422.1M167.4,475.4L215.4,427.4M174.1,480L220,434.1M182.3,483.1L223.1,442.3M192.9,483.9L223.9,452.9"/>
+<circle cx="520" cy="450" r="35"/>
+<path d="M487.5,440.1L510.1,417.5M486.1,452.8L522.8,416.1M488.2,462L532,418.2M492.1,469.4L539.4,422.1M497.4,475.4L545.4,427.4M504.1,480L550,434.1M512.3,483.1L553.1,442.3M522.9,483.9L553.9,452.9"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="190" y="840" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">09:00</text>
+<text x="520" y="840" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">09:05</text>
+<text x="900" y="840" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">09:10</text>
+<text x="1010" y="840" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">09:15</text>
+<text x="1370" y="840" text-anchor="middle" font-size="18" letter-spacing="1" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">09:20</text>
+<text x="190" y="540" text-anchor="middle" font-size="23" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">91c3c7a</text>
+<text x="190" y="571" text-anchor="middle" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">First commit</text>
+<text x="520" y="540" text-anchor="middle" font-size="23" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">7d77d73</text>
+<text x="520" y="571" text-anchor="middle" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Second commit</text>
+</g>
+<g class="K K-m" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1010" cy="260" r="46"/>
+<circle cx="1010" cy="260" r="35"/>
+<path d="M977.5,250.1L1000.1,227.5M976.1,262.8L1012.8,226.1M978.2,272L1022,228.2M982.1,279.4L1029.4,232.1M987.4,285.4L1035.4,237.4M994.1,290L1040,244.1M1002.3,293.1L1043.1,252.3M1012.9,293.9L1043.9,262.9"/>
+<path d="M961.5,278.8L572.2,429.8M583.5,419.9L572.2,429.8L587.2,429.5"/>
+<text x="1010" y="350" text-anchor="middle" font-size="23" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">db005cc</text>
+<text x="1010" y="381" text-anchor="middle" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Say it twice</text>
+</g>
+<g class="K K-f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="900" cy="640" r="46"/>
+<circle cx="900" cy="640" r="35"/>
+<path d="M867.5,630.1L890.1,607.5M866.1,642.8L902.8,606.1M868.2,652L912,608.2M872.1,659.4L919.4,612.1M877.4,665.4L925.4,617.4M884.1,670L930,624.1M892.3,673.1L933.1,632.3M902.9,673.9L933.9,642.9"/>
+<path d="M853.5,616.7L570.1,475M585,476.7L570.1,475L580.4,485.9"/>
+<text x="900" y="730" text-anchor="middle" font-size="23" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">683b806</text>
+<text x="900" y="761" text-anchor="middle" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Return 42</text>
+</g>
+<g class="K K-tagm" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M955,130L1065,130L1065,174L955,174Z"/>
+<text x="1010" y="160" text-anchor="middle" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">main</text>
+<path d="M1010,174L1010,208"/>
+</g>
+<g class="K K-tagf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M705,618L795,618L795,662L705,662Z"/>
+<text x="750" y="648" text-anchor="middle" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">fix</text>
+<path d="M795,640L848,640"/>
+</g>
+<g class="K K-walkm" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M969.5,299.3L580.2,450.3M591.4,440.4L580.2,450.3L595.2,450"/>
+</g>
+<g class="K K-walkf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M863.3,597.1L579.9,455.4M594.8,457.1L579.9,455.4L590.2,466.3"/>
+</g>
+<g class="K K-ring" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="520" cy="450" r="63"/>
+</g>
+<g class="K K-g" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="1370" cy="450" r="46"/>
+<circle cx="1370" cy="450" r="35"/>
+<path d="M1337.5,440.1L1360.1,417.5M1336.1,452.8L1372.8,416.1M1338.2,462L1382,418.2M1342.1,469.4L1389.4,422.1M1347.4,475.4L1395.4,427.4M1354.1,480L1400,434.1M1362.3,483.1L1403.1,442.3M1372.9,483.9L1403.9,452.9"/>
+<path d="M1324,425.7L1059.5,286.1M1074.4,288.2L1059.5,286.1L1069.6,297.3"/>
+<path d="M1321.8,469.5L951.9,619M963.1,609L951.9,619L966.9,618.5"/>
+<text x="1370" y="540" text-anchor="middle" font-size="23" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1ccbd0c</text>
+<text x="1370" y="571" text-anchor="middle" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Merge fix</text>
+</g>
+<g class="K K-tagg" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1315,320L1425,320L1425,364L1315,364Z"/>
+<text x="1370" y="350" text-anchor="middle" font-size="24" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">main</text>
+<path d="M1370,364L1370,398"/>
+</g>
+</svg>

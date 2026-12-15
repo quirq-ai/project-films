@@ -26,3 +26,11 @@ agents-hub/
 agency/
 scorsese/
 xo-coder-templates/
+
+# The one shared clone of the essays (writings films)
+.sources/
+
+# Working notes of the writings batch: leads for the film makers and the state of each film
+writings-plan.json
+writings-plan.md
+writings-ledger.md
