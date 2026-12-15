@@ -1,0 +1,4 @@
+
+=== 5. a ten-digit number, from its hash alone
+the number: 3847870782; its hash: d73eaeaa74057125a010185d49e30c4d88938765a7cdb1253a6e02127e3e4bba
+found 3847870782 after about 3,848,000,000 guesses, 850 s, 4 Python processes at low priority

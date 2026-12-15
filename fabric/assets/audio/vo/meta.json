@@ -1,0 +1,2562 @@
+{
+  "11": {
+    "text": "But what everyone checks, everyone sees. So by default all three companies, and the service in the middle, hold the whole sale, price included.",
+    "said": "But what everyone checks, everyone sees. So by default all three companies, and the service in the middle, hold the whole sale, price included.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 9.847,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "what",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "everyone",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "checks,",
+        "start": 0.88,
+        "end": 1.6
+      },
+      {
+        "text": "everyone",
+        "start": 1.6,
+        "end": 2.16
+      },
+      {
+        "text": "sees.",
+        "start": 2.16,
+        "end": 3.12
+      },
+      {
+        "text": "So",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "by",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "default",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "all",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "three",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "companies,",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "text": "and",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "the",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "service",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "in",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "the",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "middle,",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "hold",
+        "start": 7.12,
+        "end": 7.52
+      },
+      {
+        "text": "the",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "whole",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "sale,",
+        "start": 8,
+        "end": 8.72
+      },
+      {
+        "text": "price",
+        "start": 8.72,
+        "end": 9.2
+      },
+      {
+        "text": "included.",
+        "start": 9.2,
+        "end": 9.84
+      }
+    ],
+    "heard": "But what everyone checks everyone sees. So by default all three companies and the service in the middle hold the whole sale, price included."
+  },
+  "12": {
+    "text": "The importer shouldn't know what the roaster paid. So the price can go straight from grower to roaster, and the record gets only its fingerprint, called a hash.",
+    "said": "The importer shouldn't know what the roaster paid. So the price can go straight from grower to roaster, and the record gets only its fingerprint, called a hash.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 9.962,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "importer",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "text": "shouldn't",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "know",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "what",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "the",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "roaster",
+        "start": 1.52,
+        "end": 2.16
+      },
+      {
+        "text": "paid.",
+        "start": 2.16,
+        "end": 2.96
+      },
+      {
+        "text": "So",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "price",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "can",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "go",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "straight",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "from",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "grower",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "to",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "roaster,",
+        "start": 5.52,
+        "end": 6.24
+      },
+      {
+        "text": "and",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "the",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "record",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "gets",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "only",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "its",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "fingerprint,",
+        "start": 7.84,
+        "end": 8.88
+      },
+      {
+        "text": "called",
+        "start": 8.88,
+        "end": 9.2
+      },
+      {
+        "text": "a",
+        "start": 9.2,
+        "end": 9.36
+      },
+      {
+        "text": "hash.",
+        "start": 9.36,
+        "end": 9.84
+      }
+    ],
+    "heard": "The importer shouldn't know what the roaster paid. So the price can go straight from grower to roaster, and the record gets only its fingerprint, called a hash."
+  },
+  "13": {
+    "text": "You can't run a hash backwards. But the importer can guess, price by price, until one matches. That took one laptop four seconds. In a test on Fabric, ten digits took under four minutes.",
+    "said": "You can't run a hash backwards. But the importer can guess, price by price, until one matches. That took one laptop four seconds. In a test on Fabric, ten digits took under four minutes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 13.542,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "can't",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "run",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "a",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "hash",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "backwards.",
+        "start": 1.28,
+        "end": 2.24
+      },
+      {
+        "text": "But",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "the",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "importer",
+        "start": 2.64,
+        "end": 3.2
+      },
+      {
+        "text": "can",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "guess,",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "price",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "by",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "price,",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "until",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "one",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "matches.",
+        "start": 5.84,
+        "end": 6.96
+      },
+      {
+        "text": "That",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "took",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "one",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "laptop",
+        "start": 7.84,
+        "end": 8.56
+      },
+      {
+        "text": "four",
+        "start": 8.56,
+        "end": 8.96
+      },
+      {
+        "text": "seconds.",
+        "start": 8.96,
+        "end": 9.76
+      },
+      {
+        "text": "In",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "a",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "text": "test",
+        "start": 10.16,
+        "end": 10.48
+      },
+      {
+        "text": "on",
+        "start": 10.48,
+        "end": 10.64
+      },
+      {
+        "text": "Fabric,",
+        "start": 10.64,
+        "end": 11.36
+      },
+      {
+        "text": "ten",
+        "start": 11.36,
+        "end": 11.68
+      },
+      {
+        "text": "digits",
+        "start": 11.68,
+        "end": 12.24
+      },
+      {
+        "text": "took",
+        "start": 12.24,
+        "end": 12.48
+      },
+      {
+        "text": "under",
+        "start": 12.48,
+        "end": 12.72
+      },
+      {
+        "text": "four",
+        "start": 12.72,
+        "end": 12.96
+      },
+      {
+        "text": "minutes.",
+        "start": 12.96,
+        "end": 13.44
+      }
+    ],
+    "heard": "You can't run a hash backwards, but the importer can guess price by price until one matches. That took one laptop four seconds. In a test on fabric, ten digits took under four minutes."
+  },
+  "14": {
+    "text": "The fix is to mix in a long random number, called salt. Now even the right price doesn't match. But Fabric won't add it. The companies have to.",
+    "said": "The fix is to mix in a long random number, called salt. Now even the right price doesn't match. But Fabric won't add it. The companies have to.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 10.298,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "fix",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "to",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "mix",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "in",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "a",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "long",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "random",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "number,",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "called",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "salt.",
+        "start": 3.36,
+        "end": 4.24
+      },
+      {
+        "text": "Now",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "even",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "the",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "right",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "price",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "doesn't",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "match.",
+        "start": 6.16,
+        "end": 6.88
+      },
+      {
+        "text": "But",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "Fabric",
+        "start": 7.12,
+        "end": 7.68
+      },
+      {
+        "text": "won't",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "add",
+        "start": 8,
+        "end": 8.32
+      },
+      {
+        "text": "it.",
+        "start": 8.32,
+        "end": 8.8
+      },
+      {
+        "text": "The",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "companies",
+        "start": 8.96,
+        "end": 9.6
+      },
+      {
+        "text": "have",
+        "start": 9.6,
+        "end": 9.76
+      },
+      {
+        "text": "to.",
+        "start": 9.76,
+        "end": 10
+      }
+    ],
+    "heard": "The fix is to mix in a long random number called salt. Now even the right price doesn't match, but fabric won't add it. The companies have to."
+  },
+  "16": {
+    "text": "The rule is up to them too. It sits in the record, beside the member list. Changing either one takes two signatures.",
+    "said": "The rule is up to them too. It sits in the record, beside the member list. Changing either one takes two signatures.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 8.221,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "rule",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "up",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "to",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "them",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "too.",
+        "start": 1.36,
+        "end": 2.08
+      },
+      {
+        "text": "It",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "sits",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "in",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "the",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "record,",
+        "start": 2.96,
+        "end": 3.52
+      },
+      {
+        "text": "beside",
+        "start": 3.52,
+        "end": 3.92
+      },
+      {
+        "text": "the",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "member",
+        "start": 4.08,
+        "end": 4.64
+      },
+      {
+        "text": "list.",
+        "start": 4.64,
+        "end": 5.44
+      },
+      {
+        "text": "Changing",
+        "start": 5.44,
+        "end": 6.08
+      },
+      {
+        "text": "either",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "one",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "takes",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "two",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "signatures.",
+        "start": 7.28,
+        "end": 7.84
+      }
+    ],
+    "heard": "The rule is up to them too. It sits in the record, beside the member list. Changing either one takes two signatures."
+  },
+  "17": {
+    "text": "So the importer alone can't add a fourth company, or even take its own name off. But the other two can vote it out.",
+    "said": "So the importer alone can't add a fourth company, or even take its own name off. But the other two can vote it out.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 7.828,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "importer",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "alone",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "can't",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "add",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "a",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "fourth",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "company,",
+        "start": 2.56,
+        "end": 3.36
+      },
+      {
+        "text": "or",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "even",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "take",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "its",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "own",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "name",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "off.",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "But",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "the",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "other",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "two",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "can",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "vote",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "it",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "out.",
+        "start": 7.44,
+        "end": 7.68
+      }
+    ],
+    "heard": "So the importer alone can't add a fourth company, or even take its own name off. But the other two can vote it out."
+  },
+  "18": {
+    "text": "Two can also cheat. A signature says who signed, not what they ran. If the roaster and importer alter the program, they can sign the container away, and the grower's own copy accepts it.",
+    "said": "Two can also cheat. A signature says who signed, not what they ran. If the roaster and importer alter the program, they can sign the container away, and the grower's own copy accepts it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 13.467,
+    "words": [
+      {
+        "text": "Two",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "can",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "also",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "cheat.",
+        "start": 0.96,
+        "end": 1.76
+      },
+      {
+        "text": "A",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "signature",
+        "start": 2,
+        "end": 2.64
+      },
+      {
+        "text": "says",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "who",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "signed,",
+        "start": 3.28,
+        "end": 4.08
+      },
+      {
+        "text": "not",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "what",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "they",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "ran.",
+        "start": 4.88,
+        "end": 5.68
+      },
+      {
+        "text": "If",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "roaster",
+        "start": 6.08,
+        "end": 6.72
+      },
+      {
+        "text": "and",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "importer",
+        "start": 6.96,
+        "end": 7.6
+      },
+      {
+        "text": "alter",
+        "start": 7.6,
+        "end": 8
+      },
+      {
+        "text": "the",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "program,",
+        "start": 8.16,
+        "end": 8.8
+      },
+      {
+        "text": "they",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "can",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "sign",
+        "start": 9.28,
+        "end": 9.6
+      },
+      {
+        "text": "the",
+        "start": 9.6,
+        "end": 9.68
+      },
+      {
+        "text": "container",
+        "start": 9.68,
+        "end": 10.32
+      },
+      {
+        "text": "away,",
+        "start": 10.32,
+        "end": 10.96
+      },
+      {
+        "text": "and",
+        "start": 10.96,
+        "end": 11.2
+      },
+      {
+        "text": "the",
+        "start": 11.2,
+        "end": 11.36
+      },
+      {
+        "text": "grower's",
+        "start": 11.36,
+        "end": 12
+      },
+      {
+        "text": "own",
+        "start": 12,
+        "end": 12.24
+      },
+      {
+        "text": "copy",
+        "start": 12.24,
+        "end": 12.72
+      },
+      {
+        "text": "accepts",
+        "start": 12.72,
+        "end": 13.12
+      },
+      {
+        "text": "it.",
+        "start": 13.12,
+        "end": 13.36
+      }
+    ],
+    "heard": "Two can also cheat. A signature says who signed, not what they ran. If the roaster and importer alter the program, they can sign the container away, and the grower's own copy accepts it."
+  },
+  "19": {
+    "text": "So everything hangs on that rule. The software is the quick part: a test network, from nothing, recorded its first transaction in thirty-one seconds.",
+    "said": "So everything hangs on that rule. The software is the quick part: a test network, from nothing, recorded its first transaction in thirty-one seconds.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/19.mp3",
+    "duration": 10.568,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "everything",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "hangs",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "on",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "that",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "rule.",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "The",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "software",
+        "start": 2.56,
+        "end": 3.28
+      },
+      {
+        "text": "is",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "the",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "quick",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "part:",
+        "start": 4.16,
+        "end": 4.8
+      },
+      {
+        "text": "a",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "test",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "network,",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "from",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "nothing,",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "recorded",
+        "start": 6.8,
+        "end": 7.44
+      },
+      {
+        "text": "its",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "first",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "transaction",
+        "start": 8,
+        "end": 8.64
+      },
+      {
+        "text": "in",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "thirty-one",
+        "start": 9.04,
+        "end": 9.76
+      },
+      {
+        "text": "seconds.",
+        "start": 9.76,
+        "end": 10.24
+      }
+    ],
+    "heard": "So everything hangs on that rule. The software is the quick part. A test network from nothing recorded its first transaction in thirty one seconds."
+  },
+  "20": {
+    "text": "Agreeing is the hard part: who signs, who pays, who joins. we.trade closed when it couldn't agree with its owners on funding. TradeLens had a viable platform, Maersk said, but never got the full industry collaboration it needed.",
+    "said": "Agreeing is the hard part: who signs, who pays, who joins. we trade closed when it couldn't agree with its owners on funding. Trade Lens had a viable platform, Maersk said, but never got the full industry collaboration it needed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/20.mp3",
+    "duration": 16.807,
+    "words": [
+      {
+        "text": "Agreeing",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "the",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "hard",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "part:",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "who",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "signs,",
+        "start": 2.4,
+        "end": 2.96
+      },
+      {
+        "text": "who",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "pays,",
+        "start": 3.44,
+        "end": 4.08
+      },
+      {
+        "text": "who",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "joins.",
+        "start": 4.4,
+        "end": 5.36
+      },
+      {
+        "text": "we.trade",
+        "start": 5.36,
+        "end": 6.08
+      },
+      {
+        "text": "closed",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "when",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "it",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "couldn't",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "agree",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "with",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "its",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "owners",
+        "start": 7.84,
+        "end": 8.4
+      },
+      {
+        "text": "on",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "funding.",
+        "start": 8.64,
+        "end": 9.36
+      },
+      {
+        "text": "TradeLens",
+        "start": 9.68,
+        "end": 10.64
+      },
+      {
+        "text": "had",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "text": "a",
+        "start": 10.96,
+        "end": 11.04
+      },
+      {
+        "text": "viable",
+        "start": 11.04,
+        "end": 11.44
+      },
+      {
+        "text": "platform,",
+        "start": 11.52,
+        "end": 11.92
+      },
+      {
+        "text": "Maersk",
+        "start": 11.92,
+        "end": 12.88
+      },
+      {
+        "text": "said,",
+        "start": 12.88,
+        "end": 13.36
+      },
+      {
+        "text": "but",
+        "start": 13.36,
+        "end": 13.6
+      },
+      {
+        "text": "never",
+        "start": 13.6,
+        "end": 13.84
+      },
+      {
+        "text": "got",
+        "start": 13.84,
+        "end": 14.08
+      },
+      {
+        "text": "the",
+        "start": 14.08,
+        "end": 14.24
+      },
+      {
+        "text": "full",
+        "start": 14.24,
+        "end": 14.72
+      },
+      {
+        "text": "industry",
+        "start": 14.72,
+        "end": 15.28
+      },
+      {
+        "text": "collaboration",
+        "start": 15.28,
+        "end": 16.08
+      },
+      {
+        "text": "it",
+        "start": 16.08,
+        "end": 16.24
+      },
+      {
+        "text": "needed.",
+        "start": 16.24,
+        "end": 16.72
+      }
+    ],
+    "heard": "Agreeing is the hard part. Who signs, who pays, who joins? We trade closed when it couldn't agree with its owners on funding. Trade Lens had a viable platform, Mersk said, but never got the full industry collaboration it needed."
+  },
+  "21": {
+    "text": "So how do companies that don't trust each other keep one record? They agree on who must sign. The ledger is the easy part.",
+    "said": "So how do companies that don't trust each other keep one record? They agree on who must sign. The ledger is the easy part.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/21.mp3",
+    "duration": 8.352,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "how",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "do",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "companies",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "that",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "don't",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "trust",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "each",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "other",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "keep",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "one",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "record?",
+        "start": 3.12,
+        "end": 3.92
+      },
+      {
+        "text": "They",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "agree",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "on",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "who",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "must",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "sign.",
+        "start": 5.52,
+        "end": 6.24
+      },
+      {
+        "text": "The",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "ledger",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "is",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "the",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "easy",
+        "start": 7.44,
+        "end": 7.92
+      },
+      {
+        "text": "part.",
+        "start": 7.92,
+        "end": 8.24
+      }
+    ],
+    "heard": "So, how do companies that don't trust each other keep one record? They agree on who must sign. The ledger is the easy part."
+  },
+  "01": {
+    "text": "How do companies that don't trust each other keep one record? Here are three, and a container of coffee about to change hands.",
+    "said": "How do companies that don't trust each other keep one record? Here are three, and a container of coffee about to change hands.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 8.225,
+    "words": [
+      {
+        "text": "How",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "do",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "companies",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "that",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "don't",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "trust",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "each",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "other",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "keep",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "one",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "record?",
+        "start": 2.96,
+        "end": 3.6
+      },
+      {
+        "text": "Here",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "are",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "three,",
+        "start": 4.48,
+        "end": 5.12
+      },
+      {
+        "text": "and",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "a",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "container",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "of",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "coffee",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "about",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "to",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "change",
+        "start": 7.12,
+        "end": 7.52
+      },
+      {
+        "text": "hands.",
+        "start": 7.52,
+        "end": 8.08
+      }
+    ],
+    "heard": "How do companies that don't trust each other keep one record? Here are three, and a container of coffee about to change hands."
+  },
+  "02": {
+    "text": "If the grower kept the record, the others would have to believe whatever it wrote. So the software, Hyperledger Fabric, gives each company a full copy, called a ledger.",
+    "said": "If the grower kept the record, the others would have to believe whatever it wrote. So the software, Hyperledger Fabric, gives each company a full copy, called a ledger.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 11.476,
+    "words": [
+      {
+        "text": "If",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "grower",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "kept",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.2
+      },
+      {
+        "text": "record,",
+        "start": 1.2,
+        "end": 1.92
+      },
+      {
+        "text": "the",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "others",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "would",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "have",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "to",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "believe",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "whatever",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "it",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "wrote.",
+        "start": 4.08,
+        "end": 4.96
+      },
+      {
+        "text": "So",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "software,",
+        "start": 5.44,
+        "end": 6.32
+      },
+      {
+        "text": "Hyperledger",
+        "start": 6.32,
+        "end": 7.36
+      },
+      {
+        "text": "Fabric,",
+        "start": 7.36,
+        "end": 8.08
+      },
+      {
+        "text": "gives",
+        "start": 8.08,
+        "end": 8.48
+      },
+      {
+        "text": "each",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "company",
+        "start": 8.72,
+        "end": 9.12
+      },
+      {
+        "text": "a",
+        "start": 9.12,
+        "end": 9.28
+      },
+      {
+        "text": "full",
+        "start": 9.28,
+        "end": 9.68
+      },
+      {
+        "text": "copy,",
+        "start": 9.68,
+        "end": 10.32
+      },
+      {
+        "text": "called",
+        "start": 10.32,
+        "end": 10.64
+      },
+      {
+        "text": "a",
+        "start": 10.64,
+        "end": 10.8
+      },
+      {
+        "text": "ledger.",
+        "start": 10.8,
+        "end": 11.44
+      }
+    ],
+    "heard": "If the grower kept the record, the others would have to believe whatever it wrote. So the software, Hyperledger Fabric, gives each company a full copy, called a ledger."
+  },
+  "03": {
+    "text": "But copies only stay the same if everyone agrees which changes count. So they settle one rule first: two of three must sign.",
+    "said": "But copies only stay the same if everyone agrees which changes count. So they settle one rule first: two of three must sign.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/03.mp3",
+    "duration": 8.835,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "copies",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "only",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "stay",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "the",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "same",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "if",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "everyone",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "agrees",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "which",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "changes",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "count.",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "text": "So",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "they",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "settle",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "one",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "rule",
+        "start": 6,
+        "end": 6.56
+      },
+      {
+        "text": "first:",
+        "start": 6.56,
+        "end": 6.96
+      },
+      {
+        "text": "two",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "of",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "three",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "must",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "sign.",
+        "start": 8.24,
+        "end": 8.64
+      }
+    ],
+    "heard": "But copies only stay the same if everyone agrees which changes count. So they settle one rule first. Two of three must sign."
+  },
+  "05": {
+    "text": "The grower sells the container to the roaster. That starts as a question to both companies: would you accept this sale?",
+    "said": "The grower sells the container to the roaster. That starts as a question to both companies: would you accept this sale?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.751,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "grower",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "sells",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "container",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "to",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "roaster.",
+        "start": 2.16,
+        "end": 3.2
+      },
+      {
+        "text": "That",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "starts",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "as",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "a",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "question",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "to",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "both",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "companies:",
+        "start": 5.12,
+        "end": 6.08
+      },
+      {
+        "text": "would",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "you",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "accept",
+        "start": 6.56,
+        "end": 6.96
+      },
+      {
+        "text": "this",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "sale?",
+        "start": 7.12,
+        "end": 7.6
+      }
+    ],
+    "heard": "The grower sells the container to the roaster. That starts as a question to both companies. Would you accept this sale?"
+  },
+  "06": {
+    "text": "Each runs the same small program on its own copy: is the container the grower's to sell? It is, so each signs. Nothing is written yet.",
+    "said": "Each runs the same small program on its own copy: is the container the grower's to sell? It is, so each signs. Nothing is written yet.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 10.04,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "runs",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "the",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "same",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "small",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "program",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "on",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "its",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "own",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "copy:",
+        "start": 2.72,
+        "end": 3.6
+      },
+      {
+        "text": "is",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "container",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "grower's",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "to",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "sell?",
+        "start": 5.52,
+        "end": 6.24
+      },
+      {
+        "text": "It",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "is,",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "so",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "each",
+        "start": 7.28,
+        "end": 7.76
+      },
+      {
+        "text": "signs.",
+        "start": 7.76,
+        "end": 8.56
+      },
+      {
+        "text": "Nothing",
+        "start": 8.56,
+        "end": 9.04
+      },
+      {
+        "text": "is",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "written",
+        "start": 9.2,
+        "end": 9.52
+      },
+      {
+        "text": "yet.",
+        "start": 9.52,
+        "end": 9.92
+      }
+    ],
+    "heard": "Each runs the same small program on its own copy. Is the container the growers to sell? It is, so each signs. Nothing is written yet."
+  },
+  "07": {
+    "text": "So the grower can sell the same container to the importer, with two signatures too. Somebody has to say which came first.",
+    "said": "So the grower can sell the same container to the importer, with two signatures too. Somebody has to say which came first.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 8.115,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "grower",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "can",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "sell",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "same",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "container",
+        "start": 1.6,
+        "end": 2.24
+      },
+      {
+        "text": "to",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "the",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "importer,",
+        "start": 2.56,
+        "end": 3.36
+      },
+      {
+        "text": "with",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "two",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "signatures",
+        "start": 3.92,
+        "end": 4.64
+      },
+      {
+        "text": "too.",
+        "start": 4.72,
+        "end": 5.36
+      },
+      {
+        "text": "Somebody",
+        "start": 5.6,
+        "end": 6.24
+      },
+      {
+        "text": "has",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "to",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "say",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "which",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "came",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "first.",
+        "start": 7.44,
+        "end": 7.92
+      }
+    ],
+    "heard": "So the grower can sell the same container to the importer, with two signatures too. Somebody has to say which came first."
+  },
+  "08": {
+    "text": "That's a separate service. It can't approve a sale. It only puts sales in order, packs them into blocks, and sends everyone the same ones.",
+    "said": "That's a separate service. It can't approve a sale. It only puts sales in order, packs them into blocks, and sends everyone the same ones.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 9.315,
+    "words": [
+      {
+        "text": "That's",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "separate",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "service.",
+        "start": 0.88,
+        "end": 1.68
+      },
+      {
+        "text": "It",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "can't",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "approve",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "a",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "sale.",
+        "start": 2.96,
+        "end": 3.68
+      },
+      {
+        "text": "It",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "only",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "puts",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "sales",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "in",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "order,",
+        "start": 5.2,
+        "end": 5.76
+      },
+      {
+        "text": "packs",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "them",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "into",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "blocks,",
+        "start": 6.56,
+        "end": 7.12
+      },
+      {
+        "text": "and",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "sends",
+        "start": 7.36,
+        "end": 7.84
+      },
+      {
+        "text": "everyone",
+        "start": 7.84,
+        "end": 8.24
+      },
+      {
+        "text": "the",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "same",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "ones.",
+        "start": 8.72,
+        "end": 9.2
+      }
+    ],
+    "heard": "That's a separate service. It can't approve a sale. It only puts sales in order, packs them into blocks, and sends everyone the same ones."
+  },
+  "09": {
+    "text": "Each company checks that list for itself: two signatures, and not already sold. The first sale counts. The second is kept, marked invalid. Three copies, one answer.",
+    "said": "Each company checks that list for itself: two signatures, and not already sold. The first sale counts. The second is kept, marked invalid. Three copies, one answer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 12.541,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "company",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "checks",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "that",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "list",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "for",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "itself:",
+        "start": 1.84,
+        "end": 2.72
+      },
+      {
+        "text": "two",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "signatures,",
+        "start": 3.12,
+        "end": 3.76
+      },
+      {
+        "text": "and",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "not",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "already",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "sold.",
+        "start": 4.72,
+        "end": 5.52
+      },
+      {
+        "text": "The",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "first",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "sale",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "counts.",
+        "start": 6.72,
+        "end": 7.6
+      },
+      {
+        "text": "The",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "second",
+        "start": 7.76,
+        "end": 8.24
+      },
+      {
+        "text": "is",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "kept,",
+        "start": 8.4,
+        "end": 8.96
+      },
+      {
+        "text": "marked",
+        "start": 8.96,
+        "end": 9.36
+      },
+      {
+        "text": "invalid.",
+        "start": 9.36,
+        "end": 10.24
+      },
+      {
+        "text": "Three",
+        "start": 10.4,
+        "end": 10.8
+      },
+      {
+        "text": "copies,",
+        "start": 10.8,
+        "end": 11.36
+      },
+      {
+        "text": "one",
+        "start": 11.52,
+        "end": 11.84
+      },
+      {
+        "text": "answer.",
+        "start": 11.84,
+        "end": 12.24
+      }
+    ],
+    "heard": "Each company checks that list for itself. Two signatures and not already sold. The first sale counts. The second is kept, marked invalid, three copies one answer."
+  }
+}

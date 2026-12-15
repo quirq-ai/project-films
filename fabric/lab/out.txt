@@ -1,0 +1,31 @@
+OpenSSL 3.0.17
+Python 3.12.7
+
+=== 1. one sale, two signatures (the rule: 2 of 3 must sign)
+the result both programs gave:
+  container 7 | owner: grower -> roaster | read at block 5
+grower signs: 304402202c586757f283a1519bb8024d...  Verified OK
+roaster signs: 3046022100c4061ce8bd908c71f9be19...  Verified OK
+same signatures, buyer changed: grower Verification failure, roaster Verification failure
+
+=== 2. the same container sold again, then both sales in one block
+  container 7 | owner: grower -> importer | read at block 5
+grower signs: 30430220333207072c25dd7644383c84...  Verified OK
+importer signs: 3046022100b2d57951e2b6908f0323fb...  Verified OK
+grower    block 8 is cc71c5f1fc8179b5...
+roaster   block 8 is cc71c5f1fc8179b5...
+importer  block 8 is cc71c5f1fc8179b5...
+one word changed, block 8 is 4dfcbb33a841108e...
+owner: grower -> roaster: 2 signatures, read at block 5, container now at block 5: VALID
+owner: grower -> importer: 2 signatures, read at block 5, container now at block 8: MVCC_READ_CONFLICT (invalid, kept)
+
+=== 3. the price, kept off the record: only its hash is there
+the price: $128,640.00, kept by the program as the text 12864000
+on the record: 73e0281098c40fddacc71b4113d126a7f8f2dd745f5e9f6c1537d42c2509444c
+counting up from $0.01: $128,640.00 matches, after 12,864,000 guesses, 4.37 s, one Python loop
+
+=== 4. the same price with a salt
+hashed together: 12864000 and 5f1d7a90c3e84b26a1f07d3c9be2648d
+on the record: bac86514bb7329e165fd02d456b3560281a29ae5e33a6173e011c4618acb8586
+the right price alone gives: 73e0281098c40fdd...  match: False
+every price up to $1,000,000.00: no match, 100,000,000 guesses, 33 s
