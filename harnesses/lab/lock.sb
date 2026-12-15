@@ -1,0 +1,11 @@
+(version 1)
+; The two real agents run in here: no network but this Mac's own loopback, no keychain, no file
+; of the person's but the program itself, and no writing outside the scratch folder.
+(allow default)
+(deny network*)
+(allow network* (local ip "localhost:*") (remote ip "localhost:*"))
+(deny mach-lookup (global-name "com.apple.SecurityServer") (global-name "com.apple.securityd") (global-name "com.apple.securityd.xpc") (global-name "com.apple.security.agent"))
+(deny file-read-data (subpath (param "PEOPLE")))
+(allow file-read-data (subpath (param "SCRATCH")) (subpath (param "PROGRAM")) (subpath (param "NODE")))
+(deny file-write*)
+(allow file-write* (subpath (param "SCRATCH")) (subpath "/dev") (subpath "/private/var/folders"))

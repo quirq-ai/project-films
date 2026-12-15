@@ -1,0 +1,72 @@
+
+=== the job
+In hello.py, change greet so it returns an f-string.
+52 bytes
+
+=== 1. a small harness, gate shut
+letter 1        635 bytes
+model asks    read {"path": "hello.py"}
+harness says  def greet(name): ...
+letter 2        971 bytes
+model asks    edit {"path": "hello.py", "old": "    return \"Hello, \" + name", "new": "    return f\"Hello, {name}\""}
+harness says  Not allowed: nobody is here to say yes.
+letter 3       1330 bytes
+model says    DONE.
+sent in all   635 + 971 + 1330 = 2936 bytes
+hello.py line 2 is now: return "Hello, " + name
+
+=== 1. the same harness, gate open
+letter 1        635 bytes
+model asks    read {"path": "hello.py"}
+harness says  def greet(name): ...
+letter 2        971 bytes
+model asks    edit {"path": "hello.py", "old": "    return \"Hello, \" + name", "new": "    return f\"Hello, {name}\""}
+harness says  Edited hello.py
+letter 3       1306 bytes
+model says    DONE.
+sent in all   635 + 971 + 1306 = 2912 bytes
+hello.py line 2 is now: return f"Hello, {name}"
+
+=== 2. 2.1.314 (Claude Code)
+-- the read job
+   letters 3 (and 0 side calls)   bytes 47,162 + 47,565 + 48,099 = 142,826
+   first letter: 12 tools, 29,653 bytes of them; notes sent: CLAUDE.md
+   hello.py line 2 is now: return "Hello, " + name   (exit 0)
+   it said: DONE.
+-- the edit job, default settings
+   letters 3 (and 0 side calls)   bytes 47,182 + 47,585 + 48,119 = 142,886
+   first letter: 12 tools, 29,653 bytes of them; notes sent: CLAUDE.md
+   the harness told the model: Claude requested permissions to write to .../hello.py, but you haven't granted it yet.
+   hello.py line 2 is now: return "Hello, " + name   (exit 0)
+   it said: DONE.
+-- the edit job, --permission-mode acceptEdits
+   letters 3 (and 0 side calls)   bytes 47,182 + 47,585 + 48,137 = 142,904
+   first letter: 12 tools, 29,653 bytes of them; notes sent: CLAUDE.md
+   the harness told the model: The file .../hello.py has been updated successfully.
+   hello.py line 2 is now: return f"Hello, {name}"   (exit 0)
+   it said: DONE.
+-- the same, and the stand-in is called claude-sonnet-4-5
+   letters 3 (and 0 side calls)   bytes 85,974 + 86,492 + 87,136 = 259,602
+   first letter: 12 tools, 45,870 bytes of them; notes sent: CLAUDE.md
+   the harness told the model: The file .../hello.py has been updated successfully.
+   hello.py line 2 is now: return f"Hello, {name}"   (exit 0)
+   it said: DONE.
+
+=== 2. codex-cli 0.160.1
+-- the read job
+   letters 2 (and 0 side calls)   bytes 38,508 + 38,971 = 77,479
+   first letter: 10 tools, 9,192 bytes of them; notes sent: AGENTS.md
+   hello.py line 2 is now: return "Hello, " + name   (exit 0)
+   it said: DONE.
+-- the edit job, default settings
+   letters 2 (and 0 side calls)   bytes 38,528 + 38,991 = 77,519
+   first letter: 10 tools, 9,192 bytes of them; notes sent: AGENTS.md
+   the harness told the model: patch rejected: writing is blocked by read-only sandbox; rejected by user approval settings
+   hello.py line 2 is now: return "Hello, " + name   (exit 0)
+   it said: DONE.
+-- the edit job, -s danger-full-access (the lock above still holds)
+   letters 2 (and 0 side calls)   bytes 38,489 + 38,957 = 77,446
+   first letter: 10 tools, 9,191 bytes of them; notes sent: AGENTS.md
+   the harness told the model: Exit code: 0 / Wall time: 0 seconds / Output: / Success. Updated the following files: / M hello.py
+   hello.py line 2 is now: return f"Hello, {name}"   (exit 0)
+   it said: DONE.
