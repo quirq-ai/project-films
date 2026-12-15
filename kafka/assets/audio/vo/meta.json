@@ -1,0 +1,2552 @@
+{
+  "10": {
+    "text": "So Kafka can keep the same list on several machines. Here, one takes the new messages, and two more copy them.",
+    "said": "So Kafka can keep the same list on several machines. Here, one takes the new messages, and two more copy them.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.128,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "Kafka",
+        "start": 0.24,
+        "end": 0.96
+      },
+      {
+        "text": "can",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "keep",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "the",
+        "start": 1.36,
+        "end": 1.44
+      },
+      {
+        "text": "same",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "list",
+        "start": 1.68,
+        "end": 2
+      },
+      {
+        "text": "on",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "several",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "text": "machines.",
+        "start": 2.8,
+        "end": 3.92
+      },
+      {
+        "text": "Here,",
+        "start": 3.92,
+        "end": 4.72
+      },
+      {
+        "text": "one",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "takes",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "new",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "messages,",
+        "start": 5.76,
+        "end": 6.48
+      },
+      {
+        "text": "and",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "two",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "more",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "copy",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "them.",
+        "start": 7.76,
+        "end": 8
+      }
+    ],
+    "heard": "So Kafka can keep the same list on several machines. Here, one takes the new messages and two more copy them."
+  },
+  "11": {
+    "text": "Each copy keeps asking for the next message, by number. Because the list only grows at the end, asking for number one means it already has number zero.",
+    "said": "Each copy keeps asking for the next message, by number. Because the list only grows at the end, asking for number one means it already has number zero.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 10.468,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "copy",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "keeps",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "asking",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "for",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "next",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "message,",
+        "start": 2.16,
+        "end": 3.04
+      },
+      {
+        "text": "by",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "number.",
+        "start": 3.36,
+        "end": 4.24
+      },
+      {
+        "text": "Because",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "the",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "list",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "only",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "grows",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "at",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "the",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "end,",
+        "start": 6.56,
+        "end": 7.12
+      },
+      {
+        "text": "asking",
+        "start": 7.12,
+        "end": 7.6
+      },
+      {
+        "text": "for",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "number",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "text": "one",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "means",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "it",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "already",
+        "start": 8.96,
+        "end": 9.28
+      },
+      {
+        "text": "has",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "number",
+        "start": 9.44,
+        "end": 9.84
+      },
+      {
+        "text": "zero.",
+        "start": 9.84,
+        "end": 10.32
+      }
+    ],
+    "heard": "Each copy keeps asking for the next message, by number. Because the list only grows at the end, asking for number one means it already has number zero."
+  },
+  "12": {
+    "text": "So asking is also a receipt. Once every copy that is keeping up has your message, Kafka says: I have it.",
+    "said": "So asking is also a receipt. Once every copy that is keeping up has your message, Kafka says: I have it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 7.808,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "asking",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "is",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "also",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "a",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "receipt.",
+        "start": 1.52,
+        "end": 2.48
+      },
+      {
+        "text": "Once",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "every",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "copy",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "that",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "is",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "keeping",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "up",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "has",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "your",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "message,",
+        "start": 4.88,
+        "end": 5.52
+      },
+      {
+        "text": "Kafka",
+        "start": 5.52,
+        "end": 6.32
+      },
+      {
+        "text": "says:",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "text": "I",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "have",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "it.",
+        "start": 7.36,
+        "end": 7.68
+      }
+    ],
+    "heard": "So asking is also a receipt. Once every copy that is keeping up has your message, Kafka says, I have it."
+  },
+  "13": {
+    "text": "But then one slow copy holds everybody up. In a test, one of three froze, and no answer came for nine seconds, until Kafka dropped it.",
+    "said": "But then one slow copy holds everybody up. In a test, one of three froze, and no answer came for nine seconds, until Kafka dropped it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 10.212,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "then",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "one",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "slow",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "text": "copy",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "holds",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "everybody",
+        "start": 2.08,
+        "end": 2.8
+      },
+      {
+        "text": "up.",
+        "start": 2.8,
+        "end": 3.36
+      },
+      {
+        "text": "In",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "a",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "test,",
+        "start": 3.92,
+        "end": 4.56
+      },
+      {
+        "text": "one",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "of",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "three",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "froze,",
+        "start": 5.36,
+        "end": 6
+      },
+      {
+        "text": "and",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "no",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "answer",
+        "start": 6.56,
+        "end": 6.96
+      },
+      {
+        "text": "came",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "for",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "nine",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "seconds,",
+        "start": 7.84,
+        "end": 8.48
+      },
+      {
+        "text": "until",
+        "start": 8.48,
+        "end": 8.88
+      },
+      {
+        "text": "Kafka",
+        "start": 8.88,
+        "end": 9.6
+      },
+      {
+        "text": "dropped",
+        "start": 9.6,
+        "end": 9.92
+      },
+      {
+        "text": "it.",
+        "start": 9.92,
+        "end": 10.16
+      }
+    ],
+    "heard": "But then one slow copy holds everybody up. In a test, one of three froze, and no answer came for nine seconds, until Kafka dropped it."
+  },
+  "14": {
+    "text": "You decide how many copies to keep, and the fewest that will do. With fewer than that, Kafka refuses new messages. If you never decide, both numbers are one.",
+    "said": "You decide how many copies to keep, and the fewest that will do. With fewer than that, Kafka refuses new messages. If you never decide, both numbers are one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 11.264,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "decide",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "how",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "many",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "copies",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "to",
+        "start": 1.76,
+        "end": 1.84
+      },
+      {
+        "text": "keep,",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "and",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "the",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "fewest",
+        "start": 2.56,
+        "end": 3.2
+      },
+      {
+        "text": "that",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "will",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "do.",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "With",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "fewer",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "than",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "that,",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "Kafka",
+        "start": 5.68,
+        "end": 6.48
+      },
+      {
+        "text": "refuses",
+        "start": 6.56,
+        "end": 7.12
+      },
+      {
+        "text": "new",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "messages.",
+        "start": 7.44,
+        "end": 8.4
+      },
+      {
+        "text": "If",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "you",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "never",
+        "start": 8.8,
+        "end": 9.2
+      },
+      {
+        "text": "decide,",
+        "start": 9.2,
+        "end": 9.84
+      },
+      {
+        "text": "both",
+        "start": 9.84,
+        "end": 10.16
+      },
+      {
+        "text": "numbers",
+        "start": 10.16,
+        "end": 10.56
+      },
+      {
+        "text": "are",
+        "start": 10.56,
+        "end": 10.72
+      },
+      {
+        "text": "one.",
+        "start": 10.72,
+        "end": 11.12
+      }
+    ],
+    "heard": "You decide how many copies to keep, and the fewest that will do. With fewer than that, Kafka refuses new messages. If you never decide, both numbers are one."
+  },
+  "15": {
+    "text": "So the promise is only as strong as those numbers. If every machine holding your message loses power together, it can be gone, even though Kafka said yes.",
+    "said": "So the promise is only as strong as those numbers. If every machine holding your message loses power together, it can be gone, even though Kafka said yes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 10.539,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "promise",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "only",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "as",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "strong",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "as",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "those",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "numbers.",
+        "start": 2.4,
+        "end": 3.36
+      },
+      {
+        "text": "If",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "every",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "machine",
+        "start": 3.92,
+        "end": 4.48
+      },
+      {
+        "text": "holding",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "your",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "message",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "loses",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "power",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "together,",
+        "start": 6.48,
+        "end": 7.28
+      },
+      {
+        "text": "it",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "can",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "be",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "gone,",
+        "start": 7.92,
+        "end": 8.64
+      },
+      {
+        "text": "even",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "though",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "Kafka",
+        "start": 9.12,
+        "end": 9.84
+      },
+      {
+        "text": "said",
+        "start": 9.84,
+        "end": 10
+      },
+      {
+        "text": "yes.",
+        "start": 10,
+        "end": 10.4
+      }
+    ],
+    "heard": "So the promise is only as strong as those numbers. If every machine holding your message loses power together, it can be gone, even though Kafka said yes."
+  },
+  "17": {
+    "text": "Kafka's answer also never said that anyone had read your message. The program that reads it comes later. It asks by number, just as the copies do, and has to remember its own place.",
+    "said": "Kafka's answer also never said that anyone had read your message. The program that reads it comes later. It asks by number, just as the copies do, and has to remember its own place.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 13.245,
+    "words": [
+      {
+        "text": "Kafka's",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "text": "answer",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "also",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "never",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "said",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "that",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "anyone",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "had",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "read",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "your",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "message.",
+        "start": 3.68,
+        "end": 4.64
+      },
+      {
+        "text": "The",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "program",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "that",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "reads",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "it",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "comes",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "later.",
+        "start": 6.64,
+        "end": 7.44
+      },
+      {
+        "text": "It",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "asks",
+        "start": 7.76,
+        "end": 8.32
+      },
+      {
+        "text": "by",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "number,",
+        "start": 8.56,
+        "end": 9.28
+      },
+      {
+        "text": "just",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "as",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "the",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "copies",
+        "start": 10,
+        "end": 10.64
+      },
+      {
+        "text": "do,",
+        "start": 10.64,
+        "end": 11.04
+      },
+      {
+        "text": "and",
+        "start": 11.04,
+        "end": 11.36
+      },
+      {
+        "text": "has",
+        "start": 11.36,
+        "end": 11.6
+      },
+      {
+        "text": "to",
+        "start": 11.6,
+        "end": 11.76
+      },
+      {
+        "text": "remember",
+        "start": 11.76,
+        "end": 12.16
+      },
+      {
+        "text": "its",
+        "start": 12.16,
+        "end": 12.4
+      },
+      {
+        "text": "own",
+        "start": 12.4,
+        "end": 12.72
+      },
+      {
+        "text": "place.",
+        "start": 12.72,
+        "end": 13.12
+      }
+    ],
+    "heard": "Kafka's answer also never said that anyone had read your message. The program that reads it comes later. It asks by number, just as the copies do, and has to remember its own place."
+  },
+  "18": {
+    "text": "Suppose it reads your message and does the work, then crashes before it saves its place. It starts again from the old place, and does the work twice.",
+    "said": "Suppose it reads your message and does the work, then crashes before it saves its place. It starts again from the old place, and does the work twice.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 10.08,
+    "words": [
+      {
+        "text": "Suppose",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "it",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "reads",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "your",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "message",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "and",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "does",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "the",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "work,",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "then",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "crashes",
+        "start": 3.28,
+        "end": 4
+      },
+      {
+        "text": "before",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "it",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "saves",
+        "start": 4.56,
+        "end": 5.12
+      },
+      {
+        "text": "its",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "place.",
+        "start": 5.44,
+        "end": 6.16
+      },
+      {
+        "text": "It",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "starts",
+        "start": 6.4,
+        "end": 6.8
+      },
+      {
+        "text": "again",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "from",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "the",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "old",
+        "start": 7.52,
+        "end": 8
+      },
+      {
+        "text": "place,",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "and",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "does",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "the",
+        "start": 8.88,
+        "end": 9.04
+      },
+      {
+        "text": "work",
+        "start": 9.04,
+        "end": 9.36
+      },
+      {
+        "text": "twice.",
+        "start": 9.36,
+        "end": 9.84
+      }
+    ],
+    "heard": "Suppose it reads your message and does the work, then crashes before it saves its place. It starts again from the old place and does the work twice."
+  },
+  "19": {
+    "text": "But a saved place is just another message, in another log. So if the result is a message too, Kafka can make both count, or neither. That's called exactly once.",
+    "said": "But a saved place is just another message, in another log. So if the result is a message too, Kafka can make both count, or neither. That's called exactly once.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/19.mp3",
+    "duration": 11.541,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "saved",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "place",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "is",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "just",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "another",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "message,",
+        "start": 2,
+        "end": 2.64
+      },
+      {
+        "text": "in",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "another",
+        "start": 2.8,
+        "end": 3.36
+      },
+      {
+        "text": "log.",
+        "start": 3.36,
+        "end": 4.08
+      },
+      {
+        "text": "So",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "if",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "the",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "result",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "is",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "a",
+        "start": 5.36,
+        "end": 5.44
+      },
+      {
+        "text": "message",
+        "start": 5.44,
+        "end": 5.92
+      },
+      {
+        "text": "too,",
+        "start": 5.92,
+        "end": 6.48
+      },
+      {
+        "text": "Kafka",
+        "start": 6.48,
+        "end": 7.28
+      },
+      {
+        "text": "can",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "make",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "both",
+        "start": 7.6,
+        "end": 8
+      },
+      {
+        "text": "count,",
+        "start": 8,
+        "end": 8.4
+      },
+      {
+        "text": "or",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "neither.",
+        "start": 8.72,
+        "end": 9.6
+      },
+      {
+        "text": "That's",
+        "start": 9.6,
+        "end": 10
+      },
+      {
+        "text": "called",
+        "start": 10,
+        "end": 10.4
+      },
+      {
+        "text": "exactly",
+        "start": 10.4,
+        "end": 10.96
+      },
+      {
+        "text": "once.",
+        "start": 10.96,
+        "end": 11.44
+      }
+    ],
+    "heard": "But a saved place is just another message, in another log. So if the result is a message too, Kafka can make both count or neither. That's called exactly once."
+  },
+  "20": {
+    "text": "That only works inside Kafka. In a test with twenty messages and a crash after seven, Kafka showed twenty results, but a plain file had twenty-seven.",
+    "said": "That only works inside Kafka. In a test with twenty messages and a crash after seven, Kafka showed twenty results, but a plain file had twenty-seven.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/20.mp3",
+    "duration": 11.392,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "only",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "works",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "inside",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "Kafka.",
+        "start": 1.28,
+        "end": 2.48
+      },
+      {
+        "text": "In",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "a",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "test",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "with",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "twenty",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "messages",
+        "start": 4,
+        "end": 4.64
+      },
+      {
+        "text": "and",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "a",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "crash",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "after",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "seven,",
+        "start": 5.92,
+        "end": 6.56
+      },
+      {
+        "text": "Kafka",
+        "start": 6.56,
+        "end": 7.44
+      },
+      {
+        "text": "showed",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "twenty",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "results,",
+        "start": 8.08,
+        "end": 8.8
+      },
+      {
+        "text": "but",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "a",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "plain",
+        "start": 9.2,
+        "end": 9.68
+      },
+      {
+        "text": "file",
+        "start": 9.68,
+        "end": 10.16
+      },
+      {
+        "text": "had",
+        "start": 10.16,
+        "end": 10.4
+      },
+      {
+        "text": "twenty-seven.",
+        "start": 10.4,
+        "end": 11.28
+      }
+    ],
+    "heard": "That only works inside Kafka. In a test with twenty messages and a crash after seven, Kafka showed twenty results, but a plain file had twenty seven."
+  },
+  "21": {
+    "text": "So when Kafka says it has your message, it means enough machines are holding it in memory. Not that it's on a disk, and not that anyone has read it.",
+    "said": "So when Kafka says it has your message, it means enough machines are holding it in memory. Not that it's on a disk, and not that anyone has read it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/21.mp3",
+    "duration": 10.053,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "when",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "Kafka",
+        "start": 0.4,
+        "end": 1.04
+      },
+      {
+        "text": "says",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "it",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "has",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "your",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "message,",
+        "start": 1.92,
+        "end": 2.72
+      },
+      {
+        "text": "it",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "means",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "enough",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "machines",
+        "start": 3.76,
+        "end": 4.4
+      },
+      {
+        "text": "are",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "holding",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "it",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "in",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "memory.",
+        "start": 5.36,
+        "end": 6.32
+      },
+      {
+        "text": "Not",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "that",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "it's",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "on",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "a",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "disk,",
+        "start": 7.52,
+        "end": 8.08
+      },
+      {
+        "text": "and",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "not",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "that",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "anyone",
+        "start": 8.8,
+        "end": 9.2
+      },
+      {
+        "text": "has",
+        "start": 9.2,
+        "end": 9.36
+      },
+      {
+        "text": "read",
+        "start": 9.36,
+        "end": 9.68
+      },
+      {
+        "text": "it.",
+        "start": 9.68,
+        "end": 9.92
+      }
+    ],
+    "heard": "So when Kafka says it has your message, it means enough machines are holding it in memory. Not that it's on a disc, and not that anyone has read it."
+  },
+  "01": {
+    "text": "Kafka says it has your message. What did it just promise?",
+    "said": "Kafka says it has your message. What did it just promise?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 3.615,
+    "words": [
+      {
+        "text": "Kafka",
+        "start": 0.08,
+        "end": 0.72
+      },
+      {
+        "text": "says",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "it",
+        "start": 0.96,
+        "end": 1.04
+      },
+      {
+        "text": "has",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "your",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "message.",
+        "start": 1.36,
+        "end": 2.08
+      },
+      {
+        "text": "What",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "did",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "it",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "just",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "promise?",
+        "start": 2.96,
+        "end": 3.52
+      }
+    ],
+    "heard": "Kafka says it has your message. What did it just promise?"
+  },
+  "02": {
+    "text": "Kafka is where programs leave messages for other programs. So that answer ought to mean the message is saved on a disk. It doesn't.",
+    "said": "Kafka is where programs leave messages for other programs. So that answer ought to mean the message is saved on a disk. It doesn't.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 9.19,
+    "words": [
+      {
+        "text": "Kafka",
+        "start": 0.08,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "where",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "programs",
+        "start": 1.2,
+        "end": 1.76
+      },
+      {
+        "text": "leave",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "messages",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "for",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "other",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "programs.",
+        "start": 3.28,
+        "end": 4.24
+      },
+      {
+        "text": "So",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "that",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "answer",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "ought",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "to",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "mean",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "message",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "is",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "saved",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "on",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "a",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "disk.",
+        "start": 7.6,
+        "end": 8.32
+      },
+      {
+        "text": "It",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "doesn't.",
+        "start": 8.56,
+        "end": 9.12
+      }
+    ],
+    "heard": "Kafka is where programs leave messages for other programs. So that answer ought to mean the message is saved on a disk. It doesn't."
+  },
+  "04": {
+    "text": "Let's follow one message in. It goes on the end of a list, and gets the next number. This list is empty, so ours is number zero.",
+    "said": "Let's follow one message in. It goes on the end of a list, and gets the next number. This list is empty, so ours is number zero.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 9.363,
+    "words": [
+      {
+        "text": "Let's",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "follow",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "one",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "message",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "in.",
+        "start": 1.6,
+        "end": 2.16
+      },
+      {
+        "text": "It",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "goes",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "on",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "the",
+        "start": 2.96,
+        "end": 3.04
+      },
+      {
+        "text": "end",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "of",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "a",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "list,",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "and",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "gets",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "the",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "next",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "number.",
+        "start": 4.96,
+        "end": 5.76
+      },
+      {
+        "text": "This",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "list",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "is",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "empty,",
+        "start": 6.64,
+        "end": 7.44
+      },
+      {
+        "text": "so",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "ours",
+        "start": 7.68,
+        "end": 8.16
+      },
+      {
+        "text": "is",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "number",
+        "start": 8.32,
+        "end": 8.72
+      },
+      {
+        "text": "zero.",
+        "start": 8.72,
+        "end": 9.2
+      }
+    ],
+    "heard": "Let's follow one message in. It goes on the end of a list and gets the next number. This list is empty, so ours is number zero."
+  },
+  "05": {
+    "text": "Kafka only ever adds at the end. Once a message has its number, it is never moved or changed. A list like that is called a log.",
+    "said": "Kafka only ever adds at the end. Once a message has its number, it is never moved or changed. A list like that is called a log.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 10.039,
+    "words": [
+      {
+        "text": "Kafka",
+        "start": 0.08,
+        "end": 0.64
+      },
+      {
+        "text": "only",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "ever",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "adds",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "at",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "end.",
+        "start": 2.24,
+        "end": 2.88
+      },
+      {
+        "text": "Once",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "a",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "message",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "has",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "its",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "number,",
+        "start": 4.32,
+        "end": 4.96
+      },
+      {
+        "text": "it",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "is",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "never",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "moved",
+        "start": 5.76,
+        "end": 6.4
+      },
+      {
+        "text": "or",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "changed.",
+        "start": 6.64,
+        "end": 7.68
+      },
+      {
+        "text": "A",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "list",
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "text": "like",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "that",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "is",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "called",
+        "start": 8.88,
+        "end": 9.2
+      },
+      {
+        "text": "a",
+        "start": 9.2,
+        "end": 9.36
+      },
+      {
+        "text": "log.",
+        "start": 9.36,
+        "end": 9.76
+      }
+    ],
+    "heard": "Kafka only ever adds at the end. Once a message has its number, it is never moved or changed. A list like that is called a log."
+  },
+  "06": {
+    "text": "That list is a file. But when a program writes to a file, the computer keeps the new part in memory, and saves it to disk later.",
+    "said": "That list is a file. But when a program writes to a file, the computer keeps the new part in memory, and saves it to disk later.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 8.832,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "list",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "a",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "file.",
+        "start": 1.04,
+        "end": 1.84
+      },
+      {
+        "text": "But",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "when",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "program",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "writes",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "to",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "a",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "file,",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "computer",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "keeps",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "new",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "part",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "in",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "memory,",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "and",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "saves",
+        "start": 7.12,
+        "end": 7.6
+      },
+      {
+        "text": "it",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "to",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "disk",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "later.",
+        "start": 8.32,
+        "end": 8.72
+      }
+    ],
+    "heard": "That list is a file, but when a program writes to a file, the computer keeps the new part in memory and saves it to disk later."
+  },
+  "07": {
+    "text": "Waiting for the disk is slow, so by default Kafka doesn't. In one test it said yes to over fifteen thousand messages, and told the disk to save that list just once.",
+    "said": "Waiting for the disk is slow, so by default Kafka doesn't. In one test it said yes to over fifteen thousand messages, and told the disk to save that list just once.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 12.032,
+    "words": [
+      {
+        "text": "Waiting",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "for",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "the",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "text": "disk",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "is",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "slow,",
+        "start": 1.52,
+        "end": 2.24
+      },
+      {
+        "text": "so",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "by",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "default",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "Kafka",
+        "start": 3.2,
+        "end": 3.84
+      },
+      {
+        "text": "doesn't.",
+        "start": 3.92,
+        "end": 4.72
+      },
+      {
+        "text": "In",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "one",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "test",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "it",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "said",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "yes",
+        "start": 6.16,
+        "end": 6.56
+      },
+      {
+        "text": "to",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "over",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "fifteen",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "text": "thousand",
+        "start": 7.6,
+        "end": 8
+      },
+      {
+        "text": "messages,",
+        "start": 8.08,
+        "end": 8.96
+      },
+      {
+        "text": "and",
+        "start": 8.96,
+        "end": 9.2
+      },
+      {
+        "text": "told",
+        "start": 9.2,
+        "end": 9.52
+      },
+      {
+        "text": "the",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "disk",
+        "start": 9.68,
+        "end": 10.08
+      },
+      {
+        "text": "to",
+        "start": 10.08,
+        "end": 10.24
+      },
+      {
+        "text": "save",
+        "start": 10.24,
+        "end": 10.56
+      },
+      {
+        "text": "that",
+        "start": 10.56,
+        "end": 10.8
+      },
+      {
+        "text": "list",
+        "start": 10.8,
+        "end": 11.12
+      },
+      {
+        "text": "just",
+        "start": 11.2,
+        "end": 11.44
+      },
+      {
+        "text": "once.",
+        "start": 11.44,
+        "end": 11.92
+      }
+    ],
+    "heard": "Waiting for the disc is slow, so by default Kafka doesn't. In one test it said yes to over fifteen thousand messages, and told the disc to save that list just once."
+  },
+  "08": {
+    "text": "If Kafka crashes, nothing is lost, because that memory belongs to the computer. But if the power fails, the newest messages can go with it.",
+    "said": "If Kafka crashes, nothing is lost, because that memory belongs to the computer. But if the power fails, the newest messages can go with it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 10.233,
+    "words": [
+      {
+        "text": "If",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "Kafka",
+        "start": 0.16,
+        "end": 0.88
+      },
+      {
+        "text": "crashes,",
+        "start": 0.88,
+        "end": 1.68
+      },
+      {
+        "text": "nothing",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "is",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "lost,",
+        "start": 2.4,
+        "end": 3.12
+      },
+      {
+        "text": "because",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "that",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "memory",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "belongs",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "text": "to",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "computer.",
+        "start": 5.04,
+        "end": 6
+      },
+      {
+        "text": "But",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "if",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "the",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "power",
+        "start": 6.64,
+        "end": 7.12
+      },
+      {
+        "text": "fails,",
+        "start": 7.12,
+        "end": 7.92
+      },
+      {
+        "text": "the",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "newest",
+        "start": 8.08,
+        "end": 8.64
+      },
+      {
+        "text": "messages",
+        "start": 8.64,
+        "end": 9.28
+      },
+      {
+        "text": "can",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "go",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "with",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "it.",
+        "start": 9.84,
+        "end": 10.16
+      }
+    ],
+    "heard": "If Kafka crashes, nothing is lost, because that memory belongs to the computer. But if the power fails, the newest messages can go with it."
+  }
+}

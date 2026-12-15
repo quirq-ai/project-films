@@ -106,3 +106,4 @@ script before anything is drawn, then checks each film.
 | Film | State | Length | Notes |
 | --- | --- | --- | --- |
 | git | done, checked | 3:30.4 | the pattern for the batch; 21 frames, three chapters (what it buys you, at night); one small repository followed from its first commit to a merge, a push and a reset undone, all from a LOCAL RUN (git 2.39.5, pinned dates, a scratch home), and the conflict labelled EXAMPLE; the 8.46 GB to 328 MB measured on git.git; claims read in the source at v2.56.1; cabinet, name, commits, graph and limits plates |
+| kafka | done, checked | 3:39.6 | 21 frames, three chapters (the reader, at night); one message followed into Kafka's list, across three machines and out to a reader, to show what "I have it" promises: enough machines in memory, not a disk and not a reader; Kafka's numbers are the article's and labelled, the disk timings are our own LOCAL RUN (kafka/lab) |

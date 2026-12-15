@@ -1,0 +1,17 @@
+date: 2026-12-16   machine: Darwin arm64, Apple M4 Max, Python 3.12.7
+== 1. the request, rebuilt from its fields
+captured 139 bytes, rebuilt 139 bytes, identical: True
+the batch inside it: 78 bytes, of which the message is 10
+
+== 2. the checksum (CRC-32C over batch bytes 21 to 77, 57 bytes)
+stored 28eba18f, computed 28eba18f
+after the broker's stamp: 4 bytes differ, stored 28eba18f, computed 28eba18f
+after one letter of the message: stored 28eba18f, computed 03e438fc
+
+== 3. kill the writer without warning
+exit -9, last one it said it had: 5035, in the file afterwards: 5036, lost: 0
+
+== 4. a write, against a write that waits for the disk
+write only                     median      1.2 us each   (5 runs of 20000: 1.0, 1.2, 1.3, 1.2, 1.0)
+write, then wait for the disk  median   5293.4 us each   (5 runs of 1000: 5781.9, 5293.4, 4944.7, 5077.0, 5556.8)
+waiting for the disk took 4505 times as long

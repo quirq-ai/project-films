@@ -218,7 +218,8 @@ with the differences below.
 - **The articles** are in `.src/writings/<slug>/index.html` (`.src/writings` is a link to one
   shared clone: never write in it, never run git in it), and as plain text in
   `../.sources/text/<slug with _ for />.txt`. Read every part of your topic in full, including the
-  tables and the limits, and look at the figures in the HTML. `articles` in `projects.json` lists
+  tables and the limits, and look at the figures in the HTML (the text copies have no figures;
+  they write a superscript as ^{10} and a subscript as _{2}). `articles` in `projects.json` lists
   them. The same pages are public at quirq.xyz/<slug>/.
 - **HUD line** `WRITINGS · <NAME>` (the starter sets it).
 - **Close:** the answer, then the shared last row: `Read more on quirq.xyz` beside
