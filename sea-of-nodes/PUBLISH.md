@@ -1,0 +1,3 @@
+title: The sea of nodes: how a compiler picks the order your code runs in
+description: A four-line function multiplies, then tests, but the computer runs the test first, and sometimes doesn't multiply at all. Who changed the order? This film follows the function through the sea of nodes, the picture some compilers keep instead of a list of steps, and shows how an order is chosen at the end, what that freedom costs, and why Chrome's V8 is going back to boxes while Java still uses it.
+tags: sea of nodes, compilers, how compilers work, v8, javascript engine, jit compiler, intermediate representation, java hotspot

@@ -1,0 +1,148 @@
+=== 0. what ran
+Node v24.21.0, V8 13.6.233.17-node.53, arm64
+Apple M4 Max
+Google Chrome 159.0.8154.59
+
+=== 1. the function, as typed: the multiply is line one, the test is line two
+function f(x, y) {
+  const t = x * y;
+  if (x > 0) {
+    return t + 1;
+  }
+  return 0;
+}
+--- V8's first, slower code keeps that order (the number is each step's place)
+    0  Ldar a1
+    2  Mul a0, [0]
+    5  Star0
+    6  LdaZero
+    7  TestGreaterThan a0, [1]
+   10  JumpIfFalse [8] to 18
+   12  Ldar r0
+   14  AddSmi [1], [2]
+   17  Return
+   18  LdaZero
+   19  Return
+
+=== 2. decimals, V8's default compiler (a sea of nodes, then an order)
+f(3.5, 2.25) = 8.875   f(-1.5, 2.5) = 0
+--- the sea: V8's own graph, before an order is chosen
+32 nodes, 57 lines: 33 for an answer, 19 for order alone, 5 for V8's notes
+floating: 4
+  Float64Mul #17                   needs CheckedTaggedToFloat64 #42, CheckedTaggedToFloat64 #43
+  Float64LessThan #19              needs Float64Constant #46, CheckedTaggedToFloat64 #47
+  Float64Add #36                   needs Float64Mul #17, Float64Constant #45
+  ChangeFloat64ToTagged #49        needs Float64Add #36
+pinned: 7
+  JSStackCheck #9                  needs nothing                                                      must come after Start #0
+  Branch #20                       needs Float64LessThan #19                                          must come after JSStackCheck #9
+  Return #28                       needs Int32Constant #48, ChangeFloat64ToTagged #49                 must come after IfTrue #24, CheckedTaggedToFloat64 #47
+  Return #29                       needs Int32Constant #48, Int64Constant #39                         must come after IfFalse #21, CheckedTaggedToFloat64 #47
+  CheckedTaggedToFloat64 #42       needs Parameter #2                                                 must come after JSStackCheck #9, Checkpoint #15
+  CheckedTaggedToFloat64 #43       needs Parameter #3                                                 must come after JSStackCheck #9, CheckedTaggedToFloat64 #42
+  CheckedTaggedToFloat64 #47       needs Parameter #2                                                 must come after JSStackCheck #9, CheckedTaggedToFloat64 #43
+--- the order V8 then wrote
+  box B3 (from B2, B1): CheckedTaggedToFloat64, CheckedTaggedToFloat64, CheckedTaggedToFloat64, Float64LessThan, Branch
+  box B4 (from B3): IfFalse, Return
+  box B5 (from B3): IfTrue, Float64Mul, Float64Add, ChangeFloat64ToTagged, Return
+--- the machine code
+    ac  fcmp d2, #0.0                <- the test
+    b0  b.gt #+0x30                  <- above zero? jump to the add's side
+    b4  movz x0, #0x0
+   ...  (V8 tidies up and leaves the function)
+    dc  ret
+    e0  fmul d0, d0, d1              <- the multiply
+    e4  fmov d1, #0x70 (1.0000)
+    e8  fadd d0, d0, d1              <- the add
+  the multiply comes AFTER the test
+
+=== 3. whole numbers, the same compiler
+f(3, 2) = 7   f(-1, 2) = 0
+--- the sea
+31 nodes, 61 lines: 33 for an answer, 23 for order alone, 5 for V8's notes
+floating: 2
+  Int64LessThan #19                needs Int64Constant #38, CheckedTaggedToTaggedSigned #44
+  ChangeInt32ToTagged #47          needs CheckedInt32Add #27
+pinned: 9
+  JSStackCheck #9                  needs nothing                                                      must come after Start #0
+  CheckedInt32Mul #17              needs CheckedTaggedSignedToInt32 #41, CheckedTaggedSignedToInt32 #42 must come after JSStackCheck #9, CheckedTaggedSignedToInt32 #42
+  Branch #20                       needs Int64LessThan #19                                            must come after JSStackCheck #9
+  CheckedInt32Add #27              needs CheckedInt32Mul #17, Int32Constant #45                       must come after IfTrue #24, CheckedTaggedToTaggedSigned #44
+  Return #28                       needs Int32Constant #46, ChangeInt32ToTagged #47                   must come after IfTrue #24, CheckedInt32Add #27
+  Return #29                       needs Int32Constant #46, Int64Constant #38                         must come after IfFalse #21, CheckedTaggedToTaggedSigned #44
+  CheckedTaggedSignedToInt32 #41   needs Parameter #2                                                 must come after JSStackCheck #9, Checkpoint #15
+  CheckedTaggedSignedToInt32 #42   needs Parameter #3                                                 must come after JSStackCheck #9, CheckedTaggedSignedToInt32 #41
+  CheckedTaggedToTaggedSigned #44  needs Parameter #2                                                 must come after JSStackCheck #9, CheckedInt32Mul #17
+--- the order V8 then wrote
+  box B3 (from B2, B1): CheckedTaggedSignedToInt32, CheckedTaggedSignedToInt32, CheckedInt32Mul, CheckedTaggedToTaggedSigned, Int64LessThan, Branch
+  box B4 (from B3): IfFalse, Return
+  box B5 (from B3): IfTrue, CheckedInt32Add, ChangeInt32ToTagged, Return
+--- the machine code
+    40  smull x3, w3, w5             <- the multiply
+    44  cmp x3, w3, sxtw
+    48  b.ne #+0xb0
+    4c  cmp x2, #0x0 (0)             <- the test
+    50  b.gt #+0x30                  <- above zero? jump to the add's side
+    54  movz x0, #0x0
+   ...  (V8 tidies up and leaves the function)
+    7c  ret
+    80  adds w3, w3, #0x1 (1)        <- the add
+  the multiply comes BEFORE the test
+--- an answer that does not fit in 32 bits: V8 gives this code up and goes on in the slower one
+  bailout, reason: overflow; going on from place 2 in the list above
+f(50000, 50000) = 2,500,000,001
+
+=== 4. V8's new compiler (--turbolev): boxes from end to end
+--- decimals
+f(3.5, 2.25) = 8.875   f(-1.5, 2.5) = 0
+    6c  fmul d1, d0, d1              <- the multiply
+    70  fcmp d0, #0.0                <- the test
+    74  b.gt #+0x30                  <- above zero? jump to the add's side
+    78  movz x0, #0x0
+   ...  (V8 tidies up and leaves the function)
+    a0  ret
+    a4  fmov d0, #0x70 (1.0000)
+    a8  fadd d0, d1, d0              <- the add
+  the multiply comes BEFORE the test
+--- whole numbers
+f(3, 2) = 7   f(-1, 2) = 0
+    3c  smull x6, w3, w5             <- the multiply
+    40  cmp x6, w6, sxtw
+    44  cset x7, ne
+    48  tst w7, w7
+    4c  b.ne #+0xbc
+    50  cbnz w6, #+0x10
+    54  orr w5, w3, w5
+    58  cmp w5, #0x0 (0)
+    5c  b.lt #+0xb0
+    60  cmp w3, #0x0 (0)             <- the test
+    64  b.gt #+0x30                  <- above zero? jump to the add's side
+    68  movz x0, #0x0
+   ...  (V8 tidies up and leaves the function)
+    90  ret
+    94  adds w3, w6, #0x1 (1)        <- the add
+  the multiply comes BEFORE the test
+
+=== 5. as late as it can go, but not into a loop: here only the add inside the loop wants the multiply
+--- (--no-turbo-loop-peeling, so V8 does not write the loop's first round out separately)
+f(3.5, 2.25, 9) = 71.375
+  Float64Mul in box B3: outside the loop, which is boxes B4 to B8
+  Float64Add in box B5: inside the loop, which is boxes B4 to B8
+
+=== 6. the same function in Chrome: which box holds the multiply
+decimals, default: f(3.5, 2.25) = 8.875   f(-1.5, 2.5) = 0
+    a sea of nodes, then boxes; the test is in box 0, the multiply in box 2: AFTER the test
+decimals, --turbolev: f(3.5, 2.25) = 8.875   f(-1.5, 2.5) = 0
+    boxes from the start; the test is in box 1, the multiply in box 1: BEFORE the test
+whole, default: f(3, 2) = 7   f(-1, 2) = 0
+    a sea of nodes, then boxes; the test is in box 0, the multiply in box 0: BEFORE the test
+whole, --turbolev: f(3, 2) = 7   f(-1, 2) = 0
+    boxes from the start; the test is in box 1, the multiply in box 1: BEFORE the test
+
+=== 7. a real program: Prettier formatting the GSAP library
+prettier 3.9.9 formatted 28 files of gsap 3.14.2, 822,902 characters
+functions V8 finished: 124
+steps in the last sea before an order is chosen: 14,488; pinned: 10,772 (74.4%); floating: 3,716
+why pinned: read or write memory 4,360 (30.1%), test or return 2,693 (18.6%), can fail 2,604 (18.0%), call 991 (6.8%), V8's own stack check 124 (0.9%)
+pinned, most common:   Branch 2,254, LoadField 2,159, StoreField 1,191, Call 991, CheckMaps 702, CheckedTaggedToTaggedPointer 576, Deoptimize 396, Return 314
+floating, most common: Word64Equal 1,111, Word32Equal 498, ChangeTaggedSignedToInt32 397, ChangeUint32ToUint64 259, Int32Add 206, TruncateTaggedToBit 128, LoadStackCheckOffset 124, ChangeTaggedToBit 116

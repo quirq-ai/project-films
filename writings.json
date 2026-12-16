@@ -19,7 +19,7 @@
     {"id": "blink", "name": "Blink", "essays": ["chromium/blink"]},
     {"id": "chromium-deps", "name": "Building Chromium", "essays": ["chromium/deps-and-goma"]},
     {"id": "chromium-ci", "name": "Shipping Chrome", "essays": ["chromium/ci-cd-and-releases"]},
-    {"id": "sea-of-nodes", "name": "The Sea of Nodes", "essays": ["chromium"]},
+    {"id": "sea-of-nodes", "name": "The Sea of Nodes", "essays": ["chromium"], "finished": true},
     {"id": "git-worktrees", "name": "Git worktrees", "essays": ["git-worktrees"]},
     {"id": "bash-parsing", "name": "Parsing bash", "essays": ["bash-parsing"]},
     {"id": "nextjs-routing", "name": "Next.js routing", "essays": ["nextjs-routing"]},
