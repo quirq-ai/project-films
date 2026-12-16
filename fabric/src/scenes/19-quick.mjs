@@ -65,7 +65,7 @@ ${ROWS.map(([t, s], i) => `<div class="row" id="s19-r${i}" style="top:${306 + i 
     k.group(svg, "seams", start - 0.4, { dur: 0.2 });
     [0, 12.9, 20.3, 28.2].forEach((s, i) => k.rise($(`#s19-r${i}`), start + s / 8 - (i ? 0.05 : 0.1), { y: 12, dur: 0.4 }));
     k.rise($("#s19-big"), w("thirty-one") - 0.1, { y: 26, dur: 0.55 });
-    k.fade($("#s19-src"), w("thirty-one") + 0.2, 0.4);
+    k.fade($("#s19-src"), w("test") + 0.5, 0.4);
   },
   sfx(ctx) {
     const end = ctx.word("seconds") + 0.3;

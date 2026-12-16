@@ -42,7 +42,7 @@ export default {
     // the rule, and a line for each to sign
     k.group(svg, "lg lr li", w("settle") - 0.1, { dur: 0.55, spread: 0.2 });
     k.rise($("#s03-kick"), w("rule") - 0.15, { y: 10, dur: 0.45 });
-    k.rise($("#s03-alt"), w("sign") - 0.1, { y: 12, dur: 0.5 });
+    k.rise($("#s03-alt"), w("two") + 0.45, { y: 12, dur: 0.5 });
     k.rise($("#s03-a"), w("two") - 0.15, { y: 34, dur: 0.6 });
     k.rise($("#s03-b"), w("must") - 0.12, { y: 34, dur: 0.6 });
     k.group(svg, "sg", w("two") - 0.05, { dur: 0.7, ease: "power1.inOut" });

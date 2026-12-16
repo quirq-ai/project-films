@@ -61,7 +61,7 @@ const MEMBERS = (n) => ["COMPANIES", n];
 export const FRAMES = [
   { id: "01", name: "Three companies, one record", ch: 0, plate: "quay", fig: 1, pencil: false, counter: MEMBERS(3), lead: 0.6 },
   { id: "02", name: "A copy for each", ch: 0, plate: "quay", fig: 2, pencil: false, counter: MEMBERS(3) },
-  { id: "03", name: "Two of three must sign", ch: 0, plate: "copies", fig: 3, pencil: false, counter: MEMBERS(3), hold: 0.5 },
+  { id: "03", name: "Two of three must sign", ch: 0, plate: "copies", fig: 3, pencil: false, counter: MEMBERS(3), hold: 1.8 },
   { id: "04", name: "Signed", ch: 1, card: true },
   { id: "05", name: "A sale starts as a question", ch: 1, plate: "quay", fig: 4, pencil: false, counter: SIGNED(0), lead: 0.6 },
   { id: "06", name: "Two check it, two sign", ch: 1, plate: "desk", fig: 5, pencil: false, counter: SIGNED(2) },

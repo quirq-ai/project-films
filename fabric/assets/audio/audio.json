@@ -1,10 +1,10 @@
 {
   "bed": {
     "file": "assets/audio/music/bed.mp3",
-    "duration": 223.04,
+    "duration": 224.341,
     "lufs": -20,
     "true_peak_dbfs": -3.3,
-    "lra": 9.8,
+    "lra": 10,
     "fade_in": 1.5,
     "fade_out": 3,
     "source": {
@@ -19,104 +19,104 @@
         "from": "open",
         "fit": "loop",
         "start": 0,
-        "end": 31.436
+        "end": 32.736
       },
       {
         "name": "Turn into I (swell)",
         "from": "rise",
         "fit": "stretch 0.854x",
-        "start": 31.436,
-        "end": 35.836
+        "start": 32.736,
+        "end": 37.136
       },
       {
         "name": "I, two sales and a verdict",
         "from": "pulse",
         "fit": "loop",
-        "start": 35.836,
-        "end": 88.198
+        "start": 37.136,
+        "end": 89.498
       },
       {
         "name": "Turn into the night",
         "from": "dusk",
         "fit": "stretch 0.854x",
-        "start": 88.198,
-        "end": 92.598
+        "start": 89.498,
+        "end": 93.898
       },
       {
         "name": "II, everyone sees",
         "from": "night",
         "fit": "stretch 0.881x",
-        "start": 92.598,
-        "end": 114.557
+        "start": 93.898,
+        "end": 115.857
       },
       {
         "name": "II, the guess",
         "from": "shelter",
         "fit": "loop",
-        "start": 114.557,
-        "end": 129.749
+        "start": 115.857,
+        "end": 131.049
       },
       {
         "name": "II, salt",
         "from": "night",
         "fit": "crop",
-        "start": 129.749,
-        "end": 140.297
+        "start": 131.049,
+        "end": 141.597
       },
       {
         "name": "Turn into III (day)",
         "from": "lift",
         "fit": "stretch 0.854x",
-        "start": 140.297,
-        "end": 144.697
+        "start": 141.597,
+        "end": 145.997
       },
       {
         "name": "III, the rule and the cheat",
         "from": "pluck",
         "fit": "loop",
-        "start": 144.697,
-        "end": 190.531
+        "start": 145.997,
+        "end": 191.831
       },
       {
         "name": "III, the hard part",
         "from": "shelter",
         "fit": "stretch 1.069x",
-        "start": 190.531,
-        "end": 199.888
+        "start": 191.831,
+        "end": 201.188
       },
       {
         "name": "Build to the close",
         "from": "predawn",
         "fit": "stretch 1.048x",
-        "start": 199.888,
-        "end": 209.988
+        "start": 201.188,
+        "end": 211.288
       },
       {
         "name": "Close: resolve",
         "from": "dawn+resolve",
         "fit": "stretch 0.971x",
-        "start": 209.988,
-        "end": 223.04
+        "start": 211.288,
+        "end": 224.34
       }
     ],
     "turns": [
       {
-        "at": 32.636,
+        "at": 33.936,
         "frame": "04",
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 89.398,
+        "at": 90.698,
         "frame": "10",
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 141.497,
+        "at": 142.797,
         "frame": "15",
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 209.088,
+        "at": 210.388,
         "frame": "21",
         "swell": "the close, then the resolve"
       }
