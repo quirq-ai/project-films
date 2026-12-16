@@ -1,0 +1,44 @@
+== 1. cp given the dollar sign itself: single quotes stop bash from filling it in
+$ file="my notes.txt"
+$ cp '$file' copy.txt
+cp: $file: No such file or directory
+$ ls
+my notes.txt
+
+== 2. The line in a file, checked without running it, then run with two names
+line.sh holds:
+cp $file "$(date "+%d %b") $file" && echo saved
+$ bash -n line.sh
+$ echo $?
+0
+$ ls
+line.sh		my notes.txt	notes.txt
+$ file=notes.txt bash line.sh
+saved
+$ file="my notes.txt" bash line.sh
+cp: 16 Dec my notes.txt is not a directory
+
+== 3. Name 6,196 of the 10,000, as a value, in the film's line and in the mended one
+in the list, with line ends inside some names: 7765:my; boom
+name 6196 of 10000: [my; boom]; typed into the line, its hidden command ran
+$ boom() { echo "the hidden command ran"; }
+$ file="my; boom"
+$ set -x
+$ cp $file "$(date "+%d %b") $file" && echo saved
+++ date '+%d %b'
++ cp 'my;' boom '16 Dec my; boom'
+cp: 16 Dec my; boom is not a directory
+$ cp "$file" "$(date "+%d %b") $file" && echo saved
+++ date '+%d %b'
++ cp 'my; boom' '16 Dec my; boom'
++ echo saved
+saved
+$ set +x
++ set +x
+$ ls
+16 Dec my; boom	my; boom
+$ cp my; boom "$(date "+%d %b") my; boom" && echo saved
+usage: cp [-R [-H | -L | -P]] [-fi | -n] [-aclpSsvXx] source_file target_file
+       cp [-R [-H | -L | -P]] [-fi | -n] [-aclpSsvXx] source_file ... target_directory
+the hidden command ran
+saved

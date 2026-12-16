@@ -1,0 +1,2557 @@
+{
+  "10": {
+    "text": "Dollar file becomes my notes. But this one is bare, with no quotes around it, so bash cuts the value at its space. One word is now two.",
+    "said": "Dollar file becomes my notes. But this one is bare, with no quotes around it, so bash cuts the value at its space. One word is now two.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 10.046,
+    "words": [
+      {
+        "text": "Dollar",
+        "start": 0.08,
+        "end": 0.24
+      },
+      {
+        "text": "file",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "becomes",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "my",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "notes.",
+        "start": 1.6,
+        "end": 2.32
+      },
+      {
+        "text": "But",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "this",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "one",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "is",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "bare,",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "with",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "no",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "quotes",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "around",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "it,",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "so",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "bash",
+        "start": 5.44,
+        "end": 6.08
+      },
+      {
+        "text": "cuts",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "the",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "value",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "at",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "its",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "space.",
+        "start": 7.36,
+        "end": 8.08
+      },
+      {
+        "text": "One",
+        "start": 8.32,
+        "end": 8.64
+      },
+      {
+        "text": "word",
+        "start": 8.64,
+        "end": 8.96
+      },
+      {
+        "text": "is",
+        "start": 8.96,
+        "end": 9.2
+      },
+      {
+        "text": "now",
+        "start": 9.2,
+        "end": 9.44
+      },
+      {
+        "text": "two.",
+        "start": 9.44,
+        "end": 9.76
+      }
+    ],
+    "heard": "dollar file becomes my notes. But this one is bare, with no quotes around it, so Bash cuts the value at its space. One word is now two."
+  },
+  "11": {
+    "text": "The next word is in quotes. Bash runs the command in the brackets now, before the copy has even started, and puts its answer there: today's date.",
+    "said": "The next word is in quotes. Bash runs the command in the brackets now, before the copy has even started, and puts its answer there: today's date.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 10.155,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "next",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "word",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "in",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "quotes.",
+        "start": 1.12,
+        "end": 2.16
+      },
+      {
+        "text": "Bash",
+        "start": 2.16,
+        "end": 2.96
+      },
+      {
+        "text": "runs",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "command",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "in",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "the",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "brackets",
+        "start": 4.08,
+        "end": 4.72
+      },
+      {
+        "text": "now,",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "before",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "the",
+        "start": 5.52,
+        "end": 5.6
+      },
+      {
+        "text": "copy",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "has",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "even",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "started,",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "and",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "puts",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "its",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "answer",
+        "start": 7.84,
+        "end": 8.4
+      },
+      {
+        "text": "there:",
+        "start": 8.4,
+        "end": 8.96
+      },
+      {
+        "text": "today's",
+        "start": 8.96,
+        "end": 9.52
+      },
+      {
+        "text": "date.",
+        "start": 9.52,
+        "end": 10
+      }
+    ],
+    "heard": "The next word is in quotes. Bash runs the command in the brackets now, before the copy has even started and puts its answer there. Today's date."
+  },
+  "12": {
+    "text": "Then dollar file again, with the same value. But these quotes protect it: no cutting. It all stays one word, spaces included.",
+    "said": "Then dollar file again, with the same value. But these quotes protect it: no cutting. It all stays one word, spaces included.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 9.256,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "dollar",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "file",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "again,",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "with",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "the",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "same",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "value.",
+        "start": 2.24,
+        "end": 3.12
+      },
+      {
+        "text": "But",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "these",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "quotes",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "protect",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "it:",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "no",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "cutting.",
+        "start": 5.36,
+        "end": 6.08
+      },
+      {
+        "text": "It",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "all",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "stays",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "one",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "word,",
+        "start": 7.44,
+        "end": 7.92
+      },
+      {
+        "text": "spaces",
+        "start": 7.92,
+        "end": 8.56
+      },
+      {
+        "text": "included.",
+        "start": 8.56,
+        "end": 9.04
+      }
+    ],
+    "heard": "Then dollar file again with the same value. But these quotes protect it, no cutting. It all stays one word, spaces included."
+  },
+  "13": {
+    "text": "So cp starts with three names instead of two. Given three, it wants the last one to be a folder, to put the others in. It isn't one. That's your error.",
+    "said": "So C P starts with three names instead of two. Given three, it wants the last one to be a folder, to put the others in. It isn't one. That's your error.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 11.157,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "cp",
+        "start": 0.32,
+        "end": 1.04
+      },
+      {
+        "text": "starts",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "with",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "three",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "names",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "instead",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "of",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "two.",
+        "start": 2.96,
+        "end": 3.68
+      },
+      {
+        "text": "Given",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "three,",
+        "start": 4.16,
+        "end": 4.8
+      },
+      {
+        "text": "it",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "wants",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "last",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "one",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "to",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "be",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "a",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "folder,",
+        "start": 6.56,
+        "end": 7.12
+      },
+      {
+        "text": "to",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "put",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "the",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "others",
+        "start": 7.68,
+        "end": 8.16
+      },
+      {
+        "text": "in.",
+        "start": 8.16,
+        "end": 8.8
+      },
+      {
+        "text": "It",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "isn't",
+        "start": 8.96,
+        "end": 9.44
+      },
+      {
+        "text": "one.",
+        "start": 9.44,
+        "end": 9.84
+      },
+      {
+        "text": "That's",
+        "start": 10,
+        "end": 10.32
+      },
+      {
+        "text": "your",
+        "start": 10.32,
+        "end": 10.56
+      },
+      {
+        "text": "error.",
+        "start": 10.56,
+        "end": 11.04
+      }
+    ],
+    "heard": "So CP starts with three names instead of two. Given three, it wants the last one to be a folder to put the others in. It isn't one, that's your error."
+  },
+  "15": {
+    "text": "If a value can add a word, could it add a command? We hid one in each of ten thousand file names. Typed into the line, about half of them ran. As a value, not one did.",
+    "said": "If a value can add a word, could it add a command? We hid one in each of ten thousand file names. Typed into the line, about half of them ran. As a value, not one did.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 12.523,
+    "words": [
+      {
+        "text": "If",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "value",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "can",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "add",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "word,",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "could",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "it",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "add",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.4
+      },
+      {
+        "text": "command?",
+        "start": 2.4,
+        "end": 3.2
+      },
+      {
+        "text": "We",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "hid",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "one",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "in",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "each",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "of",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "ten",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "thousand",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "file",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "names.",
+        "start": 6.08,
+        "end": 7.04
+      },
+      {
+        "text": "Typed",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "text": "into",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "the",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "line,",
+        "start": 7.92,
+        "end": 8.4
+      },
+      {
+        "text": "about",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "half",
+        "start": 8.72,
+        "end": 9.04
+      },
+      {
+        "text": "of",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "them",
+        "start": 9.2,
+        "end": 9.52
+      },
+      {
+        "text": "ran.",
+        "start": 9.52,
+        "end": 10.4
+      },
+      {
+        "text": "As",
+        "start": 10.4,
+        "end": 10.64
+      },
+      {
+        "text": "a",
+        "start": 10.64,
+        "end": 10.8
+      },
+      {
+        "text": "value,",
+        "start": 10.8,
+        "end": 11.44
+      },
+      {
+        "text": "not",
+        "start": 11.44,
+        "end": 11.68
+      },
+      {
+        "text": "one",
+        "start": 11.68,
+        "end": 11.92
+      },
+      {
+        "text": "did.",
+        "start": 11.92,
+        "end": 12.24
+      }
+    ],
+    "heard": "If a value can add a word, could it add a command? We hid one in each of ten thousand file names. Typed into the line, about half of them ran. As a value, not one did."
+  },
+  "16": {
+    "text": "None could, because the shape was settled before bash looked at any value. By then, even a semicolon, which starts a new command, is just another character.",
+    "said": "None could, because the shape was settled before bash looked at any value. By then, even a semicolon, which starts a new command, is just another character.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 10.899,
+    "words": [
+      {
+        "text": "None",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "could,",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "because",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "shape",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "was",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "settled",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "before",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "bash",
+        "start": 2.72,
+        "end": 3.36
+      },
+      {
+        "text": "looked",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "at",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "any",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "value.",
+        "start": 4,
+        "end": 4.88
+      },
+      {
+        "text": "By",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "then,",
+        "start": 5.2,
+        "end": 5.84
+      },
+      {
+        "text": "even",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "a",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "semicolon,",
+        "start": 6.32,
+        "end": 7.52
+      },
+      {
+        "text": "which",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "starts",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "a",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "new",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "command,",
+        "start": 8.48,
+        "end": 9.28
+      },
+      {
+        "text": "is",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "just",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "another",
+        "start": 9.76,
+        "end": 10.16
+      },
+      {
+        "text": "character.",
+        "start": 10.16,
+        "end": 10.8
+      }
+    ],
+    "heard": "None could, because the shape was settled before Bash looked at any value. By then, even a semicolon, which starts a new command, is just another character."
+  },
+  "17": {
+    "text": "But that order has a price. Ask bash to check the line without running it, and it has no complaints: the shape is fine. It even works, until a name comes along with a space in it.",
+    "said": "But that order has a price. Ask bash to check the line without running it, and it has no complaints: the shape is fine. It even works, until a name comes along with a space in it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 12.353,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "that",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "order",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "has",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "price.",
+        "start": 1.2,
+        "end": 2.08
+      },
+      {
+        "text": "Ask",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "bash",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "to",
+        "start": 3.2,
+        "end": 3.28
+      },
+      {
+        "text": "check",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "the",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "line",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "without",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "running",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "it,",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "and",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "it",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "has",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "no",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "complaints:",
+        "start": 5.92,
+        "end": 6.96
+      },
+      {
+        "text": "the",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "shape",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "is",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "fine.",
+        "start": 7.92,
+        "end": 8.72
+      },
+      {
+        "text": "It",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "even",
+        "start": 8.96,
+        "end": 9.28
+      },
+      {
+        "text": "works,",
+        "start": 9.28,
+        "end": 9.6
+      },
+      {
+        "text": "until",
+        "start": 9.6,
+        "end": 10
+      },
+      {
+        "text": "a",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "text": "name",
+        "start": 10.16,
+        "end": 10.48
+      },
+      {
+        "text": "comes",
+        "start": 10.48,
+        "end": 10.8
+      },
+      {
+        "text": "along",
+        "start": 10.8,
+        "end": 11.12
+      },
+      {
+        "text": "with",
+        "start": 11.12,
+        "end": 11.28
+      },
+      {
+        "text": "a",
+        "start": 11.28,
+        "end": 11.44
+      },
+      {
+        "text": "space",
+        "start": 11.44,
+        "end": 11.84
+      },
+      {
+        "text": "in",
+        "start": 11.84,
+        "end": 11.92
+      },
+      {
+        "text": "it.",
+        "start": 11.92,
+        "end": 12.24
+      }
+    ],
+    "heard": "But that order has a price. Ask Bash to check the line without running it, and it has no complaints. The shape is fine. It even works until a name comes along with a space in it."
+  },
+  "18": {
+    "text": "So bash can't warn you. But two more quote marks are enough. The second reading keeps the name whole, cp gets two names, and the copy is saved.",
+    "said": "So bash can't warn you. But two more quote marks are enough. The second reading keeps the name whole, C P gets two names, and the copy is saved.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 10.197,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "bash",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "can't",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "warn",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "you.",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "But",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "two",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "more",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "quote",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "marks",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "are",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "enough.",
+        "start": 3.68,
+        "end": 4.4
+      },
+      {
+        "text": "The",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "second",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "reading",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "keeps",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "the",
+        "start": 5.76,
+        "end": 5.84
+      },
+      {
+        "text": "name",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "whole,",
+        "start": 6.16,
+        "end": 6.8
+      },
+      {
+        "text": "cp",
+        "start": 6.8,
+        "end": 7.52
+      },
+      {
+        "text": "gets",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "two",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "names,",
+        "start": 8,
+        "end": 8.56
+      },
+      {
+        "text": "and",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "the",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "copy",
+        "start": 8.88,
+        "end": 9.28
+      },
+      {
+        "text": "is",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "saved.",
+        "start": 9.52,
+        "end": 10.08
+      }
+    ],
+    "heard": "So Bash can't warn you, but two more quote marks are enough. The second reading keeps the name whole, CP gets two names, and the copy is saved."
+  },
+  "19": {
+    "text": "So what does your shell see when you press Enter? Your line, twice. Once for its shape, and again, word by word, just before it runs.",
+    "said": "So what does your shell see when you press Enter? Your line, twice. Once for its shape, and again, word by word, just before it runs.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/19.mp3",
+    "duration": 9.204,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "what",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "does",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "your",
+        "start": 0.56,
+        "end": 0.64
+      },
+      {
+        "text": "shell",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "see",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "when",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "you",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "press",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "Enter?",
+        "start": 1.92,
+        "end": 2.64
+      },
+      {
+        "text": "Your",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "line,",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "twice.",
+        "start": 3.68,
+        "end": 4.72
+      },
+      {
+        "text": "Once",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "for",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "its",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "shape,",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "and",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "again,",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "word",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "by",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "word,",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "just",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "before",
+        "start": 7.92,
+        "end": 8.32
+      },
+      {
+        "text": "it",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "runs.",
+        "start": 8.48,
+        "end": 8.96
+      }
+    ],
+    "heard": "So what does your shell see when you press enter? Your line twice. Once for its shape and again word by word just before it runs."
+  },
+  "01": {
+    "text": "This line should make a dated copy of a file called my notes. You press Enter, and it fails: not a directory. But nobody mentioned a folder. So what did your shell see?",
+    "said": "This line should make a dated copy of a file called my notes. You press Enter, and it fails: not a directory. But nobody mentioned a folder. So what did your shell see?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 12.053,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "line",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "should",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "make",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "a",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "dated",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "copy",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "of",
+        "start": 2,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "file",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "called",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "my",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "notes.",
+        "start": 3.2,
+        "end": 4.08
+      },
+      {
+        "text": "You",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "press",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "Enter,",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "and",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "it",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "fails:",
+        "start": 5.76,
+        "end": 6.64
+      },
+      {
+        "text": "not",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "a",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "directory.",
+        "start": 7.04,
+        "end": 8.16
+      },
+      {
+        "text": "But",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "nobody",
+        "start": 8.48,
+        "end": 8.96
+      },
+      {
+        "text": "mentioned",
+        "start": 8.96,
+        "end": 9.44
+      },
+      {
+        "text": "a",
+        "start": 9.44,
+        "end": 9.6
+      },
+      {
+        "text": "folder.",
+        "start": 9.6,
+        "end": 10.32
+      },
+      {
+        "text": "So",
+        "start": 10.32,
+        "end": 10.56
+      },
+      {
+        "text": "what",
+        "start": 10.56,
+        "end": 10.8
+      },
+      {
+        "text": "did",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "text": "your",
+        "start": 10.96,
+        "end": 11.12
+      },
+      {
+        "text": "shell",
+        "start": 11.12,
+        "end": 11.6
+      },
+      {
+        "text": "see?",
+        "start": 11.6,
+        "end": 11.92
+      }
+    ],
+    "heard": "This line should make a dated copy of a file called My Notes. You press enter and it fails, not a directory. But nobody mentioned a folder. So what did your shell see?"
+  },
+  "02": {
+    "text": "The shell is the program that reads what you type. This one is bash, and it reads your line twice, looking for something different each time.",
+    "said": "The shell is the program that reads what you type. This one is bash, and it reads your line twice, looking for something different each time.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 9.438,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "shell",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "program",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "that",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "reads",
+        "start": 1.76,
+        "end": 2.24
+      },
+      {
+        "text": "what",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "you",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "type.",
+        "start": 2.72,
+        "end": 3.52
+      },
+      {
+        "text": "This",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "one",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "is",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "bash,",
+        "start": 4.32,
+        "end": 5.12
+      },
+      {
+        "text": "and",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "it",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "reads",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "your",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "line",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "twice,",
+        "start": 6.48,
+        "end": 7.2
+      },
+      {
+        "text": "looking",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "for",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "something",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "different",
+        "start": 8.16,
+        "end": 8.56
+      },
+      {
+        "text": "each",
+        "start": 8.56,
+        "end": 8.96
+      },
+      {
+        "text": "time.",
+        "start": 8.96,
+        "end": 9.36
+      }
+    ],
+    "heard": "The shell is the program that reads what you type. This one is bash, and it reads your line twice, looking for something different each time."
+  },
+  "04": {
+    "text": "First, the shape. Bash goes letter by letter, and a space ends a word. That's cp. That's dollar file. It stands for my notes, but bash doesn't look that up yet.",
+    "said": "First, the shape. Bash goes letter by letter, and a space ends a word. That's C P. That's dollar file. It stands for my notes, but bash doesn't look that up yet.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 11.499,
+    "words": [
+      {
+        "text": "First,",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "shape.",
+        "start": 0.8,
+        "end": 1.44
+      },
+      {
+        "text": "Bash",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "goes",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "letter",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "by",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "letter,",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "and",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "a",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "space",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "ends",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "a",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "word.",
+        "start": 4.56,
+        "end": 5.28
+      },
+      {
+        "text": "That's",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "cp.",
+        "start": 5.76,
+        "end": 6.64
+      },
+      {
+        "text": "That's",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "dollar",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "file.",
+        "start": 7.52,
+        "end": 8.24
+      },
+      {
+        "text": "It",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "stands",
+        "start": 8.48,
+        "end": 8.8
+      },
+      {
+        "text": "for",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "my",
+        "start": 8.96,
+        "end": 9.2
+      },
+      {
+        "text": "notes,",
+        "start": 9.2,
+        "end": 9.52
+      },
+      {
+        "text": "but",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "bash",
+        "start": 9.68,
+        "end": 10.32
+      },
+      {
+        "text": "doesn't",
+        "start": 10.32,
+        "end": 10.56
+      },
+      {
+        "text": "look",
+        "start": 10.56,
+        "end": 10.72
+      },
+      {
+        "text": "that",
+        "start": 10.72,
+        "end": 10.88
+      },
+      {
+        "text": "up",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "yet.",
+        "start": 11.04,
+        "end": 11.44
+      }
+    ],
+    "heard": "First the shape. Bash goes letter by letter and a space ends a word. That's CP, that's dollar file. It stands for my notes, but Bash doesn't look that up yet."
+  },
+  "05": {
+    "text": "Then it meets a quote mark, and the rule changes. From here to the closing quote, a space is just another character.",
+    "said": "Then it meets a quote mark, and the rule changes. From here to the closing quote, a space is just another character.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 7.802,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "it",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "meets",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "a",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "quote",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "mark,",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "and",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "rule",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "changes.",
+        "start": 2.72,
+        "end": 3.68
+      },
+      {
+        "text": "From",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "here",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "to",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "the",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "closing",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "quote,",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "a",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "space",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "is",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "just",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "another",
+        "start": 6.64,
+        "end": 7.04
+      },
+      {
+        "text": "character.",
+        "start": 7.04,
+        "end": 7.6
+      }
+    ],
+    "heard": "Then it meets a quote mark, and the rule changes. From here to the closing quote, a space is just another character."
+  },
+  "06": {
+    "text": "But the next quote mark isn't the closing one. It belongs to a command inside the brackets. So bash steps inside, works out the shape of that one, and steps back out. Three spaces, and it's all one word.",
+    "said": "But the next quote mark isn't the closing one. It belongs to a command inside the brackets. So bash steps inside, works out the shape of that one, and steps back out. Three spaces, and it's all one word.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 14.672,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "the",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "next",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "quote",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "mark",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "isn't",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "the",
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "text": "closing",
+        "start": 1.68,
+        "end": 2.32
+      },
+      {
+        "text": "one.",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "It",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "belongs",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "to",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "command",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "text": "inside",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "brackets.",
+        "start": 5.04,
+        "end": 6.08
+      },
+      {
+        "text": "So",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "bash",
+        "start": 6.4,
+        "end": 7.12
+      },
+      {
+        "text": "steps",
+        "start": 7.12,
+        "end": 7.6
+      },
+      {
+        "text": "inside,",
+        "start": 7.6,
+        "end": 8.4
+      },
+      {
+        "text": "works",
+        "start": 8.4,
+        "end": 8.8
+      },
+      {
+        "text": "out",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "the",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "shape",
+        "start": 9.12,
+        "end": 9.36
+      },
+      {
+        "text": "of",
+        "start": 9.36,
+        "end": 9.52
+      },
+      {
+        "text": "that",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "one,",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "and",
+        "start": 10,
+        "end": 10.24
+      },
+      {
+        "text": "steps",
+        "start": 10.24,
+        "end": 10.72
+      },
+      {
+        "text": "back",
+        "start": 10.72,
+        "end": 11.04
+      },
+      {
+        "text": "out.",
+        "start": 11.04,
+        "end": 11.84
+      },
+      {
+        "text": "Three",
+        "start": 11.84,
+        "end": 12.4
+      },
+      {
+        "text": "spaces,",
+        "start": 12.4,
+        "end": 13.12
+      },
+      {
+        "text": "and",
+        "start": 13.12,
+        "end": 13.28
+      },
+      {
+        "text": "it's",
+        "start": 13.28,
+        "end": 13.52
+      },
+      {
+        "text": "all",
+        "start": 13.52,
+        "end": 13.76
+      },
+      {
+        "text": "one",
+        "start": 13.76,
+        "end": 14.08
+      },
+      {
+        "text": "word.",
+        "start": 14.08,
+        "end": 14.48
+      }
+    ],
+    "heard": "But the next quote mark isn't the closing one. It belongs to a command inside the brackets. So Bash steps inside, works out the shape of that one, and steps back out. Three spaces, and it's all one word."
+  },
+  "07": {
+    "text": "Two ampersands, two more words, and it has the shape: two commands, the second only if the first one works. Nothing has run yet. And where you see my notes, bash still sees five characters: dollar file.",
+    "said": "Two ampersands, two more words, and it has the shape: two commands, the second only if the first one works. Nothing has run yet. And where you see my notes, bash still sees five characters: dollar file.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 14.585,
+    "words": [
+      {
+        "text": "Two",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "ampersands,",
+        "start": 0.24,
+        "end": 1.36
+      },
+      {
+        "text": "two",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "more",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "words,",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "and",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "it",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "has",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "the",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "shape:",
+        "start": 3.12,
+        "end": 3.84
+      },
+      {
+        "text": "two",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "commands,",
+        "start": 4.16,
+        "end": 4.96
+      },
+      {
+        "text": "the",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "second",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "only",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "if",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "the",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "first",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "one",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "works.",
+        "start": 6.96,
+        "end": 7.76
+      },
+      {
+        "text": "Nothing",
+        "start": 7.76,
+        "end": 8.32
+      },
+      {
+        "text": "has",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "run",
+        "start": 8.56,
+        "end": 8.88
+      },
+      {
+        "text": "yet.",
+        "start": 8.88,
+        "end": 9.44
+      },
+      {
+        "text": "And",
+        "start": 9.44,
+        "end": 9.76
+      },
+      {
+        "text": "where",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "you",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "text": "see",
+        "start": 10.16,
+        "end": 10.32
+      },
+      {
+        "text": "my",
+        "start": 10.32,
+        "end": 10.48
+      },
+      {
+        "text": "notes,",
+        "start": 10.48,
+        "end": 10.96
+      },
+      {
+        "text": "bash",
+        "start": 10.96,
+        "end": 11.52
+      },
+      {
+        "text": "still",
+        "start": 11.68,
+        "end": 11.92
+      },
+      {
+        "text": "sees",
+        "start": 11.92,
+        "end": 12.32
+      },
+      {
+        "text": "five",
+        "start": 12.32,
+        "end": 12.72
+      },
+      {
+        "text": "characters:",
+        "start": 12.72,
+        "end": 13.52
+      },
+      {
+        "text": "dollar",
+        "start": 13.52,
+        "end": 13.68
+      },
+      {
+        "text": "file.",
+        "start": 14,
+        "end": 14.32
+      }
+    ],
+    "heard": "Two ampersands, two more words, and it has the shape. Two commands, the second only if the first one works. Nothing has run yet. And where you see my notes, Bash still sees five characters dollar file."
+  },
+  "09": {
+    "text": "But cp, the program that copies, has no idea what a dollar sign means. So just before starting it, bash reads each word again, to fill it in.",
+    "said": "But C P, the program that copies, has no idea what a dollar sign means. So just before starting it, bash reads each word again, to fill it in.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 11.008,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "cp,",
+        "start": 0.32,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "program",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "that",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "copies,",
+        "start": 2,
+        "end": 2.96
+      },
+      {
+        "text": "has",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "no",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "idea",
+        "start": 3.52,
+        "end": 3.92
+      },
+      {
+        "text": "what",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "a",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "dollar",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "sign",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "means.",
+        "start": 5.36,
+        "end": 6.16
+      },
+      {
+        "text": "So",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "just",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "before",
+        "start": 6.8,
+        "end": 7.2
+      },
+      {
+        "text": "starting",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "it,",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "bash",
+        "start": 8.08,
+        "end": 8.8
+      },
+      {
+        "text": "reads",
+        "start": 8.8,
+        "end": 9.12
+      },
+      {
+        "text": "each",
+        "start": 9.12,
+        "end": 9.36
+      },
+      {
+        "text": "word",
+        "start": 9.36,
+        "end": 9.6
+      },
+      {
+        "text": "again,",
+        "start": 9.6,
+        "end": 9.92
+      },
+      {
+        "text": "to",
+        "start": 9.92,
+        "end": 10.16
+      },
+      {
+        "text": "fill",
+        "start": 10.16,
+        "end": 10.48
+      },
+      {
+        "text": "it",
+        "start": 10.48,
+        "end": 10.64
+      },
+      {
+        "text": "in.",
+        "start": 10.64,
+        "end": 10.88
+      }
+    ],
+    "heard": "But CP, the program that copies, has no idea what a dollar sign means. So just before starting it, Bash reads each word again to fill it in."
+  }
+}

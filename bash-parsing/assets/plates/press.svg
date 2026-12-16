@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 108 1600 1000" fill="none" stroke="currentColor" data-plate="press" aria-label="cp, the program that copies, with a shelf for each name it is given">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1500,432L1500,448"/>
+<path class="F" d="M1216,826H1784V852H1216Z"/>
+<path class="F" d="M1230,540H1256V826H1230Z"/>
+<path class="F" d="M1744,540H1770V826H1744Z"/>
+<path class="F" d="M1216,498H1784V540H1216Z"/>
+<path class="F" d="M1428,486H1572V550H1428Z"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1216" y="826" width="568" height="26" rx="3"/>
+<path d="M1236,852L1228,868L1298,868L1290,852M1710,852L1702,868L1772,868L1764,852"/>
+<rect x="1230" y="540" width="26" height="286" rx="1"/>
+<line x1="1225" y1="546" x2="1261" y2="546"/>
+<line x1="1225" y1="820" x2="1261" y2="820"/>
+<rect x="1744" y="540" width="26" height="286" rx="1"/>
+<line x1="1739" y1="546" x2="1775" y2="546"/>
+<line x1="1739" y1="820" x2="1775" y2="820"/>
+<rect x="1216" y="498" width="568" height="42" rx="6"/>
+<rect x="1428" y="486" width="144" height="64" rx="7"/>
+<path d="M1489,486L1489,464M1511,486L1511,464"/>
+<rect x="1272" y="566" width="456" height="58" rx="3"/>
+<rect x="1272" y="638" width="456" height="58" rx="3"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1226,850L1235,832M1235,850L1244,832M1244,850L1253,832M1253,850L1262,832M1262,850L1271,832M1271,850L1280,832M1280,850L1289,832M1289,850L1298,832M1298,850L1307,832M1307,850L1316,832M1316,850L1325,832M1325,850L1334,832M1334,850L1343,832M1343,850L1352,832M1352,850L1361,832M1361,850L1370,832M1370,850L1379,832M1379,850L1388,832M1388,850L1397,832M1397,850L1406,832M1406,850L1415,832M1415,850L1424,832M1424,850L1433,832M1433,850L1442,832M1442,850L1451,832M1451,850L1460,832M1460,850L1469,832M1469,850L1478,832M1478,850L1487,832M1487,850L1496,832M1496,850L1505,832M1505,850L1514,832M1514,850L1523,832M1523,850L1532,832M1532,850L1541,832M1541,850L1550,832M1550,850L1559,832M1559,850L1568,832M1568,850L1577,832M1577,850L1586,832M1586,850L1595,832M1595,850L1604,832M1604,850L1613,832M1613,850L1622,832M1622,850L1631,832M1631,850L1640,832M1640,850L1649,832M1649,850L1658,832M1658,850L1667,832M1667,850L1676,832M1676,850L1685,832M1685,850L1694,832M1694,850L1703,832M1703,850L1712,832M1712,850L1721,832M1721,850L1730,832M1730,850L1739,832M1739,850L1748,832M1748,850L1757,832M1757,850L1766,832M1766,850L1775,832M1775,850L1784,832"/>
+<line x1="1238" y1="552" x2="1238" y2="814"/>
+<line x1="1243" y1="552" x2="1243" y2="814"/>
+<line x1="1248" y1="552" x2="1248" y2="814"/>
+<line x1="1752" y1="552" x2="1752" y2="814"/>
+<line x1="1757" y1="552" x2="1757" y2="814"/>
+<line x1="1762" y1="552" x2="1762" y2="814"/>
+<path d="M1230,512.3L1237,504M1230,526.3L1248.7,504M1235.3,534L1260.5,504M1247,534L1272.2,504M1258.8,534L1284,504M1270.5,534L1295.7,504M1282.3,534L1307.5,504M1294,534L1319.2,504M1305.8,534L1331,504M1317.5,534L1342.7,504M1329.3,534L1354.5,504M1341,534L1366.2,504M1352.8,534L1378,504M1364.5,534L1389.7,504M1376.3,534L1401.5,504M1388,534L1410,507.8M1399.8,534L1410,521.8"/>
+<path d="M1590,512.3L1597,504M1590,526.3L1608.7,504M1595.3,534L1620.5,504M1607,534L1632.2,504M1618.8,534L1644,504M1630.5,534L1655.7,504M1642.3,534L1667.5,504M1654,534L1679.2,504M1665.8,534L1691,504M1677.5,534L1702.7,504M1689.3,534L1714.5,504M1701,534L1726.2,504M1712.8,534L1738,504M1724.5,534L1749.7,504M1736.3,534L1761.5,504M1748,534L1770,507.8M1759.8,534L1770,521.8"/>
+<rect x="1435" y="493" width="130" height="50" rx="4"/>
+<path d="M1489,484L1511,481"/>
+<path d="M1489,479L1511,476"/>
+<path d="M1489,474L1511,471"/>
+<path d="M1489,469L1511,466"/>
+<path d="M1489,464L1511,461"/>
+<line x1="1276" y1="618" x2="1724" y2="618"/>
+<line x1="1276" y1="690" x2="1724" y2="690"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="1500" y="531" text-anchor="middle" font-size="38" letter-spacing="2" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cp</text>
+<text x="1294" y="602" text-anchor="middle" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="1294" y="674" text-anchor="middle" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+</g>
+<g class="K K-r3" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1272" y="710" width="456" height="58" rx="3"/>
+<line x1="1276" y1="762" x2="1724" y2="762"/>
+<text x="1294" y="746" text-anchor="middle" font-size="21" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+</g>
+<g class="K K-bar" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path class="F" d="M1360,446H1640V454H1360Z"/>
+<rect x="1360" y="446" width="280" height="8" rx="4"/>
+<circle class="F" cx="1350" cy="450" r="14"/>
+<circle cx="1350" cy="450" r="14"/>
+<path d="M1343,445a8,8 0 0 1 6,-4"/>
+<circle class="F" cx="1650" cy="450" r="14"/>
+<circle cx="1650" cy="450" r="14"/>
+<path d="M1643,445a8,8 0 0 1 6,-4"/>
+<path class="F" d="M1483,438H1517V464H1483Z"/>
+<rect x="1483" y="438" width="34" height="26" rx="4"/>
+</g>
+</svg>

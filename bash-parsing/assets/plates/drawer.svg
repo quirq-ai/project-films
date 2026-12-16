@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 108 1600 1000" fill="none" stroke="currentColor" data-plate="drawer" aria-label="The drawer called file: what $file stands for is kept here">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path class="F" d="M130,664L156,638H554V780L528,806H130Z"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="130" y="664" width="398" height="142" rx="3"/>
+<path d="M130,664L156,638L554,638L528,664"/>
+<path d="M554,638L554,780L528,806"/>
+<path d="M150,647L530,647L524,655L144,655Z"/>
+<rect x="148" y="680" width="362" height="110" rx="3"/>
+<rect x="254" y="698" width="150" height="46" rx="3"/>
+<circle cx="329" cy="770" r="9"/>
+<path d="M144,806L144,818L180,818L180,806M478,806L478,818L514,818L514,806"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="155" y="687" width="348" height="96" rx="2"/>
+<circle cx="262" cy="721" r="2.6"/>
+<circle cx="396" cy="721" r="2.6"/>
+<circle cx="329" cy="770" r="4"/>
+<path d="M533,670.4L550,652.4"/>
+<path d="M533,679.8L550,661.8"/>
+<path d="M533,689.2L550,671.2"/>
+<path d="M533,698.6L550,680.6"/>
+<path d="M533,708L550,690"/>
+<path d="M533,717.4L550,699.4"/>
+<path d="M533,726.8L550,708.8"/>
+<path d="M533,736.2L550,718.2"/>
+<path d="M533,745.6L550,727.6"/>
+<path d="M533,755L550,737"/>
+<path d="M533,764.4L550,746.4"/>
+<path d="M533,773.8L550,755.8"/>
+<path d="M533,783.2L550,765.2"/>
+<path d="M533,792.6L550,774.6"/>
+<path d="M160,754.1L164.1,750M160,765.5L175.5,750M160.8,776L186.8,750M172.1,776L198.1,750M183.4,776L209.4,750M194.7,776L220.7,750M206,776L232,750M217.3,776L243.3,750M228.6,776L244,760.6M240,776L244,772"/>
+<path d="M414,754.1L418.1,750M414,765.5L429.5,750M414.8,776L440.8,750M426.1,776L452.1,750M437.4,776L463.4,750M448.7,776L474.7,750M460,776L486,750M471.3,776L497.3,750M482.6,776L498,760.6M494,776L498,772"/>
+<line x1="118" y1="820" x2="554" y2="820"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="329" y="732" text-anchor="middle" font-size="31" letter-spacing="1" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">file</text>
+</g>
+</svg>

@@ -21,7 +21,7 @@
     {"id": "chromium-ci", "name": "Shipping Chrome", "essays": ["chromium/ci-cd-and-releases"]},
     {"id": "sea-of-nodes", "name": "The Sea of Nodes", "essays": ["chromium"], "finished": true},
     {"id": "git-worktrees", "name": "Git worktrees", "essays": ["git-worktrees"]},
-    {"id": "bash-parsing", "name": "Parsing bash", "essays": ["bash-parsing"]},
+    {"id": "bash-parsing", "name": "Parsing bash", "essays": ["bash-parsing"], "finished": true},
     {"id": "nextjs-routing", "name": "Next.js routing", "essays": ["nextjs-routing"]},
     {"id": "gh-cli", "name": "GitHub CLI", "essays": ["gh-cli"]},
     {"id": "what-each-file-wants", "name": "What each file wants", "essays": ["what-each-file-wants"]},

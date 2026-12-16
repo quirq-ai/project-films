@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 108 1600 1000" fill="none" stroke="currentColor" data-plate="calendar" aria-label="Today's date, as the command in the brackets finds it">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M642,866L948,866"/>
+<path class="F" d="M670,614H922V860H670Z"/>
+<path class="F leaf" d="M682,636H898V802L864,836H682Z"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="670" y="614" width="252" height="246" rx="6"/>
+<path d="M682,636L898,636L898,802L864,836L682,836Z"/>
+<path d="M898,802Q876,804 868,808Q866,820 864,836"/>
+<line x1="682" y1="682" x2="898" y2="682"/>
+<path d="M725,648L725,606Q730,598 735,606L735,648"/>
+<path d="M845,648L845,606Q850,598 855,606L855,648"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M685,839L901,839L901,645"/>
+<path d="M688,842L904,842L904,648"/>
+<path d="M691,845L907,845L907,651"/>
+<path d="M694,848L910,848L910,654"/>
+<path d="M871,814.6L876.6,809M871,820.3L882.3,809M873.9,823L887,809.9M879.6,823L887,815.6M885.3,823L887,821.3"/>
+<line x1="682" y1="687" x2="898" y2="687"/>
+<circle cx="730" cy="651" r="6.5"/>
+<circle cx="850" cy="651" r="6.5"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text data-layout-allow-overlap="" x="790" y="670" text-anchor="middle" font-size="26" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">Dec</text>
+<text data-layout-allow-overlap="" x="790" y="806" text-anchor="middle" font-size="150" class="display" font-family="Instrument Serif, serif" fill="currentColor">16</text>
+</g>
+</svg>

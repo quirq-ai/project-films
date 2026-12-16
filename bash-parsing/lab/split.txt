@@ -1,0 +1,5 @@
+10000 names typed into the line, version 3.2.57(1)-release (arm64-apple-darwin24)
+  the hidden command ran:         5110   (233 of them on lines bash could not read to the end)
+  it did not run:                 4890
+     bash could not read the line:  3506
+     it could, but the command sat inside quote marks, or behind one that failed:  1384

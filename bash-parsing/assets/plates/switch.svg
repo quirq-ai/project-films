@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="switch" aria-label="What a space is: it ends a word, or it is just a character">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M800,590L800,892"/>
+<path d="M656.6,654.6A244,244 0 0 1 943.4,654.6"/>
+<path d="M800,852L648.4,643.3"/>
+<path d="M800,852L951.6,643.3"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M615.1,736.5A218,218 0 0 1 659.9,685Q683.6,691.8 684.5,667.1A218,218 0 0 1 915.5,667.1Q916.4,691.8 940.1,685A218,218 0 0 1 984.9,736.5L961.1,751.3A190,190 0 0 0 638.9,751.3Z"/>
+<path d="M638.9,751.3L708,856M652.3,732.4L728,856"/>
+<path d="M961.1,751.3L892,856M947.7,732.4L872,856"/>
+<rect x="682" y="856" width="236" height="26" rx="4"/>
+<circle cx="800" cy="852" r="21"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="644.7" y1="739.1" x2="639" y2="735"/>
+<line x1="652.9" y1="728.6" x2="647.6" y2="724.1"/>
+<line x1="661.9" y1="718.6" x2="656.9" y2="713.8"/>
+<line x1="671.5" y1="709.3" x2="666.8" y2="704.1"/>
+<line x1="704" y1="685.7" x2="700.5" y2="679.7"/>
+<line x1="715.8" y1="679.4" x2="712.8" y2="673.1"/>
+<line x1="728.1" y1="674" x2="725.5" y2="667.5"/>
+<line x1="740.7" y1="669.4" x2="738.5" y2="662.7"/>
+<line x1="753.6" y1="665.7" x2="751.9" y2="658.9"/>
+<line x1="766.7" y1="662.9" x2="765.4" y2="656"/>
+<line x1="779.9" y1="661.1" x2="779.2" y2="654.1"/>
+<line x1="793.3" y1="660.1" x2="793.1" y2="653.1"/>
+<line x1="806.7" y1="660.1" x2="807.1" y2="648.1"/>
+<line x1="820.1" y1="661.1" x2="820.8" y2="654.1"/>
+<line x1="833.3" y1="662.9" x2="834.6" y2="656"/>
+<line x1="846.4" y1="665.7" x2="849.4" y2="654.1"/>
+<line x1="859.3" y1="669.4" x2="861.5" y2="662.7"/>
+<line x1="871.9" y1="674" x2="874.5" y2="667.5"/>
+<line x1="884.2" y1="679.4" x2="889.4" y2="668.6"/>
+<line x1="896" y1="685.7" x2="899.5" y2="679.7"/>
+<line x1="928.5" y1="709.3" x2="933.2" y2="704.1"/>
+<line x1="938.1" y1="718.6" x2="943.1" y2="713.8"/>
+<line x1="947.1" y1="728.6" x2="956.3" y2="720.9"/>
+<line x1="955.3" y1="739.1" x2="961" y2="735"/>
+<circle cx="800" cy="852" r="8"/>
+<circle cx="702" cy="869" r="4"/>
+<circle cx="898" cy="869" r="4"/>
+<path d="M720,864L723.3,860M720,876.4L733.8,860M729.1,878L744.2,860M739.6,878L754.7,860M750,878L765.1,860M760.5,878L775.6,860M770.9,878L786,860M781.3,878L796.4,860M791.8,878L806.9,860M802.2,878L817.3,860M812.7,878L827.8,860M823.1,878L838.2,860M833.6,878L848.7,860M844,878L859.1,860M854.4,878L869.6,860M864.9,878L880,860M875.3,878L880,872.4"/>
+<line x1="664" y1="886" x2="936" y2="886"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="800" y="556" text-anchor="middle" font-size="62" class="display" font-family="Instrument Serif, serif" fill="currentColor">A space</text>
+</g>
+<g class="K K-ends" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text data-layout-allow-overlap="" x="623.8" y="652.2" text-anchor="end" font-size="50" class="display" font-family="Instrument Serif, serif" fill="currentColor">ends</text>
+<text data-layout-allow-overlap="" x="623.8" y="700.2" text-anchor="end" font-size="50" class="display" font-family="Instrument Serif, serif" fill="currentColor">a word</text>
+</g>
+<g class="K K-char" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text data-layout-allow-overlap="" x="976.2" y="652.2" text-anchor="start" font-size="50" class="display" font-family="Instrument Serif, serif" fill="currentColor">is just a</text>
+<text data-layout-allow-overlap="" x="976.2" y="700.2" text-anchor="start" font-size="50" class="display" font-family="Instrument Serif, serif" fill="currentColor">character</text>
+</g>
+<g class="K K-lever" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path class="F" d="M794,832V626H806V832Z"/>
+<rect x="794" y="626" width="12" height="206" rx="2"/>
+<line x1="800" y1="638" x2="800" y2="818"/>
+<circle class="F" cx="800" cy="612" r="17"/>
+<circle cx="800" cy="612" r="17"/>
+<path d="M791,606a11,11 0 0 1 8,-5"/>
+</g>
+</svg>

@@ -1,0 +1,224 @@
+== 0. What ran, and when
+16 Dec 2026
+macOS 15.4.1
+GNU bash, version 3.2.57(1)-release (arm64-apple-darwin24)
+zsh 5.9 (arm64-apple-darwin24.0)
+the line is 47 characters long
+
+== 1. The line as typed, in a real interactive bash
+$ file="my notes.txt"
+$ cp $file "$(date "+%d %b") $file" && echo saved
+cp: 16 Dec my notes.txt is not a directory
+$ ls
+my notes.txt
+
+== 2. What bash keeps after the first reading: the words are as typed, and nothing has run
+f () 
+{ 
+    cp $file "$(date "+%d %b") $file" && echo saved
+}
+keep.sh
+my notes.txt
+
+== 3. One stray word at the end of the line, and none of the line runs
+stray.sh: line 2: syntax error near unexpected token `fi'
+stray.sh: line 2: `echo first; cp "$file" "$(date "+%d %b") $file" && echo saved; fi'
+exit 2
+my notes.txt
+stray.sh
+
+== 4. The closing quote mark left out: bash asks for more, and runs nothing
+$ file="my notes.txt"
+$ cp $file "$(date "+%d %b") $file && echo saved
+> ^C
+$ ls
+my notes.txt
+
+== 5. set -x: bash shows each command as the second reading left it
+$ file="my notes.txt"
+$ set -x
+$ cp $file "$(date "+%d %b") $file" && echo saved
+++ date '+%d %b'
++ cp my notes.txt '16 Dec my notes.txt'
+cp: 16 Dec my notes.txt is not a directory
+
+== 6. What starts, in what order, and what cp is given
+date starts, given 1:
+  [+%d %b]
+date ends, exit 0
+cp starts, given 3:
+  [my]
+  [notes.txt]
+  [16 Dec my notes.txt]
+cp: 16 Dec my notes.txt is not a directory
+cp ends, exit 1
+bash ends, exit 1
+
+== 7. Two more quote marks
+$ file="my notes.txt"
+$ cp "$file" "$(date "+%d %b") $file" && echo saved
+saved
+$ ls
+16 Dec my notes.txt	my notes.txt
+-- and with set -x
+$ file="my notes.txt"
+$ set -x
+$ cp "$file" "$(date "+%d %b") $file" && echo saved
+++ date '+%d %b'
++ cp 'my notes.txt' '16 Dec my notes.txt'
++ echo saved
+saved
+
+== 8. The first line again, unchanged, in the other shells on this Mac
+-- dash
+cp: 16 Dec my notes.txt is not a directory
+exit 1
+-- ksh
+cp: 16 Dec my notes.txt is not a directory
+exit 1
+-- zsh -f
+saved
+-- zsh, told to cut as bash does
+cp: 16 Dec my notes.txt is not a directory
+exit 1
+
+== 9. bash -n reads for shape and runs nothing
+-- our line, as first typed
+nothing to report, exit 0
+-- the same line without its last quote mark
+cp $file "$(date "+%d %b") $file
+open.sh: line 2: unexpected EOF while looking for matching `"'
+open.sh: line 3: syntax error: unexpected end of file
+exit 2
+line.sh
+my notes.txt
+open.sh
+
+== 10. 10000 names, each with a command hidden in it
+the list of names: sha256 2c4f25529eebe612...
+the first of them:
+   "copy if boom; then '; boom; '"
+   '$( boom 2026'
+   'do boom; done ) ; boom 2026 copy old #\nboom \nboom\n'
+   ';boom;& boom &2026trip|| boom& boom &'
+   'if boom; then`boom`myoldtrip'
+   'if boom; thenold! boom& boom> x; boom'
+   '#\nboom list `boom` draft'
+   'draft & boom my'
+   ';boom;| boomcopy"; boom; "& boom &'
+   "'$(boom)' copy notes || boom boom my"
+   "'; boom; ' & boom list & boom $((boom))"
+   'list ${x:-$(boom)} #\nboom old draft'
+bash 3.2.57(1)-release, 10000 names, each with a hidden command
+  in the variable:     the hidden command ran for 0 names; the line could not be read for 0; cp started exactly once for 10000;
+                       cp was given more or fewer than two names for 9024; files in the folder afterwards: 1
+  typed into the line: the hidden command ran for 5110 names; the line could not be read for 3742
+
+== 11. The exceptions: ask for a fresh reading, or do sums with the value
+-- as a value
+my notes.txt; boom
+-- eval
+my notes.txt
+the hidden command ran
+-- bash -c
+my notes.txt
+the hidden command ran
+-- in a sum
+the hidden command ran
+0
+
+== 12. A script: bash reads a line, runs it, then reads the next
+     1	file="my notes.txt"
+     2	cp "$file" "$(date "+%d %b") $file" && echo saved
+     3	echo "all done
+-- bash copy.sh
+saved
+copy.sh: line 3: unexpected EOF while looking for matching `"'
+copy.sh: line 4: syntax error: unexpected end of file
+exit 2
+16 Dec my notes.txt
+copy.sh
+my notes.txt
+-- bash -n copy.sh
+copy.sh: line 3: unexpected EOF while looking for matching `"'
+copy.sh: line 4: syntax error: unexpected end of file
+exit 2
+copy.sh
+my notes.txt
+
+== 13. A loop: its shape is read once (-v shows that), its words every time round (-x shows that)
+for file in "my notes.txt" list.txt; do cp "$file" "$(date "+%d %b") $file" && echo saved; done
++ for file in '"my notes.txt"' list.txt
+date "+%d %b"
+++ date '+%d %b'
++ cp 'my notes.txt' '16 Dec my notes.txt'
++ echo saved
+saved
++ for file in '"my notes.txt"' list.txt
+date "+%d %b"
+++ date '+%d %b'
++ cp list.txt '16 Dec list.txt'
++ echo saved
+saved
+16 Dec list.txt
+16 Dec my notes.txt
+list.txt
+loop.sh
+my notes.txt
+
+== 14. The same in a newer bash (Debian 13, in a container with no network)
+bash 5.2.37(1)-release; cp (GNU coreutils) 9.7
+-- the line as first typed
++ file='my notes.txt'
+++ date '+%d %b'
++ cp my notes.txt '16 Dec my notes.txt'
+cp: target '16 Dec my notes.txt': No such file or directory
+exit 1
+line.sh
+my notes.txt
+-- bash -n
+exit 0
+-- two more quote marks
++ file='my notes.txt'
+++ date '+%d %b'
++ cp 'my notes.txt' '16 Dec my notes.txt'
++ echo saved
+saved
+exit 0
+16 Dec my notes.txt
+line.sh
+my notes.txt
+-- one stray word
+stray.sh: line 2: syntax error near unexpected token `fi'
+stray.sh: line 2: `echo first; cp "$file" "$(date "+%d %b") $file" && echo saved; fi'
+exit 2
+my notes.txt
+stray.sh
+-- the exceptions
+-- as a value
+my notes.txt; boom
+-- eval
+my notes.txt
+the hidden command ran
+-- bash -c
+my notes.txt
+the hidden command ran
+-- in a sum
+the hidden command ran
+0
+-- a script with a mistake on its last line
+saved
+copy.sh: line 3: unexpected EOF while looking for matching `"'
+exit 2
+16 Dec my notes.txt
+copy.sh
+my notes.txt
+-- 10000 names
+bash 5.2.37(1)-release, 10000 names, each with a hidden command
+  in the variable:     the hidden command ran for 0 names; the line could not be read for 0; cp started exactly once for 10000;
+                       cp was given more or fewer than two names for 9024; files in the folder afterwards: 1
+  typed into the line: the hidden command ran for 5107 names; the line could not be read for 3742
+-- typed into the line, name by name: the two versions agree on 9997 of 10000
+   '$( boom old my list do boom; done ) ; boom': ran in the older one only
+   'trip $( boom & boom & { boom; } notes ) ; boom': ran in the older one only
+   'notes$( boom{ boom; }& boomold) ; boom': ran in the older one only

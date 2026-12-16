@@ -1,0 +1,95 @@
+== this Mac
+bash 3.2.57(1)-release
+-- A. the same line, with a name that has no space in it
+saved
+16 Dec notes.txt
+notes.txt
+-- B. a value is not read again: a dollar sign in it stays a dollar sign, and quote marks in it are just characters
+[$HOME]
+["a]
+[b"]
+-- C. a bare value with a * in it is matched with the names of files; a quoted one is not
+bare: a.txt b.txt
+quoted: *.txt
+-- D. single quotes: nothing is filled in, and spaces are kept
+[$file $(date)]
+[my notes.txt]
+-- E. a file whose name really holds a command, copied with the fixed line
+saved
+16 Dec my notes; boom
+my notes; boom
+-- F. what the second reading makes of the line's words
+3 words:
+  [my]
+  [notes.txt]
+  [16 Dec my notes.txt]
+   its order is read in the source of 3.2 (subst.c:8051-8146): fill in one word, cut it, then the next.
+   The test below is not run here: 3.2 goes on using the old list of cutting characters after it is gone,
+   and the cut falls somewhere else from run to run. Nothing in the film's line touches that list.
+-- G. a word that spaces do not end
+"$(date "+%d %b") $file" is 24 characters, 3 of them spaces
+-- H. the second command's words are read again only when its turn comes
+cp: 16 Dec my notes.txt is not a directory
+   the copy failed, so the words after && were never read again. With the fixed line:
+   (the words of echo are filled in now)
+saved 
+-- I. why the words wait: an earlier command in the same line can change a value
+new name
+-- J. why cut at all: one value can then hold several words
+a.txt
+
+== Debian 13, in a container with no network
+bash 5.2.37(1)-release
+-- A. the same line, with a name that has no space in it
+saved
+16 Dec notes.txt
+notes.txt
+-- B. a value is not read again: a dollar sign in it stays a dollar sign, and quote marks in it are just characters
+[$HOME]
+["a]
+[b"]
+-- C. a bare value with a * in it is matched with the names of files; a quoted one is not
+bare: a.txt b.txt
+quoted: *.txt
+-- D. single quotes: nothing is filled in, and spaces are kept
+[$file $(date)]
+[my notes.txt]
+-- E. a file whose name really holds a command, copied with the fixed line
+saved
+16 Dec my notes; boom
+my notes; boom
+-- F. what the second reading makes of the line's words
+3 words:
+  [my]
+  [notes.txt]
+  [16 Dec my notes.txt]
+   and its order: each word is filled in and cut before the next one is looked at. Here the second word
+   switches cutting on (IFS holds what bash cuts at). Too late for the first word, in time for the third:
+  [my notes.txt]
+  [ ]
+  [my]
+  [notes.txt]
+-- G. a word that spaces do not end
+"$(date "+%d %b") $file" is 24 characters, 3 of them spaces
+-- H. the second command's words are read again only when its turn comes
+cp: target '16 Dec my notes.txt': No such file or directory
+   the copy failed, so the words after && were never read again. With the fixed line:
+   (the words of echo are filled in now)
+saved 
+-- I. why the words wait: an earlier command in the same line can change a value
+new name
+-- J. why cut at all: one value can then hold several words
+a.txt
+
+== What cp says when the last of three names is not a folder
+-- this Mac
+cp: 16 Dec my notes.txt is not a directory
+-- debian:bookworm
+cp (GNU coreutils) 9.1
+cp: target '16 Dec my notes.txt': No such file or directory
+-- ubuntu:24.04
+cp (GNU coreutils) 9.4
+cp: target '16 Dec my notes.txt': No such file or directory
+-- debian:trixie
+cp (GNU coreutils) 9.7
+cp: target '16 Dec my notes.txt': No such file or directory
