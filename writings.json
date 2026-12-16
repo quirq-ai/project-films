@@ -36,7 +36,7 @@
     {"id": "game-timers", "name": "Game timers", "essays": ["game-timers"]},
     {"id": "markov-processes", "name": "The state is enough", "essays": ["markov-processes"], "finished": true},
     {"id": "page-registries", "name": "A table with two columns", "essays": ["page-registries"]},
-    {"id": "liveblocks-for-xo-space", "name": "One live room", "essays": ["liveblocks-for-xo-space"]},
+    {"id": "liveblocks-for-xo-space", "name": "One live room", "essays": ["liveblocks-for-xo-space"], "finished": true},
     {"id": "hardest-problems", "name": "The ten hardest problems", "essays": ["hardest-problems"], "finished": true},
     {"id": "xo-space-architecture", "name": "A small operating system", "essays": ["xo-space-architecture"], "finished": true},
     {"id": "agent-control-plane", "name": "One door, four agents", "essays": ["xo-space"], "finished": true},

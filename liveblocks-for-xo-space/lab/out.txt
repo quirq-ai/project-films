@@ -1,0 +1,61 @@
+XO Space v2.3.0 on macOS 15.4.1, 2026-12-16; this Mac was busy with other work: load 57.63 30.01 22.41, 16 cores
+
+=== 1. the list, and who writes in it
+   201 poster-agent · Make the poster · in_progress
+   201 map-agent · Draw a map of the stalls · in_progress
+   201 letters-agent · Write to the twelve cooks · in_progress
+   201 map-agent · Count the power sockets · completed
+   201 letters-agent · Find a band · completed
+   201 poster-agent · Choose a date · completed
+the file: night-market/.xo/todos.json, 2613 bytes; one job in it:
+   {"id": "7fd91484", "content": "Make the poster", "status": "in_progress", "updated_at": "2026-12-16T05:35:14Z"}
+from its source:
+   170:# EVERY agent writes todos through this API rather than touching .xo/todos.json
+   5:- `.xo/` belongs to XO Space (identity, todos, work items, peers). Read it if useful; never edit it, except to resolve git conflict markers in a `.xo/` file.
+   79:export function createActivityViews({request=apiFetch,timeoutMs=12000,pollMs=30000}={}){
+anything in it about a live room: 0 files
+
+=== 2. two real screens of it, and a job that changes 10 times
+   try  1  Nina's screen shows it after 11.0 s, Tom's after 24.7 s: two answers for 13.7 s
+   try  2  Nina's screen shows it after  3.8 s, Tom's after 11.5 s: two answers for  7.7 s
+   try  3  Nina's screen shows it after 20.1 s, Tom's after 27.2 s: two answers for  7.1 s
+   try  4  Nina's screen shows it after 21.0 s, Tom's after 14.2 s: two answers for  6.8 s
+   try  5  Nina's screen shows it after 29.1 s, Tom's after 17.9 s: two answers for 11.2 s
+   try  6  Nina's screen shows it after  1.9 s, Tom's after 17.3 s: two answers for 15.4 s
+   try  7  Nina's screen shows it after  9.4 s, Tom's after 22.5 s: two answers for 13.1 s
+   try  8  Nina's screen shows it after  5.0 s, Tom's after 13.4 s: two answers for  8.3 s
+   try  9  Nina's screen shows it after 20.4 s, Tom's after 25.7 s: two answers for  5.3 s
+   try 10  Nina's screen shows it after  3.5 s, Tom's after 16.5 s: two answers for 13.0 s
+   a screen asks for the list every 30.0 to 30.1 s, from the moment it was opened
+   10 tries: a screen shows it after 1.9 to 29.1 s; two answers for 10.2 s on average, 15.4 s at most
+
+=== 3. our own small room: ten seats, and a side that tells it what the list says
+   ten changes. After the list changed, the first of ten seats heard in 0.06 to 0.90 s
+   from the first seat to the last: 0.12 to 1.35 thousandths of a second, 0.22 in the middle
+   now: the list says 'completed', the board says 'completed'; 10 of 10 seats agree, 10 of 10 are right
+
+=== 4. anyone in the room may write on the board
+   before: the list says 'completed', the board says 'completed'; 10 of 10 seats agree, 10 of 10 are right
+   Nina writes on the board: pending  (200)
+   every seat has it, 0.25 thousandths of a second apart
+   after: the list says 'completed', the board says 'pending'; 10 of 10 seats agree, 0 of 10 are right
+   10 minutes later: the list says 'completed', the board says 'pending'; 10 of 10 seats agree, 0 of 10 are right
+   in that time the room had nothing new to say, and said 0 things
+   in that time the three agents looked at the list 894 times, and started 0 jobs; the file is the same (de007f27ab0a)
+
+=== 5. only XO Space's side may write on the board; everyone else can look, and leave a note
+   before: the list says 'completed', the board says 'completed'; 10 of 10 seats agree, 10 of 10 are right
+   Nina writes on the board: pending  (403: you can look, and leave a note; the board is read-only)
+   after: the list says 'completed', the board says 'completed'; 10 of 10 seats agree, 10 of 10 are right
+   Nina leaves a note on it: The date is wrong.  (200)
+   the agent's own log: poster-agent starts again Make the poster because: The date is wrong.
+   1.5 s after the note: the list says 'in_progress', the board says 'in_progress'; 10 of 10 seats agree, 10 of 10 are right
+   4.5 s after the note: the list says 'completed', the board says 'completed'; 10 of 10 seats agree, 10 of 10 are right
+
+=== 6. the room goes dark, and the work goes on
+   the board is gone from 10 of 10 seats
+   an agent finishes a job; XO Space writes it down
+   an agent finishes a job; XO Space writes it down
+   an empty room opens
+   all 6 jobs are back on the board 0.09 s after the first seat was taken; 10 of 10 seats agree, 10 of 10 are right
+   the same as the list when the room was dark: True

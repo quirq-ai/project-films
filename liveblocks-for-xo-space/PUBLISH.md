@@ -1,0 +1,3 @@
+title: Liveblocks for XO Space: how to keep everyone on the same page
+description: Three AI agents work through one list of jobs, and at the same moment two screens give two answers about it. This film puts everyone who's watching in one live room, lets all of them agree on something wrong, and finds the one rule such a room needs. Only XO Space, its one file and its screens are built today: the live room is a proposal, so the film tries a small room of its own, and Liveblocks was not run. XO Space: https://github.com/quirq-ai/xo-space Liveblocks: https://liveblocks.io
+tags: liveblocks, xo space, real-time collaboration, multiplayer apps, ai agents, single source of truth, software architecture, developer tools

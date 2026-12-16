@@ -1,0 +1,2427 @@
+{
+  "10": {
+    "text": "Now everyone in the room agrees. And nobody starts. The agents go by the file, and the file still says done. We waited ten minutes. A room can make people agree. It can't make them right.",
+    "said": "Now everyone in the room agrees. And nobody starts. The agents go by the file, and the file still says done. We waited ten minutes. A room can make people agree. It can't make them right.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 14.925,
+    "words": [
+      {
+        "text": "Now",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "everyone",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "in",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "the",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "room",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "agrees.",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "And",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "nobody",
+        "start": 2.56,
+        "end": 3.2
+      },
+      {
+        "text": "starts.",
+        "start": 3.2,
+        "end": 3.92
+      },
+      {
+        "text": "The",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "agents",
+        "start": 5.6,
+        "end": 6.16
+      },
+      {
+        "text": "go",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "by",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "the",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "file,",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "and",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "the",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "file",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "still",
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "text": "says",
+        "start": 8.24,
+        "end": 8.72
+      },
+      {
+        "text": "done.",
+        "start": 8.72,
+        "end": 9.44
+      },
+      {
+        "text": "We",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "waited",
+        "start": 9.68,
+        "end": 10.24
+      },
+      {
+        "text": "ten",
+        "start": 10.24,
+        "end": 10.56
+      },
+      {
+        "text": "minutes.",
+        "start": 10.56,
+        "end": 11.28
+      },
+      {
+        "text": "A",
+        "start": 11.28,
+        "end": 11.52
+      },
+      {
+        "text": "room",
+        "start": 11.52,
+        "end": 11.92
+      },
+      {
+        "text": "can",
+        "start": 11.92,
+        "end": 12.16
+      },
+      {
+        "text": "make",
+        "start": 12.16,
+        "end": 12.4
+      },
+      {
+        "text": "people",
+        "start": 12.4,
+        "end": 12.72
+      },
+      {
+        "text": "agree.",
+        "start": 12.72,
+        "end": 13.44
+      },
+      {
+        "text": "It",
+        "start": 13.44,
+        "end": 13.68
+      },
+      {
+        "text": "can't",
+        "start": 13.68,
+        "end": 14
+      },
+      {
+        "text": "make",
+        "start": 14,
+        "end": 14.24
+      },
+      {
+        "text": "them",
+        "start": 14.24,
+        "end": 14.4
+      },
+      {
+        "text": "right.",
+        "start": 14.4,
+        "end": 14.8
+      }
+    ],
+    "heard": "Now everyone in the room agrees, and nobody starts. The agents go by the file and the file still says done. We waited ten minutes. A room can make people agree, it can't make them right."
+  },
+  "11": {
+    "text": "So the proposal has one rule. In the room you can look, and you can leave a note. Only XO Space writes on the board, and only what the file says. That makes the board a mirror.",
+    "said": "So the proposal has one rule. In the room you can look, and you can leave a note. Only X O Space writes on the board, and only what the file says. That makes the board a mirror.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 12.387,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "proposal",
+        "start": 0.4,
+        "end": 1.04
+      },
+      {
+        "text": "has",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "one",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "rule.",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "In",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "room",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "you",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "can",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "look,",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "and",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "you",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "can",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "leave",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "a",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "note.",
+        "start": 4.88,
+        "end": 5.6
+      },
+      {
+        "text": "Only",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "XO",
+        "start": 6,
+        "end": 6.72
+      },
+      {
+        "text": "Space",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "writes",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "on",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "the",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "board,",
+        "start": 7.84,
+        "end": 8.24
+      },
+      {
+        "text": "and",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "only",
+        "start": 8.56,
+        "end": 8.88
+      },
+      {
+        "text": "what",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "the",
+        "start": 9.12,
+        "end": 9.36
+      },
+      {
+        "text": "file",
+        "start": 9.36,
+        "end": 9.92
+      },
+      {
+        "text": "says.",
+        "start": 9.92,
+        "end": 10.64
+      },
+      {
+        "text": "That",
+        "start": 10.64,
+        "end": 10.88
+      },
+      {
+        "text": "makes",
+        "start": 10.88,
+        "end": 11.2
+      },
+      {
+        "text": "the",
+        "start": 11.2,
+        "end": 11.28
+      },
+      {
+        "text": "board",
+        "start": 11.28,
+        "end": 11.6
+      },
+      {
+        "text": "a",
+        "start": 11.6,
+        "end": 11.76
+      },
+      {
+        "text": "mirror.",
+        "start": 11.76,
+        "end": 12.32
+      }
+    ],
+    "heard": "So the proposal has one rule. In the room you can look and you can leave a note. Only XO space writes on the board and only what the file says. That makes the board a mirror."
+  },
+  "12": {
+    "text": "This time, Nina leaves a note: the date is wrong. XO Space takes it to the agent, like any other message. The agent starts again, the file changes, and the board turns. Now all five are on the same page.",
+    "said": "This time, Nina leaves a note: the date is wrong. X O Space takes it to the agent, like any other message. The agent starts again, the file changes, and the board turns. Now all five are on the same page.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 15.327,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "time,",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "Nina",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "leaves",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "a",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "note:",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "date",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "is",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "wrong.",
+        "start": 2.88,
+        "end": 3.68
+      },
+      {
+        "text": "XO",
+        "start": 3.68,
+        "end": 4.4
+      },
+      {
+        "text": "Space",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "takes",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "it",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "to",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "the",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "agent,",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "like",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "any",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "other",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "message.",
+        "start": 6.96,
+        "end": 7.84
+      },
+      {
+        "text": "The",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "agent",
+        "start": 8.16,
+        "end": 8.64
+      },
+      {
+        "text": "starts",
+        "start": 8.64,
+        "end": 9.04
+      },
+      {
+        "text": "again,",
+        "start": 9.04,
+        "end": 9.6
+      },
+      {
+        "text": "the",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "text": "file",
+        "start": 9.84,
+        "end": 10.32
+      },
+      {
+        "text": "changes,",
+        "start": 10.32,
+        "end": 10.96
+      },
+      {
+        "text": "and",
+        "start": 10.96,
+        "end": 11.2
+      },
+      {
+        "text": "the",
+        "start": 11.2,
+        "end": 11.36
+      },
+      {
+        "text": "board",
+        "start": 11.36,
+        "end": 11.84
+      },
+      {
+        "text": "turns.",
+        "start": 11.84,
+        "end": 12.72
+      },
+      {
+        "text": "Now",
+        "start": 12.72,
+        "end": 13.12
+      },
+      {
+        "text": "all",
+        "start": 13.12,
+        "end": 13.44
+      },
+      {
+        "text": "five",
+        "start": 13.44,
+        "end": 13.84
+      },
+      {
+        "text": "are",
+        "start": 13.84,
+        "end": 14
+      },
+      {
+        "text": "on",
+        "start": 14,
+        "end": 14.24
+      },
+      {
+        "text": "the",
+        "start": 14.24,
+        "end": 14.32
+      },
+      {
+        "text": "same",
+        "start": 14.32,
+        "end": 14.64
+      },
+      {
+        "text": "page.",
+        "start": 14.64,
+        "end": 15.2
+      }
+    ],
+    "heard": "This time Nina leaves a note. The date is wrong. XO space takes it to the agent like any other message. The agent starts again, the file changes, and the board turns. Now all five are on the same page."
+  },
+  "14": {
+    "text": "But the room would be rented, from a company called Liveblocks. A copy of the list leaves your computer. And two people who start watching on a Monday could use up a month of free minutes by Thursday.",
+    "said": "But the room would be rented, from a company called Liveblocks. A copy of the list leaves your computer. And two people who start watching on a Monday could use up a month of free minutes by Thursday.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 12.733,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "room",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "would",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "be",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "rented,",
+        "start": 1.04,
+        "end": 1.76
+      },
+      {
+        "text": "from",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.16
+      },
+      {
+        "text": "company",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "called",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "Liveblocks.",
+        "start": 2.96,
+        "end": 4.48
+      },
+      {
+        "text": "A",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "copy",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "of",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "list",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "leaves",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "your",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "computer.",
+        "start": 6.56,
+        "end": 7.44
+      },
+      {
+        "text": "And",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "two",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "people",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "who",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "start",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "watching",
+        "start": 8.72,
+        "end": 9.12
+      },
+      {
+        "text": "on",
+        "start": 9.12,
+        "end": 9.28
+      },
+      {
+        "text": "a",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "Monday",
+        "start": 9.44,
+        "end": 9.92
+      },
+      {
+        "text": "could",
+        "start": 9.92,
+        "end": 10.16
+      },
+      {
+        "text": "use",
+        "start": 10.16,
+        "end": 10.4
+      },
+      {
+        "text": "up",
+        "start": 10.4,
+        "end": 10.56
+      },
+      {
+        "text": "a",
+        "start": 10.56,
+        "end": 10.64
+      },
+      {
+        "text": "month",
+        "start": 10.64,
+        "end": 10.88
+      },
+      {
+        "text": "of",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "free",
+        "start": 11.04,
+        "end": 11.36
+      },
+      {
+        "text": "minutes",
+        "start": 11.36,
+        "end": 11.76
+      },
+      {
+        "text": "by",
+        "start": 11.76,
+        "end": 12
+      },
+      {
+        "text": "Thursday.",
+        "start": 12,
+        "end": 12.72
+      }
+    ],
+    "heard": "But the room would be rented from a company called Live Blocks. A copy of the list leaves your computer, and two people who start watching on a Monday could use up a month of free minutes by Thursday."
+  },
+  "15": {
+    "text": "When the minutes run out, the room goes dark. But nothing is lost, because the truth was never in there. The agents work on, both screens go back to asking, and a new room fills up from the file.",
+    "said": "When the minutes run out, the room goes dark. But nothing is lost, because the truth was never in there. The agents work on, both screens go back to asking, and a new room fills up from the file.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 13.642,
+    "words": [
+      {
+        "text": "When",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "minutes",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "run",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "out,",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "room",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "goes",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "dark.",
+        "start": 2.16,
+        "end": 2.96
+      },
+      {
+        "text": "But",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "nothing",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "is",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "lost,",
+        "start": 3.92,
+        "end": 4.64
+      },
+      {
+        "text": "because",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "truth",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "was",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "never",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "in",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "there.",
+        "start": 6.4,
+        "end": 7.04
+      },
+      {
+        "text": "The",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "agents",
+        "start": 7.36,
+        "end": 7.92
+      },
+      {
+        "text": "work",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "on,",
+        "start": 8.32,
+        "end": 8.8
+      },
+      {
+        "text": "both",
+        "start": 8.8,
+        "end": 9.12
+      },
+      {
+        "text": "screens",
+        "start": 9.12,
+        "end": 9.76
+      },
+      {
+        "text": "go",
+        "start": 9.76,
+        "end": 9.92
+      },
+      {
+        "text": "back",
+        "start": 9.92,
+        "end": 10.16
+      },
+      {
+        "text": "to",
+        "start": 10.16,
+        "end": 10.4
+      },
+      {
+        "text": "asking,",
+        "start": 10.4,
+        "end": 11.12
+      },
+      {
+        "text": "and",
+        "start": 11.12,
+        "end": 11.36
+      },
+      {
+        "text": "a",
+        "start": 11.36,
+        "end": 11.44
+      },
+      {
+        "text": "new",
+        "start": 11.44,
+        "end": 11.68
+      },
+      {
+        "text": "room",
+        "start": 11.68,
+        "end": 12
+      },
+      {
+        "text": "fills",
+        "start": 12,
+        "end": 12.48
+      },
+      {
+        "text": "up",
+        "start": 12.48,
+        "end": 12.64
+      },
+      {
+        "text": "from",
+        "start": 12.64,
+        "end": 12.88
+      },
+      {
+        "text": "the",
+        "start": 12.88,
+        "end": 13.04
+      },
+      {
+        "text": "file.",
+        "start": 13.04,
+        "end": 13.52
+      }
+    ],
+    "heard": "When the minutes run out, the room goes dark, but nothing is lost, because the truth was never in there. The agents work on, both screens go back to asking, and a new room fills up from the file."
+  },
+  "16": {
+    "text": "So how do you keep two people and three agents on the same page? Put everyone who's watching in one room, and keep the truth in one place. The room is a mirror, never a second pen.",
+    "said": "So how do you keep two people and three agents on the same page? Put everyone who's watching in one room, and keep the truth in one place. The room is a mirror, never a second pen.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 11.958,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "how",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "do",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "you",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "keep",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "two",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "people",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "and",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "three",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "agents",
+        "start": 2.08,
+        "end": 2.64
+      },
+      {
+        "text": "on",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "the",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "same",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "page?",
+        "start": 3.36,
+        "end": 4.08
+      },
+      {
+        "text": "Put",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "everyone",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "who's",
+        "start": 4.88,
+        "end": 5.28
+      },
+      {
+        "text": "watching",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "in",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "one",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "room,",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "keep",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "the",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "truth",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "in",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "one",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "place.",
+        "start": 8.16,
+        "end": 8.88
+      },
+      {
+        "text": "The",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "room",
+        "start": 9.12,
+        "end": 9.52
+      },
+      {
+        "text": "is",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "a",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "mirror,",
+        "start": 9.84,
+        "end": 10.56
+      },
+      {
+        "text": "never",
+        "start": 10.56,
+        "end": 10.88
+      },
+      {
+        "text": "a",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "second",
+        "start": 11.04,
+        "end": 11.44
+      },
+      {
+        "text": "pen.",
+        "start": 11.44,
+        "end": 11.84
+      }
+    ],
+    "heard": "So how do you keep two people and three agents on the same page? Put everyone who's watching in one room and keep the truth in one place. The room is a mirror, never a second pen."
+  },
+  "01": {
+    "text": "Three AI agents are getting a night market ready. Two people are watching their list of jobs. Tom's screen says the poster is done. Nina's, at the same moment, says it isn't. How do you keep all five on the same page?",
+    "said": "Three AI agents are getting a night market ready. Two people are watching their list of jobs. Tom's screen says the poster is done. Nina's, at the same moment, says it isn't. How do you keep all five on the same page?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 15.91,
+    "words": [
+      {
+        "text": "Three",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "AI",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "text": "agents",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "are",
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "text": "getting",
+        "start": 1.68,
+        "end": 2
+      },
+      {
+        "text": "a",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "night",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "market",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "ready.",
+        "start": 2.88,
+        "end": 3.6
+      },
+      {
+        "text": "Two",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "people",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "are",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "watching",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "their",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "list",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "of",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "jobs.",
+        "start": 5.76,
+        "end": 6.64
+      },
+      {
+        "text": "Tom's",
+        "start": 6.64,
+        "end": 7.28
+      },
+      {
+        "text": "screen",
+        "start": 7.28,
+        "end": 7.76
+      },
+      {
+        "text": "says",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "the",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "poster",
+        "start": 8.24,
+        "end": 8.72
+      },
+      {
+        "text": "is",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "done.",
+        "start": 8.88,
+        "end": 9.6
+      },
+      {
+        "text": "Nina's,",
+        "start": 9.6,
+        "end": 10.56
+      },
+      {
+        "text": "at",
+        "start": 10.56,
+        "end": 10.72
+      },
+      {
+        "text": "the",
+        "start": 10.72,
+        "end": 10.88
+      },
+      {
+        "text": "same",
+        "start": 10.88,
+        "end": 11.2
+      },
+      {
+        "text": "moment,",
+        "start": 11.2,
+        "end": 11.68
+      },
+      {
+        "text": "says",
+        "start": 11.68,
+        "end": 12.08
+      },
+      {
+        "text": "it",
+        "start": 12.08,
+        "end": 12.24
+      },
+      {
+        "text": "isn't.",
+        "start": 12.24,
+        "end": 13.04
+      },
+      {
+        "text": "How",
+        "start": 13.04,
+        "end": 13.36
+      },
+      {
+        "text": "do",
+        "start": 13.36,
+        "end": 13.52
+      },
+      {
+        "text": "you",
+        "start": 13.52,
+        "end": 13.68
+      },
+      {
+        "text": "keep",
+        "start": 13.68,
+        "end": 13.92
+      },
+      {
+        "text": "all",
+        "start": 13.92,
+        "end": 14.16
+      },
+      {
+        "text": "five",
+        "start": 14.16,
+        "end": 14.64
+      },
+      {
+        "text": "on",
+        "start": 14.64,
+        "end": 14.8
+      },
+      {
+        "text": "the",
+        "start": 14.8,
+        "end": 14.96
+      },
+      {
+        "text": "same",
+        "start": 14.96,
+        "end": 15.28
+      },
+      {
+        "text": "page?",
+        "start": 15.28,
+        "end": 15.76
+      }
+    ],
+    "heard": "Three AI agents are getting a night market ready. Two people are watching their list of jobs. Tom's screen says the poster is done. Nina's, at the same moment, says it isn't. How do you keep all five on the same page?"
+  },
+  "02": {
+    "text": "The list itself isn't confused. It's one small file, and all three agents go by it. Only one program holds the pen: XO Space, the app on both screens.",
+    "said": "The list itself isn't confused. It's one small file, and all three agents go by it. Only one program holds the pen: X O Space, the app on both screens.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 12.051,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "list",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "itself",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "isn't",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "confused.",
+        "start": 1.36,
+        "end": 2.4
+      },
+      {
+        "text": "It's",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "one",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "small",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "file,",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "and",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "all",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "three",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "agents",
+        "start": 4.72,
+        "end": 5.36
+      },
+      {
+        "text": "go",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "by",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "it.",
+        "start": 5.92,
+        "end": 6.48
+      },
+      {
+        "text": "Only",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "one",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "program",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "holds",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "the",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "pen:",
+        "start": 8.24,
+        "end": 8.96
+      },
+      {
+        "text": "XO",
+        "start": 8.96,
+        "end": 9.68
+      },
+      {
+        "text": "Space,",
+        "start": 9.68,
+        "end": 10.4
+      },
+      {
+        "text": "the",
+        "start": 10.4,
+        "end": 10.56
+      },
+      {
+        "text": "app",
+        "start": 10.56,
+        "end": 10.88
+      },
+      {
+        "text": "on",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "both",
+        "start": 11.04,
+        "end": 11.28
+      },
+      {
+        "text": "screens.",
+        "start": 11.28,
+        "end": 11.92
+      }
+    ],
+    "heard": "The list itself isn't confused. It's one small file, and all three agents go by it. Only one program holds the pen, XO space, the app on both screens."
+  },
+  "05": {
+    "text": "They could ask every second, but nearly every answer would be: nothing new. So turn it round. Put everyone who's watching in one room, and when the file changes, say so once.",
+    "said": "They could ask every second, but nearly every answer would be: nothing new. So turn it round. Put everyone who's watching in one room, and when the file changes, say so once.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 11.951,
+    "words": [
+      {
+        "text": "They",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "could",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "ask",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "every",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "second,",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "but",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "nearly",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "every",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "answer",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "would",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "be:",
+        "start": 3.28,
+        "end": 3.84
+      },
+      {
+        "text": "nothing",
+        "start": 3.84,
+        "end": 4.4
+      },
+      {
+        "text": "new.",
+        "start": 4.4,
+        "end": 5.04
+      },
+      {
+        "text": "So",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "turn",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "it",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "round.",
+        "start": 5.92,
+        "end": 6.72
+      },
+      {
+        "text": "Put",
+        "start": 6.72,
+        "end": 7.12
+      },
+      {
+        "text": "everyone",
+        "start": 7.12,
+        "end": 7.52
+      },
+      {
+        "text": "who's",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "watching",
+        "start": 7.92,
+        "end": 8.4
+      },
+      {
+        "text": "in",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "one",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "room,",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "and",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "when",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "the",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "file",
+        "start": 9.68,
+        "end": 10.08
+      },
+      {
+        "text": "changes,",
+        "start": 10.08,
+        "end": 10.8
+      },
+      {
+        "text": "say",
+        "start": 10.8,
+        "end": 11.12
+      },
+      {
+        "text": "so",
+        "start": 11.12,
+        "end": 11.36
+      },
+      {
+        "text": "once.",
+        "start": 11.36,
+        "end": 11.68
+      }
+    ],
+    "heard": "They could ask every second, but nearly every answer would be, nothing new. So turn it round. Put everyone who's watching in one room and when the file changes say so once."
+  },
+  "03": {
+    "text": "But a screen only shows a copy, from the last time it asked. Each one asks every thirty seconds, by its own clock. So in our own tries, for ten seconds on average, two screens gave two answers.",
+    "said": "But a screen only shows a copy, from the last time it asked. Each one asks every thirty seconds, by its own clock. So in our own tries, for ten seconds on average, two screens gave two answers.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/03.mp3",
+    "duration": 14.713,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "screen",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "only",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "shows",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "a",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "copy,",
+        "start": 1.76,
+        "end": 2.32
+      },
+      {
+        "text": "from",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "last",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "time",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "it",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "asked.",
+        "start": 3.6,
+        "end": 4.56
+      },
+      {
+        "text": "Each",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "one",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "asks",
+        "start": 5.2,
+        "end": 5.76
+      },
+      {
+        "text": "every",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "thirty",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "seconds,",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "by",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "its",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "own",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "clock.",
+        "start": 7.76,
+        "end": 8.72
+      },
+      {
+        "text": "So",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "in",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "our",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "own",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "tries,",
+        "start": 9.68,
+        "end": 10.48
+      },
+      {
+        "text": "for",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "ten",
+        "start": 10.72,
+        "end": 10.96
+      },
+      {
+        "text": "seconds",
+        "start": 11.12,
+        "end": 11.52
+      },
+      {
+        "text": "on",
+        "start": 11.52,
+        "end": 11.76
+      },
+      {
+        "text": "average,",
+        "start": 11.76,
+        "end": 12.4
+      },
+      {
+        "text": "two",
+        "start": 12.4,
+        "end": 12.64
+      },
+      {
+        "text": "screens",
+        "start": 12.72,
+        "end": 13.28
+      },
+      {
+        "text": "gave",
+        "start": 13.28,
+        "end": 13.68
+      },
+      {
+        "text": "two",
+        "start": 13.68,
+        "end": 13.92
+      },
+      {
+        "text": "answers.",
+        "start": 13.92,
+        "end": 14.4
+      }
+    ],
+    "heard": "But a screen only shows a copy from the last time it asked. Each one asks every thirty seconds by its own clock. So in our own tries, for ten seconds on average, two screens gave two answers."
+  },
+  "07": {
+    "text": "On its wall hangs a board, with the list on it. When the poster is done, the board turns, and everyone sees it together.",
+    "said": "On its wall hangs a board, with the list on it. When the poster is done, the board turns, and everyone sees it together.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 8.361,
+    "words": [
+      {
+        "text": "On",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "its",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "wall",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "hangs",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "a",
+        "start": 1.28,
+        "end": 1.36
+      },
+      {
+        "text": "board,",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "with",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "list",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "on",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "it.",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "When",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "the",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "poster",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "is",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "done,",
+        "start": 4.56,
+        "end": 5.04
+      },
+      {
+        "text": "the",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "board",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "turns,",
+        "start": 5.76,
+        "end": 6.48
+      },
+      {
+        "text": "and",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "everyone",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "sees",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "it",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "together.",
+        "start": 7.76,
+        "end": 8.24
+      }
+    ],
+    "heard": "On its wall hangs a board with the list on it. When the poster is done, the board turns, and everyone sees it together."
+  },
+  "06": {
+    "text": "But XO Space has no such room. Today, it has the file, and screens that keep asking. The room is only a proposal, so we built a small one to try it.",
+    "said": "But X O Space has no such room. Today, it has the file, and screens that keep asking. The room is only a proposal, so we built a small one to try it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 11.64,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "XO",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "text": "Space",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "has",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "no",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "such",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "room.",
+        "start": 2,
+        "end": 2.64
+      },
+      {
+        "text": "Today,",
+        "start": 2.64,
+        "end": 3.2
+      },
+      {
+        "text": "it",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "has",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "file,",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "and",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "screens",
+        "start": 4.88,
+        "end": 5.44
+      },
+      {
+        "text": "that",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "keep",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "asking.",
+        "start": 6.16,
+        "end": 7.12
+      },
+      {
+        "text": "The",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "room",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "is",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "only",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "a",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "proposal,",
+        "start": 8.48,
+        "end": 9.36
+      },
+      {
+        "text": "so",
+        "start": 9.36,
+        "end": 9.6
+      },
+      {
+        "text": "we",
+        "start": 9.6,
+        "end": 9.76
+      },
+      {
+        "text": "built",
+        "start": 9.76,
+        "end": 10.08
+      },
+      {
+        "text": "a",
+        "start": 10.08,
+        "end": 10.16
+      },
+      {
+        "text": "small",
+        "start": 10.16,
+        "end": 10.56
+      },
+      {
+        "text": "one",
+        "start": 10.56,
+        "end": 10.8
+      },
+      {
+        "text": "to",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "text": "try",
+        "start": 10.96,
+        "end": 11.28
+      },
+      {
+        "text": "it.",
+        "start": 11.28,
+        "end": 11.52
+      }
+    ],
+    "heard": "But XO space has no such room. Today it has the file and screens that keep asking. The room is only a proposal, so we built a small one to try it."
+  },
+  "09": {
+    "text": "But now there are two lists: the file, and the board. Nina sees a wrong date on the poster, and wants it made again. So she reaches up, and turns the board back to waiting.",
+    "said": "But now there are two lists: the file, and the board. Nina sees a wrong date on the poster, and wants it made again. So she reaches up, and turns the board back to waiting.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 11.775,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "now",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "there",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "are",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "two",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "lists:",
+        "start": 1.12,
+        "end": 1.92
+      },
+      {
+        "text": "the",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "file,",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "and",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "the",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "board.",
+        "start": 3.2,
+        "end": 4
+      },
+      {
+        "text": "Nina",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "sees",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "a",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "wrong",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "date",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "on",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "the",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "poster,",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "wants",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "it",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "made",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "again.",
+        "start": 7.76,
+        "end": 8.4
+      },
+      {
+        "text": "So",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "she",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "reaches",
+        "start": 8.88,
+        "end": 9.36
+      },
+      {
+        "text": "up,",
+        "start": 9.36,
+        "end": 9.6
+      },
+      {
+        "text": "and",
+        "start": 9.6,
+        "end": 9.76
+      },
+      {
+        "text": "turns",
+        "start": 9.76,
+        "end": 10.16
+      },
+      {
+        "text": "the",
+        "start": 10.16,
+        "end": 10.32
+      },
+      {
+        "text": "board",
+        "start": 10.32,
+        "end": 10.64
+      },
+      {
+        "text": "back",
+        "start": 10.64,
+        "end": 10.88
+      },
+      {
+        "text": "to",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "waiting.",
+        "start": 11.04,
+        "end": 11.6
+      }
+    ],
+    "heard": "But now there are two lists, the file and the board. Nina sees a wrong date on the poster and wants it made again. So she reaches up and turns the board back to waiting."
+  }
+}
