@@ -12,7 +12,9 @@ export const VOICE = { id: "af_bella", name: "Bella", speed: 0.85 };
 // ElevenLabs narrator needed
 //   ["Innerpedia", "Innerr-pedia"], ["Innernet", "Inner-net"], ["README", "read me"]
 // and plain "Innernet" from Kokoro's bf_lily came back from the transcriber as "In and it".
-export const SAY = [];
+export const SAY = [
+  ["company uses", "company uzes"], // 02: the verb, with a z; left alone, it was said like the noun ("some uses")
+];
 
 // Differences the hearing check (scripts/stt-check.mjs) may report that are right as spoken:
 // [written word, word the transcript wrote]. A respelled brand often lands here: "quirq"

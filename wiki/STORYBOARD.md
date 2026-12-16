@@ -1,6 +1,6 @@
 ---
 format: 1920x1080
-duration: 101.452
+duration: 101.263
 message: "Quirq Wiki is an encyclopedia of quirq-ai's public code that a bot writes once a day: one article per source folder, every file described and linked back to its source."
 arc: Hook → Promise → I (the wiki) → II (the bot) → Close (callback to the hook)
 audience: developers and builders browsing the quirq-ai portfolio; they know what a repository, a source folder and a GitHub Actions workflow are
@@ -224,7 +224,7 @@ The commit lands and its arrow reaches the build on "commit"; astro build is out
 function, database, sign-in) is struck through and the database crossed on "no database";
 last, how quickly: ecf8a46 committed 21:45:48 UTC, live at 21:46:37, 49 s later.
 
-## Frame 13: Close (1:29.5 to 1:41.5)
+## Frame 13: Close (1:29.5 to 1:41.3)
 
 - scene: dawn; the Main Page returns framed as in F01, then sinks to a ghost; the globe, the
   name, the site's own line, the address, the credit

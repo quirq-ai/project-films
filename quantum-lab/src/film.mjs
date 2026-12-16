@@ -66,7 +66,9 @@ export const FRAMES = [
   { id: "12", name: "Two waves a cell", ch: 2, plate: "paths", fig: 8 },
   { id: "13", name: "Crank-Nicolson", ch: 2, plate: "cn", fig: 9 },
   { id: "14", name: "A fair draw", ch: 2, plate: "draw", fig: 10, counter: ["BENCH", 1] },
-  { id: "15", name: "Close", ch: 3, lead: 0.9, hold: 2.3 },
+  // hold was 2.3 until the last line got 0.19 s longer: 2.1 keeps the close as long as it was, with the
+  // same music (a longer one tips the bed from a crop to a 1.25x squeeze), and the film under 2:00.
+  { id: "15", name: "Close", ch: 3, lead: 0.9, hold: 2.1 },
 ];
 
 // The cut into a frame, by frame id. Default is "chroma" (a chromatic spike). Others:

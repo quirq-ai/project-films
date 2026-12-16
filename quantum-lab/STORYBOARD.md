@@ -149,7 +149,7 @@ accent hops on "leapfrog". Cap "30 / STEPS A FRAME".
 Keys on "cell", "Watched", "own", "adds"; accent, the hump, on "odds". Cap "2 / WAVES IN
 EVERY CELL".
 
-## Frame 13: Crank-Nicolson (1:33.5 to 1:42.5)
+## Frame 13: Crank-Nicolson (1:33.5 to 1:42.6)
 
 - scene: plate "cn": the scheme, the three diagonals, the sweep, a stationary level
 - voiceover: "Tunneling and the box use Crank-Nicolson: one tridiagonal solve per step, so a stationary state stays still."
@@ -158,7 +158,7 @@ EVERY CELL".
 BENCH 3, then 4 on "box". Keys on "Crank-Nicolson", "tridiagonal", "stationary"; accent
 on "solve". Cap "35 / ATTOSECONDS A STEP".
 
-## Frame 14: A fair draw (1:42.5 to 1:50.4)
+## Frame 14: A fair draw (1:42.6 to 1:50.4)
 
 - scene: plate "draw": the screen rows' weights, their running sum, a random number, the
   row it lands in

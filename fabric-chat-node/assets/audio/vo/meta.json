@@ -316,10 +316,10 @@
   },
   "02": {
     "text": "This is Fabric Chat node: a template a company uses to stand up its own node, and share workspaces with others.",
-    "said": "This is Fabric Chat node: a template a company uses to stand up its own node, and share workspaces with others.",
+    "said": "This is Fabric Chat node: a template a company uzes to stand up its own node, and share workspaces with others.",
     "voice": "af_bella@0.85",
     "file": "assets/audio/vo/02.mp3",
-    "duration": 7.87,
+    "duration": 7.912,
     "words": [
       {
         "text": "This",
@@ -354,41 +354,41 @@
       {
         "text": "template",
         "start": 2.4,
-        "end": 2.88
+        "end": 2.96
       },
       {
         "text": "a",
         "start": 3.04,
-        "end": 3.12
+        "end": 3.2
       },
       {
         "text": "company",
-        "start": 3.12,
-        "end": 3.52
+        "start": 3.2,
+        "end": 3.6
       },
       {
         "text": "uses",
-        "start": 3.52,
+        "start": 3.6,
         "end": 3.92
       },
       {
         "text": "to",
         "start": 3.92,
-        "end": 4.08
+        "end": 4.16
       },
       {
         "text": "stand",
-        "start": 4.08,
-        "end": 4.4
+        "start": 4.16,
+        "end": 4.48
       },
       {
         "text": "up",
-        "start": 4.4,
-        "end": 4.56
+        "start": 4.48,
+        "end": 4.64
       },
       {
         "text": "its",
-        "start": 4.56,
+        "start": 4.64,
         "end": 4.8
       },
       {
@@ -409,11 +409,11 @@
       {
         "text": "share",
         "start": 5.84,
-        "end": 6.24
+        "end": 6.32
       },
       {
         "text": "workspaces",
-        "start": 6.24,
+        "start": 6.32,
         "end": 7.12
       },
       {

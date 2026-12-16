@@ -12,7 +12,11 @@ export const VOICE = { id: "af_bella", name: "Bella", speed: 0.85 };
 // ElevenLabs narrator needed
 //   ["Innerpedia", "Innerr-pedia"], ["Innernet", "Inner-net"], ["README", "read me"]
 // and plain "Innernet" from Kokoro's bf_lily came back from the transcriber as "In and it".
-export const SAY = [];
+export const SAY = [
+  // 02 and 13: "live" as in "alive". Before "in" the voice said it as in "to live"; the hyphen stops
+  // that, and the hearing check still finds the word "live" and its time.
+  ["live in your", "live- in your"],
+];
 
 // Differences the hearing check (scripts/stt-check.mjs) may report that are right as spoken:
 // [written word, word the transcript wrote]. A respelled brand often lands here: "quirq"

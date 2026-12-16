@@ -12,7 +12,10 @@ export const VOICE = { id: "af_bella", name: "Bella", speed: 0.85 };
 // ElevenLabs narrator needed
 //   ["Innerpedia", "Innerr-pedia"], ["Innernet", "Inner-net"], ["README", "read me"]
 // and plain "Innernet" from Kokoro's bf_lily came back from the transcriber as "In and it".
-export const SAY = [["Detour", "Dee-tour"], ["Dijkstra", "Dike-stra"], ["machans", "machaans"], ["Gandiva", "Gandeeva"]];
+export const SAY = [
+  ["Detour", "Dee-tour"], ["Dijkstra", "Dike-stra"], ["machans", "machaans"], ["Gandiva", "Gandeeva"],
+  ["twelve close", "twelve cloze"], // 12: the verb, "to close in"; left alone, it was said as in "near"
+];
 
 // Differences the hearing check (scripts/stt-check.mjs) may report that are right as spoken:
 // [written word, word the transcript wrote]. A respelled brand often lands here: "quirq"

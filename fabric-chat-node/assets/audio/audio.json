@@ -1,10 +1,10 @@
 {
   "bed": {
     "file": "assets/audio/music/bed.mp3",
-    "duration": 90.493,
+    "duration": 90.535,
     "lufs": -20,
-    "true_peak_dbfs": -2.6,
-    "lra": 12,
+    "true_peak_dbfs": -2.5,
+    "lra": 12.2,
     "fade_in": 1.5,
     "fade_out": 3,
     "source": {
@@ -17,66 +17,66 @@
       {
         "name": "Open: the README and the name",
         "from": "open",
-        "fit": "stretch 0.946x",
+        "fit": "stretch 0.943x",
         "start": 0,
-        "end": 16.008
+        "end": 16.05
       },
       {
         "name": "Turn into I (swell)",
         "from": "rise",
         "fit": "stretch 0.854x",
-        "start": 16.008,
-        "end": 20.408
+        "start": 16.05,
+        "end": 20.45
       },
       {
         "name": "I: stand it up",
         "from": "pluck",
         "fit": "stretch 1.240x",
-        "start": 20.408,
-        "end": 46.841
+        "start": 20.45,
+        "end": 46.883
       },
       {
         "name": "Turn into II (dusk)",
         "from": "dusk",
         "fit": "stretch 0.854x",
-        "start": 46.841,
-        "end": 51.241
+        "start": 46.883,
+        "end": 51.283
       },
       {
         "name": "II: share a workspace (night)",
         "from": "night",
         "fit": "as is",
-        "start": 51.241,
-        "end": 70.427
+        "start": 51.283,
+        "end": 70.469
       },
       {
         "name": "Build toward the close",
         "from": "predawn",
         "fit": "crop",
-        "start": 70.427,
-        "end": 78.593
+        "start": 70.469,
+        "end": 78.635
       },
       {
         "name": "Close: dawn, resolve",
         "from": "dawn+resolve",
         "fit": "stretch 1.064x",
-        "start": 78.593,
-        "end": 90.493
+        "start": 78.635,
+        "end": 90.535
       }
     ],
     "turns": [
       {
-        "at": 17.208,
+        "at": 17.25,
         "frame": "03",
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 48.041,
+        "at": 48.083,
         "frame": "07",
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 79.093,
+        "at": 79.135,
         "frame": "11",
         "swell": "the close, then the resolve"
       }

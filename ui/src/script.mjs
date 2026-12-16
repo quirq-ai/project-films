@@ -13,6 +13,9 @@ export const SAY = [
   ["Astryx", "Astrix"],
   ["Quirq", "Kwirk"],
   ["shadcn", "shad C N"],
+  // 11: "live" as in "alive". Before "in" the voice said it as in "to live"; the hyphen stops that,
+  // and the hearing check still finds the word "live" and its time.
+  ["live in its", "live- in its"],
 ];
 
 // Differences the hearing check may report that are right as spoken:

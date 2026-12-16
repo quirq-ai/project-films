@@ -1,10 +1,10 @@
 {
   "bed": {
     "file": "assets/audio/music/bed.mp3",
-    "duration": 102.749,
+    "duration": 103.018,
     "lufs": -20,
-    "true_peak_dbfs": -2.5,
-    "lra": 9.6,
+    "true_peak_dbfs": -2.4,
+    "lra": 9.8,
     "fade_in": 1.5,
     "fade_out": 3,
     "source": {
@@ -17,59 +17,59 @@
       {
         "name": "Open",
         "from": "open",
-        "fit": "stretch 1.047x",
+        "fit": "stretch 1.040x",
         "start": 0,
-        "end": 14.447
+        "end": 14.549
       },
       {
         "name": "Turn into I (swell)",
         "from": "rise",
         "fit": "stretch 0.854x",
-        "start": 14.447,
-        "end": 18.847
+        "start": 14.549,
+        "end": 18.949
       },
       {
         "name": "I: The lab",
         "from": "pluck",
         "fit": "stretch 1.075x",
-        "start": 18.847,
-        "end": 49.963
+        "start": 18.949,
+        "end": 50.065
       },
       {
         "name": "Turn into II (dusk)",
         "from": "dusk",
         "fit": "stretch 0.936x",
-        "start": 49.963,
-        "end": 54.363
+        "start": 50.065,
+        "end": 54.465
       },
       {
         "name": "II: The method",
         "from": "night",
         "fit": "loop",
-        "start": 54.363,
-        "end": 91.902
+        "start": 54.465,
+        "end": 92.004
       },
       {
         "name": "Close: resolve",
         "from": "dawn+resolve",
-        "fit": "stretch 1.120x",
-        "start": 91.902,
-        "end": 102.749
+        "fit": "stretch 1.104x",
+        "start": 92.004,
+        "end": 103.018
       }
     ],
     "turns": [
       {
-        "at": 15.647,
+        "at": 15.749,
         "frame": "03",
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 51.163,
+        "at": 51.265,
         "frame": "08",
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 91.902,
+        "at": 92.004,
         "frame": "13",
         "swell": "the close, then the resolve"
       }

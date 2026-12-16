@@ -1,6 +1,6 @@
 ---
 format: 1920x1080
-duration: 102.7
+duration: 103.0
 message: "Flow Lab solves the Navier-Stokes equations live in your browser: watch a wake swing, stir the fluid yourself, tune it, and see how a staggered grid and a pressure solve make it work."
 arc: Hook → Promise → I The lab → II The method (night) → Close (callback to the hook)
 audience: portfolio visitors; curious about fluids, no fluid mechanics or numerics background needed
@@ -49,7 +49,7 @@ on "swings" a double arrow behind it ("a full swing every 1.71 t*", measured); o
 "shedding" a ring picks up the orange swirl as it breaks away and follows it downstream
 ("orange and blue: opposite spins"). Must not be a still.
 
-## Frame 2: Flow Lab (0:07.5 to 0:15.6)
+## Frame 2: Flow Lab (0:07.5 to 0:15.7)
 
 - scene: the name and promise beside the whole app (live, Dye view); callouts on the words
 - voiceover: "This is Flow Lab: the Navier-Stokes equations, solved live in your browser, to watch, stir and tune."
@@ -62,7 +62,7 @@ sliders.
 
 ## Frame 3: Chapter I, The lab (card, "watch · stir · tune")
 
-## Frame 4: Four experiments (0:18.2 to 0:26.5)
+## Frame 4: Four experiments (0:18.3 to 0:26.6)
 
 - scene: the real experiment picker at left; the four experiments wait faintly in a 2 by
   2 grid and light up on their words, each the live app (cylinder in vorticity, opening in velocity, vortex
@@ -72,7 +72,7 @@ sliders.
 The picker's own highlight moves with each word (its four real states). HUD 360, 1,714,
 237, 1,897.
 
-## Frame 5: Stir (0:26.5 to 0:33.5)
+## Frame 5: Stir (0:26.6 to 0:33.6)
 
 - scene: live clip of the free box, Dye view; a real mouse stroke at 0.7 s
 - voiceover: "Drag through the fluid, and your stroke pushes it along, leaving dye that curls into eddies."
@@ -83,7 +83,7 @@ the dye turns and drifts with it ("2 dye only rides along, so eddies show up"). 
 5,284 as the stroke lands, then down through 2,130 to 1,231 (the app's readout; in a closed
 box Re follows the fastest flow).
 
-## Frame 6: Tune (0:33.5 to 0:43.0)
+## Frame 6: Tune (0:33.6 to 0:43.1)
 
 - scene: two live clips side by side, each with its real slider: ν 0.00300 (Re 42) and
   U 1.20 (Re 720)
@@ -94,7 +94,7 @@ The first run opens alone, centred, HUD 42 as it appears; its viscosity slider o
 the second run joins at right with its speed slider, HUD 720, a double arrow on "swings",
 "a swing every 0.85 t*, was 1.71" on "twice" (measured).
 
-## Frame 7: Fields (0:43.0 to 0:51.2)
+## Frame 7: Fields (0:43.1 to 0:51.3)
 
 - scene: one paused state (t* 30.02) in the real field tabs: Dye, then Velocity, Pressure,
   Vorticity on their words; the real probe panel on "probe"
@@ -107,7 +107,7 @@ the real probe panel rises with its readings; its local speed is boxed on "read"
 
 ## Frame 8: Chapter II, The method (card at dusk, "grid · step · pressure")
 
-## Frame 9: The grid (0:53.8 to 1:03.1)
+## Frame 9: The grid (0:53.9 to 1:03.2)
 
 - scene: plate. The 1.9 by 1 box with all 152 by 80 cells, the cylinder as its staircase
   of 220 cells; a magnifier lifts one cell into an inset: p at the centre, u and v on the
@@ -117,7 +117,7 @@ the real probe panel rises with its readings; its local speed is boxed on "read"
 Cap "152 × 80 CELLS". Column count on "152", row count on "80", centre dot on "pressure",
 face arrows (accent) on "velocity".
 
-## Frame 10: One step (1:03.1 to 1:12.9)
+## Frame 10: One step (1:03.2 to 1:13.0)
 
 - scene: plate. The app's equation on top, its terms bracketed to three panels: carry
   (semi-Lagrangian look-back, bilinear sample), smooth (5-point stencil, a = ν dt / h² ≤
@@ -127,7 +127,7 @@ face arrows (accent) on "velocity".
 Cap "2 STEPS A FRAME" (measured). Panels on "carries", "smooth", "corrects"; the balanced
 arrows (accent) on "volume".
 
-## Frame 11: The pressure solve (1:12.9 to 1:22.2)
+## Frame 11: The pressure solve (1:13.0 to 1:22.3)
 
 - scene: plate. A patch of cells with the sweep order (row by row, in place); one cell
   enlarged with its net outflow d, the push c = −1.75 d / s on each open face, p += (h/dt)
@@ -138,7 +138,7 @@ arrows (accent) on "volume".
 Cap "45 SWEEPS A STEP". The control rises on "forty-five", the sweep path on "sweeps",
 the cell on "nudging", the accent on "equal", the bars on "inflow".
 
-## Frame 12: The edges (1:22.2 to 1:31.9)
+## Frame 12: The edges (1:22.3 to 1:32.0)
 
 - scene: plate. The channel: inlet arrows held at U, outlet copied outward, hatched walls
   with free-slip profiles, the cylinder under the same rule; the app's own notes paragraph
@@ -148,7 +148,7 @@ the cell on "nudging", the accent on "equal", the bars on "inflow".
 Cap "0.6 INLET SPEED". Inlet on "enters", outlet on "leaves", walls on "slides", the
 notes mount on "learning" with its own sentence underlined.
 
-## Frame 13: Close (1:31.9 to 1:42.7)
+## Frame 13: Close (1:32.0 to 1:43.0)
 
 - scene: dawn; the wake returns live in a small mount; "Flow Lab" draws its outline and
   fills; "watch · stir · tune" on its words; the live address; MADE BY QuirqAI with the

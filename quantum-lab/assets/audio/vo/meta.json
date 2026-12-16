@@ -201,10 +201,10 @@
   },
   "13": {
     "text": "Tunneling and the box use Crank-Nicolson: one tridiagonal solve per step, so a stationary state stays still.",
-    "said": "Tunneling and the box use Crank-Nicolson: one tridiagonal solve per step, so a stationary state stays still.",
+    "said": "Tunneling and the box uze Crank-Nicolson: one tridiagonal solve per step, so a stationary state stays still.",
     "voice": "af_bella@0.85",
     "file": "assets/audio/vo/13.mp3",
-    "duration": 7.901,
+    "duration": 7.944,
     "words": [
       {
         "text": "Tunneling",
@@ -229,31 +229,31 @@
       {
         "text": "use",
         "start": 1.2,
-        "end": 1.28
+        "end": 1.36
       },
       {
         "text": "Crank-Nicolson:",
         "start": 1.36,
-        "end": 1.76
+        "end": 1.84
       },
       {
         "text": "one",
-        "start": 2.96,
-        "end": 3.28
+        "start": 3.04,
+        "end": 3.36
       },
       {
         "text": "tridiagonal",
-        "start": 3.28,
+        "start": 3.36,
         "end": 4.32
       },
       {
         "text": "solve",
         "start": 4.32,
-        "end": 4.8
+        "end": 4.88
       },
       {
         "text": "per",
-        "start": 4.8,
+        "start": 4.88,
         "end": 5.04
       },
       {
@@ -269,11 +269,11 @@
       {
         "text": "a",
         "start": 5.84,
-        "end": 6
+        "end": 6.08
       },
       {
         "text": "stationary",
-        "start": 6,
+        "start": 6.08,
         "end": 6.64
       },
       {
@@ -284,12 +284,12 @@
       {
         "text": "stays",
         "start": 7.04,
-        "end": 7.36
+        "end": 7.44
       },
       {
         "text": "still.",
-        "start": 7.36,
-        "end": 7.76
+        "start": 7.44,
+        "end": 7.84
       }
     ],
     "heard": "Tunneling and the box use Crank Nicholson. One tridiagonal solve per step, so a stationary state stays still."
@@ -401,20 +401,20 @@
   },
   "15": {
     "text": "Quantum Lab: seven hands-on quantum experiments, solved live in the browser.",
-    "said": "Quantum Lab: seven hands-on quantum experiments, solved live in the browser.",
+    "said": "Quantum Lab: seven hands-on quantum experiments, solved live- in the browser.",
     "voice": "af_bella@0.85",
     "file": "assets/audio/vo/15.mp3",
-    "duration": 5.589,
+    "duration": 5.781,
     "words": [
       {
         "text": "Quantum",
         "start": 0,
-        "end": 0.64
+        "end": 0.72
       },
       {
         "text": "Lab:",
-        "start": 0.64,
-        "end": 0.88
+        "start": 0.72,
+        "end": 0.96
       },
       {
         "text": "seven",
@@ -434,35 +434,35 @@
       {
         "text": "experiments,",
         "start": 2.96,
-        "end": 3.6
+        "end": 3.68
       },
       {
         "text": "solved",
-        "start": 3.76,
-        "end": 4.32
+        "start": 3.84,
+        "end": 4.4
       },
       {
         "text": "live",
-        "start": 4.32,
+        "start": 4.4,
         "end": 4.72
       },
       {
         "text": "in",
         "start": 4.72,
-        "end": 4.8
-      },
-      {
-        "text": "the",
-        "start": 4.8,
         "end": 4.88
       },
       {
-        "text": "browser.",
+        "text": "the",
         "start": 4.88,
-        "end": 5.52
+        "end": 5.04
+      },
+      {
+        "text": "browser.",
+        "start": 5.04,
+        "end": 5.68
       }
     ],
-    "heard": "Quantum Lab Seven hands on quantum experiments solved live in the browser."
+    "heard": "Quantum Lab seven hands on quantum experiments solved live in the browser."
   },
   "01": {
     "text": "One electron, fired at two slits. Its wave goes through both, yet it lands as one dot.",

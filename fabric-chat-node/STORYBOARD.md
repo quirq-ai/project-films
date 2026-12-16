@@ -168,7 +168,7 @@ last "cards".
 The stand-in bullet is ringed on "stand-in" (not yet on two real servers); "Leaving a shared
 workspace, or adding a company to one." is underlined on "leave" (not built yet).
 
-## Frame 11: Close (1:19 to 1:30)
+## Frame 11: Close (1:19 to 1:31)
 
 - scene: dawn; the opening README returns with its callouts under "Three files, Docker",
   then sinks to a ghost; the repository's address; the name; the README's heading as the

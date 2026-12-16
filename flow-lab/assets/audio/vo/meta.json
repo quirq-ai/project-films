@@ -321,19 +321,19 @@
   },
   "13": {
     "text": "Flow Lab: watch the wake swing, stir it yourself, and tune the flow, live in your browser.",
-    "said": "Flow Lab: watch the wake swing, stir it yourself, and tune the flow, live in your browser.",
+    "said": "Flow Lab: watch the wake swing, stir it yourself, and tune the flow, live- in your browser.",
     "voice": "af_bella@0.85",
     "file": "assets/audio/vo/13.mp3",
-    "duration": 6.147,
+    "duration": 6.314,
     "words": [
       {
         "text": "Flow",
         "start": 0,
-        "end": 0.48
+        "end": 0.4
       },
       {
         "text": "Lab:",
-        "start": 0.48,
+        "start": 0.56,
         "end": 0.96
       },
       {
@@ -359,16 +359,16 @@
       {
         "text": "stir",
         "start": 2.56,
-        "end": 2.88
+        "end": 2.96
       },
       {
         "text": "it",
         "start": 2.96,
-        "end": 3.12
+        "end": 3.2
       },
       {
         "text": "yourself,",
-        "start": 3.12,
+        "start": 3.2,
         "end": 3.6
       },
       {
@@ -384,32 +384,32 @@
       {
         "text": "the",
         "start": 4.24,
-        "end": 4.32
+        "end": 4.4
       },
       {
         "text": "flow,",
-        "start": 4.32,
-        "end": 4.64
+        "start": 4.4,
+        "end": 4.8
       },
       {
         "text": "live",
-        "start": 4.8,
-        "end": 5.12
-      },
-      {
-        "text": "in",
-        "start": 5.12,
+        "start": 4.88,
         "end": 5.2
       },
       {
-        "text": "your",
+        "text": "in",
         "start": 5.2,
-        "end": 5.28
+        "end": 5.36
+      },
+      {
+        "text": "your",
+        "start": 5.36,
+        "end": 5.52
       },
       {
         "text": "browser.",
-        "start": 5.36,
-        "end": 6
+        "start": 5.52,
+        "end": 6.16
       }
     ],
     "heard": "Flow Lab. Watch the wake swing, stir it yourself, and tune the flow live in your browser."
@@ -506,10 +506,10 @@
   },
   "02": {
     "text": "This is Flow Lab: the Navier-Stokes equations, solved live in your browser, to watch, stir and tune.",
-    "said": "This is Flow Lab: the Navier-Stokes equations, solved live in your browser, to watch, stir and tune.",
+    "said": "This is Flow Lab: the Navier-Stokes equations, solved live- in your browser, to watch, stir and tune.",
     "voice": "af_bella@0.85",
     "file": "assets/audio/vo/02.mp3",
-    "duration": 7.04,
+    "duration": 7.142,
     "words": [
       {
         "text": "This",
@@ -544,12 +544,12 @@
       {
         "text": "equations,",
         "start": 2.64,
-        "end": 3.12
+        "end": 3.2
       },
       {
         "text": "solved",
-        "start": 3.28,
-        "end": 3.76
+        "start": 3.36,
+        "end": 3.84
       },
       {
         "text": "live",
@@ -569,35 +569,35 @@
       {
         "text": "browser,",
         "start": 4.4,
-        "end": 4.88
+        "end": 4.96
       },
       {
         "text": "to",
-        "start": 5.04,
-        "end": 5.2
+        "start": 5.12,
+        "end": 5.36
       },
       {
         "text": "watch,",
-        "start": 5.2,
-        "end": 5.76
+        "start": 5.36,
+        "end": 5.92
       },
       {
         "text": "stir",
-        "start": 5.76,
-        "end": 6.16
+        "start": 5.92,
+        "end": 6.4
       },
       {
         "text": "and",
-        "start": 6.24,
-        "end": 6.48
+        "start": 6.4,
+        "end": 6.56
       },
       {
         "text": "tune.",
-        "start": 6.48,
-        "end": 6.96
+        "start": 6.56,
+        "end": 7.12
       }
     ],
-    "heard": "This is Flow Lab, the Navier Stokes equations solved live in your browser to watch, stir and tune."
+    "heard": "This is Flow Lab, the Navier Stokes equations solved live in your browser to watch, stir, and tune."
   },
   "04": {
     "text": "Pick an experiment: around a cylinder, through an opening, a vortex pair, or a closed box to stir.",

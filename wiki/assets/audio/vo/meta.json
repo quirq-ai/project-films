@@ -261,88 +261,88 @@
   },
   "13": {
     "text": "Fifty-seven repositories, read again each day. Quirq Wiki: built from the source, open for everyone.",
-    "said": "Fifty-seven repositories, read again each day. Kwirk Wiki: built from the source, open for everyone.",
+    "said": "Fifty-seven repositories, red again each day. Kwirk Wiki: built from the source, open for everyone.",
     "voice": "af_bella@0.85",
     "file": "assets/audio/vo/13.mp3",
-    "duration": 7.655,
+    "duration": 7.466,
     "words": [
       {
         "text": "Fifty-seven",
         "start": 0,
-        "end": 0.64
+        "end": 0.8
       },
       {
         "text": "repositories,",
         "start": 0.8,
-        "end": 1.92
+        "end": 1.68
       },
       {
         "text": "read",
-        "start": 1.92,
-        "end": 2.32
+        "start": 1.84,
+        "end": 2.24
       },
       {
         "text": "again",
-        "start": 2.32,
-        "end": 2.64
+        "start": 2.24,
+        "end": 2.56
       },
       {
         "text": "each",
-        "start": 2.64,
+        "start": 2.56,
         "end": 2.96
       },
       {
         "text": "day.",
         "start": 2.96,
-        "end": 3.68
+        "end": 3.6
       },
       {
         "text": "Quirq",
-        "start": 3.68,
-        "end": 4.24
+        "start": 3.6,
+        "end": 4.16
       },
       {
         "text": "Wiki:",
-        "start": 4.24,
-        "end": 5.04
+        "start": 4.16,
+        "end": 4.96
       },
       {
         "text": "built",
-        "start": 5.04,
-        "end": 5.36
+        "start": 4.96,
+        "end": 5.28
       },
       {
         "text": "from",
-        "start": 5.36,
-        "end": 5.6
+        "start": 5.28,
+        "end": 5.44
       },
       {
         "text": "the",
-        "start": 5.6,
-        "end": 5.76
+        "start": 5.44,
+        "end": 5.6
       },
       {
         "text": "source,",
-        "start": 5.76,
-        "end": 6.4
+        "start": 5.6,
+        "end": 6.08
       },
       {
         "text": "open",
-        "start": 6.4,
-        "end": 6.72
+        "start": 6.24,
+        "end": 6.64
       },
       {
         "text": "for",
-        "start": 6.72,
-        "end": 6.88
+        "start": 6.64,
+        "end": 6.8
       },
       {
         "text": "everyone.",
-        "start": 6.88,
-        "end": 7.44
+        "start": 6.8,
+        "end": 7.28
       }
     ],
-    "heard": "57 repositories, read again each day. Quirk Wiki, built from the source, open for everyone."
+    "heard": "Fifty-seven repositories read again each day. Quirk Wiki, built from the source open for everyone."
   },
   "01": {
     "text": "Fifty-seven repositories, seventeen hundred and sixty articles, every file traced back to its source.",

@@ -1,6 +1,6 @@
 ---
 format: 1920x1080
-duration: 114.877
+duration: 114.770
 message: "Kurukshetra is a story-driven tower defense across seven days of the Mahabharata war, where every soldier of the Kaurava army is an agent in a C++ crowd."
 arc: Hook → Promise → I (the war) → II (the crowd) → Close (callback to the hook)
 audience: portfolio visitors; curious about the game, no Mahabharata or game-engine background needed
@@ -181,7 +181,7 @@ Gandiva" on "Gandiva".
 - src: index.html#s11
 - status: rendered
 
-## Frame 12: Fights back (1:22.9 to 1:32.0)
+## Frame 12: Fights back (1:22.9 to 1:31.9)
 
 - scene: FIG. 10, the fights plate: a hero with the 12, 18 and 30 m rings, the twelve who close
   in, the blows, and seven archers at 30 m
@@ -191,7 +191,7 @@ Gandiva" on "Gandiva".
 - src: index.html#s12
 - status: rendered
 
-## Frame 13: Towers and astras (1:32.0 to 1:40.6)
+## Frame 13: Towers and astras (1:31.9 to 1:40.5)
 
 - scene: FIG. 11, the arms plate: the three defenses and four astras to one scale, the
   Shataghni's pick, and the discus's seek
@@ -201,7 +201,7 @@ Gandiva" on "Gandiva".
 - src: index.html#s13
 - status: rendered
 
-## Frame 14: Close (1:40.6 to 1:54.9)
+## Frame 14: Close (1:40.5 to 1:54.8)
 
 - scene: the open's march, closer, in a band mount: the foot soldiers through the gap, the
   elephants behind them; the wordmark, "build · call down the astras · fight as a hero", the

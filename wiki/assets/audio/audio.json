@@ -1,10 +1,10 @@
 {
   "bed": {
     "file": "assets/audio/music/bed.mp3",
-    "duration": 101.452,
+    "duration": 101.263,
     "lufs": -20,
     "true_peak_dbfs": -2.1,
-    "lra": 11.5,
+    "lra": 11.2,
     "fade_in": 1.5,
     "fade_out": 3,
     "source": {
@@ -59,9 +59,9 @@
       {
         "name": "Close: dawn, resolve",
         "from": "dawn+resolve",
-        "fit": "stretch 1.017x",
+        "fit": "stretch 1.033x",
         "start": 88.997,
-        "end": 101.452
+        "end": 101.263
       }
     ],
     "turns": [

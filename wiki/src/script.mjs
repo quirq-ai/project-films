@@ -16,6 +16,10 @@ export const SAY = [
   ["quirq-ai's", "kwirk A I's"],
   ["quirq-ai", "kwirk A I"],
   ["Quirq", "Kwirk"],
+  // 13: "red", what the bot has done; left alone, it was said "reed". After a new take, set the time of
+  // "read" in meta.json to where the hearing check hears it (1.84 s): voice.mjs cannot match it to "red",
+  // and puts it in the pause before the word.
+  ["read again", "red again"],
 ];
 
 // Differences the hearing check (scripts/stt-check.mjs) may report that are right as spoken:

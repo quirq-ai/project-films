@@ -1,7 +1,7 @@
 {
   "bed": {
     "file": "assets/audio/music/bed.mp3",
-    "duration": 119.885,
+    "duration": 119.92,
     "lufs": -20,
     "true_peak_dbfs": -1.8,
     "lra": 8,
@@ -47,14 +47,14 @@
         "from": "night",
         "fit": "loop",
         "start": 75.753,
-        "end": 110.396
+        "end": 110.439
       },
       {
         "name": "Close: resolve",
         "from": "dawn+resolve",
         "fit": "crop",
-        "start": 110.396,
-        "end": 119.885
+        "start": 110.439,
+        "end": 119.92
       }
     ],
     "turns": [
@@ -69,7 +69,7 @@
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 110.396,
+        "at": 110.439,
         "frame": "15",
         "swell": "the close, then the resolve"
       }
