@@ -1,0 +1,28 @@
+ONE CLICK IN A GREYED-OUT BOX (lab/page.html), then 6 seconds of watching the box
+
+Chrome 153.0.8010.12  (before the mistake; engine only, no window)
+  pictures taken     98
+  a cursor in it     no, every picture is the same as before the click
+  typing "hello"     the box still says: You can't type here
+  who has the focus  the section around it, not the box
+
+Chrome 158.0.8127.88  (with the mistake; engine only, no window)
+  pictures taken     93
+  a cursor in it     YES, 1 by 35 points; it went on or off 12 times, every 0.50 seconds
+  typing "hello"     the box still says: You can't type here
+  who has the focus  the section around it, not the box
+
+Chrome 159.0.8154.59  (with the fix; the Chrome installed on this Mac, run without a window)
+  pictures taken     102
+  a cursor in it     no, every picture is the same as before the click
+  typing "hello"     the box still says: You can't type here
+  who has the focus  the section around it, not the box
+
+THE FIX'S OWN TEST, DONE BY HAND: ShouldNotShowCaretInDisabledInputInFocusedAncestor
+The same boxes as in frame_caret_test.cc, each inside <section tabindex='-1'>, clicked at the start of the text.
+
+box                                                       must show   Chrome 153    Chrome 158    Chrome 159    
+<input id='control' disabled value='disabled'>            nothing     nothing       cursor  WRONG nothing       
+<input id='control' readonly disabled value='both'>       nothing     nothing       cursor  WRONG nothing       
+<textarea id='control' disabled>textarea</textarea>       nothing     nothing       cursor  WRONG nothing       
+<input id='control' readonly value='readonly'>            a cursor    nothing  WRONGcursor        cursor        

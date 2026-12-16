@@ -1,0 +1,59 @@
+1. THE CHANGE  chromium-review.googlesource.com/c/chromium/src/+/8767157
+   "Don't show caret in disabled text controls"
+   7 files, +77 -14; its own test is 47 of the added lines
+   07 Nov 2026 18:35:43 UTC  uploaded, take 1
+   07 Nov 2026 18:45:47 UTC  uploaded, take 2
+   07 Nov 2026 18:46:08 UTC  the jobs start
+   07 Nov 2026 19:53:10 UTC  every job has passed
+   07 Nov 2026 21:52:44 UTC  a second person says yes
+   07 Nov 2026 21:56:02 UTC  in main
+   3.3 minutes from the second yes to main
+   the rules Gerrit held it to: Code-Coverage, Code-Owners, Code-Review, Review-Enforcement
+   change number 1,738,537 in main; first built into 159.0.8150.0
+
+2. THE JOBS  generated/cq-builders.md at this commit: 32 required, 28 public and 4 of Google's own
+   ios-simulator: INFRA_FAILURE (its own fault: a service error), then tried again
+   the 28 public ones: 12 built Chrome and tested it, 12 only built or measured it, 2 found it could not affect them, 2 read the text
+   22 of them printed the settings they built with; in 22 these are, one for one, the gn-args.json kept for that job in the repository
+   1,488 pieces of testing, 60 of them answered by an earlier identical run
+   146.0 hours of machine time for testing = 6.08 days, inside a run of 67 minutes
+   failures that did not count:
+     android-x64-rel: org.chromium.chrome.browser.ViewTransitionPixelTest#testDialog: "also fail without patch"
+     linux-chromeos-rel: RenderWidgetHostViewChildFrameBrowserTest.VisualPropertiesPropagation_VisibleViewportSize: "are known to be flaky"
+     linux-chromeos-rel: WaylandClientPerfTests.Simple: "are known to be flaky"
+   its own new test ran 130 times in 9 of these jobs: {'PASS': 130}; 6 of them ran it once and then 20 times more
+
+3. THE RULES  infra/config: jobs in generated/luci/cr-buildbucket.cfg, and settings.json
+   main, at the fix    1,226 jobs   is_main: true   Chromium, refs/heads/main
+   the release branch    257 jobs   is_main: false  Chromium M159, refs/branch-heads/8154
+   main, today         1,233 jobs   is_main: true   Chromium, refs/heads/main
+   at the fix: 125 files written by hand (.star), 3,600 generated from them
+   on the release branch, 10 Nov 15:15 UTC, "Update LUCI config for M159": infra/config/settings.json changed by +36 -6, and 3,061 generated files with it:
+   +5,267 -740,113 lines, 2,775 files gone
+
+4. THE RELEASE BRANCH  chromiumdash.appspot.com
+   version 159 was set aside from main at change 1,739,869, 10 Nov 2026 00:42 UTC: 2.1 days and 1,332 changes after the fix
+   main today: change 1,774,208 (16 Dec 2026 03:38 UTC), so 933 changes a day since the fix
+   since then, main took 34,339 changes and the release branch 3,378
+   version 157: set aside 2026-10-12, out to everyone from 2026-11-03
+   version 158: set aside 2026-10-26, out to everyone from 2026-11-17
+   version 159: set aside 2026-11-09, out to everyone from 2026-12-08
+   version 160: set aside 2026-11-30, out to everyone from 2027-01-05
+   version 161: set aside 2026-12-14, out to everyone from 2027-01-19
+   the fix is in the source of 158.0.8127.88: no
+   the fix is in the source of 159.0.8154.59: yes
+
+5. WHERE THE MISTAKE CAME FROM  an earlier change, its number left out
+   in main Sep 2026; runs of the jobs that failed: 7, that passed: 6, and the last one let it in
+   in order: failed failed failed failed failed failed passed passed passed passed passed passed failed, then in
+   tests in frame_caret_test.cc: 8 before the fix, with 0 greyed-out boxes in them; 9 after it, with 3
+   the new test is still in main: yes; changes that went into its folder since: 77
+
+6. HOW MUCH  chromium-swarm.appspot.com, pool chromium.tests
+   the day of the fix, a Saturday: 1,443,160 pieces of testing
+   Tuesday 15 Dec 2026: 3,737,373 pieces of testing
+   the article's day, 21 to 22 Sep 2026: 2,417,051 pieces of testing
+   machines in that pool now: 27,877
+   read 16 Dec 2026 03:41 UTC
+   the list one job, mac-rel, read in its own copy: infra/config/generated/builders/try/mac-rel/targets/chromium.mac.json
+   96 entries; our test is in this one: {'name': 'blink_unittests', 'os': 'Mac-26', 'shards': 2}

@@ -1,0 +1,10 @@
+infra/config/settings.json, lines 1 to 8, at 4d80d5713018a624ca9ce05a0515c3549f519453
+
+{
+    "project": "chromium",
+    "project_title": "Chromium",
+    "ref": "refs/heads/main",
+    "chrome_project": "chrome",
+    "dawn_ref": "refs/heads/main",
+    "is_main": true
+}

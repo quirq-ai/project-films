@@ -1,0 +1,145 @@
+{
+ "153": {
+  "version": "153.0.8010.12",
+  "label": "before the mistake",
+  "note": "engine only, no window",
+  "pictures": 98,
+  "cursor": false,
+  "turns": 0,
+  "gaps": [],
+  "mark": {
+   "dots": 0
+  },
+  "state": {
+   "value": "You can't type here",
+   "focus": "section",
+   "disabled": true
+  },
+  "test": [
+   {
+    "html": "<input id='control' disabled value='disabled'>",
+    "want": false,
+    "cursor": false,
+    "ok": true
+   },
+   {
+    "html": "<input id='control' readonly disabled value='both'>",
+    "want": false,
+    "cursor": false,
+    "ok": true
+   },
+   {
+    "html": "<textarea id='control' disabled>textarea</textarea>",
+    "want": false,
+    "cursor": false,
+    "ok": true
+   },
+   {
+    "html": "<input id='control' readonly value='readonly'>",
+    "want": true,
+    "cursor": false,
+    "ok": false
+   }
+  ]
+ },
+ "158": {
+  "version": "158.0.8127.88",
+  "label": "with the mistake",
+  "note": "engine only, no window",
+  "pictures": 93,
+  "cursor": true,
+  "turns": 12,
+  "gaps": [
+   503,
+   508,
+   493,
+   517,
+   615,
+   366,
+   517,
+   616,
+   368,
+   498,
+   500
+  ],
+  "mark": {
+   "dots": 140,
+   "wide": 2,
+   "high": 70
+  },
+  "state": {
+   "value": "You can't type here",
+   "focus": "section",
+   "disabled": true
+  },
+  "test": [
+   {
+    "html": "<input id='control' disabled value='disabled'>",
+    "want": false,
+    "cursor": true,
+    "ok": false
+   },
+   {
+    "html": "<input id='control' readonly disabled value='both'>",
+    "want": false,
+    "cursor": true,
+    "ok": false
+   },
+   {
+    "html": "<textarea id='control' disabled>textarea</textarea>",
+    "want": false,
+    "cursor": true,
+    "ok": false
+   },
+   {
+    "html": "<input id='control' readonly value='readonly'>",
+    "want": true,
+    "cursor": true,
+    "ok": true
+   }
+  ]
+ },
+ "159": {
+  "version": "159.0.8154.59",
+  "label": "with the fix",
+  "note": "the Chrome installed on this Mac, run without a window",
+  "pictures": 102,
+  "cursor": false,
+  "turns": 0,
+  "gaps": [],
+  "mark": {
+   "dots": 0
+  },
+  "state": {
+   "value": "You can't type here",
+   "focus": "section",
+   "disabled": true
+  },
+  "test": [
+   {
+    "html": "<input id='control' disabled value='disabled'>",
+    "want": false,
+    "cursor": false,
+    "ok": true
+   },
+   {
+    "html": "<input id='control' readonly disabled value='both'>",
+    "want": false,
+    "cursor": false,
+    "ok": true
+   },
+   {
+    "html": "<textarea id='control' disabled>textarea</textarea>",
+    "want": false,
+    "cursor": false,
+    "ok": true
+   },
+   {
+    "html": "<input id='control' readonly value='readonly'>",
+    "want": true,
+    "cursor": true,
+    "ok": true
+   }
+  ]
+ }
+}
