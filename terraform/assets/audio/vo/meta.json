@@ -1,0 +1,2472 @@
+{
+  "10": {
+    "text": "The last answer depends on what's already on record. Here, nothing is, so all three are new. And that's your three to add.",
+    "said": "The last answer depends on what's already on record. Here, nothing is, so all three are new. And that's your three to add.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 8.233,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "last",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "answer",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "depends",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "on",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "what's",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "already",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "on",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "record.",
+        "start": 2.48,
+        "end": 3.36
+      },
+      {
+        "text": "Here,",
+        "start": 3.36,
+        "end": 4.08
+      },
+      {
+        "text": "nothing",
+        "start": 4.08,
+        "end": 4.64
+      },
+      {
+        "text": "is,",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "so",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "all",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "three",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "are",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "new.",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "And",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "that's",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "your",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "three",
+        "start": 7.28,
+        "end": 7.6
+      },
+      {
+        "text": "to",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "add.",
+        "start": 7.76,
+        "end": 8.08
+      }
+    ],
+    "heard": "The last answer depends on what's already on record. Here, nothing is, so all three are new, and that's your three to add."
+  },
+  "11": {
+    "text": "But this plan has gaps. The database has no address until it's built. The password isn't made yet either, and the screen already hides it: sensitive value.",
+    "said": "But this plan has gaps. The database has no address until it's built. The password isn't made yet either, and the screen already hides it: sensitive value.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 10.834,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "this",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "plan",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "has",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "gaps.",
+        "start": 1.12,
+        "end": 2
+      },
+      {
+        "text": "The",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "database",
+        "start": 2.16,
+        "end": 2.88
+      },
+      {
+        "text": "has",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "no",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "address",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "until",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "it's",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "built.",
+        "start": 4.48,
+        "end": 5.28
+      },
+      {
+        "text": "The",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "password",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "isn't",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "made",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "yet",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "either,",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "and",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "the",
+        "start": 7.68,
+        "end": 7.76
+      },
+      {
+        "text": "screen",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "text": "already",
+        "start": 8.16,
+        "end": 8.56
+      },
+      {
+        "text": "hides",
+        "start": 8.56,
+        "end": 8.96
+      },
+      {
+        "text": "it:",
+        "start": 8.96,
+        "end": 9.52
+      },
+      {
+        "text": "sensitive",
+        "start": 9.52,
+        "end": 10.16
+      },
+      {
+        "text": "value.",
+        "start": 10.16,
+        "end": 10.56
+      }
+    ],
+    "heard": "But this plan has gaps. The database has no address until it's built. The password isn't made yet either, and the screen already hides it, sensitive value."
+  },
+  "12": {
+    "text": "So far, nothing is real. Say yes, and Terraform walks the map while the providers build. The password and the photos come first. Then the password moves along the arrow.",
+    "said": "So far, nothing is real. Say yes, and Terraform walks the map while the providers build. The password and the photos come first. Then the password moves along the arrow.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 12.757,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "far,",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "nothing",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "is",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "real.",
+        "start": 1.6,
+        "end": 2.24
+      },
+      {
+        "text": "Say",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "yes,",
+        "start": 2.64,
+        "end": 3.2
+      },
+      {
+        "text": "and",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "Terraform",
+        "start": 3.44,
+        "end": 4.24
+      },
+      {
+        "text": "walks",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "the",
+        "start": 4.72,
+        "end": 4.8
+      },
+      {
+        "text": "map",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "while",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.44
+      },
+      {
+        "text": "providers",
+        "start": 5.44,
+        "end": 6.16
+      },
+      {
+        "text": "build.",
+        "start": 6.16,
+        "end": 7.04
+      },
+      {
+        "text": "The",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "password",
+        "start": 7.28,
+        "end": 7.92
+      },
+      {
+        "text": "and",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "the",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "photos",
+        "start": 8.24,
+        "end": 8.96
+      },
+      {
+        "text": "come",
+        "start": 8.96,
+        "end": 9.28
+      },
+      {
+        "text": "first.",
+        "start": 9.28,
+        "end": 10
+      },
+      {
+        "text": "Then",
+        "start": 10,
+        "end": 10.32
+      },
+      {
+        "text": "the",
+        "start": 10.32,
+        "end": 10.56
+      },
+      {
+        "text": "password",
+        "start": 10.56,
+        "end": 11.2
+      },
+      {
+        "text": "moves",
+        "start": 11.2,
+        "end": 11.6
+      },
+      {
+        "text": "along",
+        "start": 11.6,
+        "end": 11.92
+      },
+      {
+        "text": "the",
+        "start": 11.92,
+        "end": 12.08
+      },
+      {
+        "text": "arrow.",
+        "start": 12.08,
+        "end": 12.64
+      }
+    ],
+    "heard": "So far nothing is real. Say yes, and Terraform walks the map while the providers build. The password and the photos come first. Then the password moves along the arrow."
+  },
+  "13": {
+    "text": "With that gap filled, Terraform asks about the database again. If the answer isn't the one you approved, it refuses to build.",
+    "said": "With that gap filled, Terraform asks about the database again. If the answer isn't the one you approved, it refuses to build.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 8.788,
+    "words": [
+      {
+        "text": "With",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "that",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "gap",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "filled,",
+        "start": 0.88,
+        "end": 1.44
+      },
+      {
+        "text": "Terraform",
+        "start": 1.44,
+        "end": 2.32
+      },
+      {
+        "text": "asks",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "about",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "the",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "database",
+        "start": 3.28,
+        "end": 4
+      },
+      {
+        "text": "again.",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "text": "If",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "the",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "answer",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "isn't",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "the",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "one",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "you",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "approved,",
+        "start": 6.56,
+        "end": 7.28
+      },
+      {
+        "text": "it",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "refuses",
+        "start": 7.52,
+        "end": 8.08
+      },
+      {
+        "text": "to",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "build.",
+        "start": 8.24,
+        "end": 8.64
+      }
+    ],
+    "heard": "With that gap filled, Terraform asks about the database again. If the answer isn't the one you approved, it refuses to build."
+  },
+  "15": {
+    "text": "All three exist now. But if Terraform forgot them, the next plan would say three to add again. So it writes down everything it made, in one file, called the state.",
+    "said": "All three exist now. But if Terraform forgot them, the next plan would say three to add again. So it writes down everything it made, in one file, called the state.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 11.39,
+    "words": [
+      {
+        "text": "All",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "three",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "exist",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "now.",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "But",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "if",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "Terraform",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "forgot",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "them,",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "the",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "next",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "plan",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "would",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "say",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "three",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "to",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "add",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "again.",
+        "start": 6.16,
+        "end": 6.88
+      },
+      {
+        "text": "So",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "it",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "writes",
+        "start": 7.28,
+        "end": 7.68
+      },
+      {
+        "text": "down",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "everything",
+        "start": 7.92,
+        "end": 8.4
+      },
+      {
+        "text": "it",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "made,",
+        "start": 8.64,
+        "end": 9.04
+      },
+      {
+        "text": "in",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "one",
+        "start": 9.44,
+        "end": 9.76
+      },
+      {
+        "text": "file,",
+        "start": 9.76,
+        "end": 10.24
+      },
+      {
+        "text": "called",
+        "start": 10.24,
+        "end": 10.56
+      },
+      {
+        "text": "the",
+        "start": 10.56,
+        "end": 10.72
+      },
+      {
+        "text": "state.",
+        "start": 10.72,
+        "end": 11.12
+      }
+    ],
+    "heard": "All three exist now, but if Terraform forgot them, the next plan would say three to add again. So it writes down everything it made in one file called the state."
+  },
+  "16": {
+    "text": "Change nothing, and run the plan again. Same words, different answer: no changes. All three are on record now, just as you wrote them.",
+    "said": "Change nothing, and run the plan again. Same words, different answer: no changes. All three are on record now, just as you wrote them.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 9.321,
+    "words": [
+      {
+        "text": "Change",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "nothing,",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "and",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "run",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "plan",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "again.",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "Same",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "words,",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "different",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "answer:",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "no",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "changes.",
+        "start": 5.2,
+        "end": 6.16
+      },
+      {
+        "text": "All",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "three",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "are",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "on",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "record",
+        "start": 7.28,
+        "end": 7.76
+      },
+      {
+        "text": "now,",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "just",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "as",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "you",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "text": "wrote",
+        "start": 8.64,
+        "end": 8.96
+      },
+      {
+        "text": "them.",
+        "start": 8.96,
+        "end": 9.2
+      }
+    ],
+    "heard": "Change nothing and run the plan again. Same words, different answer, no changes. All three are on record now just as you wrote them."
+  },
+  "17": {
+    "text": "But to notice a change, Terraform has to remember every value, and the password is a value. So there it is, in the state file, in plain text. Sixteen characters. Twice.",
+    "said": "But to notice a change, Terraform has to remember every value, and the password is a value. So there it is, in the state file, in plain text. Sixteen characters. Twice.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 12.971,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "to",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "notice",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "change,",
+        "start": 0.88,
+        "end": 1.52
+      },
+      {
+        "text": "Terraform",
+        "start": 1.52,
+        "end": 2.48
+      },
+      {
+        "text": "has",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "to",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "remember",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "every",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "value,",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "and",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "the",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "password",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "is",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "a",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "value.",
+        "start": 5.68,
+        "end": 6.56
+      },
+      {
+        "text": "So",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "there",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "it",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "is,",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "in",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "the",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "state",
+        "start": 8,
+        "end": 8.4
+      },
+      {
+        "text": "file,",
+        "start": 8.4,
+        "end": 8.88
+      },
+      {
+        "text": "in",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "plain",
+        "start": 9.12,
+        "end": 9.6
+      },
+      {
+        "text": "text.",
+        "start": 9.6,
+        "end": 10.24
+      },
+      {
+        "text": "Sixteen",
+        "start": 10.48,
+        "end": 11.12
+      },
+      {
+        "text": "characters.",
+        "start": 11.12,
+        "end": 11.92
+      },
+      {
+        "text": "Twice.",
+        "start": 12.16,
+        "end": 12.88
+      }
+    ],
+    "heard": "But to notice a change, Terraform has to remember every value, and the password is a value. So there it is in the state file in plain text. Sixteen characters twice."
+  },
+  "18": {
+    "text": "The screen hides it. The file doesn't. So guard that file like the password itself. Newer versions of Terraform can pass a password along and keep no copy.",
+    "said": "The screen hides it. The file doesn't. So guard that file like the password itself. Newer versions of Terraform can pass a password along and keep no copy.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 11.328,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "screen",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "hides",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "it.",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "The",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "file",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "doesn't.",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "So",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "guard",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "that",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "file",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "like",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "password",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "itself.",
+        "start": 5.6,
+        "end": 6.56
+      },
+      {
+        "text": "Newer",
+        "start": 6.56,
+        "end": 6.96
+      },
+      {
+        "text": "versions",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "of",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "Terraform",
+        "start": 7.6,
+        "end": 8.4
+      },
+      {
+        "text": "can",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "pass",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "a",
+        "start": 8.96,
+        "end": 9.04
+      },
+      {
+        "text": "password",
+        "start": 9.04,
+        "end": 9.6
+      },
+      {
+        "text": "along",
+        "start": 9.6,
+        "end": 9.92
+      },
+      {
+        "text": "and",
+        "start": 9.92,
+        "end": 10.16
+      },
+      {
+        "text": "keep",
+        "start": 10.16,
+        "end": 10.48
+      },
+      {
+        "text": "no",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "copy.",
+        "start": 10.72,
+        "end": 11.2
+      }
+    ],
+    "heard": "The screen hides it. The file doesn't. So guard that file like the password itself. Newer versions of Terraform can pass a password along and keep no copy."
+  },
+  "19": {
+    "text": "But that file only knows the past, so a plan is not a promise. In one test, a plan with a made-up login still said thirty-six to add.",
+    "said": "But that file only knows the past, so a plan is not a promise. In one test, a plan with a made-up login still said thirty-six to add.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/19.mp3",
+    "duration": 9.932,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "that",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "file",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "only",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "knows",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "the",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "past,",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "so",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "a",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "plan",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "is",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "not",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "a",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "promise.",
+        "start": 3.76,
+        "end": 4.72
+      },
+      {
+        "text": "In",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "one",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "test,",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "a",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "plan",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "with",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "a",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "made-up",
+        "start": 6.8,
+        "end": 7.36
+      },
+      {
+        "text": "login",
+        "start": 7.36,
+        "end": 7.84
+      },
+      {
+        "text": "still",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "said",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "thirty-six",
+        "start": 8.4,
+        "end": 9.2
+      },
+      {
+        "text": "to",
+        "start": 9.2,
+        "end": 9.36
+      },
+      {
+        "text": "add.",
+        "start": 9.36,
+        "end": 9.68
+      }
+    ],
+    "heard": "But that file only knows the past, so a plan is not a promise. In one test, a plan with a made up login still said thirty six to add."
+  },
+  "20": {
+    "text": "So what did it work out? Your words say what needs what. Other programs say what to do. One file says what's already there. Together, they say: three to add.",
+    "said": "So what did it work out? Your words say what needs what. Other programs say what to do. One file says what's already there. Together, they say: three to add.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/20.mp3",
+    "duration": 11.068,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "what",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "did",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "it",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "work",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "out?",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "Your",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "words",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "say",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "what",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "needs",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "what.",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "Other",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "programs",
+        "start": 4.08,
+        "end": 4.64
+      },
+      {
+        "text": "say",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "what",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "to",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "do.",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "One",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "file",
+        "start": 6.4,
+        "end": 6.8
+      },
+      {
+        "text": "says",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "what's",
+        "start": 7.12,
+        "end": 7.52
+      },
+      {
+        "text": "already",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "there.",
+        "start": 7.92,
+        "end": 8.56
+      },
+      {
+        "text": "Together,",
+        "start": 8.56,
+        "end": 9.04
+      },
+      {
+        "text": "they",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "say:",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "three",
+        "start": 9.92,
+        "end": 10.32
+      },
+      {
+        "text": "to",
+        "start": 10.32,
+        "end": 10.56
+      },
+      {
+        "text": "add.",
+        "start": 10.56,
+        "end": 10.88
+      }
+    ],
+    "heard": "So what did it work out? Your words say what needs what. Other programs say what to do. One file says what's already there. Together they say three to add."
+  },
+  "01": {
+    "text": "You type terraform plan. Nothing gets built, but an answer comes back: three to add. What did it just work out?",
+    "said": "You type terraform plan. Nothing gets built, but an answer comes back: three to add. What did it just work out?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.925,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "type",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "terraform",
+        "start": 0.56,
+        "end": 1.44
+      },
+      {
+        "text": "plan.",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "Nothing",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "gets",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "built,",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "but",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "an",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "answer",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "comes",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "back:",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "three",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "to",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "add.",
+        "start": 5.84,
+        "end": 6.4
+      },
+      {
+        "text": "What",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "did",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "it",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "just",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "work",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "out?",
+        "start": 7.52,
+        "end": 7.76
+      }
+    ],
+    "heard": "You type terraform plan. Nothing gets built but an answer comes back, three to add. What did it just work out?"
+  },
+  "02": {
+    "text": "Terraform builds things in the cloud from a text file. This one asks for a database, a place for photos, and a password. Follow the password, and watch where it ends up.",
+    "said": "Terraform builds things in the cloud from a text file. This one asks for a database, a place for photos, and a password. Follow the password, and watch where it ends up.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 12.195,
+    "words": [
+      {
+        "text": "Terraform",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "text": "builds",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "things",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "in",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "cloud",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "from",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "a",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "text",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "file.",
+        "start": 3.04,
+        "end": 3.84
+      },
+      {
+        "text": "This",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "one",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "asks",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "for",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "a",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "database,",
+        "start": 5.28,
+        "end": 6.16
+      },
+      {
+        "text": "a",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "place",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "for",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "photos,",
+        "start": 6.88,
+        "end": 7.68
+      },
+      {
+        "text": "and",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "a",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "password.",
+        "start": 8.08,
+        "end": 9.2
+      },
+      {
+        "text": "Follow",
+        "start": 9.2,
+        "end": 9.68
+      },
+      {
+        "text": "the",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "password,",
+        "start": 9.92,
+        "end": 10.48
+      },
+      {
+        "text": "and",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "watch",
+        "start": 10.72,
+        "end": 11.12
+      },
+      {
+        "text": "where",
+        "start": 11.12,
+        "end": 11.36
+      },
+      {
+        "text": "it",
+        "start": 11.36,
+        "end": 11.52
+      },
+      {
+        "text": "ends",
+        "start": 11.52,
+        "end": 11.84
+      },
+      {
+        "text": "up.",
+        "start": 11.84,
+        "end": 12.08
+      }
+    ],
+    "heard": "Terraform builds things in the cloud from a text file. This one asks for a database, a place for photos, and a password. Follow the password and watch where it ends up."
+  },
+  "04": {
+    "text": "Which of the three comes first? The file doesn't say. Shuffle the blocks any way you like, and the plan comes out the same.",
+    "said": "Which of the three comes first? The file doesn't say. Shuffle the blocks any way you like, and the plan comes out the same.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.978,
+    "words": [
+      {
+        "text": "Which",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "of",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "three",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "comes",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "first?",
+        "start": 1.36,
+        "end": 1.92
+      },
+      {
+        "text": "The",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "file",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "doesn't",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "say.",
+        "start": 3.04,
+        "end": 3.84
+      },
+      {
+        "text": "Shuffle",
+        "start": 3.84,
+        "end": 4.48
+      },
+      {
+        "text": "the",
+        "start": 4.48,
+        "end": 4.56
+      },
+      {
+        "text": "blocks",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "any",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "way",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "you",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "like,",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "and",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "plan",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "comes",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "out",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "the",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "same.",
+        "start": 7.44,
+        "end": 7.84
+      }
+    ],
+    "heard": "Which of the three comes first? The file doesn't say. Shuffle the blocks any way you like, and the plan comes out the same."
+  },
+  "05": {
+    "text": "But look inside the database block. Its password line just names another block. One mention, one arrow: the database needs that first.",
+    "said": "But look inside the database block. Its password line just names another block. One mention, one arrow: the database needs that first.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 10.111,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "look",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "inside",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "the",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "database",
+        "start": 0.96,
+        "end": 1.68
+      },
+      {
+        "text": "block.",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "Its",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "password",
+        "start": 2.72,
+        "end": 3.36
+      },
+      {
+        "text": "line",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "just",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "names",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "another",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "block.",
+        "start": 4.96,
+        "end": 5.76
+      },
+      {
+        "text": "One",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "mention,",
+        "start": 6.24,
+        "end": 6.96
+      },
+      {
+        "text": "one",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "arrow:",
+        "start": 7.2,
+        "end": 8
+      },
+      {
+        "text": "the",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "database",
+        "start": 8.24,
+        "end": 8.96
+      },
+      {
+        "text": "needs",
+        "start": 8.96,
+        "end": 9.28
+      },
+      {
+        "text": "that",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "first.",
+        "start": 9.52,
+        "end": 9.92
+      }
+    ],
+    "heard": "But look inside the database block. Its password line just names another block. One mention, one arrow, the database needs that first."
+  },
+  "06": {
+    "text": "Do that for every mention, and the file becomes a map of what needs what. The password and the photos need nothing, so they can start together. The database waits.",
+    "said": "Do that for every mention, and the file becomes a map of what needs what. The password and the photos need nothing, so they can start together. The database waits.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 11.303,
+    "words": [
+      {
+        "text": "Do",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "that",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "for",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "every",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "mention,",
+        "start": 1.04,
+        "end": 1.68
+      },
+      {
+        "text": "and",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "the",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "file",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "becomes",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "a",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "map",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "of",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "what",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "needs",
+        "start": 3.92,
+        "end": 4.48
+      },
+      {
+        "text": "what.",
+        "start": 4.48,
+        "end": 5.12
+      },
+      {
+        "text": "The",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "password",
+        "start": 5.36,
+        "end": 6.08
+      },
+      {
+        "text": "and",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "the",
+        "start": 6.32,
+        "end": 6.4
+      },
+      {
+        "text": "photos",
+        "start": 6.4,
+        "end": 7.12
+      },
+      {
+        "text": "need",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "nothing,",
+        "start": 7.36,
+        "end": 8
+      },
+      {
+        "text": "so",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "they",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "can",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "start",
+        "start": 8.56,
+        "end": 8.88
+      },
+      {
+        "text": "together.",
+        "start": 8.88,
+        "end": 9.68
+      },
+      {
+        "text": "The",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "database",
+        "start": 9.92,
+        "end": 10.64
+      },
+      {
+        "text": "waits.",
+        "start": 10.64,
+        "end": 11.2
+      }
+    ],
+    "heard": "Do that for every mention, and the file becomes a map of what needs what. The password and the photos need nothing, so they can start together. The database waits."
+  },
+  "08": {
+    "text": "Now Terraform has the order. But it has no idea what a database is. So it starts another program that does, called a provider. Anyone can write one.",
+    "said": "Now Terraform has the order. But it has no idea what a database is. So it starts another program that does, called a provider. Anyone can write one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 11.157,
+    "words": [
+      {
+        "text": "Now",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "Terraform",
+        "start": 0.24,
+        "end": 1.04
+      },
+      {
+        "text": "has",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "order.",
+        "start": 1.6,
+        "end": 2.32
+      },
+      {
+        "text": "But",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "it",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "has",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "no",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "idea",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "what",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "database",
+        "start": 3.92,
+        "end": 4.8
+      },
+      {
+        "text": "is.",
+        "start": 4.8,
+        "end": 5.44
+      },
+      {
+        "text": "So",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "it",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "starts",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "another",
+        "start": 6.32,
+        "end": 6.72
+      },
+      {
+        "text": "program",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "that",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "does,",
+        "start": 7.44,
+        "end": 8
+      },
+      {
+        "text": "called",
+        "start": 8,
+        "end": 8.4
+      },
+      {
+        "text": "a",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "provider.",
+        "start": 8.56,
+        "end": 9.52
+      },
+      {
+        "text": "Anyone",
+        "start": 9.52,
+        "end": 10.08
+      },
+      {
+        "text": "can",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "write",
+        "start": 10.32,
+        "end": 10.72
+      },
+      {
+        "text": "one.",
+        "start": 10.72,
+        "end": 11.04
+      }
+    ],
+    "heard": "Now Terraform has the order, but it has no idea what a database is. So it starts another program that does, called a provider. Anyone can write one."
+  },
+  "09": {
+    "text": "Then Terraform asks. What can you make? Is this written right? What would you do? In one test, a single plan started its provider three times, once per question.",
+    "said": "Then Terraform asks. What can you make? Is this written right? What would you do? In one test, a single plan started its provider three times, once per question.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 11.511,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "Terraform",
+        "start": 0.24,
+        "end": 0.96
+      },
+      {
+        "text": "asks.",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "text": "What",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "can",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "you",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "make?",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "Is",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "this",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "written",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "right?",
+        "start": 4.08,
+        "end": 4.64
+      },
+      {
+        "text": "What",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "would",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "you",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "do?",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "In",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "one",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "test,",
+        "start": 6.64,
+        "end": 7.2
+      },
+      {
+        "text": "a",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "single",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "plan",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "started",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "text": "its",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "provider",
+        "start": 8.72,
+        "end": 9.28
+      },
+      {
+        "text": "three",
+        "start": 9.28,
+        "end": 9.68
+      },
+      {
+        "text": "times,",
+        "start": 9.68,
+        "end": 10.24
+      },
+      {
+        "text": "once",
+        "start": 10.24,
+        "end": 10.64
+      },
+      {
+        "text": "per",
+        "start": 10.64,
+        "end": 10.8
+      },
+      {
+        "text": "question.",
+        "start": 10.8,
+        "end": 11.28
+      }
+    ],
+    "heard": "Then Terraform asks, What can you make? Is this written right? What would you do? In one test, a single plan started its provider three times, once per question."
+  }
+}

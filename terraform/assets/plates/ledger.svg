@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="ledger" aria-label="One page of the state file, with two entries">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-page" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-160 -60)">
+<rect class="m pf" stroke-width="1.8" x="186" y="276" width="1560" height="590" rx="5"/>
+<rect class="m pf" stroke-width="1.8" x="179" y="269" width="1560" height="590" rx="5"/>
+<rect class="m pf" stroke-width="2.8" x="172" y="262" width="1560" height="590" rx="5"/>
+<path class="d" stroke-width="1.3" d="M210,264L210,850M205,264L205,850"/>
+<path class="m" stroke-width="2" d="M178,274.7L199,274.7M178,281.7L199,281.7M178,320.1L199,320.1M178,327.1L199,327.1M178,365.5L199,365.5M178,372.5L199,372.5M178,410.9L199,410.9M178,417.9L199,417.9M178,456.2L199,456.2M178,463.2L199,463.2M178,501.6L199,501.6M178,508.6L199,508.6M178,547L199,547M178,554L199,554M178,592.4L199,592.4M178,599.4L199,599.4M178,637.8L199,637.8M178,644.8L199,644.8M178,683.2L199,683.2M178,690.2L199,690.2M178,728.6L199,728.6M178,735.6L199,735.6M178,773.9L199,773.9M178,780.9L199,780.9M178,819.3L199,819.3M178,826.3L199,826.3"/>
+<path class="d" stroke-width="1.5" d="M224,328L1714,328M224,333L1714,333"/>
+<path class="c" stroke-width="1.5" d="M224,592L1538,592"/>
+</g>
+</g>
+<g class="K K-lamp" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-160 -60)">
+<rect class="m pf" stroke-width="2" x="855.3" y="230" width="7" height="32" rx="0"/>
+<rect class="m pf" stroke-width="2" x="1061.7" y="230" width="7" height="32" rx="0"/>
+<path class="m pf" stroke-width="2.8" d="M747,240L747,223Q747,206 764,206L1160,206Q1177,206 1177,223L1177,240Z"/>
+<path class="d" stroke-width="1.2" d="M757,217L1167,217M752,224L1172,224M750,232L1174,232"/>
+</g>
+</g>
+<g class="K K-bulb" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-160 -60)">
+<path class="a" stroke-width="3.6" d="M763,245L1161,245"/>
+</g>
+</g>
+<g class="K K-r0" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-160 -60)">
+<path class="a" stroke-width="3" d="M482 531V542H854L866 553L878 542H1250V531"/>
+<path class="a" stroke-width="1.6" d="M530,534L530,542M578,534L578,542M626,534L626,542M674,534L674,542M722,534L722,542M770,534L770,542M818,534L818,542M866,534L866,542M914,534L914,542M962,534L962,542M1010,534L1010,542M1058,534L1058,542M1106,534L1106,542M1154,534L1154,542M1202,534L1202,542"/>
+</g>
+</g>
+<g class="K K-two" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-160 -60)">
+<path class="a" stroke-width="3.4" d="M1560 482H1580V598L1594 610L1580 622V738H1560"/>
+</g>
+</g>
+</svg>

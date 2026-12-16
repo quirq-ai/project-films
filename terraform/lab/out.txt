@@ -1,0 +1,176 @@
+source check, 2026-12-16. Nothing here is a run of Terraform.
+read at: hashicorp/terraform@v1.17.3, hashicorp/terraform-provider-aws@v6.75.0, hashicorp/terraform-provider-random@v3.9.1, hashicorp/go-plugin@v1.8.0, opentofu/opentofu@v1.13.11
+
+=== 01. The plan's last line, and a plan builds nothing
+hashicorp/terraform@v1.17.3 internal/command/jsonformat/plan.go:254
+        buf.WriteString(fmt.Sprintf("%d to add, %d to change, %d to destroy.",
+https://developer.hashicorp.com/terraform/cli/commands/plan
+    The plan command alone does not actually carry out the proposed changes
+
+=== 04. The order of the blocks does not matter
+https://developer.hashicorp.com/terraform/language
+    The ordering of blocks and the files they are organized into are generally not significant
+
+=== 05. A mention becomes an arrow
+hashicorp/terraform@v1.17.3 internal/terraform/transform_reference.go:119
+    // ReferenceTransformer is a GraphTransformer that connects all the
+    // nodes that reference each other in order to form the proper ordering.
+    type ReferenceTransformer struct{}
+https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on
+    Use the depends_on meta-argument to handle hidden resource or module dependencies that Terraform cannot automatically infer
+
+=== 06. The map is the order, and what can start together does
+hashicorp/terraform@v1.17.3 internal/dag/walk.go:18
+    // A vertex will only be walked when the dependencies of that vertex have
+    // been walked. If two vertices can be walked at the same time, they will be.
+hashicorp/terraform@v1.17.3 internal/command/arguments/extended.go:21
+    const DefaultParallelism = 10
+
+=== 08. Terraform keeps the block it cannot read, and the provider is another program
+hashicorp/terraform@v1.17.3 internal/configs/resource.go:136
+      content, remain, moreDiags := block.Body.PartialContent(ResourceBlockSchema)
+      diags = append(diags, moreDiags...)
+      r.Config = remain
+hashicorp/go-plugin@v1.8.0 server.go:261
+            "This binary is a plugin. These are not meant to be executed directly.\n"+
+              "Please execute the program that consumes these plugins, which will\n"+
+              "load any plugins automatically\n")
+https://developer.hashicorp.com/terraform/plugin/how-terraform-works
+    They are executed as a separate process and communicate with the main Terraform binary over an RPC interface
+registry.terraform.io/v2/providers, counted today: 8019 in all, 34 official, 396 partner, 7572 community
+
+=== 09. Three questions, by their names in the plugin protocol
+hashicorp/terraform@v1.17.3 docs/plugin-protocol/tfplugin6.proto:362
+        rpc GetProviderSchema(GetProviderSchema.Request) returns (GetProviderSchema.Response);
+hashicorp/terraform@v1.17.3 docs/plugin-protocol/tfplugin6.proto:364
+        rpc ValidateResourceConfig(ValidateResourceConfig.Request) returns (ValidateResourceConfig.Response);
+hashicorp/terraform@v1.17.3 docs/plugin-protocol/tfplugin6.proto:380
+        rpc PlanResourceChange(PlanResourceChange.Request) returns (PlanResourceChange.Response);
+
+=== 10. Nothing on record: create
+hashicorp/terraform@v1.17.3 internal/terraform/node_resource_abstract_instance.go:3066
+      case priorVal.IsNull():
+        action = plans.Create
+
+=== 11. The gaps: one value unknown, one hidden. Hidden is checked first
+hashicorp/terraform@v1.17.3 internal/command/jsonformat/computed/renderers/unknown.go:35
+        return fmt.Sprintf("(known after apply)%s", forcesReplacement(diff.Replace, opts))
+hashicorp/terraform@v1.17.3 internal/command/jsonformat/computed/renderers/sensitive.go:31
+      return fmt.Sprintf("(sensitive value)%s%s", nullSuffix(diff.Action, opts), forcesReplacement(diff.Replace, opts))
+hashicorp/terraform@v1.17.3 internal/command/jsonformat/differ/attribute.go:75
+      if sensitive, ok := checkForSensitiveType(change, ctype); ok {
+        return sensitive
+      }
+    
+      if computed, ok := checkForUnknownType(change, ctype); ok {
+        return computed
+      }
+hashicorp/terraform-provider-aws@v6.75.0 internal/service/rds/instance.go:509
+            names.AttrPassword: {
+              Type:          schema.TypeString,
+              Optional:      true,
+              Sensitive:     true,
+hashicorp/terraform-provider-aws@v6.75.0 internal/service/rds/instance.go:99
+            names.AttrAddress: {
+              Type:     schema.TypeString,
+              Computed: true,
+
+=== 12. What apply asks you
+hashicorp/terraform@v1.17.3 internal/backend/local/backend_apply.go:172
+              query = "Do you want to perform these actions?"
+            }
+            desc = "Terraform will perform the actions described above.\n" +
+              "Only 'yes' will be accepted to approve."
+hashicorp/terraform@v1.17.3 internal/command/views/hook_ui.go:111
+        operation = "Creating..."
+
+=== 13. Apply plans each block again, and refuses a different answer
+hashicorp/terraform@v1.17.3 internal/terraform/node_resource_apply_instance.go:232
+      // Make a new diff, in case we've learned new values in the state
+      // during apply which we can now incorporate.
+      diffApply, _, deferred, planDiags := n.plan(ctx, diff, state, false, n.forceReplace, repData, false)
+hashicorp/terraform@v1.17.3 docs/resource-instance-change-lifecycle.md:160
+    `PlanResourceChange` is actually called twice per run for each resource type.
+hashicorp/terraform@v1.17.3 docs/resource-instance-change-lifecycle.md:178
+    * Any attribute that had a known value in the **Initial Planned State** must
+      have an identical value in the **Final Planned State**.
+    
+    * Any attribute that had an unknown value in the **Initial Planned State** may
+      either remain unknown in the second _or_ take on any known value that
+      conforms to the unknown value's type constraint.
+hashicorp/terraform@v1.17.3 internal/terraform/node_resource_apply_instance.go:446
+            "Provider produced inconsistent final plan",
+
+=== 15. One file, by default in your folder
+hashicorp/terraform@v1.17.3 internal/backend/local/backend.go:31
+      DefaultStateFilename   = "terraform.tfstate"
+hashicorp/terraform@v1.17.3 internal/command/views/apply.go:74
+        summary = fmt.Sprintf("Apply complete! Resources: %d added, %d changed, %d destroyed.",
+hashicorp/terraform@v1.17.3 internal/states/statefile/version4.go:668
+    type stateV4 struct {
+      Version          stateVersionV4           `json:"version"`
+      TerraformVersion string                   `json:"terraform_version"`
+      Serial           uint64                   `json:"serial"`
+      Lineage          string                   `json:"lineage"`
+      RootOutputs      map[string]outputStateV4 `json:"outputs"`
+      Resources        []resourceStateV4        `json:"resources"`
+      CheckResults     []checkResultsV4         `json:"check_results"`
+    }
+
+=== 16. Same words, different answer
+hashicorp/terraform@v1.17.3 internal/command/jsonformat/plan.go:152
+              renderer.Colorize.Color("\n[reset][bold][green]No changes.[reset][bold] Your infrastructure matches the configuration.[reset]\n\n"),
+https://developer.hashicorp.com/terraform/cli/commands/plan
+    Reads the current state of any already-existing remote objects to make sure that the Terraform state is up-to-date
+
+=== 17. Every value is kept, the password too: where it is made and where it is used
+hashicorp/terraform@v1.17.3 internal/states/statefile/version4.go:710
+      AttributesRaw           json.RawMessage   `json:"attributes,omitempty"`
+hashicorp/terraform@v1.17.3 internal/states/statefile/version4.go:719
+      Dependencies []string `json:"dependencies,omitempty"`
+https://developer.hashicorp.com/terraform/tutorials/configuration-language/sensitive-variables
+    Terraform needs to store these values in your state so that it can tell if you have changed them since the last time you applied your configuration
+hashicorp/terraform-provider-aws@v6.75.0 website/docs/r/db_instance.html.markdown:27
+    ~> **Note:** All arguments including the username and password will be stored in the raw state as plain-text.
+hashicorp/terraform-provider-random@v3.9.1 docs/resources/password.md:61
+    - `result` (String, Sensitive) The generated random password.
+
+=== 18. Passed along, not kept. And the fork that can encrypt the file
+hashicorp/terraform-provider-aws@v6.75.0 internal/service/rds/instance.go:515
+            "password_wo": {
+              Type:          schema.TypeString,
+              Optional:      true,
+              WriteOnly:     true,
+https://developer.hashicorp.com/terraform/language/manage-sensitive-data
+    the aws provider uses the password_wo value to create the database instance, and then Terraform discards that value without storing it in the plan or state file
+hashicorp/terraform@v1.17.3 internal/command/jsonformat/differ/block.go:123
+          attributes[name] = computeDiffForWriteOnlyAttribute(change, current)
+hashicorp/terraform@v1.17.3 internal/command/jsonformat/computed/renderers/write_only.go:28
+      return fmt.Sprintf("(write-only attribute)%s%s", nullSuffix(diff.Action, opts), forcesReplacement(diff.Replace, opts))
+opentofu/opentofu@v1.13.11 website/docs/language/state/encryption.mdx:47
+    OpenTofu supports encrypting state and plan files at rest, both for local storage and when using a backend. In addition, you can also use encryption with the `terraform_remote_state` data source. This page explains how to set up encryption and what encryption method is suitable for which use case.
+
+=== The articles read v1.17.0. Are the files above the same in v1.17.3?
+    same     internal/command/jsonformat/plan.go
+    same     internal/terraform/transform_reference.go
+    same     internal/dag/walk.go
+    same     internal/command/arguments/extended.go
+    same     internal/configs/resource.go
+    same     docs/plugin-protocol/tfplugin6.proto
+    same     internal/terraform/node_resource_abstract_instance.go
+    same     internal/command/jsonformat/computed/renderers/unknown.go
+    same     internal/command/jsonformat/computed/renderers/sensitive.go
+    same     internal/command/jsonformat/differ/attribute.go
+    same     internal/backend/local/backend_apply.go
+    same     internal/terraform/node_resource_apply_instance.go
+    same     docs/resource-instance-change-lifecycle.md
+    same     internal/backend/local/backend.go
+    same     internal/states/statefile/version4.go
+    same     internal/command/jsonformat/computed/renderers/write_only.go
+    same     internal/command/jsonformat/differ/block.go
+    same     internal/schemarepo/loadschemas/load.go
+    same     internal/backend/local/backend_local.go
+    same     internal/terraform/context_validate.go
+    same     internal/terraform/context_plan.go
+
+all found
