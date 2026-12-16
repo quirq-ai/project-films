@@ -26,7 +26,7 @@
     {"id": "gh-cli", "name": "GitHub CLI", "essays": ["gh-cli"]},
     {"id": "what-each-file-wants", "name": "What each file wants", "essays": ["what-each-file-wants"], "finished": true},
     {"id": "what-compression-keeps", "name": "What compression keeps", "essays": ["what-compression-keeps"], "finished": true, "line": "And what compaction throws away."},
-    {"id": "what-the-parser-hears", "name": "What the parser hears", "essays": ["what-the-parser-hears"]},
+    {"id": "what-the-parser-hears", "name": "What the parser hears", "essays": ["what-the-parser-hears"], "finished": true},
     {"id": "toml-files", "name": "TOML", "essays": ["toml-files"]},
     {"id": "claude-code-mods", "name": "Claude Code mods", "essays": ["claude-code-mods"], "finished": true},
     {"id": "codex-session", "name": "A Codex session", "essays": ["codex-session"]},

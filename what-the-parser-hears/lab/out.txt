@@ -1,0 +1,246 @@
+== 0. What ran, and when
+16 Dec 2026
+macOS 15.4.1
+
+== 1. The file, and the board
+$ cat airport.yaml
+# A small airport
+flies_to: [DK, NO, SE]
+account: 12345678901234567
+
+cafe:
+  opens: 7
+$ python3 board.py airport.yaml
+DK     on time
+False  on time
+SE     on time
+cafe   opens at 7
+exit 0
+
+== 2. The same file, ten programs (Kubernetes asked twice: given the file, given its folder)
+Python      PyYAML 6.0.3                 {"flies_to": ["DK", false, "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Python      ruamel.yaml 0.18.6           {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Ruby        Psych 3.1.0, Ruby 2.6.10     {"flies_to":["DK",false,"SE"],"account":12345678901234567,"cafe":{"opens":7}}   warnings: 0
+JavaScript  js-yaml 4.1.1                {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+JavaScript  yaml 2.8.1                   {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+Perl        YAML::XS 0.82                {"account":12345678901234567,"cafe":{"opens":7},"flies_to":["DK","NO","SE"]}   warnings: 0
+Perl        YAML::PP 0.026               {"account":12345678901234567,"cafe":{"opens":7},"flies_to":["DK","NO","SE"]}   warnings: 0
+Perl        YAML 1.30                    {"account":"12345678901234567","cafe":{"opens":"7"},"flies_to":["DK","NO","SE"]}   warnings: 0
+Docker      Compose 2.34.0-desktop.1     {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Kubernetes  kubectl 1.32.2, -f           {"flies_to": ["DK", false, "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+ the same   kubectl 1.32.2, -k           {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+-- left out of the ten: it doesn't read a list in brackets, and hears one long word
+Perl        YAML::Tiny 1.73              {"account":"12345678901234567","cafe":{"opens":"7"},"flies_to":"[DK, NO, SE]"}   warnings: 0
+
+== 3. NO in quote marks
+flies_to: [DK, "NO", SE]
+Python      PyYAML 6.0.3                 {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Python      ruamel.yaml 0.18.6           {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Ruby        Psych 3.1.0, Ruby 2.6.10     {"flies_to":["DK","NO","SE"],"account":12345678901234567,"cafe":{"opens":7}}   warnings: 0
+JavaScript  js-yaml 4.1.1                {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+JavaScript  yaml 2.8.1                   {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+Perl        YAML::XS 0.82                {"account":12345678901234567,"cafe":{"opens":7},"flies_to":["DK","NO","SE"]}   warnings: 0
+Perl        YAML::PP 0.026               {"account":12345678901234567,"cafe":{"opens":7},"flies_to":["DK","NO","SE"]}   warnings: 0
+Perl        YAML 1.30                    {"account":"12345678901234567","cafe":{"opens":"7"},"flies_to":["DK","NO","SE"]}   warnings: 0
+Docker      Compose 2.34.0-desktop.1     {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Kubernetes  kubectl 1.32.2, -f           {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+ the same   kubectl 1.32.2, -k           {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+
+== 4. A first line that says which edition of YAML the file is in
+-- %YAML 1.2
+Python      PyYAML 6.0.3                 {"flies_to": ["DK", false, "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Python      ruamel.yaml 0.18.6           {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Ruby        refuses: (edition.yaml): found incompatible YAML document at line 1 column 1 (Psych::SyntaxError)
+JavaScript  js-yaml 4.1.1                {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+JavaScript  yaml 2.8.1                   {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+Perl        YAML::XS 0.82                {"account":12345678901234567,"cafe":{"opens":7},"flies_to":["DK","NO","SE"]}   warnings: 0
+Perl        YAML::PP 0.026               {"account":12345678901234567,"cafe":{"opens":7},"flies_to":["DK","NO","SE"]}   warnings: 0
+Perl        refuses: YAML Error: Expected separator '---'
+Docker      refuses: yaml: found incompatible YAML document
+Kubernetes  refuses: error: error parsing k/airport.yaml: error converting YAML to JSON: yaml: found incompatible YAML document
+ the same   refuses: error: accumulating resources: accumulating resources from 'airport.yaml': MalformedYAMLError: yaml: found incompatible YAML document in File: airport.yaml
+-- %YAML 1.1
+Python      PyYAML 6.0.3                 {"flies_to": ["DK", false, "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Python      ruamel.yaml 0.18.6           {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Ruby        Psych 3.1.0, Ruby 2.6.10     {"flies_to":["DK",false,"SE"],"account":12345678901234567,"cafe":{"opens":7}}   warnings: 0
+JavaScript  js-yaml 4.1.1                {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+JavaScript  yaml 2.8.1                   {"flies_to":["DK",false,"SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+Perl        YAML::XS 0.82                {"account":12345678901234567,"cafe":{"opens":7},"flies_to":["DK","NO","SE"]}   warnings: 0
+Perl        YAML::PP 0.026               {"account":12345678901234567,"cafe":{"opens":7},"flies_to":["DK","NO","SE"]}   warnings: 0
+Perl        refuses: YAML Error: Expected separator '---'
+Docker      Compose 2.34.0-desktop.1     {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Kubernetes  refuses: error: error parsing k/airport.yaml: error converting YAML to JSON: yaml: line 1: did not find expected <document start>
+ the same   refuses: error: accumulating resources: accumulating resources from 'airport.yaml': MalformedYAMLError: yaml: line 1: did not find expected <document start> in File: air
+
+== 5. JSON with the quote marks left out
+  "flies_to": [DK, NO, SE],
+Python      refuses: json.decoder.JSONDecodeError: Expecting value: line 2 column 16 (char 17)
+Python      refuses: orjson.JSONDecodeError: unexpected character: line 2 column 16 (char 17)
+Python      refuses: ujson.JSONDecodeError: Expected object or value
+Python      refuses: ValueError: <string>:2 Unexpected """ at column 3
+Ruby        refuses: 416: unexpected token at 'DK, NO, SE], (JSON::ParserError)
+Perl        refuses: malformed JSON string, neither array, object, number, string or atom, at character offset 17 (before "DK, NO, SE],\n  "acc...") at heard.pl line 12.
+Perl        refuses: malformed JSON string, neither tag, array, object, number, string or atom, at character offset 17 (before "DK, NO, SE],\n  "acc...") at heard.pl line 13, <$f> l
+JavaScript  refuses: SyntaxError: Unexpected token 'D', ..."ies_to": [DK, NO, SE"... is not valid JSON
+JavaScript  refuses: execution error: Error: SyntaxError: JSON Parse error: Unexpected identifier "DK" (-2700)
+JavaScript  jsonc-parser 2.2.1, 6 complaints {"flies_to":[],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+jq          refuses: parse error: Invalid numeric literal at line 2, column 18
+jq          refuses: jq: parse error: Invalid numeric literal at line 2, column 18
+SQLite      refuses: Error: stepping, malformed JSON
+
+== 6. JSON as it should be: the countries, and the account
+$ cat airport.json
+{
+  "flies_to": ["DK", "NO", "SE"],
+  "account": 12345678901234567,
+  "cafe": { "opens": 7 }
+}
+Python      json, Python 3.12.7          {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Python      orjson 3.8.10                {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Python      ujson 5.10.0                 {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Python      json5 0.9.6                  {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Ruby        json 2.1.0, Ruby 2.6.10      {"flies_to":["DK","NO","SE"],"account":12345678901234567,"cafe":{"opens":7}}   warnings: 0
+Perl        JSON::PP 4.06                {"account":12345678901234567,"cafe":{"opens":7},"flies_to":["DK","NO","SE"]}   warnings: 0
+Perl        JSON::XS 4.02                {"account":12345678901234567,"cafe":{"opens":7},"flies_to":["DK","NO","SE"]}   warnings: 0
+JavaScript  JSON.parse, Node 23.3.0      {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+JavaScript  JSON.parse, JavaScriptCore   {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+JavaScript  jsonc-parser 2.2.1           {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+jq          jq-1.6                       {"flies_to":["DK","NO","SE"],"account":12345678901234568,"cafe":{"opens":7}}   warnings: 0
+jq          jq-1.7.1-apple               {"flies_to":["DK","NO","SE"],"account":12345678901234567,"cafe":{"opens":7}}   warnings: 0
+SQLite      SQLite 3.43.2                {"flies_to":["DK","NO","SE"],"account":12345678901234567,"cafe":{"opens":7}}   warnings: 0
+
+== 7. The whole numbers around it, as JavaScript hears them
+12345678901234564 -> 12345678901234564
+12345678901234565 -> 12345678901234564
+12345678901234566 -> 12345678901234566
+12345678901234567 -> 12345678901234568
+12345678901234568 -> 12345678901234568
+12345678901234569 -> 12345678901234568
+12345678901234570 -> 12345678901234570
+every whole number has a place of its own up to 9,007,199,254,740,991
+
+== 8. TOML with the quote marks left out
+flies_to = [DK, NO, SE]
+Python      refuses: tomllib.TOMLDecodeError: Invalid value (at line 2, column 13)
+Python      refuses: tomli._parser.TOMLDecodeError: Invalid value (at line 2, column 13)
+Python      refuses: ValueError: invalid literal for int() with base 0: 'DK'
+Python      refuses: tomlkit.exceptions.UnexpectedCharError: Unexpected character: 'D' at line 2 col 12
+JavaScript  refuses: Error: Invalid TOML document: invalid value
+Rust        refuses: error: string values must be quoted, expected literal string
+
+== 9. TOML as it should be: the account is still a bare number
+$ cat airport.toml
+# A small airport
+flies_to = ["DK", "NO", "SE"]
+account = 12345678901234567
+
+[cafe]
+opens = 7
+Python      tomllib, Python 3.12.7       {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Python      tomli 2.2.1                  {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Python      toml 0.10.2                  {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+Python      tomlkit 0.11.1               {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+JavaScript  refuses: Error: Invalid TOML document: integer value cannot be represented losslessly
+Rust        Cargo 1.98.1                 {"flies_to": ["DK", "NO", "SE"], "account": 12345678901234567, "cafe": {"opens": 7}}   warnings: 0
+-- the whole complaint from JavaScript
+Error: Invalid TOML document: integer value cannot be represented losslessly
+
+2:  flies_to = ["DK", "NO", "SE"]
+3:  account = 12345678901234567
+              ^
+
+
+== 10. The account in quote marks
+$ cat quoted.toml
+# A small airport
+flies_to = ["DK", "NO", "SE"]
+account = "12345678901234567"
+
+[cafe]
+opens = 7
+Python      tomllib, Python 3.12.7       {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "cafe": {"opens": 7}}   warnings: 0
+Python      tomli 2.2.1                  {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "cafe": {"opens": 7}}   warnings: 0
+Python      toml 0.10.2                  {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "cafe": {"opens": 7}}   warnings: 0
+Python      tomlkit 0.11.1               {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "cafe": {"opens": 7}}   warnings: 0
+JavaScript  smol-toml 1.5.2              {"flies_to":["DK","NO","SE"],"account":"12345678901234567","cafe":{"opens":7}}   warnings: 0
+Rust        Cargo 1.98.1                 {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "cafe": {"opens": 7}}   warnings: 0
+
+== 11. It snows: one more line, at the bottom
+$ cat snow.toml
+# A small airport
+flies_to = ["DK", "NO", "SE"]
+account = "12345678901234567"
+
+[cafe]
+opens = 7
+
+closed = true
+Python      tomllib, Python 3.12.7       {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "cafe": {"opens": 7, "closed": true}}   warnings: 0
+Python      tomli 2.2.1                  {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "cafe": {"opens": 7, "closed": true}}   warnings: 0
+Python      toml 0.10.2                  {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "cafe": {"opens": 7, "closed": true}}   warnings: 0
+Python      tomlkit 0.11.1               {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "cafe": {"opens": 7, "closed": true}}   warnings: 0
+JavaScript  smol-toml 1.5.2              {"flies_to":["DK","NO","SE"],"account":"12345678901234567","cafe":{"opens":7,"closed":true}}   warnings: 0
+Rust        Cargo 1.98.1                 {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "cafe": {"opens": 7, "closed": true}}   warnings: 0
+$ python3 board.py snow.toml
+DK     on time
+NO     on time
+SE     on time
+cafe   closed
+exit 0
+-- the same line, above the heading
+$ cat meant.toml
+# A small airport
+flies_to = ["DK", "NO", "SE"]
+account = "12345678901234567"
+
+closed = true
+
+[cafe]
+opens = 7
+Python      tomllib, Python 3.12.7       {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "closed": true, "cafe": {"opens": 7}}   warnings: 0
+Python      tomli 2.2.1                  {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "closed": true, "cafe": {"opens": 7}}   warnings: 0
+Python      toml 0.10.2                  {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "closed": true, "cafe": {"opens": 7}}   warnings: 0
+Python      tomlkit 0.11.1               {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "closed": true, "cafe": {"opens": 7}}   warnings: 0
+JavaScript  smol-toml 1.5.2              {"flies_to":["DK","NO","SE"],"account":"12345678901234567","closed":true,"cafe":{"opens":7}}   warnings: 0
+Rust        Cargo 1.98.1                 {"flies_to": ["DK", "NO", "SE"], "account": "12345678901234567", "closed": true, "cafe": {"opens": 7}}   warnings: 0
+$ python3 board.py meant.toml
+DK     cancelled
+NO     cancelled
+SE     cancelled
+cafe   opens at 7
+exit 0
+
+== 12. A program that says what it expects (Python)
+pydantic 2.11.7
+$ python3 check.py airport.yaml
+1 validation error for Airport
+flies_to.1
+  Input should be a valid string [type=string_type, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+exit 1
+$ python3 check.py snow.toml
+1 validation error for Airport
+cafe.closed
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.11/v/extra_forbidden
+exit 1
+$ python3 check.py meant.toml
+flies_to  ['DK', 'NO', 'SE']
+account   12345678901234567
+closed    True
+cafe      opens=7
+exit 0
+
+== 13. The website, with the same check (JavaScript), and what it heard
+zod 4.1.11
+$ node website.cjs airport.json
+flies_to  ["DK","NO","SE"]
+account   12345678901234568
+closed    false
+cafe      {"opens":7}
+exit 0
+-- told to refuse any number too big for JavaScript to be sure of
+$ node website.cjs airport.json strict
+✖ Too big: expected int to be <9007199254740991
+  → at account
+exit 1

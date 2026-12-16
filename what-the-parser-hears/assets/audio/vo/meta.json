@@ -1,0 +1,2512 @@
+{
+  "10": {
+    "text": "But JSON asks for quote marks around words, not numbers. The next line is the account where the airport gets paid: seventeen digits, ending in seven.",
+    "said": "But JSON asks for quote marks around words, not numbers. The next line is the account where the airport gets paid: seventeen digits, ending in seven.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 11.219,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "JSON",
+        "start": 0.16,
+        "end": 1.04
+      },
+      {
+        "text": "asks",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "for",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "quote",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "marks",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "around",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "words,",
+        "start": 2.8,
+        "end": 3.52
+      },
+      {
+        "text": "not",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "numbers.",
+        "start": 3.84,
+        "end": 4.88
+      },
+      {
+        "text": "The",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "next",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "line",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "is",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "account",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "where",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "the",
+        "start": 6.8,
+        "end": 6.88
+      },
+      {
+        "text": "airport",
+        "start": 6.88,
+        "end": 7.52
+      },
+      {
+        "text": "gets",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "paid:",
+        "start": 7.84,
+        "end": 8.56
+      },
+      {
+        "text": "seventeen",
+        "start": 8.56,
+        "end": 9.2
+      },
+      {
+        "text": "digits,",
+        "start": 9.2,
+        "end": 9.76
+      },
+      {
+        "text": "ending",
+        "start": 9.92,
+        "end": 10.32
+      },
+      {
+        "text": "in",
+        "start": 10.32,
+        "end": 10.56
+      },
+      {
+        "text": "seven.",
+        "start": 10.56,
+        "end": 11.2
+      }
+    ],
+    "heard": "But Jason asks for quote marks around words, not numbers. The next line is the account where the airport gets paid, seventeen digits ending in seven."
+  },
+  "11": {
+    "text": "The airport's website reads this file too. There, numbers this big only come in twos: there's a six and an eight, but no seven. So the seven becomes an eight: a different account. JSON allows that, and nothing warns you.",
+    "said": "The airport's website reads this file too. There, numbers this big only come in twos: there's a six and an eight, but no seven. So the seven becomes an eight: a different account. JSON allows that, and nothing warns you.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 16.038,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "airport's",
+        "start": 0.16,
+        "end": 0.8
+      },
+      {
+        "text": "website",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "text": "reads",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "this",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "file",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "too.",
+        "start": 2.48,
+        "end": 3.28
+      },
+      {
+        "text": "There,",
+        "start": 3.28,
+        "end": 3.84
+      },
+      {
+        "text": "numbers",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "this",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "big",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "only",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "come",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "in",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "twos:",
+        "start": 5.6,
+        "end": 6.4
+      },
+      {
+        "text": "there's",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "a",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "six",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "text": "and",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "an",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "eight,",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "but",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "no",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "seven.",
+        "start": 8.48,
+        "end": 9.28
+      },
+      {
+        "text": "So",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "the",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "seven",
+        "start": 9.68,
+        "end": 10.16
+      },
+      {
+        "text": "becomes",
+        "start": 10.16,
+        "end": 10.48
+      },
+      {
+        "text": "an",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "eight:",
+        "start": 10.72,
+        "end": 11.28
+      },
+      {
+        "text": "a",
+        "start": 11.28,
+        "end": 11.44
+      },
+      {
+        "text": "different",
+        "start": 11.44,
+        "end": 11.84
+      },
+      {
+        "text": "account.",
+        "start": 11.84,
+        "end": 12.72
+      },
+      {
+        "text": "JSON",
+        "start": 13.04,
+        "end": 13.84
+      },
+      {
+        "text": "allows",
+        "start": 14,
+        "end": 14.4
+      },
+      {
+        "text": "that,",
+        "start": 14.4,
+        "end": 14.56
+      },
+      {
+        "text": "and",
+        "start": 14.64,
+        "end": 14.8
+      },
+      {
+        "text": "nothing",
+        "start": 14.8,
+        "end": 15.2
+      },
+      {
+        "text": "warns",
+        "start": 15.2,
+        "end": 15.68
+      },
+      {
+        "text": "you.",
+        "start": 15.68,
+        "end": 15.92
+      }
+    ],
+    "heard": "The airport's website reads this file too. There, numbers this big only come in twos. There's a six and an eight, but no seven. So the seven becomes an eight, a different account. JSON allows that and nothing warns you."
+  },
+  "13": {
+    "text": "So try TOML, a format made for settings. Here, a number that won't fit must be an error, so the account goes in quote marks too. At last, every parser we tried hears the same file.",
+    "said": "So try TOML, a format made for settings. Here, a number that won't fit must be an error, so the account goes in quote marks too. At last, every parser we tried hears the same file.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 13.76,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "try",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "TOML,",
+        "start": 0.56,
+        "end": 1.52
+      },
+      {
+        "text": "a",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "format",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "made",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "for",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "settings.",
+        "start": 2.72,
+        "end": 3.76
+      },
+      {
+        "text": "Here,",
+        "start": 3.76,
+        "end": 4.4
+      },
+      {
+        "text": "a",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "number",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "that",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "won't",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "fit",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "must",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "be",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "an",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "error,",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "so",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "the",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "account",
+        "start": 7.44,
+        "end": 7.84
+      },
+      {
+        "text": "goes",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "in",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "text": "quote",
+        "start": 8.4,
+        "end": 8.8
+      },
+      {
+        "text": "marks",
+        "start": 8.8,
+        "end": 9.2
+      },
+      {
+        "text": "too.",
+        "start": 9.28,
+        "end": 10.08
+      },
+      {
+        "text": "At",
+        "start": 10.08,
+        "end": 10.4
+      },
+      {
+        "text": "last,",
+        "start": 10.4,
+        "end": 10.96
+      },
+      {
+        "text": "every",
+        "start": 10.96,
+        "end": 11.28
+      },
+      {
+        "text": "parser",
+        "start": 11.28,
+        "end": 11.84
+      },
+      {
+        "text": "we",
+        "start": 11.84,
+        "end": 11.92
+      },
+      {
+        "text": "tried",
+        "start": 11.92,
+        "end": 12.32
+      },
+      {
+        "text": "hears",
+        "start": 12.32,
+        "end": 12.8
+      },
+      {
+        "text": "the",
+        "start": 12.8,
+        "end": 12.88
+      },
+      {
+        "text": "same",
+        "start": 12.88,
+        "end": 13.12
+      },
+      {
+        "text": "file.",
+        "start": 13.12,
+        "end": 13.6
+      }
+    ],
+    "heard": "So try Toml, a format made for settings. Here, a number that won't fit must be an error, so the account goes in quote marks too. At last, every parser we tried hears the same file."
+  },
+  "14": {
+    "text": "Then the snow comes. You close the airport, with one line at the bottom. And the planes keep leaving.",
+    "said": "Then the snow comes. You close the airport, with one line at the bottom. And the planes keep leaving.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 6.549,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "the",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "snow",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "comes.",
+        "start": 0.88,
+        "end": 1.6
+      },
+      {
+        "text": "You",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "close",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "the",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "airport,",
+        "start": 2.32,
+        "end": 2.96
+      },
+      {
+        "text": "with",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "one",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "line",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "at",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "bottom.",
+        "start": 4,
+        "end": 4.64
+      },
+      {
+        "text": "And",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "planes",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "keep",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "leaving.",
+        "start": 5.92,
+        "end": 6.4
+      }
+    ],
+    "heard": "Then the snow comes. You close the airport with one line at the bottom, and the planes keep leaving."
+  },
+  "15": {
+    "text": "In TOML, a line belongs to the last heading above it, and that was the cafe. So the cafe is closed.",
+    "said": "In TOML, a line belongs to the last heading above it, and that was the cafe. So the cafe is closed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 7.678,
+    "words": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "TOML,",
+        "start": 0.16,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "line",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "belongs",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "to",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "the",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "last",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "heading",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "above",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "it,",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "and",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "that",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "was",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "cafe.",
+        "start": 4.8,
+        "end": 5.76
+      },
+      {
+        "text": "So",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "the",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "cafe",
+        "start": 6.16,
+        "end": 6.8
+      },
+      {
+        "text": "is",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "closed.",
+        "start": 6.96,
+        "end": 7.52
+      }
+    ],
+    "heard": "In Tamil, a line belongs to the last heading above it, and that was the cafe. So the cafe is closed."
+  },
+  "16": {
+    "text": "Every parser agrees, and every parser is right. This time, the reader who misheard is you.",
+    "said": "Every parser agrees, and every parser is right. This time, the reader who misheard is you.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 6.628,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "parser",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "agrees,",
+        "start": 0.88,
+        "end": 1.52
+      },
+      {
+        "text": "and",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "every",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "parser",
+        "start": 2,
+        "end": 2.64
+      },
+      {
+        "text": "is",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "right.",
+        "start": 2.96,
+        "end": 3.68
+      },
+      {
+        "text": "This",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "time,",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "reader",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "who",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "misheard",
+        "start": 5.36,
+        "end": 6.08
+      },
+      {
+        "text": "is",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "you.",
+        "start": 6.24,
+        "end": 6.48
+      }
+    ],
+    "heard": "Every parser agrees, and every parser is right. This time the reader who misheard is you."
+  },
+  "17": {
+    "text": "So no format can close the gap, because one of the two readers is always you. But the program can refuse what it doesn't expect: false isn't a country, and the cafe has no setting called closed.",
+    "said": "So no format can close the gap, because one of the two readers is always you. But the program can refuse what it doesn't expect: false isn't a country, and the cafe has no setting called closed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 13.695,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "no",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "format",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "text": "can",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "close",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "the",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "gap,",
+        "start": 1.92,
+        "end": 2.64
+      },
+      {
+        "text": "because",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "one",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "of",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "two",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "readers",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "is",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "always",
+        "start": 4.4,
+        "end": 4.96
+      },
+      {
+        "text": "you.",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "But",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "the",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "program",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "can",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "refuse",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "text": "what",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "it",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "doesn't",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "expect:",
+        "start": 8.08,
+        "end": 8.96
+      },
+      {
+        "text": "false",
+        "start": 8.96,
+        "end": 9.6
+      },
+      {
+        "text": "isn't",
+        "start": 9.6,
+        "end": 9.92
+      },
+      {
+        "text": "a",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "country,",
+        "start": 10.08,
+        "end": 10.72
+      },
+      {
+        "text": "and",
+        "start": 10.72,
+        "end": 10.96
+      },
+      {
+        "text": "the",
+        "start": 10.96,
+        "end": 11.12
+      },
+      {
+        "text": "cafe",
+        "start": 11.12,
+        "end": 11.76
+      },
+      {
+        "text": "has",
+        "start": 11.76,
+        "end": 11.92
+      },
+      {
+        "text": "no",
+        "start": 11.92,
+        "end": 12.16
+      },
+      {
+        "text": "setting",
+        "start": 12.16,
+        "end": 12.56
+      },
+      {
+        "text": "called",
+        "start": 12.56,
+        "end": 12.96
+      },
+      {
+        "text": "closed.",
+        "start": 12.96,
+        "end": 13.6
+      }
+    ],
+    "heard": "So no format can close the gap, because one of the two readers is always you. But the program can refuse what it doesn't expect. False isn't a country, and the cafe has no setting called closed."
+  },
+  "18": {
+    "text": "It can't catch everything: an account ending in eight is still an account. So do what control towers do when they give a pilot a number. Have it read back.",
+    "said": "It can't catch everything: an account ending in eight is still an account. So do what control towers do when they give a pilot a number. Have it red back.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 10.217,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "can't",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "catch",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "everything:",
+        "start": 0.96,
+        "end": 1.84
+      },
+      {
+        "text": "an",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "account",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "ending",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "in",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "eight",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "is",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "still",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "an",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "account.",
+        "start": 4.08,
+        "end": 4.96
+      },
+      {
+        "text": "So",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "do",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "what",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "control",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "towers",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "text": "do",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "when",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "they",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "give",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "a",
+        "start": 7.68,
+        "end": 7.76
+      },
+      {
+        "text": "pilot",
+        "start": 7.76,
+        "end": 8.24
+      },
+      {
+        "text": "a",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "number.",
+        "start": 8.4,
+        "end": 9.04
+      },
+      {
+        "text": "Have",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "it",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "read",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "back.",
+        "start": 9.68,
+        "end": 10.08
+      }
+    ],
+    "heard": "It can't catch everything. An account ending in eight is still an account. So do what control towers do when they give a pilot a number. Have it read back."
+  },
+  "19": {
+    "text": "You wrote NO, and the board said false, because a settings file has two readers, and they don't always hear the same thing. So before you trust the file, ask the parser what it heard.",
+    "said": "You wrote NO, and the board said false, because a settings file has two readers, and they don't always hear the same thing. So before you trust the file, ask the parser what it heard.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/19.mp3",
+    "duration": 11.584,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "wrote",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "NO,",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "and",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "board",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "said",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "false,",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "because",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "a",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "settings",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "file",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "has",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "two",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "readers,",
+        "start": 4.64,
+        "end": 5.44
+      },
+      {
+        "text": "and",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "they",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "don't",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "always",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "hear",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "the",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "same",
+        "start": 6.88,
+        "end": 7.28
+      },
+      {
+        "text": "thing.",
+        "start": 7.28,
+        "end": 7.92
+      },
+      {
+        "text": "So",
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "text": "before",
+        "start": 8.24,
+        "end": 8.56
+      },
+      {
+        "text": "you",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "trust",
+        "start": 8.8,
+        "end": 9.12
+      },
+      {
+        "text": "the",
+        "start": 9.12,
+        "end": 9.28
+      },
+      {
+        "text": "file,",
+        "start": 9.28,
+        "end": 9.84
+      },
+      {
+        "text": "ask",
+        "start": 9.84,
+        "end": 10.08
+      },
+      {
+        "text": "the",
+        "start": 10.08,
+        "end": 10.24
+      },
+      {
+        "text": "parser",
+        "start": 10.24,
+        "end": 10.8
+      },
+      {
+        "text": "what",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "text": "it",
+        "start": 10.96,
+        "end": 11.12
+      },
+      {
+        "text": "heard.",
+        "start": 11.12,
+        "end": 11.52
+      }
+    ],
+    "heard": "You wrote no and the board said false because a settings file has two readers, and they don't always hear the same thing. So before you trust the file, ask the parser what it heard."
+  },
+  "01": {
+    "text": "This line tells a small airport where its planes go: Denmark, Norway, Sweden. You wrote NO, for Norway. So why does the board say false?",
+    "said": "This line tells a small airport where its planes go: Denmark, Norway, Sweden. You wrote NO, for Norway. So why does the board say false?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 10.081,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "line",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "tells",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "a",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "small",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "airport",
+        "start": 1.36,
+        "end": 1.92
+      },
+      {
+        "text": "where",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "its",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "planes",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "go:",
+        "start": 2.96,
+        "end": 3.52
+      },
+      {
+        "text": "Denmark,",
+        "start": 3.52,
+        "end": 4.4
+      },
+      {
+        "text": "Norway,",
+        "start": 4.4,
+        "end": 5.12
+      },
+      {
+        "text": "Sweden.",
+        "start": 5.12,
+        "end": 5.92
+      },
+      {
+        "text": "You",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "wrote",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "NO,",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "for",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "Norway.",
+        "start": 7.04,
+        "end": 8
+      },
+      {
+        "text": "So",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "why",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "does",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "the",
+        "start": 8.72,
+        "end": 8.8
+      },
+      {
+        "text": "board",
+        "start": 8.8,
+        "end": 9.12
+      },
+      {
+        "text": "say",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "false?",
+        "start": 9.44,
+        "end": 9.84
+      }
+    ],
+    "heard": "This line tells a small airport where its planes go. Denmark, Norway, Sweden. You wrote no for Norway. So why does the board say false?"
+  },
+  "02": {
+    "text": "Because a settings file has two readers: you, and a part of the program called the parser. It writes down what it hears, and the board only sees its notes.",
+    "said": "Because a settings file has two readers: you, and a part of the program called the parser. It writes down what it hears, and the board only sees its notes.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 10.255,
+    "words": [
+      {
+        "text": "Because",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "settings",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "file",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "has",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "two",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "readers:",
+        "start": 1.92,
+        "end": 3.04
+      },
+      {
+        "text": "you,",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "and",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "a",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "part",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "of",
+        "start": 4.08,
+        "end": 4.16
+      },
+      {
+        "text": "the",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "program",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "called",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "the",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "parser.",
+        "start": 5.2,
+        "end": 6.24
+      },
+      {
+        "text": "It",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "writes",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "down",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "what",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "it",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "hears,",
+        "start": 7.44,
+        "end": 8.08
+      },
+      {
+        "text": "and",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "the",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "board",
+        "start": 8.48,
+        "end": 8.8
+      },
+      {
+        "text": "only",
+        "start": 8.8,
+        "end": 9.12
+      },
+      {
+        "text": "sees",
+        "start": 9.12,
+        "end": 9.52
+      },
+      {
+        "text": "its",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "notes.",
+        "start": 9.68,
+        "end": 10.16
+      }
+    ],
+    "heard": "Because a settings file has two readers, you and a part of the program called the parser. It writes down what it hears, and the board only sees its notes."
+  },
+  "04": {
+    "text": "This format, called YAML, is easy on the eyes: words don't need quote marks. So the parser has to guess. Is this a word, a number, or a yes or no?",
+    "said": "This format, called YAML, is easy on the eyes: words don't need quote marks. So the parser has to guess. Is this a word, a number, or a yes or no?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 11.329,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "format,",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "called",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "YAML,",
+        "start": 1.12,
+        "end": 1.68
+      },
+      {
+        "text": "is",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "easy",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "on",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "the",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "eyes:",
+        "start": 2.96,
+        "end": 3.76
+      },
+      {
+        "text": "words",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "don't",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "need",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "quote",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "marks.",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "So",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "parser",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "text": "has",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "to",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "guess.",
+        "start": 7.28,
+        "end": 8.08
+      },
+      {
+        "text": "Is",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "this",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "a",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "word,",
+        "start": 8.72,
+        "end": 9.2
+      },
+      {
+        "text": "a",
+        "start": 9.2,
+        "end": 9.36
+      },
+      {
+        "text": "number,",
+        "start": 9.36,
+        "end": 9.76
+      },
+      {
+        "text": "or",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "a",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "text": "yes",
+        "start": 10.16,
+        "end": 10.56
+      },
+      {
+        "text": "or",
+        "start": 10.56,
+        "end": 10.72
+      },
+      {
+        "text": "no?",
+        "start": 10.72,
+        "end": 10.96
+      }
+    ],
+    "heard": "This format called YAML is easy on the eyes. Words don't need quote marks, so the parser has to guess. Is this a word, a number, or a yes or no?"
+  },
+  "05": {
+    "text": "It goes by spelling. It has a list of ways to say yes and no, and NO is on it. And a program's word for no is false.",
+    "said": "It goes by spelling. It has a list of ways to say yes and no, and NO is on it. And a program's word for no is false.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 8.656,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "goes",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "by",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "spelling.",
+        "start": 0.8,
+        "end": 1.68
+      },
+      {
+        "text": "It",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "has",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.16
+      },
+      {
+        "text": "list",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "of",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "ways",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "to",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "say",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "yes",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "and",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "no,",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "and",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "NO",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "is",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "on",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "it.",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "And",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "a",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "program's",
+        "start": 6.48,
+        "end": 7.12
+      },
+      {
+        "text": "word",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "for",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "no",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "text": "is",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "false.",
+        "start": 8.08,
+        "end": 8.56
+      }
+    ],
+    "heard": "It goes by spelling. It has a list of ways to say yes and no, and no is on it, and a program's word for no is false."
+  },
+  "06": {
+    "text": "That list is from 2005. Four years later, it was cut to true and false, and NO became an ordinary word. But the old list never went away.",
+    "said": "That list is from 2005. Four years later, it was cut to true and false, and NO became an ordinary word. But the old list never went away.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 11.048,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "list",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "from",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "2005.",
+        "start": 1.04,
+        "end": 2.64
+      },
+      {
+        "text": "Four",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "years",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "later,",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "it",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "was",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "cut",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "to",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "true",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "and",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "false,",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "and",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "NO",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "became",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "an",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "ordinary",
+        "start": 7.28,
+        "end": 8
+      },
+      {
+        "text": "word.",
+        "start": 8,
+        "end": 8.8
+      },
+      {
+        "text": "But",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "the",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "old",
+        "start": 9.2,
+        "end": 9.6
+      },
+      {
+        "text": "list",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "text": "never",
+        "start": 9.84,
+        "end": 10.16
+      },
+      {
+        "text": "went",
+        "start": 10.16,
+        "end": 10.48
+      },
+      {
+        "text": "away.",
+        "start": 10.48,
+        "end": 10.96
+      }
+    ],
+    "heard": "That list is from two thousand five. Four years later it was cut to true and false, and no became an ordinary word. But the old list never went away."
+  },
+  "07": {
+    "text": "We gave this file to ten programs. Seven heard Norway, two heard false, and one heard both: it has two parsers inside. Not one gave a warning. So what your file says depends on who's listening.",
+    "said": "We gave this file to ten programs. Seven heard Norway, two heard false, and one heard both: it has two parsers inside. Not one gave a warning. So what your file says depends on who's listening.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 14.357,
+    "words": [
+      {
+        "text": "We",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "gave",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "this",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "file",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "to",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "ten",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "programs.",
+        "start": 1.68,
+        "end": 2.64
+      },
+      {
+        "text": "Seven",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "heard",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "Norway,",
+        "start": 3.6,
+        "end": 4.32
+      },
+      {
+        "text": "two",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "heard",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "false,",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "and",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "one",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "heard",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "both:",
+        "start": 6.24,
+        "end": 6.88
+      },
+      {
+        "text": "it",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "has",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "two",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "parsers",
+        "start": 7.52,
+        "end": 8.24
+      },
+      {
+        "text": "inside.",
+        "start": 8.24,
+        "end": 9.28
+      },
+      {
+        "text": "Not",
+        "start": 9.28,
+        "end": 9.6
+      },
+      {
+        "text": "one",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "text": "gave",
+        "start": 9.84,
+        "end": 10.24
+      },
+      {
+        "text": "a",
+        "start": 10.24,
+        "end": 10.4
+      },
+      {
+        "text": "warning.",
+        "start": 10.4,
+        "end": 11.28
+      },
+      {
+        "text": "So",
+        "start": 11.28,
+        "end": 11.52
+      },
+      {
+        "text": "what",
+        "start": 11.52,
+        "end": 11.76
+      },
+      {
+        "text": "your",
+        "start": 11.76,
+        "end": 12
+      },
+      {
+        "text": "file",
+        "start": 12,
+        "end": 12.4
+      },
+      {
+        "text": "says",
+        "start": 12.4,
+        "end": 12.8
+      },
+      {
+        "text": "depends",
+        "start": 12.8,
+        "end": 13.2
+      },
+      {
+        "text": "on",
+        "start": 13.2,
+        "end": 13.36
+      },
+      {
+        "text": "who's",
+        "start": 13.36,
+        "end": 13.68
+      },
+      {
+        "text": "listening.",
+        "start": 13.68,
+        "end": 14.24
+      }
+    ],
+    "heard": "We gave this file to ten programs. Seven heard Norway, two heard false, and one heard both. It has two parsers inside. Not one gave a warning. So what your file says depends on who's listening."
+  },
+  "09": {
+    "text": "So put NO in quote marks, and all ten hear Norway. But you'd have to remember. A stricter format, called JSON, won't let you forget: leave them out, and the parser stops.",
+    "said": "So put NO in quote marks, and all ten hear Norway. But you'd have to remember. A stricter format, called JSON, won't let you forget: leave them out, and the parser stops.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 11.925,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "put",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "NO",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "in",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "quote",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "marks,",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "and",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "all",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "ten",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "hear",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "Norway.",
+        "start": 2.56,
+        "end": 3.52
+      },
+      {
+        "text": "But",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "you'd",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "have",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "to",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "remember.",
+        "start": 4.4,
+        "end": 5.28
+      },
+      {
+        "text": "A",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "stricter",
+        "start": 5.52,
+        "end": 6.16
+      },
+      {
+        "text": "format,",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "called",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "JSON,",
+        "start": 6.96,
+        "end": 8
+      },
+      {
+        "text": "won't",
+        "start": 8,
+        "end": 8.32
+      },
+      {
+        "text": "let",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "you",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "forget:",
+        "start": 8.72,
+        "end": 9.52
+      },
+      {
+        "text": "leave",
+        "start": 9.52,
+        "end": 9.92
+      },
+      {
+        "text": "them",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "out,",
+        "start": 10.08,
+        "end": 10.24
+      },
+      {
+        "text": "and",
+        "start": 10.4,
+        "end": 10.56
+      },
+      {
+        "text": "the",
+        "start": 10.56,
+        "end": 10.72
+      },
+      {
+        "text": "parser",
+        "start": 10.72,
+        "end": 11.28
+      },
+      {
+        "text": "stops.",
+        "start": 11.28,
+        "end": 11.84
+      }
+    ],
+    "heard": "So put no in quote marks and all ten here Norway. But you'd have to remember. A stricter format called J Son won't let you forget. Leave them out and the parser stops."
+  }
+}

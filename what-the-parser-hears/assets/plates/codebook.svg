@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="none" stroke="currentColor" data-plate="codebook" aria-label="The parser's list of ways to say yes and no">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path class="F" d="M110,668H910V878H110Z"/>
+<path class="P" d="M132,672C262,654 390,658 510,682V870C390,855 262,852 132,860Z"/>
+<path class="P" d="M888,672C758,654 630,658 510,682V870C630,855 758,852 888,860Z"/>
+<line x1="158" y1="748" x2="476" y2="748"/>
+<line x1="158" y1="781" x2="476" y2="781"/>
+<line x1="158" y1="814" x2="476" y2="814"/>
+<line x1="158" y1="847" x2="476" y2="847"/>
+<line x1="544" y1="748" x2="862" y2="748"/>
+<line x1="544" y1="781" x2="862" y2="781"/>
+<line x1="544" y1="814" x2="862" y2="814"/>
+<line x1="544" y1="847" x2="862" y2="847"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="110" y="668" width="800" height="210" rx="8"/>
+<path d="M124,674L124,866"/>
+<path d="M896,674L896,866"/>
+<path d="M128,676L128,864"/>
+<path d="M892,676L892,864"/>
+<path d="M132,672C262,654 390,658 510,682L510,870C390,855 262,852 132,860L132,672"/>
+<path d="M888,672C758,654 630,658 510,682L510,870C630,855 758,852 888,860L888,672"/>
+<line x1="158" y1="712" x2="476" y2="712"/>
+<line x1="544" y1="712" x2="862" y2="712"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M116,872L496,872Q510,872 510,877Q510,872 524,872L904,872"/>
+<line x1="495" y1="692" x2="508" y2="698"/>
+<line x1="512" y1="698" x2="525" y2="692"/>
+<line x1="495" y1="707" x2="508" y2="713"/>
+<line x1="512" y1="713" x2="525" y2="707"/>
+<line x1="495" y1="722" x2="508" y2="728"/>
+<line x1="512" y1="728" x2="525" y2="722"/>
+<line x1="495" y1="737" x2="508" y2="743"/>
+<line x1="512" y1="743" x2="525" y2="737"/>
+<line x1="495" y1="752" x2="508" y2="758"/>
+<line x1="512" y1="758" x2="525" y2="752"/>
+<line x1="495" y1="767" x2="508" y2="773"/>
+<line x1="512" y1="773" x2="525" y2="767"/>
+<line x1="495" y1="782" x2="508" y2="788"/>
+<line x1="512" y1="788" x2="525" y2="782"/>
+<line x1="495" y1="797" x2="508" y2="803"/>
+<line x1="512" y1="803" x2="525" y2="797"/>
+<line x1="495" y1="812" x2="508" y2="818"/>
+<line x1="512" y1="818" x2="525" y2="812"/>
+<line x1="495" y1="827" x2="508" y2="833"/>
+<line x1="512" y1="833" x2="525" y2="827"/>
+<line x1="495" y1="842" x2="508" y2="848"/>
+<line x1="512" y1="848" x2="525" y2="842"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+</svg>

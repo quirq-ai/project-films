@@ -1,0 +1,3 @@
+title: YAML, JSON and TOML: why NO becomes false in a settings file
+description: A small airport's settings file says its planes go to DK, NO and SE, and the departures board says false. This film follows that one file through YAML, JSON and TOML, and shows what the parsers on one Mac really heard: a country that became false, an account number that ended in eight instead of seven, and one line at the bottom that closed the cafe and not the airport. It ends with the question that catches all three: ask the parser what it heard.
+tags: yaml, json, toml, norway problem, config files, parsing, devops, software engineering

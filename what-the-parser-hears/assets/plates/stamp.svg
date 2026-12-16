@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="none" stroke="currentColor" data-plate="stamp" aria-label="Refused">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="6" y="6" width="308" height="88" rx="9"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="14" y="14" width="292" height="72" rx="5"/>
+<path d="M18,19.8L19.5,18M18,29.1L27.3,18M18,38.5L35.2,18M18,47.8L40,21.6M18,57.1L40,30.9M18,66.5L40,40.3M18,75.8L40,49.6M20.6,82L40,58.9M28.5,82L40,68.3M36.3,82L40,77.6"/>
+<path d="M280,19.8L281.5,18M280,29.1L289.3,18M280,38.5L297.2,18M280,47.8L302,21.6M280,57.1L302,30.9M280,66.5L302,40.3M280,75.8L302,49.6M282.6,82L302,58.9M290.5,82L302,68.3M298.3,82L302,77.6"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text letter-spacing="4" x="160" y="69" text-anchor="middle" font-size="56" class="display" font-family="Instrument Serif, serif" fill="currentColor">REFUSED</text>
+</g>
+</svg>
