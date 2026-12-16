@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="cannon" aria-label="A sundial with a small cannon and a lens that fires it at noon">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-stone" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path class="stone" stroke-width="2.4" d="M140,706v38A408,112 0 0 0 956,744v-38Z"/>
+<path stroke-width="0.9" d="M143.7,726v21.9M154.7,740.8v20M172.8,755v20.6M197.8,768.4v16.1M229,780.8v21.1M266,792v20.5M308.2,801.6v18.8M354.7,809.6v23.8M404.6,815.9v20.1M457.2,820.2v22.6M511.4,822.5v17.8M548,823v23.5M566.3,822.9v26.1M584.6,822.5v27.6M602.8,822v16.6M620.9,821.2v21.1M638.8,820.2v24.2M656.5,819v22.6M674.1,817.5v24.7M691.4,815.9v25.6M708.4,814v16.6M725,811.9v20.6M741.3,809.6v16.4M757.3,807.1v22.6M772.8,804.5v26.3M787.8,801.6v25M802.4,798.6v17.4M816.4,795.3v19.9M830,792v19.4M842.9,788.4v22.9M855.3,784.7v21.6M867,780.8v22.4M878.1,776.8v19.6M888.5,772.7v17M898.2,768.4v21.5M907.3,764.1v27.5M915.6,759.6v19.3M923.2,755v19.6M930,750.4v18.5M936,745.6v17.8M941.3,740.8v23.1M945.8,735.9v19.1M949.4,731v26.3M952.3,726v25.8M954.4,721v25.2M955.6,716v24.3"/>
+<path class="plain" stroke-width="2.6" d="M140,706A408,112 0 1 0 956,706A408,112 0 1 0 140,706Z"/>
+<path stroke-width="1.1" d="M152,706A396,108 0 1 0 944,706A396,108 0 1 0 152,706Z"/>
+<path stroke-width="0.7" d="M624.3,672.5q10.3,-0.9 19.1,2.3M481.7,711.9q20.9,2.5 18.7,2.6M606.8,674.3q11.5,0.8 36,1.5M729.2,705.7q8.9,0.8 20.3,-0.1M476.8,709q16.9,2.6 24.4,0.1M627.2,734.3q18.8,-2 20,-1M637.3,697.5q14.4,1.5 42.4,-3.1M525.6,752q17,1.1 26.9,-1.2M708.5,739.7q10.4,0 37.5,-0.3M511.9,731.6q18,2 36,1.6M335.7,689.1q19.8,2.6 34.1,-3.3M605.5,720.3q14.7,-1 25,-1.3M699.4,661.6q19.2,-0.7 21.7,-2.4M499.8,729.8q14.8,0.3 21.9,-0.9M501.1,680.2q8,2.7 32.1,-1M662.6,744q13.7,0 21.4,-1.6M476,703.2q17,-0.2 36.7,-1.7M582.9,680.9q14.5,1.2 32.7,-1.6M556.3,757.7q14.6,0.8 40.6,0M710.7,732.7q20.7,-0.9 36.4,-2.3M699.3,737q9.3,1.3 21.1,-1.5M446.3,670.9q9.3,2.1 22.1,2.2M750.9,713.4q13.1,0.9 38.6,2.3M478.7,673.4q16.7,2.4 20.8,0.1M397.5,740.3q13.2,-0.7 39.2,2.3M687.1,699q16.1,0.8 24.7,-3M442.3,734.3q10.8,0 39.9,1.7M566.7,658.5q16.4,0.4 33,0.6M644.6,719q15.1,-0.6 29.1,0.3M483.9,745.9q11.5,-0.9 31.5,3.4M689.7,724.3q15.7,2.9 29.1,-1M635.8,725q13,0.4 32.3,-1.5M666.4,699.9q20.5,1.1 28.1,-2.7M345.3,689.6q11.8,1.6 40.6,2"/>
+</g>
+<g class="K K-hours" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="1.7" d="M467.5,646.8L440.7,627.1M548,643L548,622M628.5,646.8L655.3,627.1M693,656.6L741.3,640.1M736.9,668.8L799.8,656.4M763.6,681.5L835.4,673.3M777.6,693.9L854.2,689.8M782,706L860,706M777.6,718.1L854.2,722.2M763.6,730.5L835.4,738.7M736.9,743.2L799.8,755.6M693,755.4L741.3,771.9M628.5,765.2L655.3,784.9M548,769L548,790M467.5,765.2L440.7,784.9"/>
+<path stroke-width="1" d="M497.6,630.6L492.7,623.3M598.4,630.6L603.3,623.3M688.3,639.3L701.8,632.9M754.1,653.1L773.8,648M796.3,668.5L820.1,664.9M820.5,683.8L846.6,681.6M831.4,698.7L858.6,697.9M831.4,713.3L858.6,714.1M820.5,728.2L846.6,730.4M796.3,743.5L820.1,747.1M754.1,758.9L773.8,764M688.3,772.7L701.8,779.1M598.4,781.4L603.3,788.7M497.6,781.4L492.7,788.7"/>
+<path stroke-width="1.4" d="M236,706A312,84 0 1 0 860,706A312,84 0 1 0 236,706Z"/>
+<path stroke-width="1.1" d="M165.8,706A382.2,102.9 0 1 0 930.2,706A382.2,102.9 0 1 0 165.8,706Z"/>
+<text data-layout-allow-overlap="" class="display" x="895.1" y="712" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">XII</text>
+<text data-layout-allow-overlap="" class="display" x="888.6" y="730" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">I</text>
+<text data-layout-allow-overlap="" class="display" x="867.8" y="748.4" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">II</text>
+<text data-layout-allow-overlap="" class="display" x="828.2" y="767.2" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">III</text>
+<text data-layout-allow-overlap="" class="display" x="763.1" y="785.3" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">IIII</text>
+<text data-layout-allow-overlap="" class="display" x="667.4" y="799.7" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">V</text>
+<text data-layout-allow-overlap="" class="display" x="548" y="805.5" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">VI</text>
+<text data-layout-allow-overlap="" class="display" x="428.6" y="799.7" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">VII</text>
+<text data-layout-allow-overlap="" class="display" x="828.2" y="656.8" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">IX</text>
+<text data-layout-allow-overlap="" class="display" x="867.8" y="675.6" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">X</text>
+<text data-layout-allow-overlap="" class="display" x="888.6" y="694" text-anchor="middle" font-size="20" font-family="Instrument Serif, serif" fill="currentColor" stroke="none">XI</text>
+</g>
+<g class="K K-arms" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path class="bronze" stroke-width="1.9" d="M367,640C305,530 315,449 346,339h9C324,449 315,530 378,640Z"/>
+<path stroke-width="0.9" d="M357.2,619.7h5M348,600h5M340.3,580.8h5M334,562h9M329.2,543.6h5M325.6,525.4h5M323.3,507.4h5M322.1,489.5h9M322,471.6h5M323,453.6h5M324.9,435.4h5M327.6,417h9M331.2,398.2h5M335.5,379h5M340.5,359.3h5"/>
+<circle class="bronze" stroke-width="1.7" cx="372" cy="640" r="7"/>
+<circle class="bronze" stroke-width="1.6" cx="350" cy="339" r="5.5"/>
+<path class="bronze" stroke-width="1.9" d="M465,654C539,544 471,483 434,373h9C480,483 549,544 476,654Z"/>
+<path stroke-width="0.9" d="M478.2,633.9h5M487.4,614.9h5M493.7,596.6h5M497.4,579.2h9M498.8,562.2h5M498.2,545.8h5M495.7,529.6h5M491.6,513.5h9M486.3,497.4h5M479.9,481.2h5M472.7,464.8h5M465,447.8h9M457,430.4h5M449,412.1h5M441.3,393.1h5"/>
+<circle class="bronze" stroke-width="1.7" cx="470" cy="654" r="7"/>
+<circle class="bronze" stroke-width="1.6" cx="438" cy="373" r="5.5"/>
+<g transform="translate(394 356) rotate(21)"><path class="bronze" stroke-width="2.6" d="M-50,0A50,17 0 1 0 50,0A50,17 0 1 0 -50,0Z"/><path class="glassy" stroke-width="1.5" d="M-42,0A42,12.500 0 1 0 42,0A42,12.500 0 1 0 -42,0Z"/><path stroke-width="1.1" d="M-30,-3q10,-6 24,-6M-22,2q6,-4 14,-4"/></g>
+</g>
+<g class="K K-gun" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path class="wood" stroke-width="2.2" d="M388,628L404,568L470,564L600,560L612,584L590,628Z"/>
+<path stroke-width="1" d="M404,586H596M400,606H594M470,566V626M540,564V626"/>
+<path stroke-width="0.8" d="M414,596h40M480,614h44M552,576h34"/>
+<g transform="translate(538 560) rotate(-7.5)"><path class="bronze" stroke-width="2.4" d="M-72,-33C-30,-32 60,-27 214,-21V21C60,27 -30,32 -72,33Z"/><path class="bronze" stroke-width="2.2" d="M214,-21q10,-8 22,-9v60q-12,-1 -22,-9Z"/><path class="bronze" stroke-width="1.8" d="M236,-30v60q7,0 7,-8v-44q0,-8 -7,-8Z"/><path class="bronze" stroke-width="2.2" d="M-72,-36h-12q-9,0 -9,9v54q0,9 9,9h12Z"/><path class="bronze" stroke-width="1.8" d="M-93,-9q-10,0 -10,9t10,9Z"/><circle class="bronze" stroke-width="2" cx="-112" cy="0" r="10"/><path stroke-width="1.9" d="M-40,-34.5v69"/><path stroke-width="1.9" d="M-30,-34v68"/><path stroke-width="1.9" d="M50,-29.5v59"/><path stroke-width="1.9" d="M60,-29v58"/><path stroke-width="1.9" d="M142,-25v50"/><path stroke-width="1.9" d="M150,-24.6v49.2"/><path stroke-width="1.9" d="M204,-22.8v45.6"/><path stroke-width="0.9" d="M-51.4,5H198.3M-32.9,7.1H125.6M-36.6,9.2H144.9M-35.5,11.3H107.4M-35.8,13.4H157.2M-44.1,15.5H113M-60.9,17.6H84M-52.8,19.7H109.8M-48.4,21.8H134M-59.4,23.9H83.1M-54,28.1H54.3"/><path stroke-width="1" d="M-60,-22C0,-21 80,-17 196,-12"/><path stroke-width="1.1" d="M86,-14q14,-9 30,-1t30,3M92,-6h44"/></g>
+<circle class="wood" stroke-width="2.3" cx="438" cy="650" r="46"/>
+<circle class="plain" stroke-width="1.3" cx="438" cy="650" r="39"/>
+<circle class="stone" stroke-width="1.7" cx="438" cy="650" r="8"/>
+<circle class="iron" stroke-width="1.2" cx="438" cy="650" r="2.6"/>
+<path stroke-width="2" d="M445.8,651.6L476.2,657.7M443.4,655.9L464.4,678.7M438.9,657.9L442.4,688.7M434.1,657L418.8,684M430.7,653.3L402.5,666.2M430.2,648.4L399.8,642.3M432.6,644.1L411.6,621.3M437.1,642.1L433.6,611.3M441.9,643L457.2,616M445.3,646.7L473.5,633.8"/>
+<circle class="wood" stroke-width="2.3" cx="594" cy="658" r="38"/>
+<circle class="plain" stroke-width="1.3" cx="594" cy="658" r="31"/>
+<circle class="stone" stroke-width="1.7" cx="594" cy="658" r="8"/>
+<circle class="iron" stroke-width="1.2" cx="594" cy="658" r="2.6"/>
+<path stroke-width="2" d="M601.8,659.6L624.4,664.2M599.4,663.9L615,680.8M594.9,665.9L597.5,688.8M590.1,665L578.8,685M586.7,661.3L565.8,670.9M586.2,656.4L563.6,651.8M588.6,652.1L573,635.2M593.1,650.1L590.5,627.2M597.9,651L609.2,631M601.3,654.7L622.2,645.1"/>
+<path stroke-width="1" d="M392,695h96M404,700h74M556,695h80M566,700h62"/>
+</g>
+<g class="K K-fuse" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path class="iron" stroke-width="1.6" d="M445,542h13l-2,-8h-9Z"/>
+<path stroke-width="1.8" d="M451,534q3,-7 -2,-12"/>
+</g>
+<g class="K K-ray" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="1.8" d="M305.5,208L357.2,342"/>
+<path stroke-width="1.8" d="M321.2,208L375.6,349"/>
+<path stroke-width="2.4" d="M336.9,208L394,356"/>
+<path stroke-width="1.8" d="M352.6,208L412.4,363"/>
+<path stroke-width="1.8" d="M368.3,208L430.8,370"/>
+<path stroke-width="1.8" d="M357.2,342L451,523"/>
+<path stroke-width="1.8" d="M375.6,349L451,523"/>
+<path stroke-width="2.4" d="M394,356L451,523"/>
+<path stroke-width="1.8" d="M412.4,363L451,523"/>
+<path stroke-width="1.8" d="M430.8,370L451,523"/>
+</g>
+</svg>

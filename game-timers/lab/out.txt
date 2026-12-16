@@ -1,0 +1,63 @@
+# A made-up game server, two ways to keep one timer
+# Python 3.9.6, SQLite 3.43.2, Apple M4 Max, macOS 15.4.1, 16 Dec 2026
+
+## 1. Nine o'clock: tap, and switch both servers off
+[number] 16 Dec 2026 09:00:00  tap   yours: tower, ready at 1797433200
+[count] 16 Dec 2026 09:00:00  tap   yours: tower, 28800 seconds left
+[number] 16 Dec 2026 09:00:02  kill -9, the server is off
+[count] 16 Dec 2026 09:00:02  kill -9, the server is off
+[number] file 3e18e119acdb685e   row 4|yours|tower|1797433200
+[count] file 5c416afa22edcf83   row 4|yours|tower|28798
+servers of ours running: 0
+programs holding the two files open: 0
+
+## 2. Five o'clock, the servers still off: the player's phone
+[phone]  16:59:58  asleep until 1797433200
+[phone]  17:00:00  ring: your tower is ready
+[phone]  and the server? [Errno 61] Connection refused
+
+## 3. Five o'clock: both servers are switched on again
+[number] file 3e18e119acdb685e   row 4|yours|tower|1797433200
+[count] file 5c416afa22edcf83   row 4|yours|tower|28798
+[number] 16 Dec 2026 16:59:58  the server is on
+[count] 16 Dec 2026 16:59:58  the server is on
+[number] 16 Dec 2026 16:59:58  look  yours: tower, 0:00:02 to go
+[count] 16 Dec 2026 16:59:58  look  yours: tower, 7:59:58 to go
+[number] 16 Dec 2026 17:00:00  look  yours: tower ready since 16 Dec 2026 17:00:00
+[count] 16 Dec 2026 17:00:00  look  yours: tower, 7:59:56 to go
+
+## 4. Or three days later
+[number] file 3e18e119acdb685e   row 4|yours|tower|1797433200
+[count] file ec5085cb48227591   row 4|yours|tower|28796
+[number] 19 Dec 2026 17:00:00  the server is on
+[count] 19 Dec 2026 17:00:00  the server is on
+[number] 19 Dec 2026 17:00:00  look  yours: tower ready since 16 Dec 2026 17:00:00
+[count] 19 Dec 2026 17:00:00  look  yours: tower, 7:59:56 to go
+
+## 5. Every step and every look, for one castle (work.py)
+SQLite 3.43.2, one castle
+kept as  wait        steps: tap  while away  coming back       all  looks at the row
+number   8 seconds           15           0           12        27                 2   yours: tower ready since 16 Dec 2026 09:00:08
+number   8 hours             15           0           12        27                 2   yours: tower ready since 16 Dec 2026 17:00:00
+number   8 years             15           0           12        27                 2   yours: tower ready since 16 Dec 2034 09:00:00
+count    8 seconds           15         193           12       220                10   yours: tower ready
+count    8 hours             15     691,201           12   691,228            28,802   yours: tower ready
+count    8 years       not run: 252,460,800 seconds to count
+
+## 6. How long one second takes to count, with many castles (many.py)
+SQLite 3.43.2, a file on this Mac's disk, synchronous off and the log in memory for the counting server
+   castles  counting one second: best    middle      one tap     one look
+     1,000                    0.000 s   0.000 s       242 us       7.0 us
+    10,000                    0.001 s   0.001 s       290 us       6.7 us
+   100,000                    0.014 s   0.025 s       277 us       7.6 us
+ 1,000,000                    0.101 s   0.216 s       254 us       7.1 us
+ 2,000,000                    0.294 s   0.477 s       250 us       6.5 us
+ 4,000,000                    0.448 s   0.499 s       300 us       8.3 us
+load averages: 47.01 27.88 26.99
+
+## 7. The third way: one alarm for each castle, and the server off at five (alarm.py)
+the server is off from 16:00 to 18:00
+one alarm for each castle   yours: due 17:00:00, marked ready 18:00:00
+                            alarms that all go off at 18:00: 8,333 of 100,001
+one number on the row       yours: tower ready since 16 Dec 2026 17:00:00, asked at 18:00:00
+                            alarms: 0

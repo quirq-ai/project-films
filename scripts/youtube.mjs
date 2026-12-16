@@ -6,6 +6,8 @@
 // out/<id>/youtube.txt holds the title, the description with its links and chapters, and the tags.
 // Chapters are the frame names of src/film.mjs. YouTube wants the first at 0:00 and none under ten
 // seconds, so a chapter card goes with the frame after it, and a short frame with the one before.
+// An essay can be in the repository before its page is on quirq.xyz: its film then gets no "Read it"
+// line, and the script says so. Run it again once the page is there.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -40,16 +42,25 @@ export async function chapters(id) {
 
 const clock = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
+async function live(essay) {
+  const res = await fetch(`https://www.quirq.xyz/${essay}/`, { method: "HEAD" }).catch(() => null);
+  if (!res) console.warn(`  quirq.xyz did not answer: the link to ${essay} is not checked`);
+  if (res?.status === 404) console.warn(`  quirq.xyz has no ${essay} yet: no "Read it" line`);
+  return res?.status !== 404;
+}
+
 async function main() {
   const asked = process.argv.slice(2);
   const ready = (f) => fs.existsSync(path.join(ROOT, "out", f.id, `${f.id}-explainer.mp4`)) && fs.existsSync(path.join(ROOT, f.id, "PUBLISH.md"));
   let bad = 0;
   for (const f of films.filter((x) => (asked.length ? asked.includes(x.id) : ready(x)))) {
     const p = publish(f.id), list = await chapters(f.id);
+    const essays = [];
+    for (const e of f.essays) if (await live(e)) essays.push(e);
     const description = [
       p.description,
       "",
-      ...f.essays.map((e) => `Read it: https://quirq.xyz/${e}/`),
+      ...essays.map((e) => `Read it: https://quirq.xyz/${e}/`),
       "More on quirq.xyz: https://quirq.xyz/",
       "The writings on GitHub: https://github.com/sharmasuraj0123/writings",
       `How this film was made: https://github.com/quirq-ai/project-films/tree/main/${f.id}`,
