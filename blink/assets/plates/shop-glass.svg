@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" fill="none" stroke="currentColor" data-plate="shop-glass" aria-label="A case shut behind glass">
+
+
+
+
+
+<g class="K K-pane" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="419" y="195" width="682" height="362" rx="2"/>
+<path d="M412,250h14v30h-14M412,472h14v30h-14"/>
+</g>
+<g class="K K-shine" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M484,542L664,208"/>
+<path d="M506,542L686,208"/>
+<path d="M564,542L744,208"/>
+<path d="M916,542L1046,310"/>
+</g>
+<g class="K K-shackle" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1070,370V342a20,20 0 0 1 40,0V370"/>
+</g>
+<g class="K K-lock" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect class="solid" x="1054" y="366" width="72" height="58" rx="7"/>
+<circle cx="1090" cy="390" r="6"/>
+<path d="M1090,396V408"/>
+<path d="M1062,376H1118"/>
+</g>
+</svg>

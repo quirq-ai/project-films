@@ -1,0 +1,1067 @@
+{
+ "first": {
+  "elements": 3007,
+  "styled": 3006,
+  "boxes": 3003,
+  "of": 3003,
+  "ms": 7.556
+ },
+ "click": {
+  "mid": [
+   [
+    "style",
+    0.236,
+    "1 element given a new look"
+   ],
+   [
+    "layout",
+    0.294,
+    "8 of 3,006 boxes marked to work out"
+   ],
+   [
+    "pre-paint",
+    0.703,
+    ""
+   ],
+   [
+    "paint",
+    1.452,
+    "writes the list"
+   ],
+   [
+    "layerize",
+    1.664,
+    ""
+   ],
+   [
+    "commit",
+    1.755,
+    "hands the list over"
+   ],
+   [
+    "raster",
+    1.95,
+    "3 tiles turned into dots"
+   ],
+   [
+    "draw",
+    2.884,
+    ""
+   ],
+   [
+    "picture ready",
+    2.944,
+    ""
+   ]
+  ],
+  "total": 2.944,
+  "all": [
+   3.729,
+   3.481,
+   3.153,
+   3.24,
+   2.866,
+   2.973,
+   2.8,
+   3.005,
+   2.863,
+   18.018,
+   2.944,
+   2.914,
+   3.039,
+   2.855,
+   2.832,
+   2.78,
+   2.8,
+   2.845,
+   3.111,
+   3.066,
+   2.95,
+   2.813,
+   2.955,
+   2.994,
+   2.711,
+   2.899,
+   2.848,
+   2.949,
+   2.783,
+   3.083,
+   2.86
+  ],
+  "orders": [
+   "style, layout, pre-paint, paint, layerize, commit, raster"
+  ]
+ },
+ "places": {
+  "look": {
+   "display": "block",
+   "font": "Georgia",
+   "size": "20px",
+   "line": "30px",
+   "margin": "20px"
+  },
+  "box": [
+   105,
+   107,
+   590,
+   60
+  ],
+  "heights": {
+   "64": 500,
+   "164": 500
+  },
+  "before": [
+   [
+    40,
+    64
+   ],
+   [
+    120,
+    64
+   ],
+   [
+    200,
+    64
+   ],
+   [
+    280,
+    64
+   ],
+   [
+    360,
+    64
+   ],
+   [
+    440,
+    64
+   ]
+  ],
+  "after": [
+   [
+    40,
+    164
+   ],
+   [
+    220,
+    64
+   ],
+   [
+    300,
+    64
+   ],
+   [
+    380,
+    64
+   ],
+   [
+    460,
+    64
+   ],
+   [
+    540,
+    64
+   ]
+  ],
+  "moved": 999,
+  "diff": {
+   "dots": 113124,
+   "all": 1920000,
+   "width": 1600,
+   "height": 1200,
+   "top": 206,
+   "bottom": 1199
+  }
+ },
+ "list": {
+  "before": [
+   {
+    "method": "drawPaint",
+    "params": {
+     "paint": {
+      "color": "#00000000",
+      "strokeWidth": 0,
+      "strokeMiter": 4,
+      "flags": "none",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Fill",
+      "blendMode": "Src"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 0,
+      "top": 0,
+      "right": 800,
+      "bottom": 80064
+     },
+     "paint": {
+      "color": "#FFFFFFFF",
+      "strokeWidth": 0,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Fill",
+      "blendMode": "Src"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 40.5,
+      "right": 719.5,
+      "bottom": 103.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 120.5,
+      "right": 719.5,
+      "bottom": 183.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 200.5,
+      "right": 719.5,
+      "bottom": 263.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 280.5,
+      "right": 719.5,
+      "bottom": 343.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 360.5,
+      "right": 719.5,
+      "bottom": 423.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 440.5,
+      "right": 719.5,
+      "bottom": 503.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 520.5,
+      "right": 719.5,
+      "bottom": 583.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 600.5,
+      "right": 719.5,
+      "bottom": 663.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 680.5,
+      "right": 719.5,
+      "bottom": 743.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 760.5,
+      "right": 719.5,
+      "bottom": 823.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   }
+  ],
+  "after": [
+   {
+    "method": "drawPaint",
+    "params": {
+     "paint": {
+      "color": "#00000000",
+      "strokeWidth": 0,
+      "strokeMiter": 4,
+      "flags": "none",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Fill",
+      "blendMode": "Src"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 0,
+      "top": 0,
+      "right": 800,
+      "bottom": 80164
+     },
+     "paint": {
+      "color": "#FFFFFFFF",
+      "strokeWidth": 0,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Fill",
+      "blendMode": "Src"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 40.5,
+      "right": 719.5,
+      "bottom": 203.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 220.5,
+      "right": 719.5,
+      "bottom": 283.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 300.5,
+      "right": 719.5,
+      "bottom": 363.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 380.5,
+      "right": 719.5,
+      "bottom": 443.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 460.5,
+      "right": 719.5,
+      "bottom": 523.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 540.5,
+      "right": 719.5,
+      "bottom": 603.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 620.5,
+      "right": 719.5,
+      "bottom": 683.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 700.5,
+      "right": 719.5,
+      "bottom": 763.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 780.5,
+      "right": 719.5,
+      "bottom": 843.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 860.5,
+      "right": 719.5,
+      "bottom": 923.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 940.5,
+      "right": 719.5,
+      "bottom": 1003.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   },
+   {
+    "method": "drawRect",
+    "params": {
+     "rect": {
+      "left": 80.5,
+      "top": 1020.5,
+      "right": 719.5,
+      "bottom": 1083.5
+     },
+     "paint": {
+      "color": "#FFBBBBBB",
+      "strokeWidth": 1,
+      "strokeMiter": 4,
+      "flags": "AntiAlias",
+      "strokeCap": "Butt",
+      "strokeJoin": "Miter",
+      "styleName": "Stroke"
+     }
+    }
+   }
+  ],
+  "beforeLines": 216,
+  "afterLines": 216,
+  "cards": 106
+ },
+ "kinds": {
+  "open the answer": [
+   true,
+   true,
+   true
+  ],
+  "change a colour": [
+   true,
+   false,
+   true
+  ],
+  "scroll 100 pixels": [
+   false,
+   false,
+   false
+  ]
+ },
+ "thousand": {
+  "open the first, ask how tall it is": {
+   "style": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "layout": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "paint": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "total": [
+    2.82,
+    3.12,
+    2.99,
+    2.91,
+    3.08,
+    3.09,
+    3.13,
+    2.81,
+    3.08
+   ],
+   "missed": 0,
+   "sum": 164
+  },
+  "open all 1,000": {
+   "style": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "layout": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "paint": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "total": [
+    9.05,
+    9.28,
+    9.34,
+    8.78,
+    8.91,
+    8.93,
+    8.86,
+    8.61,
+    8.91
+   ],
+   "missed": 0,
+   "sum": 0
+  },
+  "open one, ask how tall it is, 1,000 times": {
+   "style": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+   ],
+   "layout": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+   ],
+   "paint": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "total": [
+    210.5,
+    198.35,
+    201.73,
+    218.88,
+    213.72,
+    221.29,
+    228,
+    227.63,
+    228.32
+   ],
+   "missed": 13,
+   "sum": 134030
+  },
+  "open all 1,000, then ask all 1,000": {
+   "style": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "layout": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "paint": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "total": [
+    9.68,
+    9.44,
+    9.62,
+    9.95,
+    9.84,
+    9.92,
+    9.9,
+    9.91,
+    9.78
+   ],
+   "missed": 0,
+   "sum": 134030
+  }
+ },
+ "bare": {
+  "asked": [
+   203,
+   197.79999995231628,
+   198.10000002384186,
+   200.5,
+   203.89999997615814,
+   208.5,
+   206.39999997615814,
+   199.19999992847443,
+   201.19999992847443
+  ],
+  "batched": [
+   5.899999976158142,
+   6,
+   6,
+   5.800000071525574,
+   5.700000047683716,
+   6.200000047683716,
+   6.200000047683716,
+   5.599999904632568,
+   5.899999976158142
+  ]
+ },
+ "late": {
+  "asked": [
+   192,
+   208,
+   216,
+   208,
+   208,
+   208,
+   232,
+   208,
+   208
+  ],
+  "batched": [
+   16,
+   0,
+   16,
+   0,
+   0,
+   16,
+   0,
+   0,
+   0
+  ]
+ },
+ "stuck": [
+  {
+   "ms": 2000.046,
+   "pictures": 120,
+   "different": 120,
+   "shots": 120,
+   "ran": 0,
+   "tiles": 5
+  },
+  {
+   "ms": 2000.029,
+   "pictures": 120,
+   "different": 120,
+   "shots": 120,
+   "ran": 0,
+   "tiles": 5
+  },
+  {
+   "ms": 2000.154,
+   "pictures": 120,
+   "different": 120,
+   "shots": 120,
+   "ran": 0,
+   "tiles": 5
+  },
+  {
+   "ms": 1999.978,
+   "pictures": 120,
+   "different": 120,
+   "shots": 120,
+   "ran": 0,
+   "tiles": 5
+  },
+  {
+   "ms": 2000.062,
+   "pictures": 120,
+   "different": 120,
+   "shots": 120,
+   "ran": 0,
+   "tiles": 5
+  },
+  {
+   "ms": 2000.058,
+   "pictures": 120,
+   "different": 120,
+   "shots": 120,
+   "ran": 0,
+   "tiles": 5
+  },
+  {
+   "ms": 2000.062,
+   "pictures": 120,
+   "different": 120,
+   "shots": 120,
+   "ran": 0,
+   "tiles": 5
+  },
+  {
+   "ms": 1999.983,
+   "pictures": 120,
+   "different": 120,
+   "shots": 120,
+   "ran": 0,
+   "tiles": 5
+  },
+  {
+   "ms": 2000.042,
+   "pictures": 120,
+   "different": 120,
+   "shots": 120,
+   "ran": 0,
+   "tiles": 5
+  }
+ ],
+ "shown": true,
+ "order": {
+  "pictures": 866,
+  "steps": 4690,
+  "broke": 0,
+  "early": 17,
+  "seen": {
+   "pre-paint layerize commit": 84,
+   "style layout pre-paint paint layerize commit": 389,
+   "layerize commit": 18,
+   "layout pre-paint paint layerize commit": 152,
+   "style": 5,
+   "pre-paint paint layerize commit": 15,
+   "style pre-paint paint layerize commit": 147,
+   "style layerize commit": 59,
+   "style layout": 10,
+   "style pre-paint layerize commit": 2,
+   "layout": 2
+  }
+ },
+ "test": {
+  "same": {
+   "dots": 0,
+   "all": 1920000,
+   "width": 1600,
+   "height": 1200,
+   "top": 1000000000,
+   "bottom": -1
+  },
+  "off": {
+   "dots": 84127,
+   "all": 1920000,
+   "width": 1600,
+   "height": 1200,
+   "top": 227,
+   "bottom": 1170
+  }
+ }
+}

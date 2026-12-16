@@ -1,0 +1,78 @@
+Chrome/159.0.8154.59 (no window), macOS 15.4.1, Apple M4 Max. Run on 16 Dec 2026.
+page.html: 1,000 cards. View 800 by 600, two dots to a pixel.
+
+== 1. The first time: the whole page
+elements on the page 3,007, given a style 3,006
+layout: 3,003 of 3,003 boxes to work out, 7.56 ms
+
+== 2. One click, followed. 31 runs; the run in the middle, in thousandths of a second after the click
+  0.236  style         1 element given a new look
+  0.294  layout        8 of 3,006 boxes marked to work out
+  0.703  pre-paint     
+  1.452  paint         writes the list
+  1.664  layerize      
+  1.755  commit        hands the list over
+  1.950  raster        3 tiles turned into dots
+  2.884  draw          
+  2.944  picture ready 
+click to picture, all 31 runs: 2.71 to 18.02 ms, middle 2.94 ms
+the order in all 31 runs: style, layout, pre-paint, paint, layerize, commit, raster
+
+== 3. Where things are, before and after
+the answer's style: display none, then block; Georgia, 20px letters, 30px lines, 20px above and below
+the answer's box: 590 wide, 60 tall, at 105 across and 107 down
+first card: 64 pixels tall, then 164
+cards below it: 999 moved down by 100 pixels, 0 stayed
+dots that changed in view: 113,124 of 1,920,000 (rows 206 to 1,199 of 1,200)
+the card opened and closed 1,000 times, its height each time: 64 pixels, 500 times; 164 pixels, 500 times
+
+== 4. What paint writes: the list, read back from Chrome
+before: 216 lines (drawPaint 1, drawRect 108, drawTextBlob 107). The page, our card's border, its words:
+   line   2  drawRect     0, 0 to 800, 80064  fill #FFFFFFFF
+   line   3  drawRect     80.5, 40.5 to 719.5, 103.5  stroke #FFBBBBBB
+   line 110  drawTextBlob 105, 79  #FF111111
+after:  216 lines (drawPaint 1, drawRect 107, drawTextBlob 108). The same, with two lines of words more:
+   line   2  drawRect     0, 0 to 800, 80164  fill #FFFFFFFF
+   line   3  drawRect     80.5, 40.5 to 719.5, 203.5  stroke #FFBBBBBB
+   line 109  drawTextBlob 105, 79  #FF111111
+   line 110  drawTextBlob 105, 129  #FF111111
+   line 111  drawTextBlob 105, 159  #FF111111
+the list stops at 8,579 pixels down, 106 cards of 1,000: the view and a stretch beyond it
+
+== 5. Which steps run for three kinds of change
+open the answer    style ran        layout ran       paint ran       
+change a colour    style ran        layout skipped   paint ran       
+scroll 100 pixels  style skipped    layout skipped   paint skipped   
+
+== 6. A question in the middle: one answer, then all 1,000, each in one click
+open the first, ask how tall it is          style ran 1, layout ran 1, paint ran 1. Click to picture 3.1 ms (2.8 to 3.1)
+open all 1,000                              style ran 1, layout ran 1, paint ran 1. Click to picture 8.9 ms (8.6 to 9.3)
+open one, ask how tall it is, 1,000 times   style ran 1000, layout ran 1000, paint ran 1. Click to picture 218.9 ms (198.4 to 228.3): 13 pictures missed at 60 a second
+open all 1,000, then ask all 1,000          style ran 1, layout ran 1, paint ran 1. Click to picture 9.8 ms (9.4 to 9.9)
+the script alone, not recorded: asking one by one 201 ms (198 to 209), opening all and then asking 5.9 ms (5.6 to 6.2)
+click to the picture on the screen, by Chrome's own clock, not recorded: asking one by one 208 ms, opening all and then asking under 16 ms
+  one by one: 192, 208, 208, 208, 208, 208, 208, 216, 232
+  all first:  under 16, under 16, under 16, under 16, under 16, under 16, 16, 16, 16
+
+== 7. The answer is open. The script gets stuck for two seconds in the middle of a scroll. Nine runs
+stuck for 2000 ms: 120 new pictures in the middle run (120 to 120)
+no two recorded pictures alike in 9 of 9 runs; style, layout, pre-paint and paint ran 0 times in all 9
+more tiles made from the list already written: 5
+
+== 8. A thousand changes picked at random, at random moments: does the order ever break?
+1,000 changes, 866 pictures, 4,690 steps: 0 out of order. 17 runs stopped early, where the script itself had asked
+  389  style layout pre-paint paint layerize commit
+  152  layout pre-paint paint layerize commit
+  147  style pre-paint paint layerize commit
+   84  pre-paint layerize commit
+   59  style layerize commit
+   18  layerize commit
+   15  pre-paint paint layerize commit
+   10  style layout
+    5  style
+    2  style pre-paint layerize commit
+    2  layout
+
+== 9. Our card as a test: the page after the click, beside a page written open from the start
+dots that differ: 0 of 1,920,000
+the same with one pixel more space above and below the answer: 84,127 of 1,920,000
