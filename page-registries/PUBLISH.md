@@ -1,0 +1,3 @@
+title: Page registries: how does a page know what to draw?
+description: Two shrine gates stand by the same shore in Japan, and OpenStreetMap, the map that anyone can edit, draws one as a gate and the famous one as just another building. This film follows both gates until we know why: the page never saw a gate, it looked up two labels in a table with two columns, and it only draws what that table has. Three smaller gates on the same shore are left out of the drawn plan. Map data © OpenStreetMap contributors, openstreetmap.org/copyright.
+tags: page registry, how web pages work, openstreetmap, maps, web development, software design, content blocks, miyajima

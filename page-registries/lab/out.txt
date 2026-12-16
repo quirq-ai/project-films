@@ -1,0 +1,51 @@
+1. THE TABLE: labels that have a drawing of their own
+   v6.0.0: 157 labels
+   v6.1.0: 156 labels
+   added  : ['man_made_ceremonial_gate']
+   removed: ['railway_crossing', 'railway_level_crossing']
+   rows with the word gate in them: {'barrier_gate': 'gate.svg', 'barrier_kissing_gate': 'kissing_gate.svg', 'barrier_lift_gate': 'lift_gate.svg', 'barrier_swing_gate': 'lift_gate.svg', 'historic_city_gate': 'city_gate.svg'}
+
+2. TWO GATES ON ONE SHORE, as recorded on 2026-12-16
+   the gate on the road: 4 details on its record, the word torii 1 times
+      kind (man_made): ceremonial_gate   building: None   second label: torii
+      table before September: no row, nothing drawn
+      table now             : man_made_ceremonial_gate -> ceremonial_gate.svg
+   the famous gate: 33 details on its record, the word torii 15 times
+      kind (man_made): None   building: religious   second label: torii
+      table before September: building=religious -> a plain building shape
+      table now             : building=religious -> a plain building shape
+
+3. THE FAMOUS GATE, one version of its record at a time, through the table as it is now
+   v1  2018-01-25T16:34:24Z  man_made=torii, building=yes:  building=yes -> a plain building shape
+   v19 2025-01-05T03:29:19Z  man_made=torii, building=yes:  building=yes -> a plain building shape
+   v20 2025-09-02T02:34:20Z  man_made=ceremonial_gate, building=yes:  man_made_ceremonial_gate -> ceremonial_gate.svg
+   v21 2025-09-04T11:11:11Z  man_made=ceremonial_gate, building=yes:  man_made_ceremonial_gate -> ceremonial_gate.svg
+   v22 2025-09-04T12:42:44Z  man_made=None, building=religious:  building=religious -> a plain building shape
+   v27 2026-08-13T11:28:18Z  man_made=None, building=religious:  building=religious -> a plain building shape
+   today's record with the one label put back: man_made_ceremonial_gate -> ceremonial_gate.svg
+
+4. THE LANTERNS ON THE SAME SHORE (each one is named or noted as a lantern, in Japanese)
+   36 lanterns, 16 labelled historic=toro (0 drawn), 20 labelled man_made=lamp (0 drawn)
+
+5. EVERY GATE IN THE WORLD WITH THE LABEL (planet file of 7 December 2026)
+   table before September: 0 of 14028 drawn as a ceremonial gate, 148 as something else, 13880 without a drawing
+   table now: 13973 of 14028 drawn as a ceremonial gate, 54 as something else, 1 without a drawing
+   the sorts of gate: torii 11404, paifang 1476, not said 1004, gapura 49
+
+6. OUR OWN SMALL PAGE, in Chrome, with the shore's single points and the map's table
+   Chrome 153.0.8010.12; 361 records, 24 labels needed from the table
+   table before September, unknown labels skipped: 266 of 361 drawn, 95 skipped
+   table now, unknown labels skipped:              270 of 361 drawn, 91 skipped
+   table now, no rule for an unknown label:        4 of 361 drawn, 0 skipped, then it stopped: Cannot read properties of undefined (reading 'trim')
+   the famous gate joins the list, as recorded (building): 271 of 362 drawn, 91 skipped; gates drawn: 4
+   the same record on our copy, its one label put back (man_made_ceremonial_gate): 271 of 362 drawn, 91 skipped; gates drawn: 5
+   one more record, which brings its own drawing. The page looks in the table: 270 of 362 drawn, 92 skipped; the page is called "the shore", 270 drawings on it
+   the same record, and the page trusts its drawing: the page is now called "a stranger was here", 0 drawings left on it
+
+7. A TABLE WRITTEN THE SHORT WAY, as a plain JavaScript object, answers to labels nobody put in it
+   12 labels get past the check "if (!registry[label])": constructor, __defineGetter__, __defineSetter__, hasOwnProperty, __lookupGetter__, __lookupSetter__, isPrototypeOf, propertyIsEnumerable, toString, valueOf, __proto__, toLocaleString
+   with a Map: 0. With Object.hasOwn: 0
+
+8. THE PICTURES OF OUR OWN PAGE, with the table of before September
+   623 records, one of them with a drawing of its own. The page looks in the table: 527 drawn, 96 skipped; the page is called "the shore"
+   the same list, and the page trusts that drawing: the page is now called "a stranger was here", 0 drawings left on it

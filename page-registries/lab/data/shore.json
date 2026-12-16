@@ -1,0 +1,11711 @@
+{
+"credit": "© OpenStreetMap contributors, Open Database License, openstreetmap.org/copyright",
+"fetched": "2026-12-16T06:27:33Z",
+"box": {
+"south": 34.295,
+"north": 34.2985,
+"west": 132.3168,
+"east": 132.3215
+},
+"records": [
+{
+"type": "node",
+"id": 1081480384,
+"version": 8,
+"date": "2026-07-08",
+"lat": 34.29751,
+"lon": 132.319762,
+"tags": {
+"access": "yes",
+"amenity": "toilets",
+"check_date": "2026-07-08",
+"fee": "no",
+"wheelchair": "yes"
+}
+},
+{
+"type": "node",
+"id": 1423637972,
+"version": 8,
+"date": "2025-12-15",
+"lat": 34.295316,
+"lon": 132.31747,
+"tags": {
+"fee": "yes",
+"name": "廿日市市宮島歴史民俗資料館",
+"name:en": "Hatsukaichi Miyajima Museum of History and Folklore",
+"name:fr": "Musée de l'histoire et du folklore de Hatsukaichi Miyajima",
+"name:ja": "宮島歴史民俗資料館",
+"name:ja-Hira": "はつかいちし・みやじま・れきし・しりょうかん",
+"note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+"source": "KSJ2",
+"source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html",
+"tourism": "museum",
+"wikidata": "Q116764321"
+}
+},
+{
+"type": "node",
+"id": 1423637973,
+"version": 3,
+"date": "2017-05-06",
+"lat": 34.296019,
+"lon": 132.321357,
+"tags": {
+"amenity": "fire_station",
+"name": "廿日市市宮島消防署",
+"name:en": "Miyajima Fire Station",
+"note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+"source": "KSJ2",
+"source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+}
+},
+{
+"type": "node",
+"id": 1423637987,
+"version": 5,
+"date": "2017-08-29",
+"lat": 34.298119,
+"lon": 132.321009,
+"tags": {
+"amenity": "police",
+"name": "廿日市警察署宮島交番",
+"name:en": "Miyajima Koban",
+"name:fr": "Kōban de Miyajima de la police de Hatsukaichi",
+"name:ja": "廿日市警察署宮島交番",
+"note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+"source": "KSJ2",
+"source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+}
+},
+{
+"type": "node",
+"id": 1561202966,
+"version": 12,
+"date": "2026-08-08",
+"lat": 34.295289,
+"lon": 132.318897,
+"tags": {
+"entrance": "exit"
+}
+},
+{
+"type": "node",
+"id": 1561202976,
+"version": 8,
+"date": "2026-08-13",
+"lat": 34.295284,
+"lon": 132.319654,
+"tags": {
+"barrier": "gate"
+}
+},
+{
+"type": "node",
+"id": 2110094682,
+"version": 1,
+"date": "2013-01-14",
+"lat": 34.297239,
+"lon": 132.318952,
+"tags": {
+"tourism": "viewpoint"
+}
+},
+{
+"type": "node",
+"id": 2787766737,
+"version": 6,
+"date": "2023-10-15",
+"lat": 34.29547,
+"lon": 132.318232,
+"tags": {
+"amenity": "place_of_worship",
+"check_date": "2023-10-03",
+"name": "大願寺",
+"name:en": "Daiganji Temple",
+"religion": "buddhist",
+"source": "GSImaps/std",
+"wikidata": "Q11441893",
+"wikimedia_commons": "Category:Daiganji",
+"wikipedia": "ja:大願寺 (廿日市市)"
+}
+},
+{
+"type": "node",
+"id": 3013942940,
+"version": 9,
+"date": "2026-10-27",
+"lat": 34.296947,
+"lon": 132.320758,
+"tags": {
+"amenity": "place_of_worship",
+"check_date": "2026-07-08",
+"name": "荒胡子神社",
+"name:de": "Arako-Schrein",
+"name:en": "Arako Shrine",
+"name:fr": "Sanctuaire Arako",
+"religion": "shinto",
+"source": "Survey"
+}
+},
+{
+"type": "node",
+"id": 3325636258,
+"version": 3,
+"date": "2023-06-13",
+"lat": 34.297991,
+"lon": 132.320437,
+"tags": {
+"noexit": "yes"
+}
+},
+{
+"type": "node",
+"id": 3710510712,
+"version": 6,
+"date": "2026-10-23",
+"lat": 34.296424,
+"lon": 132.321069,
+"tags": {
+"amenity": "place_of_worship",
+"name": "三翁神社",
+"name:de": "Sanno-Schrein",
+"name:en": "Sanno Jinja Shrine",
+"religion": "shinto",
+"source": "Bing",
+"wikidata": "Q11356950",
+"wikipedia": "ja:三翁神社"
+}
+},
+{
+"type": "node",
+"id": 3710510713,
+"version": 4,
+"date": "2024-08-03",
+"lat": 34.296001,
+"lon": 132.316866,
+"tags": {
+"amenity": "restaurant",
+"check_date": "2024-08-03",
+"name": "大たに",
+"name:en": "Otani",
+"source": "Bing;survey",
+"wheelchair": "yes"
+}
+},
+{
+"type": "node",
+"id": 3710510714,
+"version": 2,
+"date": "2024-02-19",
+"lat": 34.295865,
+"lon": 132.316912,
+"tags": {
+"amenity": "restaurant",
+"name": "大和屋",
+"name:en": "Yamatoya",
+"source": "Bing;survey"
+}
+},
+{
+"type": "node",
+"id": 3710510718,
+"version": 4,
+"date": "2026-10-23",
+"lat": 34.295119,
+"lon": 132.318947,
+"tags": {
+"amenity": "place_of_worship",
+"check_date": "2025-09-30",
+"name": "金刀比羅神社",
+"name:de": "Kotohira-Schrein",
+"name:en": "Kotohira Jinja Shrine",
+"religion": "shinto",
+"source": "Bing"
+}
+},
+{
+"type": "node",
+"id": 4185145339,
+"version": 4,
+"date": "2022-05-07",
+"lat": 34.296887,
+"lon": 132.321115,
+"tags": {
+"amenity": "cafe",
+"cuisine": "coffee_shop;pasta;seafood;cake",
+"name": "Sarasvati",
+"name:ja": "Sarasvati"
+}
+},
+{
+"type": "node",
+"id": 4198249991,
+"version": 7,
+"date": "2026-08-13",
+"lat": 34.29543,
+"lon": 132.320189,
+"tags": {
+"barrier": "gate"
+}
+},
+{
+"type": "node",
+"id": 4198369467,
+"version": 7,
+"date": "2026-11-06",
+"lat": 34.297321,
+"lon": 132.320267,
+"tags": {
+"amenity": "place_of_worship",
+"check_date": "2026-07-08",
+"name": "豊国神社",
+"name:de": "Hokoku-Schrein",
+"name:en": "Hokoku Shrine",
+"name:fr": "Sanctuaire Hokoku",
+"religion": "shinto",
+"wheelchair": "no"
+}
+},
+{
+"type": "node",
+"id": 4809607724,
+"version": 3,
+"date": "2017-05-24",
+"lat": 34.298354,
+"lon": 132.321323,
+"tags": {
+"amenity": "restaurant",
+"cuisine": "japanese",
+"name": "Mametanuki",
+"name:en": "Mametanuki"
+}
+},
+{
+"type": "node",
+"id": 4879667321,
+"version": 3,
+"date": "2024-08-03",
+"lat": 34.297948,
+"lon": 132.321111,
+"tags": {
+"amenity": "cafe",
+"check_date": "2024-08-03",
+"name": "Miyajima Coffee",
+"name:it": "Miyajima"
+}
+},
+{
+"type": "node",
+"id": 4917020122,
+"version": 1,
+"date": "2017-06-15",
+"lat": 34.295105,
+"lon": 132.319192,
+"tags": {
+"amenity": "cafe",
+"name:en": "Monaka Ice cream (Former president Obama)"
+}
+},
+{
+"type": "node",
+"id": 5006121124,
+"version": 6,
+"date": "2025-02-24",
+"lat": 34.295081,
+"lon": 132.320154,
+"tags": {
+"check_date": "2023-02-10",
+"name": "岩村もみじ屋",
+"name:en": "Momiji-manju",
+"name:ja": "岩村もみじ屋",
+"shop": "confectionery",
+"wikidata": "Q11475155",
+"wikimedia_commons": "Category:Iwamura Momijiya",
+"wikipedia": "ja:岩村もみじ屋"
+}
+},
+{
+"type": "node",
+"id": 5758085522,
+"version": 7,
+"date": "2025-01-27",
+"lat": 34.297788,
+"lon": 132.32065,
+"tags": {
+"amenity": "cafe",
+"brand": "スターバックス",
+"brand:en": "Starbucks",
+"brand:ja": "スターバックス",
+"brand:wikidata": "Q37158",
+"brand:wikipedia": "ja:スターバックス",
+"changing_table": "yes",
+"changing_table:location": "unisex_toilet",
+"cuisine": "coffee_shop",
+"name": "スターバックス",
+"name:en": "Starbucks",
+"name:ja": "スターバックス",
+"official_name": "スターバックスコーヒー",
+"official_name:en": "Starbucks Coffee",
+"official_name:ja": "スターバックスコーヒー",
+"takeaway": "yes"
+}
+},
+{
+"type": "node",
+"id": 6199655994,
+"version": 1,
+"date": "2019-01-10",
+"lat": 34.297459,
+"lon": 132.319921,
+"tags": {
+"tourism": "viewpoint"
+}
+},
+{
+"type": "node",
+"id": 6339760585,
+"version": 2,
+"date": "2019-10-18",
+"lat": 34.297506,
+"lon": 132.32075,
+"tags": {
+"name": "坂本菓子舗",
+"name:en": "Sakuramoto Kashiho",
+"shop": "bakery"
+}
+},
+{
+"type": "node",
+"id": 6400534850,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.295001,
+"lon": 132.318812,
+"tags": {
+"amenity": "vending_machine",
+"check_date": "2023-10-03",
+"vending": "drinks"
+}
+},
+{
+"type": "node",
+"id": 6400536580,
+"version": 3,
+"date": "2022-07-25",
+"lat": 34.295022,
+"lon": 132.318591,
+"tags": {
+"amenity": "post_box",
+"colour": "red",
+"covered": "no",
+"indoor": "no",
+"operator": "日本郵便",
+"short_name:en": "JP"
+}
+},
+{
+"type": "node",
+"id": 6420119129,
+"version": 3,
+"date": "2023-06-24",
+"lat": 34.295557,
+"lon": 132.318731,
+"tags": {
+"amenity": "toilets",
+"fee": "no",
+"wheelchair": "yes"
+}
+},
+{
+"type": "node",
+"id": 6598339485,
+"version": 5,
+"date": "2025-01-27",
+"lat": 34.297826,
+"lon": 132.320742,
+"tags": {
+"amenity": "bar",
+"check_date": "2024-08-03",
+"food": "yes",
+"level": "1",
+"name": "Hiyajima Brewery"
+}
+},
+{
+"type": "node",
+"id": 6771411188,
+"version": 1,
+"date": "2019-09-04",
+"lat": 34.296582,
+"lon": 132.320898,
+"tags": {
+"amenity": "restaurant",
+"cuisine": "japanese",
+"name:en": "Shiba Tea Capenofa"
+}
+},
+{
+"type": "node",
+"id": 7816311756,
+"version": 6,
+"date": "2026-08-13",
+"lat": 34.295428,
+"lon": 132.319462,
+"tags": {
+"barrier": "gate"
+}
+},
+{
+"type": "node",
+"id": 7816311757,
+"version": 6,
+"date": "2026-08-13",
+"lat": 34.295627,
+"lon": 132.3199,
+"tags": {
+"barrier": "gate"
+}
+},
+{
+"type": "node",
+"id": 7816311758,
+"version": 5,
+"date": "2024-12-22",
+"lat": 34.296045,
+"lon": 132.320159,
+"tags": {
+"entrance": "yes"
+}
+},
+{
+"type": "node",
+"id": 7816378984,
+"version": 6,
+"date": "2026-08-13",
+"lat": 34.296618,
+"lon": 132.319856,
+"tags": {
+"entrance": "yes"
+}
+},
+{
+"type": "node",
+"id": 7816444254,
+"version": 3,
+"date": "2026-08-13",
+"lat": 34.296691,
+"lon": 132.319603,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 7816444257,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296829,
+"lon": 132.319446,
+"tags": {
+"artwork_type": "statue",
+"note": "狛犬",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816444258,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296765,
+"lon": 132.319399,
+"tags": {
+"artwork_type": "statue",
+"note": "狛犬",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816444259,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297109,
+"lon": 132.319068,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816444260,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297187,
+"lon": 132.319214,
+"tags": {
+"artwork_type": "statue",
+"note": "狛犬",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816444261,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297178,
+"lon": 132.319065,
+"tags": {
+"artwork_type": "statue",
+"note": "狛犬",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816444262,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297346,
+"lon": 132.319048,
+"tags": {
+"historic": "memorial",
+"memorial": "stele"
+}
+},
+{
+"type": "node",
+"id": 7816444263,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297391,
+"lon": 132.319361,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816444264,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297485,
+"lon": 132.319281,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816444265,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297507,
+"lon": 132.319696,
+"tags": {
+"historic": "memorial",
+"memorial": "stele"
+}
+},
+{
+"type": "node",
+"id": 7816444266,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297639,
+"lon": 132.320303,
+"tags": {
+"information": "map",
+"name": "宮島案内図",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816444267,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.297724,
+"lon": 132.320225,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 7816444268,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.297636,
+"lon": 132.32025,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 7816444269,
+"version": 4,
+"date": "2026-08-13",
+"lat": 34.29763,
+"lon": 132.320234,
+"tags": {
+"artwork_type": "statue",
+"panoramax": "deed473d-9fd9-483b-9cd7-b942e1824d4b",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816444270,
+"version": 4,
+"date": "2026-08-13",
+"lat": 34.297713,
+"lon": 132.320213,
+"tags": {
+"artwork_type": "statue",
+"name": "奉献",
+"name:en": "Dedication",
+"name:es": "Dedicación",
+"name:ja": "奉献",
+"name:ja-Hira": "ほうけん",
+"name:ja-Latn": "Hōken",
+"panoramax": "56dbb1f2-39a9-4b92-8589-c5c2abb1f72a",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816444271,
+"version": 2,
+"date": "2025-09-02",
+"lat": 34.297666,
+"lon": 132.320091,
+"tags": {
+"ceremonial_gate": "torii",
+"man_made": "ceremonial_gate",
+"note": "鳥居",
+"religion": "shinto"
+}
+},
+{
+"type": "node",
+"id": 7816444272,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.297667,
+"lon": 132.320504,
+"tags": {
+"information": "board",
+"name": "特別史跡 特別名勝 厳島",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816444277,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.297657,
+"lon": 132.320461,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 7816444278,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.29772,
+"lon": 132.320443,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 7816487984,
+"version": 2,
+"date": "2020-08-16",
+"lat": 34.29637,
+"lon": 132.320201,
+"tags": {
+"information": "board",
+"name": "厳島八景の一 鏡の池",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816489985,
+"version": 2,
+"date": "2023-03-19",
+"lat": 34.296829,
+"lon": 132.319534,
+"tags": {
+"board_type": "history",
+"information": "board",
+"name": "嚴島神社御由緒",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816496242,
+"version": 2,
+"date": "2021-06-04",
+"lat": 34.295322,
+"lon": 132.318514,
+"tags": {
+"historic": "memorial",
+"memorial": "stele",
+"name": "厳島 龍神",
+"name:en": "Itsushima Ryujin"
+}
+},
+{
+"type": "node",
+"id": 7816496264,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295311,
+"lon": 132.318349,
+"tags": {
+"information": "board",
+"name": "御供所",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816496265,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295366,
+"lon": 132.318315,
+"tags": {
+"information": "board",
+"name": "勝海舟・木戸孝允氏等會談の部屋",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816496271,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295659,
+"lon": 132.318292,
+"tags": {
+"amenity": "vending_machine",
+"vending": "drinks"
+}
+},
+{
+"type": "node",
+"id": 7816496272,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295666,
+"lon": 132.318293,
+"tags": {
+"amenity": "vending_machine",
+"vending": "drinks"
+}
+},
+{
+"type": "node",
+"id": 7816496273,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.295859,
+"lon": 132.318146,
+"tags": {
+"amenity": "vending_machine",
+"vending": "drinks"
+}
+},
+{
+"type": "node",
+"id": 7816496274,
+"version": 2,
+"date": "2021-06-04",
+"lat": 34.295605,
+"lon": 132.318345,
+"tags": {
+"artwork_type": "statue",
+"name": "水子地蔵",
+"name:en": "Mizuko Jizo",
+"note": "仏像",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816496275,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295605,
+"lon": 132.318337,
+"tags": {
+"artwork_type": "statue",
+"name": "延命地蔵",
+"note": "仏像",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816496276,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295606,
+"lon": 132.318328,
+"tags": {
+"artwork_type": "statue",
+"name": "子育地蔵",
+"note": "仏像",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816496281,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.295399,
+"lon": 132.318459,
+"tags": {
+"board_type": "history",
+"information": "board",
+"name": "廿日市市天然記念物 大願寺の九本松",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816496282,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295381,
+"lon": 132.318427,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 7816520387,
+"version": 2,
+"date": "2023-01-05",
+"lat": 34.295445,
+"lon": 132.318425,
+"tags": {
+"artwork_type": "statue",
+"note": "狛犬",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816520388,
+"version": 2,
+"date": "2023-01-05",
+"lat": 34.295442,
+"lon": 132.318495,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816520389,
+"version": 2,
+"date": "2023-01-05",
+"lat": 34.295491,
+"lon": 132.318493,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816520390,
+"version": 2,
+"date": "2023-01-05",
+"lat": 34.295492,
+"lon": 132.318425,
+"tags": {
+"artwork_type": "statue",
+"note": "狛犬",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816520391,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.295493,
+"lon": 132.318708,
+"tags": {
+"board_type": "history",
+"information": "board",
+"name": "嚴島大仏 不動明王",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520392,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.295446,
+"lon": 132.318713,
+"tags": {
+"board_type": "history",
+"information": "board",
+"name": "平和觀音",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520393,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295436,
+"lon": 132.31873,
+"tags": {
+"artwork_type": "statue",
+"note": "仏像",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816520394,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295343,
+"lon": 132.31877,
+"tags": {
+"information": "board",
+"name": "大願寺",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520395,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295309,
+"lon": 132.318735,
+"tags": {
+"information": "board",
+"name": "小松内大臣平重盛公御手植松",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520423,
+"version": 2,
+"date": "2023-01-05",
+"lat": 34.295199,
+"lon": 132.318684,
+"tags": {
+"artwork_type": "statue",
+"note": "仁王像",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816520424,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295235,
+"lon": 132.318685,
+"tags": {
+"artwork_type": "statue",
+"note": "仁王像",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816520429,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295135,
+"lon": 132.318908,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816520430,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295135,
+"lon": 132.318865,
+"tags": {
+"information": "board",
+"name": "金刀比羅神社",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520433,
+"version": 2,
+"date": "2025-09-02",
+"lat": 34.295121,
+"lon": 132.318867,
+"tags": {
+"ceremonial_gate": "torii",
+"man_made": "ceremonial_gate",
+"note": "鳥居",
+"religion": "shinto"
+}
+},
+{
+"type": "node",
+"id": 7816520450,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295309,
+"lon": 132.318833,
+"tags": {
+"information": "guidepost",
+"name": "右大元神社及公園地",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520451,
+"version": 2,
+"date": "2023-02-10",
+"lat": 34.295416,
+"lon": 132.319436,
+"tags": {
+"board_type": "history",
+"information": "board",
+"name": "重要文化財 反橋",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520452,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295488,
+"lon": 132.319672,
+"tags": {
+"information": "board",
+"name": "天神社",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520453,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295541,
+"lon": 132.319768,
+"tags": {
+"information": "board",
+"name": "重要文化財 天神社",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520475,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296533,
+"lon": 132.319986,
+"tags": {
+"information": "board",
+"name": "客神社",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520476,
+"version": 3,
+"date": "2026-03-17",
+"lat": 34.296183,
+"lon": 132.319404,
+"tags": {
+"information": "board",
+"name": "門客神社 御祭神豊磐窓神",
+"name:en": "Monkyaku Shrine \u2014 Enshrined Deity: Toyoiwamado-no-Kami",
+"name:ja": "門客神社 御祭神豊磐窓神",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520477,
+"version": 3,
+"date": "2026-03-17",
+"lat": 34.296317,
+"lon": 132.319556,
+"tags": {
+"information": "board",
+"name": "門客神社 御祭神櫛磐窓神",
+"name:en": "Monkyaku Shrine \u2014 Enshrined Deity: Kushiiwanado-no-Kami",
+"name:ja": "門客神社 御祭神櫛磐窓神",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520478,
+"version": 4,
+"date": "2026-08-08",
+"lat": 34.296352,
+"lon": 132.319367,
+"tags": {
+"historic": "toro",
+"mapillary": "1683287495688484",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 7816520479,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.29609,
+"lon": 132.319455,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816520480,
+"version": 3,
+"date": "2026-08-13",
+"lat": 34.296112,
+"lon": 132.319479,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 7816520481,
+"version": 3,
+"date": "2026-08-13",
+"lat": 34.296248,
+"lon": 132.319631,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 7816520482,
+"version": 4,
+"date": "2026-09-03",
+"lat": 34.296097,
+"lon": 132.319546,
+"tags": {
+"artwork_type": "statue",
+"name": "狛犬",
+"name:es": "Komainu",
+"name:ja": "狛犬",
+"name:ja-Hira": "こまいぬ",
+"name:ja-Latn": "Komainu",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816520483,
+"version": 4,
+"date": "2026-09-03",
+"lat": 34.296205,
+"lon": 132.319666,
+"tags": {
+"artwork_type": "statue",
+"name": "狛犬",
+"name:es": "Komainu",
+"name:ja": "狛犬",
+"name:ja-Hira": "こまいぬ",
+"name:ja-Latn": "Komainu",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816520484,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.296347,
+"lon": 132.320242,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 7816520489,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296019,
+"lon": 132.320279,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816520490,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.29601,
+"lon": 132.32027,
+"tags": {
+"information": "board",
+"name": "康頼燈籠",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816520491,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296061,
+"lon": 132.320196,
+"tags": {
+"information": "board",
+"name": "卒塔婆石",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816544394,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.295102,
+"lon": 132.317661,
+"tags": {
+"board_type": "history",
+"information": "board",
+"name": "宮島歴史民俗資料館",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816544399,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296167,
+"lon": 132.316955,
+"tags": {
+"historic": "memorial",
+"memorial": "stele",
+"name": "神社及公園地"
+}
+},
+{
+"type": "node",
+"id": 7816544400,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296161,
+"lon": 132.316907,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816544413,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296564,
+"lon": 132.317072,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816544414,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.296238,
+"lon": 132.317913,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 7816544415,
+"version": 2,
+"date": "2023-02-10",
+"lat": 34.295155,
+"lon": 132.318466,
+"tags": {
+"amenity": "telephone",
+"check_date": "2023-02-10"
+}
+},
+{
+"type": "node",
+"id": 7816544466,
+"version": 4,
+"date": "2026-10-23",
+"lat": 34.295019,
+"lon": 132.318562,
+"tags": {
+"information": "map",
+"name": "宮島案内図",
+"name:de": "Karte von Miyajima",
+"name:en": "Miyajima Map",
+"tourism": "information",
+"wheelchair": "yes"
+}
+},
+{
+"type": "node",
+"id": 7816585288,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295759,
+"lon": 132.320395,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816585289,
+"version": 2,
+"date": "2026-09-03",
+"lat": 34.295778,
+"lon": 132.320498,
+"tags": {
+"artwork_type": "statue",
+"name": "狛犬",
+"name:es": "Komainu",
+"name:ja": "狛犬",
+"name:ja-Hira": "こまいぬ",
+"name:ja-Latn": "Komainu",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816585290,
+"version": 2,
+"date": "2026-09-03",
+"lat": 34.295849,
+"lon": 132.320407,
+"tags": {
+"artwork_type": "statue",
+"name": "狛犬",
+"name:es": "Komainu",
+"name:ja": "狛犬",
+"name:ja-Hira": "こまいぬ",
+"name:ja-Latn": "Komainu",
+"tourism": "artwork"
+}
+},
+{
+"type": "node",
+"id": 7816754366,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297185,
+"lon": 132.321148,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816754367,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297177,
+"lon": 132.321262,
+"tags": {
+"information": "board",
+"name": "塔の岡",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816754368,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297049,
+"lon": 132.321169,
+"tags": {
+"information": "map",
+"name": "宮島案内図",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816754369,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297314,
+"lon": 132.320639,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816754370,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297249,
+"lon": 132.320684,
+"tags": {
+"information": "board",
+"name": "五重塔",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816754371,
+"version": 2,
+"date": "2023-03-19",
+"lat": 34.297268,
+"lon": 132.320561,
+"tags": {
+"board_type": "history",
+"information": "board",
+"name": "千畳閣",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816754374,
+"version": 2,
+"date": "2023-03-19",
+"lat": 34.297275,
+"lon": 132.320002,
+"tags": {
+"board_type": "history",
+"information": "board",
+"name": "千畳閣",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816754375,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297032,
+"lon": 132.319912,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816754376,
+"version": 3,
+"date": "2024-08-08",
+"lat": 34.296902,
+"lon": 132.319808,
+"tags": {
+"historic": "memorial",
+"memorial": "stele",
+"name": "千疊閣",
+"name:en": "Sennkaku 疊"
+}
+},
+{
+"type": "node",
+"id": 7816754377,
+"version": 2,
+"date": "2024-08-08",
+"lat": 34.296905,
+"lon": 132.319741,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816754395,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296859,
+"lon": 132.320699,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816754396,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296856,
+"lon": 132.320664,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816754397,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296872,
+"lon": 132.320677,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816754398,
+"version": 2,
+"date": "2023-03-19",
+"lat": 34.296863,
+"lon": 132.320621,
+"tags": {
+"board_type": "history",
+"information": "board",
+"name": "重要文化財 荒胡子神社",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816754399,
+"version": 2,
+"date": "2025-09-02",
+"lat": 34.296828,
+"lon": 132.320657,
+"tags": {
+"ceremonial_gate": "torii",
+"man_made": "ceremonial_gate",
+"name": "荒胡子神社",
+"note": "鳥居",
+"religion": "shinto"
+}
+},
+{
+"type": "node",
+"id": 7816754400,
+"version": 2,
+"date": "2023-03-19",
+"lat": 34.2963,
+"lon": 132.320954,
+"tags": {
+"board_type": "geology",
+"information": "board",
+"name": "三翁神社",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816754403,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296283,
+"lon": 132.320963,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816754404,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296345,
+"lon": 132.32089,
+"tags": {
+"man_made": "lamp",
+"note": "灯籠"
+}
+},
+{
+"type": "node",
+"id": 7816754405,
+"version": 2,
+"date": "2025-09-02",
+"lat": 34.296322,
+"lon": 132.320936,
+"tags": {
+"ceremonial_gate": "torii",
+"man_made": "ceremonial_gate",
+"note": "鳥居",
+"religion": "shinto"
+}
+},
+{
+"type": "node",
+"id": 7816754417,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295327,
+"lon": 132.320462,
+"tags": {
+"barrier": "gate"
+}
+},
+{
+"type": "node",
+"id": 7816754426,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295326,
+"lon": 132.320399,
+"tags": {
+"historic": "memorial",
+"memorial": "stele",
+"name": "筋違橋"
+}
+},
+{
+"type": "node",
+"id": 7816754427,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295343,
+"lon": 132.320482,
+"tags": {
+"information": "board",
+"name": "宝蔵",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 7816754428,
+"version": 3,
+"date": "2026-07-08",
+"lat": 34.29536,
+"lon": 132.320106,
+"tags": {
+"board_type": "history",
+"check_date": "2026-07-08",
+"information": "board",
+"name": "後白河法皇御行幸松",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 9019548101,
+"version": 2,
+"date": "2024-04-19",
+"lat": 34.298002,
+"lon": 132.321165,
+"tags": {
+"amenity": "bank",
+"name": "広島信用金庫"
+}
+},
+{
+"type": "node",
+"id": 9019548102,
+"version": 2,
+"date": "2024-08-03",
+"lat": 34.297905,
+"lon": 132.321064,
+"tags": {
+"amenity": "restaurant",
+"check_date": "2024-08-03",
+"name": "御食事処岩むら"
+}
+},
+{
+"type": "node",
+"id": 9019548103,
+"version": 1,
+"date": "2021-08-19",
+"lat": 34.297708,
+"lon": 132.320791,
+"tags": {
+"name": "もみじ堂本店",
+"shop": "confectionery"
+}
+},
+{
+"type": "node",
+"id": 9019548104,
+"version": 3,
+"date": "2024-08-03",
+"lat": 34.297893,
+"lon": 132.320813,
+"tags": {
+"check_date": "2024-08-03",
+"name": "博多屋",
+"shop": "confectionery"
+}
+},
+{
+"type": "node",
+"id": 9019548105,
+"version": 1,
+"date": "2021-08-19",
+"lat": 34.297659,
+"lon": 132.320617,
+"tags": {
+"name": "きじま商店",
+"shop": "gift"
+}
+},
+{
+"type": "node",
+"id": 9557383514,
+"version": 4,
+"date": "2023-10-03",
+"lat": 34.295014,
+"lon": 132.31743,
+"tags": {
+"fee": "yes",
+"name": "北大路魯山人美術館",
+"tourism": "museum"
+}
+},
+{
+"type": "node",
+"id": 9909974570,
+"version": 1,
+"date": "2022-07-25",
+"lat": 34.295032,
+"lon": 132.318492,
+"tags": {
+"amenity": "vending_machine"
+}
+},
+{
+"type": "node",
+"id": 9909974571,
+"version": 1,
+"date": "2022-07-25",
+"lat": 34.295034,
+"lon": 132.318392,
+"tags": {
+"alt_name": "キリンBV",
+"amenity": "vending_machine",
+"brand": "キリンビバレッジ",
+"brand:en": "Kirin Beverage",
+"brand:ja": "キリンビバレッジ",
+"brand:wikidata": "Q1833953",
+"drink:tea": "yes",
+"name": "キリンビバレッジ",
+"name:en": "Kirin Beverage",
+"name:ja": "キリンビバレッジ",
+"vending": "drinks"
+}
+},
+{
+"type": "node",
+"id": 10740502280,
+"version": 6,
+"date": "2026-10-27",
+"lat": 34.296993,
+"lon": 132.321193,
+"tags": {
+"alt_name:en": "The World's Biggest Spatula",
+"alt_name:ja": "おおしゃくし",
+"name": "世界の大杓子",
+"name:en": "Miyajima's Giant Rice Scoop",
+"name:ja": "世界の大杓子",
+"note": "Also called O-Shakushi. In front of Miyajima Town Planning Exchange Center. お釈迦様とも呼ばれる。 宮島まちづくり交流センタ",
+"tourism": "attraction",
+"wikidata": "Q109594713"
+}
+},
+{
+"type": "node",
+"id": 10973868667,
+"version": 1,
+"date": "2023-06-13",
+"lat": 34.297143,
+"lon": 132.320603,
+"tags": {
+"emergency": "fire_hydrant",
+"fire_hydrant:type": "pillar"
+}
+},
+{
+"type": "node",
+"id": 10973868668,
+"version": 1,
+"date": "2023-06-13",
+"lat": 34.297488,
+"lon": 132.320558,
+"tags": {
+"emergency": "fire_hydrant",
+"fire_hydrant:type": "pillar"
+}
+},
+{
+"type": "node",
+"id": 10973868669,
+"version": 3,
+"date": "2026-11-06",
+"lat": 34.297438,
+"lon": 132.319926,
+"tags": {
+"emergency": "fire_hydrant",
+"fire_hydrant:position": "green",
+"fire_hydrant:type": "pillar"
+}
+},
+{
+"type": "node",
+"id": 11937145695,
+"version": 1,
+"date": "2024-05-27",
+"lat": 34.295113,
+"lon": 132.319074,
+"tags": {
+"name": "おみやげハウスさとう",
+"name:en": "Satou",
+"shop": "gift"
+}
+},
+{
+"type": "node",
+"id": 11937145696,
+"version": 2,
+"date": "2026-07-08",
+"lat": 34.295107,
+"lon": 132.319395,
+"tags": {
+"check_date": "2026-07-08",
+"craft": "handicraft",
+"name": "福田屋商店",
+"name:en": "Fukudaya"
+}
+},
+{
+"type": "node",
+"id": 11937145697,
+"version": 2,
+"date": "2026-07-08",
+"lat": 34.295087,
+"lon": 132.319748,
+"tags": {
+"check_date": "2026-07-08",
+"shop": "gift"
+}
+},
+{
+"type": "node",
+"id": 11937145699,
+"version": 1,
+"date": "2024-05-27",
+"lat": 34.29819,
+"lon": 132.320778,
+"tags": {
+"amenity": "ice_cream"
+}
+},
+{
+"type": "node",
+"id": 11937145700,
+"version": 1,
+"date": "2024-05-27",
+"lat": 34.298166,
+"lon": 132.32119,
+"tags": {
+"amenity": "fast_food",
+"cuisine": "sandwich",
+"name": "勝谷菓子パン舗",
+"name:en": "Bakery Katsutani-pan"
+}
+},
+{
+"type": "node",
+"id": 11974563969,
+"version": 1,
+"date": "2024-06-12",
+"lat": 34.297812,
+"lon": 132.320936,
+"tags": {
+"name": "揚げもみじ発祥の紅葉堂 本店",
+"name:en": "Momijido Main Store",
+"shop": "gift"
+}
+},
+{
+"type": "node",
+"id": 12089965237,
+"version": 1,
+"date": "2024-08-03",
+"lat": 34.297951,
+"lon": 132.320919,
+"tags": {
+"amenity": "restaurant",
+"check_date": "2024-08-03",
+"name": "三遊姫"
+}
+},
+{
+"type": "node",
+"id": 12089975947,
+"version": 1,
+"date": "2024-08-03",
+"lat": 34.298459,
+"lon": 132.321471,
+"tags": {
+"check_date": "2024-08-03",
+"name": "開運所 仁社",
+"shop": "gift"
+}
+},
+{
+"type": "node",
+"id": 12089981116,
+"version": 2,
+"date": "2024-08-03",
+"lat": 34.29802,
+"lon": 132.320988,
+"tags": {
+"check_date": "2024-08-03",
+"name": "木村ほてい堂",
+"shop": "gift",
+"wheelchair": "yes"
+}
+},
+{
+"type": "node",
+"id": 12089996265,
+"version": 2,
+"date": "2024-08-03",
+"lat": 34.297896,
+"lon": 132.321024,
+"tags": {
+"check_date": "2024-08-03",
+"name": "宮島醤油屋本店",
+"shop": "deli",
+"wheelchair": "yes"
+}
+},
+{
+"type": "node",
+"id": 12097148171,
+"version": 2,
+"date": "2024-09-24",
+"lat": 34.29598,
+"lon": 132.319667,
+"tags": {
+"name": "授与所",
+"name:en": "Amulet Office",
+"office": "religion",
+"religion": "shinto"
+}
+},
+{
+"type": "node",
+"id": 12097148172,
+"version": 2,
+"date": "2024-12-22",
+"lat": 34.296067,
+"lon": 132.320407,
+"tags": {
+"entrance": "yes"
+}
+},
+{
+"type": "node",
+"id": 12196112150,
+"version": 1,
+"date": "2024-09-24",
+"lat": 34.295724,
+"lon": 132.318871,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 12196112151,
+"version": 1,
+"date": "2024-09-24",
+"lat": 34.295558,
+"lon": 132.319005,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 12367744784,
+"version": 1,
+"date": "2024-11-23",
+"lat": 34.298036,
+"lon": 132.320639,
+"tags": {
+"man_made": "manhole"
+}
+},
+{
+"type": "node",
+"id": 12367744785,
+"version": 1,
+"date": "2024-11-23",
+"lat": 34.297915,
+"lon": 132.320498,
+"tags": {
+"man_made": "manhole"
+}
+},
+{
+"type": "node",
+"id": 12367744786,
+"version": 1,
+"date": "2024-11-23",
+"lat": 34.297866,
+"lon": 132.320451,
+"tags": {
+"man_made": "manhole"
+}
+},
+{
+"type": "node",
+"id": 12393143353,
+"version": 1,
+"date": "2024-12-03",
+"lat": 34.295002,
+"lon": 132.318443,
+"tags": {
+"shop": "deli"
+}
+},
+{
+"type": "node",
+"id": 12393143354,
+"version": 1,
+"date": "2024-12-03",
+"lat": 34.295229,
+"lon": 132.320233,
+"tags": {
+"amenity": "fast_food"
+}
+},
+{
+"type": "node",
+"id": 12393143356,
+"version": 1,
+"date": "2024-12-03",
+"lat": 34.295011,
+"lon": 132.320146,
+"tags": {
+"information": "guidepost",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 12615302501,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.295689,
+"lon": 132.318945,
+"tags": {
+"tourism": "viewpoint"
+}
+},
+{
+"type": "node",
+"id": 12615302502,
+"version": 1,
+"date": "2025-02-24",
+"lat": 34.295112,
+"lon": 132.320194,
+"tags": {
+"name": "Robot red bean machine",
+"tourism": "attraction"
+}
+},
+{
+"type": "node",
+"id": 13294911384,
+"version": 1,
+"date": "2025-11-10",
+"lat": 34.297233,
+"lon": 132.320586,
+"tags": {
+"leaf_cycle": "evergreen",
+"leaf_type": "broadleaved",
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13399401167,
+"version": 1,
+"date": "2025-12-24",
+"lat": 34.29656,
+"lon": 132.317032,
+"tags": {
+"amenity": "bench",
+"armrest": "no",
+"backrest": "no",
+"direction": "0",
+"material": "stone",
+"surface": "stone"
+}
+},
+{
+"type": "node",
+"id": 13399415708,
+"version": 2,
+"date": "2025-12-24",
+"lat": 34.296359,
+"lon": 132.316811,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13399415709,
+"version": 3,
+"date": "2025-12-24",
+"lat": 34.296362,
+"lon": 132.316831,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13399424540,
+"version": 1,
+"date": "2025-12-24",
+"lat": 34.296375,
+"lon": 132.316911,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13399424541,
+"version": 1,
+"date": "2025-12-24",
+"lat": 34.296384,
+"lon": 132.316966,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13399424542,
+"version": 1,
+"date": "2025-12-24",
+"lat": 34.296391,
+"lon": 132.31702,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403406321,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.296403,
+"lon": 132.317092,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403406322,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.296403,
+"lon": 132.317125,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403406323,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.296403,
+"lon": 132.317161,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403406324,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.296402,
+"lon": 132.317197,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403406325,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.296402,
+"lon": 132.317228,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403406326,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.296403,
+"lon": 132.317259,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403639494,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295273,
+"lon": 132.319684,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403639495,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295262,
+"lon": 132.319705,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403639496,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295272,
+"lon": 132.319739,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403640158,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295223,
+"lon": 132.31971,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403640159,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295223,
+"lon": 132.319765,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403640160,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295221,
+"lon": 132.319827,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403687047,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295775,
+"lon": 132.318542,
+"tags": {
+"amenity": "bench",
+"armrest": "no",
+"backrest": "no",
+"direction": "190",
+"material": "wood"
+}
+},
+{
+"type": "node",
+"id": 13403695102,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295303,
+"lon": 132.319877,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403695103,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.29532,
+"lon": 132.319937,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403695104,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295231,
+"lon": 132.319871,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403695105,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295262,
+"lon": 132.319962,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403716251,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295357,
+"lon": 132.318747,
+"tags": {
+"amenity": "bench",
+"armrest": "no",
+"backrest": "no",
+"direction": "0",
+"material": "wood"
+}
+},
+{
+"type": "node",
+"id": 13403716252,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.29537,
+"lon": 132.318743,
+"tags": {
+"amenity": "bench",
+"armrest": "no",
+"backrest": "no",
+"direction": "180",
+"material": "wood"
+}
+},
+{
+"type": "node",
+"id": 13403737856,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295345,
+"lon": 132.319997,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403737857,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295361,
+"lon": 132.320052,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403737858,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295295,
+"lon": 132.320045,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13403741754,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295687,
+"lon": 132.318346,
+"tags": {
+"amenity": "bench",
+"armrest": "no",
+"backrest": "no",
+"direction": "90",
+"material": "wood"
+}
+},
+{
+"type": "node",
+"id": 13403741755,
+"version": 1,
+"date": "2025-12-25",
+"lat": 34.295682,
+"lon": 132.318365,
+"tags": {
+"amenity": "bench",
+"armrest": "no",
+"backrest": "no",
+"direction": "270",
+"material": "wood"
+}
+},
+{
+"type": "node",
+"id": 13406833431,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295319,
+"lon": 132.320105,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406833432,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295332,
+"lon": 132.320134,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406833433,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295348,
+"lon": 132.320182,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406900320,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295371,
+"lon": 132.320251,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406900321,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295401,
+"lon": 132.320326,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406964463,
+"version": 2,
+"date": "2025-12-26",
+"lat": 34.295487,
+"lon": 132.320989,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406976146,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295336,
+"lon": 132.320436,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406978516,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.29529,
+"lon": 132.320264,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406978517,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295301,
+"lon": 132.320291,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406998582,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.29542,
+"lon": 132.320817,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406998583,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295424,
+"lon": 132.320867,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406998584,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295422,
+"lon": 132.320893,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406998585,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.29542,
+"lon": 132.320927,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13406998586,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295378,
+"lon": 132.320863,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13408132026,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295505,
+"lon": 132.321077,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13408169067,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296508,
+"lon": 132.316807,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13408178651,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296378,
+"lon": 132.317316,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431382537,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296195,
+"lon": 132.317367,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431431110,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296088,
+"lon": 132.317852,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431435661,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296005,
+"lon": 132.318297,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431446716,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295512,
+"lon": 132.318887,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431459447,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295329,
+"lon": 132.318838,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431479927,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295496,
+"lon": 132.32045,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431492556,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295221,
+"lon": 132.31963,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431501549,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295374,
+"lon": 132.320144,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431502133,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295215,
+"lon": 132.320625,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431502533,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295399,
+"lon": 132.320952,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431502772,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295572,
+"lon": 132.321033,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431596369,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296829,
+"lon": 132.31949,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431600032,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.297669,
+"lon": 132.32044,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431612592,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.297636,
+"lon": 132.320206,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431614841,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.297583,
+"lon": 132.31994,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431621337,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.29725,
+"lon": 132.319203,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431656035,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296997,
+"lon": 132.31926,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431662364,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296754,
+"lon": 132.319929,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431663711,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.297435,
+"lon": 132.319393,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431664390,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296859,
+"lon": 132.320493,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431671094,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296555,
+"lon": 132.317331,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431671095,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296545,
+"lon": 132.317351,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431674331,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296731,
+"lon": 132.320661,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431682229,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296585,
+"lon": 132.317068,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431682230,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296584,
+"lon": 132.317085,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431682231,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296582,
+"lon": 132.317103,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431682232,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.29658,
+"lon": 132.317125,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431684749,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296559,
+"lon": 132.317018,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431684750,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296591,
+"lon": 132.317049,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431684751,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.29656,
+"lon": 132.317047,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431684752,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296548,
+"lon": 132.317032,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431684753,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296551,
+"lon": 132.317058,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431686986,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296556,
+"lon": 132.316846,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431686987,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296555,
+"lon": 132.316922,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431686988,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296599,
+"lon": 132.316955,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431686989,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296598,
+"lon": 132.316977,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431686990,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296588,
+"lon": 132.316998,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431686991,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296571,
+"lon": 132.316999,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431693869,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.297102,
+"lon": 132.321153,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431699482,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296562,
+"lon": 132.317285,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431699483,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.29656,
+"lon": 132.317307,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431716237,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.29631,
+"lon": 132.320764,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13431721477,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.29557,
+"lon": 132.318903,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431721478,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295625,
+"lon": 132.318902,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431721479,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.29566,
+"lon": 132.318892,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431721480,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295692,
+"lon": 132.318873,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431722689,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.29571,
+"lon": 132.318951,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431722690,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295722,
+"lon": 132.318928,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431722691,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295746,
+"lon": 132.318908,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431722692,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.295781,
+"lon": 132.318876,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13431997775,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296276,
+"lon": 132.320972,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13432016502,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296172,
+"lon": 132.321088,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13432034366,
+"version": 1,
+"date": "2026-01-05",
+"lat": 34.296268,
+"lon": 132.320724,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433569038,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296156,
+"lon": 132.320806,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433574644,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296214,
+"lon": 132.320847,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433574645,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296208,
+"lon": 132.320864,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433599689,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296762,
+"lon": 132.31965,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433606304,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296398,
+"lon": 132.320755,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433617673,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296591,
+"lon": 132.319771,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433617674,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296615,
+"lon": 132.319744,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433617675,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296638,
+"lon": 132.319695,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433617676,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296686,
+"lon": 132.319593,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433617677,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296719,
+"lon": 132.319566,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433617678,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.29673,
+"lon": 132.319536,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433617679,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296746,
+"lon": 132.31946,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433625651,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296782,
+"lon": 132.320686,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433628511,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296834,
+"lon": 132.319298,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433628512,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296856,
+"lon": 132.319269,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433628513,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296892,
+"lon": 132.319244,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433630031,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296813,
+"lon": 132.320697,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433630032,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296882,
+"lon": 132.320611,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433630033,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296895,
+"lon": 132.320623,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433630034,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.29695,
+"lon": 132.320674,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433634941,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296906,
+"lon": 132.320503,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433660836,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296782,
+"lon": 132.319386,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433660837,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296794,
+"lon": 132.319364,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433672097,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.29695,
+"lon": 132.319211,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433713065,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297072,
+"lon": 132.319125,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433713066,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297088,
+"lon": 132.319215,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433713067,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297102,
+"lon": 132.31921,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433770149,
+"version": 2,
+"date": "2026-01-06",
+"lat": 34.297303,
+"lon": 132.319026,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433770150,
+"version": 2,
+"date": "2026-01-06",
+"lat": 34.297348,
+"lon": 132.318998,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433770151,
+"version": 2,
+"date": "2026-01-06",
+"lat": 34.297337,
+"lon": 132.319028,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433770152,
+"version": 2,
+"date": "2026-01-06",
+"lat": 34.297366,
+"lon": 132.319018,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433786378,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297727,
+"lon": 132.320102,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433786379,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297742,
+"lon": 132.320136,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433786380,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297716,
+"lon": 132.320134,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433786381,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.297705,
+"lon": 132.320179,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433803929,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297623,
+"lon": 132.319748,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433803930,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297632,
+"lon": 132.319782,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433803931,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297638,
+"lon": 132.31981,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433811499,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297158,
+"lon": 132.319076,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433811500,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297197,
+"lon": 132.319051,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433814920,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297343,
+"lon": 132.31908,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433814921,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297371,
+"lon": 132.319068,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433825296,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297576,
+"lon": 132.319554,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433825297,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297587,
+"lon": 132.319614,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433825313,
+"version": 2,
+"date": "2026-01-06",
+"lat": 34.297558,
+"lon": 132.319446,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433825314,
+"version": 2,
+"date": "2026-01-06",
+"lat": 34.297559,
+"lon": 132.319502,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433825820,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.29746,
+"lon": 132.319153,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433825821,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297453,
+"lon": 132.319182,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433825822,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297465,
+"lon": 132.319217,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433825823,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297449,
+"lon": 132.31923,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433825908,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.2975,
+"lon": 132.31924,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433825909,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297508,
+"lon": 132.319271,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433834261,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297681,
+"lon": 132.319942,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433834262,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297689,
+"lon": 132.319971,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433834263,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.29769,
+"lon": 132.319983,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433836501,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297496,
+"lon": 132.319313,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433836502,
+"version": 2,
+"date": "2026-01-06",
+"lat": 34.297519,
+"lon": 132.319359,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433836503,
+"version": 2,
+"date": "2026-01-06",
+"lat": 34.297538,
+"lon": 132.319408,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433839073,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297425,
+"lon": 132.319903,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433839074,
+"version": 2,
+"date": "2026-11-06",
+"lat": 34.297391,
+"lon": 132.319896,
+"tags": {
+"leaf_type": "broadleaved",
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433839075,
+"version": 2,
+"date": "2026-11-06",
+"lat": 34.297391,
+"lon": 132.319917,
+"tags": {
+"leaf_type": "broadleaved",
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433839076,
+"version": 2,
+"date": "2026-11-06",
+"lat": 34.297344,
+"lon": 132.319898,
+"tags": {
+"leaf_type": "broadleaved",
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433839077,
+"version": 2,
+"date": "2026-11-06",
+"lat": 34.297347,
+"lon": 132.319921,
+"tags": {
+"leaf_type": "broadleaved",
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433839078,
+"version": 2,
+"date": "2026-11-06",
+"lat": 34.297315,
+"lon": 132.31988,
+"tags": {
+"leaf_type": "broadleaved",
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433839079,
+"version": 2,
+"date": "2026-11-06",
+"lat": 34.2973,
+"lon": 132.31993,
+"tags": {
+"leaf_type": "broadleaved",
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433839080,
+"version": 2,
+"date": "2026-11-06",
+"lat": 34.297227,
+"lon": 132.319888,
+"tags": {
+"leaf_type": "broadleaved",
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433839081,
+"version": 2,
+"date": "2026-11-06",
+"lat": 34.297201,
+"lon": 132.319889,
+"tags": {
+"leaf_type": "broadleaved",
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433846916,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297751,
+"lon": 132.320194,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433850225,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297702,
+"lon": 132.320025,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13433850226,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.297708,
+"lon": 132.320054,
+"tags": {
+"natural": "tree"
+}
+},
+{
+"type": "node",
+"id": 13457107971,
+"version": 1,
+"date": "2026-01-15",
+"lat": 34.29516,
+"lon": 132.319601,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13457229281,
+"version": 1,
+"date": "2026-01-15",
+"lat": 34.2951,
+"lon": 132.318132,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13457246327,
+"version": 3,
+"date": "2026-01-15",
+"lat": 34.295109,
+"lon": 132.318496,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13457249344,
+"version": 1,
+"date": "2026-01-15",
+"lat": 34.295168,
+"lon": 132.318794,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13457271849,
+"version": 1,
+"date": "2026-01-15",
+"lat": 34.295083,
+"lon": 132.317266,
+"tags": {
+"highway": "street_lamp"
+}
+},
+{
+"type": "node",
+"id": 13653722773,
+"version": 1,
+"date": "2026-03-17",
+"lat": 34.296161,
+"lon": 132.319605,
+"tags": {
+"barrier": "yes"
+}
+},
+{
+"type": "node",
+"id": 13653722774,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.296201,
+"lon": 132.319553,
+"tags": {
+"barrier": "yes"
+}
+},
+{
+"type": "node",
+"id": 13653722776,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.29635,
+"lon": 132.31937,
+"tags": {
+"tourism": "viewpoint"
+}
+},
+{
+"type": "node",
+"id": 13657743978,
+"version": 1,
+"date": "2026-03-18",
+"lat": 34.298253,
+"lon": 132.32149,
+"tags": {
+"addr:city": "廿日市市",
+"addr:housenumber": "492",
+"addr:place": "宮島町",
+"addr:postcode": "739-0557",
+"amenity": "restaurant",
+"capacity": "500",
+"check_date": "2026-03-17",
+"cuisine": "japanese;seafood",
+"delivery": "no",
+"diet:vegetarian": "limited",
+"level": "1;2",
+"lunch": "yes",
+"name": "鳥居屋食堂",
+"name:en": "Toriiya Restaurant",
+"name:ja": "鳥居屋食堂",
+"note": "The restaurant and shop are mapped individually. The shop is on level=0 and the restaurant is on level 1-2.",
+"official_name": "宮島観光センター鳥居屋",
+"official_name:en": "Miyajima Tourist Center Toriiya",
+"official_name:ja": "宮島観光センター鳥居屋レストラン",
+"takeaway": "no"
+}
+},
+{
+"type": "node",
+"id": 13994826201,
+"version": 1,
+"date": "2026-07-07",
+"lat": 34.29692,
+"lon": 132.320945,
+"tags": {
+"amenity": "restaurant",
+"check_date": "2026-07-07",
+"name": "おにぎり屋三兎",
+"name:en": "Onigiri"
+}
+},
+{
+"type": "node",
+"id": 13996933174,
+"version": 1,
+"date": "2026-07-08",
+"lat": 34.298026,
+"lon": 132.320649,
+"tags": {
+"check_date": "2026-07-08",
+"craft": "brewery",
+"name": "Miyajima Brewery"
+}
+},
+{
+"type": "node",
+"id": 13996966821,
+"version": 1,
+"date": "2026-07-08",
+"lat": 34.296667,
+"lon": 132.320933,
+"tags": {
+"amenity": "ice_cream",
+"check_date": "2026-07-08",
+"name": "Itsuki Drops"
+}
+},
+{
+"type": "node",
+"id": 13996986466,
+"version": 2,
+"date": "2026-07-08",
+"lat": 34.29652,
+"lon": 132.32087,
+"tags": {
+"amenity": "ice_cream",
+"check_date": "2026-07-08",
+"name:en": "Miyajima Itsuki Coffee"
+}
+},
+{
+"type": "node",
+"id": 13996986467,
+"version": 1,
+"date": "2026-07-08",
+"lat": 34.296746,
+"lon": 132.320798,
+"tags": {
+"amenity": "restaurant",
+"check_date": "2026-07-08",
+"name": "お食事処 とりい"
+}
+},
+{
+"type": "node",
+"id": 13996998041,
+"version": 1,
+"date": "2026-07-08",
+"lat": 34.295144,
+"lon": 132.319878,
+"tags": {
+"emergency": "fire_hydrant",
+"fire_hydrant:position": "sidewalk"
+}
+},
+{
+"type": "node",
+"id": 14091874324,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.297294,
+"lon": 132.321017,
+"tags": {
+"man_made": "water_well",
+"name": "誓真釣井",
+"name:es": "Pozo Seishin Tsurui",
+"name:ja": "誓真釣井",
+"name:ja-Hira": "せいしんつるい",
+"name:ja-Latn": "Seishin Tsurui"
+}
+},
+{
+"type": "node",
+"id": 14091874325,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.297306,
+"lon": 132.321018,
+"tags": {
+"information": "board",
+"name": "誓真釣井",
+"name:es": "Pozo Seishin Tsurui",
+"name:ja": "誓真釣井",
+"name:ja-Hira": "せいしんつるい",
+"name:ja-Latn": "Seishin Tsurui",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 14091874326,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.297302,
+"lon": 132.320951,
+"tags": {
+"information": "guidepost",
+"name": "紅葉谷 Momijidani Park / 水族館 Aquarium",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 14091874330,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296603,
+"lon": 132.319843,
+"tags": {
+"historic": "memorial",
+"inscription": "國寶嚴島神社",
+"memorial": "plaque"
+}
+},
+{
+"type": "node",
+"id": 14091874331,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296627,
+"lon": 132.319876,
+"tags": {
+"historic": "memorial",
+"inscription": "世界文化遺産",
+"memorial": "plaque"
+}
+},
+{
+"type": "node",
+"id": 14091874335,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296735,
+"lon": 132.319831,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 14091874348,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296655,
+"lon": 132.319723,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 14091874385,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296237,
+"lon": 132.31943,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 14091874386,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296297,
+"lon": 132.319497,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 14092621222,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296883,
+"lon": 132.320395,
+"tags": {
+"barrier": "gate"
+}
+},
+{
+"type": "node",
+"id": 14092621230,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296874,
+"lon": 132.320201,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "node",
+"id": 14092621231,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.29686,
+"lon": 132.32018,
+"tags": {
+"historic": "toro",
+"material": "stone",
+"name": "灯籠",
+"name:es": "Linterna de piedra (Tōrō)",
+"name:ja": "灯籠",
+"name:ja-Hira": "とうろう",
+"name:ja-Latn": "Tōrō"
+}
+},
+{
+"type": "way",
+"id": 41962002,
+"version": 9,
+"date": "2026-07-08",
+"lat": 34.297753,
+"lon": 132.320406,
+"tags": {
+"cycleway:both": "no",
+"highway": "unclassified",
+"lane_markings": "no",
+"motor_vehicle": "no",
+"motor_vehicle:conditional": "yes @ (17:30-10:00)",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 41962008,
+"version": 9,
+"date": "2023-03-19",
+"lat": 34.295282,
+"lon": 132.32072,
+"tags": {
+"highway": "unclassified",
+"lane_markings": "no",
+"surface": "asphalt",
+"width": "6"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 85710509,
+"version": 17,
+"date": "2026-08-13",
+"lat": 34.297829,
+"lon": 132.320821,
+"tags": {
+"covered": "yes",
+"highway": "secondary",
+"lanes": "1",
+"motor_vehicle": "no",
+"motor_vehicle:conditional": "yes @ (17:30-10:00)",
+"name": "厳島港厳島神社線",
+"name:en": "Itsukushima Port Itsukushima Shrine Line",
+"name:es": "Línea Puerto de Itsukushima - Santuario Itsukushima",
+"name:ja": "厳島港厳島神社線",
+"name:ja-Hira": "いつくしまこういつくしまじんじゃせん",
+"name:ja_rm": "Itsukushimakō Itsukushimajinja-sen",
+"ref": "170",
+"source": "Bing",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 85710525,
+"version": 10,
+"date": "2026-05-14",
+"lat": 34.297504,
+"lon": 132.32081,
+"tags": {
+"highway": "unclassified",
+"motor_vehicle:conditional": "no @ (10:00-17:30)",
+"sidewalk": "no"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 85710527,
+"version": 6,
+"date": "2025-09-04",
+"lat": 34.297776,
+"lon": 132.321423,
+"tags": {
+"highway": "unclassified",
+"lanes": "1",
+"sidewalk": "no",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 93287349,
+"version": 8,
+"date": "2026-08-13",
+"lat": 34.297194,
+"lon": 132.321051,
+"tags": {
+"highway": "unclassified",
+"layer": "-1",
+"name": "塔之岡隧道",
+"name:es": "Túnel Tōnooka",
+"name:ja": "塔之岡隧道",
+"name:ja-Hira": "とうのおかずいどう",
+"name:ja-Latn": "Tōnooka Zuidō",
+"surface": "asphalt",
+"tunnel": "yes",
+"tunnel:name": "塔之岡隧道"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 93287350,
+"version": 10,
+"date": "2025-01-05",
+"lat": 34.296749,
+"lon": 132.320957,
+"tags": {
+"highway": "unclassified",
+"lane_markings": "no",
+"maxspeed:type": "JP:urban",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 116552480,
+"version": 4,
+"date": "2026-07-08",
+"lat": 34.295104,
+"lon": 132.318675,
+"tags": {
+"cycleway:both": "no",
+"highway": "unclassified",
+"lane_markings": "no",
+"source": "YahooJapan/ALPSMAP",
+"surface": "asphalt",
+"yh:STRUCTURE": "地上",
+"yh:TOTYUMONO": "供用中",
+"yh:TYPE": "その他一般道",
+"yh:WIDTH": "3.0m〜5.5m",
+"yh:WIDTH_RANK": "3"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 116552481,
+"version": 6,
+"date": "2023-10-03",
+"lat": 34.296028,
+"lon": 132.317669,
+"tags": {
+"highway": "residential",
+"source": "Bing",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 116552505,
+"version": 3,
+"date": "2023-10-03",
+"lat": 34.2951,
+"lon": 132.318509,
+"tags": {
+"highway": "unclassified",
+"lane_markings": "no",
+"source": "YahooJapan/ALPSMAP",
+"surface": "asphalt",
+"yh:STRUCTURE": "地上",
+"yh:TOTYUMONO": "供用中",
+"yh:TYPE": "その他一般道",
+"yh:WIDTH": "3.0m〜5.5m",
+"yh:WIDTH_RANK": "3"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 116552550,
+"version": 3,
+"date": "2016-01-31",
+"lat": 34.295548,
+"lon": 132.317552,
+"tags": {
+"highway": "residential",
+"source": "Bing"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 116552560,
+"version": 7,
+"date": "2023-10-03",
+"lat": 34.295086,
+"lon": 132.317817,
+"tags": {
+"highway": "unclassified",
+"lane_markings": "no",
+"source": "YahooJapan/ALPSMAP",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 142668839,
+"version": 5,
+"date": "2025-01-05",
+"lat": 34.295231,
+"lon": 132.319664,
+"tags": {
+"highway": "unclassified",
+"motor_vehicle:conditional": "no @ (10:00-17:30)",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 142668840,
+"version": 5,
+"date": "2026-07-08",
+"lat": 34.295272,
+"lon": 132.318881,
+"tags": {
+"highway": "footway",
+"source": "Bing",
+"surface": "concrete"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 142668841,
+"version": 4,
+"date": "2026-07-08",
+"lat": 34.295201,
+"lon": 132.318804,
+"tags": {
+"highway": "footway",
+"source": "Bing",
+"surface": "sett"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 142668842,
+"version": 7,
+"date": "2026-08-13",
+"lat": 34.295356,
+"lon": 132.319558,
+"tags": {
+"access": "no",
+"bridge": "yes",
+"highway": "path",
+"layer": "1",
+"name": "反橋",
+"name:es": "Puente Soribashi",
+"name:ja": "反桥",
+"name:ja-Hira": "そりばし",
+"name:ja-Latn": "Soribashi"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 142668845,
+"version": 5,
+"date": "2026-07-08",
+"lat": 34.295238,
+"lon": 132.318844,
+"tags": {
+"bridge": "yes",
+"highway": "footway",
+"layer": "1",
+"source": "Bing",
+"surface": "paving_stones"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 142668846,
+"version": 2,
+"date": "2015-02-01",
+"lat": 34.295556,
+"lon": 132.317151,
+"tags": {
+"highway": "residential",
+"source": "Bing"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 142668849,
+"version": 4,
+"date": "2023-10-03",
+"lat": 34.295485,
+"lon": 132.318247,
+"tags": {
+"building": "temple",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668851,
+"version": 14,
+"date": "2026-03-17",
+"lat": 34.29617,
+"lon": 132.320045,
+"tags": {
+"building": "roof",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668855,
+"version": 20,
+"date": "2026-03-17",
+"lat": 34.295724,
+"lon": 132.31951,
+"tags": {
+"building": "roof",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668859,
+"version": 4,
+"date": "2022-01-15",
+"lat": 34.295679,
+"lon": 132.318195,
+"tags": {
+"building": "retail",
+"name": "山城屋",
+"shop": "gift",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668863,
+"version": 8,
+"date": "2026-08-13",
+"lat": 34.296366,
+"lon": 132.319617,
+"tags": {
+"building": "shrine",
+"layer": "2",
+"level": "1",
+"name": "右楽房",
+"name:es": "Pabellón de Música de la Derecha",
+"name:ja": "右楽房",
+"name:ja-Hira": "うがくぼう",
+"name:ja-Latn": "Ugakubō",
+"roof:shape": "gabled",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668867,
+"version": 1,
+"date": "2011-12-25",
+"lat": 34.295728,
+"lon": 132.318117,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668871,
+"version": 28,
+"date": "2026-08-13",
+"lat": 34.296216,
+"lon": 132.31939,
+"tags": {
+"alt_name:ja-Hira": "さもんきゃくじんじゃ",
+"alt_name:ja-Latn": "Samonkyaku Jinja",
+"building": "shrine",
+"layer": "2",
+"level": "1",
+"name": "左門客神社",
+"name:es": "Santuario Hidari Kadomarebito",
+"name:ja": "左門客神社",
+"name:ja-Hira": "ひだりかどまれびとじんじゃ",
+"name:ja-Latn": "Hidari Kadomarebito Jinja",
+"name:ru": "Хидарикадо-Мородо-Дзиндзя",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668874,
+"version": 1,
+"date": "2011-12-25",
+"lat": 34.295461,
+"lon": 132.318019,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668880,
+"version": 10,
+"date": "2026-03-17",
+"lat": 34.296169,
+"lon": 132.320376,
+"tags": {
+"building": "shrine",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668884,
+"version": 2,
+"date": "2020-08-16",
+"lat": 34.295213,
+"lon": 132.318359,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668886,
+"version": 1,
+"date": "2011-12-25",
+"lat": 34.296966,
+"lon": 132.320382,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668888,
+"version": 2,
+"date": "2025-12-24",
+"lat": 34.295863,
+"lon": 132.31832,
+"tags": {
+"building": "yes",
+"building:levels": "3",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668896,
+"version": 1,
+"date": "2011-12-25",
+"lat": 34.295814,
+"lon": 132.31801,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668897,
+"version": 3,
+"date": "2025-11-10",
+"lat": 34.295228,
+"lon": 132.31868,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668898,
+"version": 27,
+"date": "2026-08-13",
+"lat": 34.296327,
+"lon": 132.319519,
+"tags": {
+"alt_name:ja-Hira": "うもんきゃくじんじゃ",
+"alt_name:ja-Latn": "Umonkyaku Jinja",
+"building": "shrine",
+"layer": "2",
+"level": "1",
+"name": "右門客神社",
+"name:es": "Santuario Migi Kadomarebito",
+"name:ja": "右門客神社",
+"name:ja-Hira": "みぎかどまれびとじんじゃ",
+"name:ja-Latn": "Migi Kadomarebito Jinja",
+"name:ru": "Мигикадо-Мородо-Дзиндзя",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668899,
+"version": 1,
+"date": "2011-12-25",
+"lat": 34.295658,
+"lon": 132.318555,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668904,
+"version": 5,
+"date": "2023-10-15",
+"lat": 34.297331,
+"lon": 132.320213,
+"tags": {
+"building": "yes",
+"name": "千畳閣",
+"source": "Bing",
+"wikidata": "Q11405762",
+"wikimedia_commons": "Category:Senjokaku",
+"wikipedia": "ja:千畳閣"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668912,
+"version": 1,
+"date": "2011-12-25",
+"lat": 34.295561,
+"lon": 132.318505,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668918,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.296962,
+"lon": 132.320261,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668920,
+"version": 2,
+"date": "2026-05-14",
+"lat": 34.295901,
+"lon": 132.31823,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668921,
+"version": 6,
+"date": "2026-08-13",
+"lat": 34.296689,
+"lon": 132.319851,
+"tags": {
+"building": "shrine",
+"fee": "yes",
+"shop": "ticket",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668928,
+"version": 11,
+"date": "2026-08-13",
+"lat": 34.295511,
+"lon": 132.319756,
+"tags": {
+"building": "shrine",
+"layer": "2",
+"level": "1",
+"name": "天神社",
+"name:en": "Tenjin Shrine",
+"name:es": "Santuario Tenjinja",
+"name:ja": "天神社",
+"name:ja-Hira": "てんじんじゃ",
+"name:ja-Latn": "Tenjinja",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668929,
+"version": 3,
+"date": "2026-05-14",
+"lat": 34.296034,
+"lon": 132.317978,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668932,
+"version": 14,
+"date": "2026-10-23",
+"lat": 34.295659,
+"lon": 132.319824,
+"tags": {
+"building": "shrine",
+"layer": "2",
+"level": "1",
+"name": "大国神社",
+"name:de": "Daikoku-Schrein",
+"name:en": "Daikoku Shrine",
+"name:es": "Santuario Daikoku",
+"name:ja": "大国神社",
+"name:ja-Hira": "だいこくじんじゃ",
+"name:ja-Latn": "Daikoku Jinja",
+"roof:orientation": "across",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668935,
+"version": 15,
+"date": "2026-10-23",
+"lat": 34.295676,
+"lon": 132.319198,
+"tags": {
+"building": "shrine",
+"layer": "2",
+"level": "1",
+"name": "能楽屋",
+"name:de": "Noh-Theater",
+"name:es": "Camerino del Teatro Noh",
+"name:ja": "能楽屋",
+"name:ja-Hira": "のうがくや",
+"name:ja-Latn": "Nōgakuya",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142668949,
+"version": 13,
+"date": "2026-03-17",
+"lat": 34.295987,
+"lon": 132.319842,
+"tags": {
+"building": "shrine",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"roof:shape": "crosspitched"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142748883,
+"version": 12,
+"date": "2026-03-17",
+"lat": 34.29649,
+"lon": 132.318475,
+"tags": {
+"natural": "coastline",
+"source": "YahooJapan/ALPSMAP"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 142748920,
+"version": 8,
+"date": "2026-07-08",
+"lat": 34.297206,
+"lon": 132.320731,
+"tags": {
+"building": "pagoda",
+"name": "五重塔",
+"name:en": "Five-storied Pagoda (Gojunoto)",
+"name:fr": "Pagode de cinq étages",
+"source": "Bing",
+"tower:type": "pagoda",
+"wheelchair": "no"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 142871409,
+"version": 10,
+"date": "2024-08-07",
+"lat": 34.297227,
+"lon": 132.320103,
+"tags": {
+"leaf_type": "mixed",
+"natural": "wood",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 157345281,
+"version": 1,
+"date": "2012-03-29",
+"lat": 34.295651,
+"lon": 132.318097,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 157345324,
+"version": 3,
+"date": "2023-10-03",
+"lat": 34.295531,
+"lon": 132.31862,
+"tags": {
+"building": "shrine",
+"name": "護摩堂",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 157345335,
+"version": 1,
+"date": "2012-03-29",
+"lat": 34.295623,
+"lon": 132.317949,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 157345355,
+"version": 1,
+"date": "2012-03-29",
+"lat": 34.296836,
+"lon": 132.319692,
+"tags": {
+"building": "yes",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 157345375,
+"version": 9,
+"date": "2026-08-13",
+"lat": 34.296148,
+"lon": 132.319379,
+"tags": {
+"building": "shrine",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"name": "左楽房",
+"name:es": "Pabellón de Música de la Izquierda",
+"name:ja": "左楽房",
+"name:ja-Hira": "さがくぼう",
+"name:ja-Latn": "Sagakubō",
+"roof:shape": "gabled",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 157345380,
+"version": 3,
+"date": "2023-10-03",
+"lat": 34.295563,
+"lon": 132.318731,
+"tags": {
+"building": "toilets",
+"source": "Bing"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 165193957,
+"version": 5,
+"date": "2025-01-15",
+"lat": 34.297741,
+"lon": 132.320274,
+"tags": {
+"highway": "unclassified",
+"motor_vehicle": "no",
+"motor_vehicle:conditional": "yes @ (17:30-10:00)",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 174575343,
+"version": 5,
+"date": "2024-08-07",
+"lat": 34.297349,
+"lon": 132.320749,
+"tags": {
+"highway": "steps",
+"surface": "paving_stones"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 174575344,
+"version": 2,
+"date": "2022-12-15",
+"lat": 34.297106,
+"lon": 132.319144,
+"tags": {
+"highway": "path",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 174575346,
+"version": 7,
+"date": "2026-07-08",
+"lat": 34.297082,
+"lon": 132.319088,
+"tags": {
+"handrail": "no",
+"highway": "steps",
+"incline": "up",
+"ramp": "no",
+"surface": "asphalt",
+"tactile_paving": "no"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 174575347,
+"version": 8,
+"date": "2026-07-08",
+"lat": 34.296978,
+"lon": 132.31983,
+"tags": {
+"handrail": "yes",
+"highway": "steps",
+"incline": "up",
+"ramp": "no",
+"step_count": "95",
+"surface": "concrete",
+"tactile_paving": "no"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 174575348,
+"version": 8,
+"date": "2026-08-13",
+"lat": 34.296696,
+"lon": 132.31978,
+"tags": {
+"highway": "footway",
+"surface": "paving_stones"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 194823072,
+"version": 10,
+"date": "2023-06-13",
+"lat": 34.295841,
+"lon": 132.320553,
+"tags": {
+"highway": "path",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 194823073,
+"version": 6,
+"date": "2026-08-13",
+"lat": 34.295939,
+"lon": 132.318133,
+"tags": {
+"highway": "footway",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 194823079,
+"version": 5,
+"date": "2024-08-07",
+"lat": 34.297306,
+"lon": 132.32014,
+"tags": {
+"highway": "path",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 194823080,
+"version": 7,
+"date": "2024-08-07",
+"lat": 34.297244,
+"lon": 132.320594,
+"tags": {
+"highway": "path",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 247962264,
+"version": 7,
+"date": "2026-07-08",
+"lat": 34.295373,
+"lon": 132.32038,
+"tags": {
+"bridge": "yes",
+"cycleway:both": "no",
+"highway": "unclassified",
+"lane_markings": "no",
+"layer": "1",
+"maxweight:signed": "no",
+"motor_vehicle:conditional": "no @ (10:00-17:30)",
+"name": "筋違橋",
+"source": "image;survey;Bing,2011-10",
+"surface": "concrete"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 247962266,
+"version": 5,
+"date": "2025-01-05",
+"lat": 34.295439,
+"lon": 132.3204,
+"tags": {
+"highway": "unclassified",
+"motor_vehicle:conditional": "no @ (10:00-17:30)",
+"source": "image;survey;Bing,2011-10",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 325942851,
+"version": 10,
+"date": "2026-08-13",
+"lat": 34.296233,
+"lon": 132.319531,
+"tags": {
+"area": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 325942860,
+"version": 3,
+"date": "2025-04-18",
+"lat": 34.298405,
+"lon": 132.320793,
+"tags": {
+"highway": "footway",
+"lit": "yes",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 327138564,
+"version": 3,
+"date": "2020-08-16",
+"lat": 34.295855,
+"lon": 132.3209,
+"tags": {
+"building": "yes",
+"name": "社務所"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 327138569,
+"version": 4,
+"date": "2026-01-16",
+"lat": 34.296776,
+"lon": 132.321489,
+"tags": {
+"building": "yes",
+"building:levels": "3",
+"name": "宮島まちづくり交流センター",
+"name:en": "etto Miyajima Interaction Center",
+"wikidata": "Q116778304"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 327138586,
+"version": 5,
+"date": "2025-01-05",
+"lat": 34.295522,
+"lon": 132.320737,
+"tags": {
+"highway": "unclassified",
+"motor_vehicle:conditional": "no @ (10:00-17:30)",
+"source": "image;survey;Bing,2011-10",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395019809,
+"version": 2,
+"date": "2020-08-16",
+"lat": 34.295239,
+"lon": 132.320217,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019815,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295828,
+"lon": 132.316827,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019817,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295119,
+"lon": 132.320369,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019819,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295008,
+"lon": 132.32041,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019821,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295748,
+"lon": 132.317589,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019823,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295043,
+"lon": 132.318973,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019824,
+"version": 3,
+"date": "2020-08-16",
+"lat": 34.29533,
+"lon": 132.320746,
+"tags": {
+"building": "yes",
+"name": "宝蔵"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019831,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.29505,
+"lon": 132.318887,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019847,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295636,
+"lon": 132.317215,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019851,
+"version": 2,
+"date": "2025-12-24",
+"lat": 34.295004,
+"lon": 132.318309,
+"tags": {
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019853,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295543,
+"lon": 132.317781,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019854,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295315,
+"lon": 132.317894,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019865,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295115,
+"lon": 132.320529,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019871,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295234,
+"lon": 132.31714,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019873,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295022,
+"lon": 132.31822,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019874,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295004,
+"lon": 132.319272,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019875,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295056,
+"lon": 132.319875,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019879,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295013,
+"lon": 132.320064,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019881,
+"version": 2,
+"date": "2025-12-24",
+"lat": 34.29543,
+"lon": 132.317401,
+"tags": {
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019884,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295677,
+"lon": 132.31746,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019885,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295004,
+"lon": 132.317552,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019889,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295343,
+"lon": 132.317718,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019890,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295665,
+"lon": 132.31739,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019894,
+"version": 2,
+"date": "2025-12-24",
+"lat": 34.295726,
+"lon": 132.316965,
+"tags": {
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019895,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295264,
+"lon": 132.317986,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019896,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295501,
+"lon": 132.317583,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019898,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295706,
+"lon": 132.317516,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019899,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.29516,
+"lon": 132.320551,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019912,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295562,
+"lon": 132.316971,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019917,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295316,
+"lon": 132.317788,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019919,
+"version": 2,
+"date": "2025-12-24",
+"lat": 34.29518,
+"lon": 132.317196,
+"tags": {
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019920,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295393,
+"lon": 132.31787,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019924,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295599,
+"lon": 132.316915,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019928,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295415,
+"lon": 132.317607,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019929,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295517,
+"lon": 132.316829,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019930,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295083,
+"lon": 132.319491,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019939,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295096,
+"lon": 132.319291,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019948,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295154,
+"lon": 132.318089,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019949,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.29513,
+"lon": 132.317752,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019952,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295571,
+"lon": 132.317347,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019955,
+"version": 2,
+"date": "2026-07-08",
+"lat": 34.295093,
+"lon": 132.319391,
+"tags": {
+"building": "retail"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019956,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295242,
+"lon": 132.317337,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019958,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295415,
+"lon": 132.317697,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019962,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295535,
+"lon": 132.317239,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019964,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295007,
+"lon": 132.317619,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019965,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295005,
+"lon": 132.320984,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019969,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295466,
+"lon": 132.317704,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019970,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295122,
+"lon": 132.31894,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019971,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295246,
+"lon": 132.317907,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019978,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295051,
+"lon": 132.320573,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019979,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295012,
+"lon": 132.317706,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019983,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295018,
+"lon": 132.319153,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019990,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295031,
+"lon": 132.319981,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019993,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295175,
+"lon": 132.317822,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019994,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.29519,
+"lon": 132.317014,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395019999,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295206,
+"lon": 132.31774,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020006,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295971,
+"lon": 132.321124,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020008,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295147,
+"lon": 132.317916,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020009,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295153,
+"lon": 132.32,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020015,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295684,
+"lon": 132.317664,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020017,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295253,
+"lon": 132.318068,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020018,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295003,
+"lon": 132.320622,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020021,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295397,
+"lon": 132.317263,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020022,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295069,
+"lon": 132.319736,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020028,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295073,
+"lon": 132.319644,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020039,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.29513,
+"lon": 132.320076,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020044,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295533,
+"lon": 132.317691,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020045,
+"version": 3,
+"date": "2023-01-05",
+"lat": 34.295567,
+"lon": 132.318393,
+"tags": {
+"building": "yes",
+"name": "御札御守授與所"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020047,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295344,
+"lon": 132.317831,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020048,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295075,
+"lon": 132.319821,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020050,
+"version": 2,
+"date": "2025-12-24",
+"lat": 34.296018,
+"lon": 132.316877,
+"tags": {
+"addr:block_number": "12",
+"addr:neighbourhood": "宮島町",
+"addr:province": "広島県",
+"addr:suburb": "廿日市市",
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020061,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295655,
+"lon": 132.317749,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020064,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295753,
+"lon": 132.317706,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020065,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295138,
+"lon": 132.320137,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020067,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295291,
+"lon": 132.317617,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020069,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295067,
+"lon": 132.319094,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020071,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295424,
+"lon": 132.317008,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020074,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295152,
+"lon": 132.318004,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020075,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295006,
+"lon": 132.318039,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020086,
+"version": 2,
+"date": "2020-08-16",
+"lat": 34.295168,
+"lon": 132.317512,
+"tags": {
+"building": "yes",
+"name": "宮島歴史民俗資料館"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020087,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295092,
+"lon": 132.320769,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020088,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.29566,
+"lon": 132.316819,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020102,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295009,
+"lon": 132.317291,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395020107,
+"version": 4,
+"date": "2023-01-05",
+"lat": 34.295338,
+"lon": 132.318543,
+"tags": {
+"highway": "path",
+"surface": "paving_stones"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395023213,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.295077,
+"lon": 132.317315,
+"tags": {
+"highway": "footway",
+"source": "Bing",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395023217,
+"version": 4,
+"date": "2024-09-24",
+"lat": 34.295201,
+"lon": 132.317652,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395025521,
+"version": 2,
+"date": "2019-10-16",
+"lat": 34.297607,
+"lon": 132.320614,
+"tags": {
+"building": "retail"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025522,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.29575,
+"lon": 132.321117,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025523,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296953,
+"lon": 132.320971,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025524,
+"version": 3,
+"date": "2022-07-25",
+"lat": 34.296902,
+"lon": 132.32071,
+"tags": {
+"building": "roof",
+"layer": "1"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025525,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.296946,
+"lon": 132.320505,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025526,
+"version": 3,
+"date": "2026-05-14",
+"lat": 34.297152,
+"lon": 132.32101,
+"tags": {
+"building": "retail"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025527,
+"version": 2,
+"date": "2019-10-16",
+"lat": 34.297429,
+"lon": 132.320822,
+"tags": {
+"building": "retail"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025528,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.297491,
+"lon": 132.320716,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025529,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.295689,
+"lon": 132.321067,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025531,
+"version": 3,
+"date": "2022-07-25",
+"lat": 34.295301,
+"lon": 132.318728,
+"tags": {
+"building": "roof",
+"layer": "1"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025532,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.29698,
+"lon": 132.320888,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025533,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.297055,
+"lon": 132.320857,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025534,
+"version": 3,
+"date": "2026-07-08",
+"lat": 34.296748,
+"lon": 132.32082,
+"tags": {
+"building": "retail"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025536,
+"version": 4,
+"date": "2026-10-23",
+"lat": 34.295744,
+"lon": 132.320164,
+"tags": {
+"barrier": "gate",
+"building": "gate",
+"name": "不明門",
+"name:de": "Akazu no Mon",
+"name:es": "Puerta que Nunca se Abre",
+"name:ja": "不明門",
+"name:ja-Hira": "あかずのもん",
+"name:ja-Latn": "Akazu no Mon"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025537,
+"version": 3,
+"date": "2025-12-24",
+"lat": 34.29706,
+"lon": 132.32098,
+"tags": {
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025539,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296857,
+"lon": 132.320882,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 395025541,
+"version": 3,
+"date": "2025-01-05",
+"lat": 34.295183,
+"lon": 132.319643,
+"tags": {
+"bridge": "yes",
+"highway": "unclassified",
+"layer": "1",
+"motor_vehicle:conditional": "no @ (10:00-17:30)"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395025542,
+"version": 3,
+"date": "2025-01-05",
+"lat": 34.295146,
+"lon": 132.31962,
+"tags": {
+"highway": "unclassified",
+"motor_vehicle:conditional": "no @ (10:00-17:30)"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395025543,
+"version": 6,
+"date": "2026-07-08",
+"lat": 34.295007,
+"lon": 132.319577,
+"tags": {
+"cycleway:both": "no",
+"highway": "residential",
+"lane_markings": "no",
+"sidewalk": "no",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395025778,
+"version": 2,
+"date": "2020-08-16",
+"lat": 34.296251,
+"lon": 132.316848,
+"tags": {
+"bridge": "yes",
+"highway": "path",
+"layer": "1"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395025779,
+"version": 1,
+"date": "2016-01-31",
+"lat": 34.296139,
+"lon": 132.316889,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395025780,
+"version": 3,
+"date": "2023-10-03",
+"lat": 34.296125,
+"lon": 132.317896,
+"tags": {
+"bridge": "yes",
+"highway": "path",
+"layer": "1",
+"surface": "paving_stones"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395025781,
+"version": 3,
+"date": "2023-10-03",
+"lat": 34.296179,
+"lon": 132.317923,
+"tags": {
+"highway": "path",
+"surface": "paving_stones"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 395025782,
+"version": 3,
+"date": "2023-10-03",
+"lat": 34.296083,
+"lon": 132.317873,
+"tags": {
+"highway": "path",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 404673279,
+"version": 6,
+"date": "2020-08-16",
+"lat": 34.297212,
+"lon": 132.32143,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 419824500,
+"version": 6,
+"date": "2026-10-23",
+"lat": 34.2955,
+"lon": 132.320079,
+"tags": {
+"access": "no",
+"bridge": "yes",
+"highway": "path",
+"layer": "1",
+"name": "長橋",
+"name:de": "Nagahashi-Brücke",
+"name:es": "Puente Nagahashi",
+"name:ja": "長橋",
+"name:ja-Hira": "ながはし",
+"name:ja-Latn": "Nagahashi"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 419842998,
+"version": 10,
+"date": "2026-08-13",
+"lat": 34.296485,
+"lon": 132.320041,
+"tags": {
+"alt_name:ja-Hira": "きゃくじんじゃ",
+"alt_name:ja-Latn": "Kyaku Jinja",
+"building": "shrine",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"name": "客神社",
+"name:es": "Santuario Marebito",
+"name:ja": "客神社",
+"name:ja-Hira": "まれびとじんじゃ",
+"name:ja-Latn": "Marebito Jinja",
+"roof:shape": "crosspitched"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 419844235,
+"version": 3,
+"date": "2026-03-17",
+"lat": 34.296589,
+"lon": 132.320237,
+"tags": {
+"barrier": "wall",
+"level": "1"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 419846012,
+"version": 5,
+"date": "2025-09-04",
+"lat": 34.296036,
+"lon": 132.320168,
+"tags": {
+"bridge": "yes",
+"highway": "path",
+"layer": "1",
+"lit": "no",
+"name": "揚水橋"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 421832238,
+"version": 9,
+"date": "2026-03-17",
+"lat": 34.296593,
+"lon": 132.319892,
+"tags": {
+"building": "shrine",
+"layer": "2",
+"level": "1",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 421833583,
+"version": 2,
+"date": "2020-08-16",
+"lat": 34.29547,
+"lon": 132.32035,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 421833704,
+"version": 13,
+"date": "2026-08-13",
+"lat": 34.297004,
+"lon": 132.319868,
+"tags": {
+"highway": "unclassified",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:type": "sign",
+"motor_vehicle": "no",
+"motor_vehicle:conditional": "yes @ (17:30-10:00)",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 491809396,
+"version": 1,
+"date": "2017-05-06",
+"lat": 34.296268,
+"lon": 132.321376,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 491809397,
+"version": 1,
+"date": "2017-05-06",
+"lat": 34.296316,
+"lon": 132.321263,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 491809398,
+"version": 1,
+"date": "2017-05-06",
+"lat": 34.296232,
+"lon": 132.32113,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 491809399,
+"version": 1,
+"date": "2017-05-06",
+"lat": 34.296143,
+"lon": 132.321237,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 491809400,
+"version": 1,
+"date": "2017-05-06",
+"lat": 34.296087,
+"lon": 132.321423,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 491809401,
+"version": 2,
+"date": "2025-12-24",
+"lat": 34.296026,
+"lon": 132.321354,
+"tags": {
+"addr:block_number": "381",
+"addr:city": "廿日市市",
+"addr:housenumber": "2",
+"addr:neighbourhood": "宮島町",
+"addr:province": "広島県",
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 491809402,
+"version": 3,
+"date": "2022-07-25",
+"lat": 34.296381,
+"lon": 132.320995,
+"tags": {
+"building": "roof",
+"layer": "1"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764102,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.295492,
+"lon": 132.321337,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764103,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.295515,
+"lon": 132.321185,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764104,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.295595,
+"lon": 132.321336,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764105,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.295538,
+"lon": 132.321448,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764113,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.295848,
+"lon": 132.321426,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764114,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.295779,
+"lon": 132.321365,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764115,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.296461,
+"lon": 132.320927,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764116,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.296443,
+"lon": 132.320864,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764117,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.296564,
+"lon": 132.320986,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764118,
+"version": 2,
+"date": "2026-07-08",
+"lat": 34.296596,
+"lon": 132.320894,
+"tags": {
+"building": "retail"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764119,
+"version": 2,
+"date": "2023-12-25",
+"lat": 34.296522,
+"lon": 132.320878,
+"tags": {
+"building": "retail"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764120,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.296616,
+"lon": 132.321256,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764122,
+"version": 2,
+"date": "2024-08-08",
+"lat": 34.296498,
+"lon": 132.321479,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764123,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.296797,
+"lon": 132.321179,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764124,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296788,
+"lon": 132.321224,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764125,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.296689,
+"lon": 132.321132,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764126,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296672,
+"lon": 132.320989,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764127,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296775,
+"lon": 132.321018,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764128,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296847,
+"lon": 132.321032,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764129,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.296899,
+"lon": 132.321097,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764130,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297064,
+"lon": 132.321379,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764139,
+"version": 2,
+"date": "2019-10-16",
+"lat": 34.297291,
+"lon": 132.32106,
+"tags": {
+"building": "retail"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764140,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.29731,
+"lon": 132.321117,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764141,
+"version": 2,
+"date": "2026-05-14",
+"lat": 34.297322,
+"lon": 132.321191,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764142,
+"version": 2,
+"date": "2026-05-14",
+"lat": 34.297332,
+"lon": 132.321302,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764143,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297367,
+"lon": 132.321408,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764145,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297381,
+"lon": 132.321457,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764146,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.297421,
+"lon": 132.321493,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764302,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.29767,
+"lon": 132.321332,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764303,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.297819,
+"lon": 132.320967,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764304,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297726,
+"lon": 132.320998,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764305,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.29765,
+"lon": 132.320981,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764306,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297773,
+"lon": 132.320895,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764307,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297891,
+"lon": 132.321026,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764308,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297903,
+"lon": 132.321082,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764309,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297949,
+"lon": 132.321118,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764310,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297951,
+"lon": 132.321192,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764311,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297711,
+"lon": 132.32113,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764312,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297812,
+"lon": 132.321174,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764313,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297827,
+"lon": 132.321292,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764314,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297709,
+"lon": 132.32137,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764315,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297835,
+"lon": 132.32122,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764316,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297864,
+"lon": 132.321309,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764317,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297745,
+"lon": 132.321396,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764318,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297614,
+"lon": 132.321498,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764319,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297565,
+"lon": 132.321449,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764320,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297543,
+"lon": 132.321385,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764321,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297513,
+"lon": 132.321213,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764322,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297485,
+"lon": 132.321168,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764323,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297443,
+"lon": 132.321043,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764324,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297479,
+"lon": 132.32108,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764325,
+"version": 2,
+"date": "2019-10-16",
+"lat": 34.297445,
+"lon": 132.320941,
+"tags": {
+"building": "apartments"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764326,
+"version": 3,
+"date": "2026-01-16",
+"lat": 34.297672,
+"lon": 132.320816,
+"tags": {
+"building": "retail",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764327,
+"version": 4,
+"date": "2026-08-13",
+"lat": 34.297827,
+"lon": 132.320529,
+"tags": {
+"building": "retail",
+"building:levels": "3",
+"check_date": "2026-07-08",
+"shop": "gift"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764328,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298038,
+"lon": 132.320692,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764329,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297899,
+"lon": 132.320797,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764330,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298072,
+"lon": 132.320808,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764331,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298112,
+"lon": 132.320875,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764332,
+"version": 2,
+"date": "2026-01-16",
+"lat": 34.298177,
+"lon": 132.320797,
+"tags": {
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764333,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297981,
+"lon": 132.32093,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764334,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298052,
+"lon": 132.320968,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764335,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298112,
+"lon": 132.320998,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764336,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298165,
+"lon": 132.320945,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764337,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298307,
+"lon": 132.321017,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764338,
+"version": 2,
+"date": "2026-01-16",
+"lat": 34.298275,
+"lon": 132.321093,
+"tags": {
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764339,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298376,
+"lon": 132.320941,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764340,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298422,
+"lon": 132.321005,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764341,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298448,
+"lon": 132.321278,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764342,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298491,
+"lon": 132.321207,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764344,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298476,
+"lon": 132.321025,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764345,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298376,
+"lon": 132.321172,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764346,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298355,
+"lon": 132.32112,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764349,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298416,
+"lon": 132.321437,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764350,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298466,
+"lon": 132.321483,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764353,
+"version": 2,
+"date": "2026-01-16",
+"lat": 34.298384,
+"lon": 132.32137,
+"tags": {
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764355,
+"version": 2,
+"date": "2026-07-05",
+"lat": 34.29834,
+"lon": 132.321319,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764357,
+"version": 2,
+"date": "2026-07-05",
+"lat": 34.298298,
+"lon": 132.321279,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764358,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298224,
+"lon": 132.321155,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764423,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297862,
+"lon": 132.321459,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764424,
+"version": 2,
+"date": "2026-01-16",
+"lat": 34.297855,
+"lon": 132.321405,
+"tags": {
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764425,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.297786,
+"lon": 132.321468,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764426,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298048,
+"lon": 132.321399,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764427,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298068,
+"lon": 132.321297,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764428,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298142,
+"lon": 132.321344,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 519764429,
+"version": 1,
+"date": "2017-08-29",
+"lat": 34.298182,
+"lon": 132.321416,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 555759202,
+"version": 3,
+"date": "2026-08-08",
+"lat": 34.29683,
+"lon": 132.317551,
+"tags": {
+"man_made": "groyne"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 555759203,
+"version": 2,
+"date": "2026-03-17",
+"lat": 34.297445,
+"lon": 132.318684,
+"tags": {
+"man_made": "groyne"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 555763409,
+"version": 27,
+"date": "2026-08-13",
+"lat": 34.297295,
+"lon": 132.318133,
+"tags": {
+"alt_name:en": "The Floating Torii;Miyajima Torii;The Grand Torii Gate of Itsukushima Shrine",
+"alt_name:es": "Torii flotante",
+"alt_name:ja": "厳島神社大鳥居;宮島の大鳥居;安芸の鳥居;海中の鳥居",
+"building": "religious",
+"ceremonial_gate": "torii",
+"colour": "red",
+"contact:tripadvisor": "10822130",
+"height": "16.591",
+"historic": "yes",
+"image": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_Torii_Gate_(13890465459).jpg",
+"inscription": "伊勢岐厳島神社",
+"layer": "1",
+"material": "wood",
+"name": "大鳥居",
+"name:en": "The Great Torii",
+"name:es": "Gran Torii",
+"name:fr": "Grand Torii",
+"name:ja-Hira": "おおとりい",
+"name:ja-Latn": "Ōtorii",
+"name:ru": "Оотории",
+"official_name": "厳島神社大鳥居",
+"official_name:en": "Itsukushima Shrine Great Torii",
+"official_name:es": "Gran Torii del Santuario Itsukushima",
+"official_name:fr": "Grand torii du sanctuaire d'Itsukushima",
+"official_name:ja-Hira": "いつくしまじんじゃおおとりい",
+"official_name:ja-Latn": "Itsukushima-jinja ōtorii",
+"ref": "厳島神社大鳥居",
+"roof:shape": "gabled",
+"tourism": "attraction",
+"wheelchair": "limited",
+"wikidata": "Q97940130",
+"wikimedia_commons": "Category:Itsukushima-jinja torii",
+"wikipedia": "ja:厳島神社大鳥居"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837469340,
+"version": 4,
+"date": "2026-03-17",
+"lat": 34.295588,
+"lon": 132.319015,
+"tags": {
+"building": "kiosk",
+"level": "1"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837473356,
+"version": 4,
+"date": "2026-03-17",
+"lat": 34.295566,
+"lon": 132.319822,
+"tags": {
+"building": "shrine",
+"layer": "2",
+"level": "1",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837473357,
+"version": 5,
+"date": "2026-08-13",
+"lat": 34.29603,
+"lon": 132.320403,
+"tags": {
+"access": "customers",
+"amenity": "toilets",
+"building": "yes",
+"fee": "no",
+"layer": "2",
+"level": "1",
+"roof:shape": "gabled",
+"wheelchair": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481301,
+"version": 2,
+"date": "2023-06-13",
+"lat": 34.297075,
+"lon": 132.320737,
+"tags": {
+"highway": "steps",
+"incline": "up",
+"step_count": "67"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837481302,
+"version": 2,
+"date": "2024-04-19",
+"lat": 34.296919,
+"lon": 132.320903,
+"tags": {
+"highway": "path",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837481303,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297194,
+"lon": 132.321127,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837481304,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297257,
+"lon": 132.320876,
+"tags": {
+"highway": "steps"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837481305,
+"version": 3,
+"date": "2024-04-19",
+"lat": 34.297078,
+"lon": 132.321221,
+"tags": {
+"handrail": "yes",
+"highway": "steps",
+"incline": "up"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837481306,
+"version": 2,
+"date": "2026-05-14",
+"lat": 34.297023,
+"lon": 132.321183,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837481307,
+"version": 2,
+"date": "2026-07-08",
+"lat": 34.297505,
+"lon": 132.319754,
+"tags": {
+"building": "toilets"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481308,
+"version": 7,
+"date": "2026-11-06",
+"lat": 34.297273,
+"lon": 132.319833,
+"tags": {
+"access": "yes",
+"amenity": "toilets",
+"building": "yes",
+"changing_table": "no",
+"fee": "no",
+"wheelchair": "no"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481309,
+"version": 4,
+"date": "2026-07-08",
+"lat": 34.296947,
+"lon": 132.320753,
+"tags": {
+"building": "shrine"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481310,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295193,
+"lon": 132.320184,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481311,
+"version": 2,
+"date": "2020-08-16",
+"lat": 34.296451,
+"lon": 132.321029,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481312,
+"version": 2,
+"date": "2020-08-16",
+"lat": 34.296395,
+"lon": 132.321098,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481313,
+"version": 2,
+"date": "2020-08-16",
+"lat": 34.296423,
+"lon": 132.321063,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481314,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295586,
+"lon": 132.320692,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481315,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296108,
+"lon": 132.320962,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481316,
+"version": 4,
+"date": "2025-01-05",
+"lat": 34.295159,
+"lon": 132.320274,
+"tags": {
+"highway": "unclassified",
+"lane_markings": "no",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837481317,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296252,
+"lon": 132.320684,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481318,
+"version": 2,
+"date": "2023-01-05",
+"lat": 34.295583,
+"lon": 132.320364,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837481319,
+"version": 2,
+"date": "2023-01-05",
+"lat": 34.295833,
+"lon": 132.32028,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837487972,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.296655,
+"lon": 132.319779,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837487973,
+"version": 3,
+"date": "2026-08-13",
+"lat": 34.296751,
+"lon": 132.319615,
+"tags": {
+"highway": "footway",
+"surface": "paving_stones"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837487974,
+"version": 7,
+"date": "2026-07-08",
+"lat": 34.296712,
+"lon": 132.319653,
+"tags": {
+"handrail": "yes",
+"highway": "steps",
+"incline": "up",
+"ramp": "separate",
+"ramp:wheelchair": "separate",
+"step_count": "8",
+"surface": "paving_stones",
+"tactile_paving": "no"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837487976,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296627,
+"lon": 132.319731,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837487978,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.297661,
+"lon": 132.32051,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837487979,
+"version": 2,
+"date": "2023-03-19",
+"lat": 34.297992,
+"lon": 132.320526,
+"tags": {
+"leaf_type": "needleleaved",
+"natural": "tree_row"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837487980,
+"version": 2,
+"date": "2023-03-19",
+"lat": 34.298238,
+"lon": 132.320745,
+"tags": {
+"leaf_type": "needleleaved",
+"natural": "tree_row"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837487987,
+"version": 3,
+"date": "2025-04-18",
+"lat": 34.298067,
+"lon": 132.32051,
+"tags": {
+"highway": "footway",
+"lit": "yes",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837487989,
+"version": 2,
+"date": "2023-03-19",
+"lat": 34.298228,
+"lon": 132.32064,
+"tags": {
+"leaf_type": "needleleaved",
+"natural": "tree_row"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837487994,
+"version": 2,
+"date": "2025-01-05",
+"lat": 34.298205,
+"lon": 132.321017,
+"tags": {
+"highway": "unclassified",
+"lanes": "1"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837488426,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.29643,
+"lon": 132.320341,
+"tags": {
+"natural": "water",
+"water": "pond"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837492239,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.29533,
+"lon": 132.318493,
+"tags": {
+"building": "yes",
+"historic": "wayside_shrine",
+"religion": "buddhist"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837492240,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.29533,
+"lon": 132.318498,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492241,
+"version": 2,
+"date": "2020-08-16",
+"lat": 34.29533,
+"lon": 132.318498,
+"tags": {
+"natural": "water",
+"water": "pond"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837492242,
+"version": 2,
+"date": "2022-07-25",
+"lat": 34.295647,
+"lon": 132.318271,
+"tags": {
+"building": "roof",
+"layer": "1"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837492243,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295608,
+"lon": 132.318334,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837492244,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295448,
+"lon": 132.318398,
+"tags": {
+"building": "yes",
+"drinking_water": "no",
+"man_made": "water_tap",
+"note": "手水"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837492245,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295291,
+"lon": 132.318394,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492246,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295217,
+"lon": 132.318414,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837492247,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295245,
+"lon": 132.318408,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837492248,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295221,
+"lon": 132.318631,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492249,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295223,
+"lon": 132.318684,
+"tags": {
+"highway": "path",
+"tunnel": "building_passage"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492250,
+"version": 2,
+"date": "2023-01-05",
+"lat": 34.295126,
+"lon": 132.318844,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492251,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.29515,
+"lon": 132.318931,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492252,
+"version": 3,
+"date": "2024-08-07",
+"lat": 34.295283,
+"lon": 132.319296,
+"tags": {
+"landuse": "forest",
+"leaf_type": "mixed"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837492253,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.29549,
+"lon": 132.319894,
+"tags": {
+"barrier": "kerb"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492254,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296168,
+"lon": 132.319566,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492255,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296192,
+"lon": 132.319593,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492256,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295845,
+"lon": 132.320011,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492257,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296078,
+"lon": 132.320237,
+"tags": {
+"barrier": "kerb"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837492688,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.29545,
+"lon": 132.318037,
+"tags": {
+"landuse": "forest"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837495210,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.295052,
+"lon": 132.317208,
+"tags": {
+"building": "yes",
+"historic": "wayside_shrine",
+"name": "地蔵大菩薩",
+"religion": "buddhist"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837504694,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295449,
+"lon": 132.320252,
+"tags": {
+"highway": "steps"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504695,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295811,
+"lon": 132.320416,
+"tags": {
+"highway": "steps"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504696,
+"version": 2,
+"date": "2023-01-05",
+"lat": 34.295823,
+"lon": 132.320356,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504697,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.295866,
+"lon": 132.320426,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504698,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.295661,
+"lon": 132.320283,
+"tags": {
+"landuse": "forest"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837504699,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295762,
+"lon": 132.320368,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504700,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295773,
+"lon": 132.320412,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504701,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295809,
+"lon": 132.320306,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504702,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295858,
+"lon": 132.320243,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504703,
+"version": 2,
+"date": "2023-01-05",
+"lat": 34.295434,
+"lon": 132.320224,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504704,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295457,
+"lon": 132.320232,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504705,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295433,
+"lon": 132.320232,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504706,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295519,
+"lon": 132.320296,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504707,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295643,
+"lon": 132.320423,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504708,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.295567,
+"lon": 132.320346,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837504709,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295604,
+"lon": 132.320388,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519527,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.297199,
+"lon": 132.321241,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519528,
+"version": 8,
+"date": "2026-11-06",
+"lat": 34.297289,
+"lon": 132.319876,
+"tags": {
+"handrail": "yes",
+"highway": "steps",
+"incline": "up",
+"lit": "yes",
+"ramp": "no",
+"step_count": "7",
+"surface": "concrete:plates",
+"tactile_paving": "no"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519529,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.296953,
+"lon": 132.320382,
+"tags": {
+"barrier": "fence",
+"fence_type": "chain_link"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837519530,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296948,
+"lon": 132.320709,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519531,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296913,
+"lon": 132.320773,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519532,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296799,
+"lon": 132.320696,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519533,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296896,
+"lon": 132.320628,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519534,
+"version": 3,
+"date": "2022-12-15",
+"lat": 34.296301,
+"lon": 132.32091,
+"tags": {
+"handrail": "no",
+"highway": "steps",
+"ramp": "no"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519535,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296305,
+"lon": 132.320971,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519536,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.296337,
+"lon": 132.320955,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519537,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.29635,
+"lon": 132.32092,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519538,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295397,
+"lon": 132.320689,
+"tags": {
+"barrier": "fence",
+"fence_type": "chain_link"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519539,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295328,
+"lon": 132.320462,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519540,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295299,
+"lon": 132.320704,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837519541,
+"version": 2,
+"date": "2022-07-25",
+"lat": 34.295374,
+"lon": 132.320095,
+"tags": {
+"building": "roof",
+"layer": "1"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 837541110,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.29557,
+"lon": 132.318669,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 837541111,
+"version": 1,
+"date": "2020-08-16",
+"lat": 34.295612,
+"lon": 132.318708,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 838819951,
+"version": 1,
+"date": "2020-08-19",
+"lat": 34.29704,
+"lon": 132.320736,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1037701289,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.297812,
+"lon": 132.320665,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1127499724,
+"version": 1,
+"date": "2023-01-05",
+"lat": 34.295163,
+"lon": 132.319353,
+"tags": {
+"layer": "-1",
+"name": "白糸川",
+"name:en": "Shiraito River",
+"name:ja": "白糸川",
+"note": "National-Land Numerical Information (River) 2006, MLIT Japan",
+"source": "KSJ2",
+"source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-W05.html",
+"tunnel": "culvert",
+"waterway": "stream"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127499725,
+"version": 5,
+"date": "2024-08-07",
+"lat": 34.295607,
+"lon": 132.32113,
+"tags": {
+"highway": "unclassified",
+"lane_markings": "no",
+"surface": "asphalt",
+"width": "6"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127499726,
+"version": 3,
+"date": "2023-10-03",
+"lat": 34.29544,
+"lon": 132.320994,
+"tags": {
+"bridge": "yes",
+"highway": "unclassified",
+"lane_markings": "no",
+"layer": "1",
+"maxweight:signed": "no",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127499727,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.295258,
+"lon": 132.319271,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127499729,
+"version": 2,
+"date": "2025-01-05",
+"lat": 34.295027,
+"lon": 132.318719,
+"tags": {
+"highway": "residential",
+"source": "Bing"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127499732,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.29543,
+"lon": 132.320216,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504185,
+"version": 2,
+"date": "2023-03-19",
+"lat": 34.296804,
+"lon": 132.319757,
+"tags": {
+"highway": "path",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504186,
+"version": 1,
+"date": "2023-01-05",
+"lat": 34.297293,
+"lon": 132.320666,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504187,
+"version": 1,
+"date": "2023-01-05",
+"lat": 34.297177,
+"lon": 132.320785,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504188,
+"version": 1,
+"date": "2023-01-05",
+"lat": 34.297311,
+"lon": 132.320783,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504189,
+"version": 1,
+"date": "2023-01-05",
+"lat": 34.297089,
+"lon": 132.321157,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504190,
+"version": 2,
+"date": "2023-03-19",
+"lat": 34.297288,
+"lon": 132.319914,
+"tags": {
+"highway": "path",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504191,
+"version": 3,
+"date": "2026-11-06",
+"lat": 34.297287,
+"lon": 132.319858,
+"tags": {
+"highway": "footway",
+"lit": "yes",
+"surface": "concrete"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504192,
+"version": 1,
+"date": "2023-01-05",
+"lat": 34.295841,
+"lon": 132.320503,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504193,
+"version": 3,
+"date": "2026-03-17",
+"lat": 34.295929,
+"lon": 132.320256,
+"tags": {
+"highway": "path",
+"layer": "0",
+"lit": "no"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504194,
+"version": 1,
+"date": "2023-01-05",
+"lat": 34.295848,
+"lon": 132.320303,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504195,
+"version": 1,
+"date": "2023-01-05",
+"lat": 34.295571,
+"lon": 132.320392,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504196,
+"version": 1,
+"date": "2023-01-05",
+"lat": 34.29584,
+"lon": 132.320571,
+"tags": {
+"barrier": "hedge"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504197,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296027,
+"lon": 132.320525,
+"tags": {
+"barrier": "hedge"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504198,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.296657,
+"lon": 132.320545,
+"tags": {
+"barrier": "hedge"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127504199,
+"version": 1,
+"date": "2023-01-05",
+"lat": 34.295482,
+"lon": 132.320637,
+"tags": {
+"barrier": "hedge"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127505472,
+"version": 6,
+"date": "2026-07-08",
+"lat": 34.295143,
+"lon": 132.318752,
+"tags": {
+"cycleway:both": "no",
+"highway": "residential",
+"lane_markings": "no",
+"sidewalk": "no",
+"source": "Bing",
+"surface": "sett"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127505473,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.295267,
+"lon": 132.319935,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127505474,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.295308,
+"lon": 132.319883,
+"tags": {
+"barrier": "retaining_wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127505475,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.295497,
+"lon": 132.318709,
+"tags": {
+"highway": "path",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1127505476,
+"version": 2,
+"date": "2023-10-03",
+"lat": 34.295653,
+"lon": 132.3184,
+"tags": {
+"highway": "path",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1181772359,
+"version": 2,
+"date": "2024-08-07",
+"lat": 34.29673,
+"lon": 132.320939,
+"tags": {
+"landuse": "retail"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1181785208,
+"version": 2,
+"date": "2025-01-05",
+"lat": 34.296142,
+"lon": 132.321053,
+"tags": {
+"highway": "unclassified",
+"maxspeed": "30",
+"maxspeed:type": "sign"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1181785209,
+"version": 3,
+"date": "2025-01-05",
+"lat": 34.295329,
+"lon": 132.320037,
+"tags": {
+"highway": "unclassified",
+"motor_vehicle:conditional": "no @ (10:00-17:30)",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1181785210,
+"version": 6,
+"date": "2026-07-08",
+"lat": 34.295126,
+"lon": 132.319549,
+"tags": {
+"cycleway:both": "no",
+"highway": "residential",
+"lane_markings": "no",
+"motor_vehicle:conditional": "no @ (10:00-17:30)",
+"sidewalk": "no",
+"source": "Bing",
+"surface": "concrete"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1181785212,
+"version": 1,
+"date": "2023-06-13",
+"lat": 34.295827,
+"lon": 132.32132,
+"tags": {
+"highway": "unclassified",
+"lane_markings": "no",
+"surface": "asphalt",
+"width": "6"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306168416,
+"version": 3,
+"date": "2025-09-04",
+"lat": 34.29544,
+"lon": 132.319449,
+"tags": {
+"highway": "footway",
+"lit": "no",
+"tunnel": "building_passage"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306168417,
+"version": 4,
+"date": "2026-03-17",
+"lat": 34.296061,
+"lon": 132.320138,
+"tags": {
+"highway": "footway",
+"layer": "1",
+"level": "1",
+"lit": "no",
+"tunnel": "building_passage"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306168418,
+"version": 1,
+"date": "2024-08-07",
+"lat": 34.297848,
+"lon": 132.320612,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306168419,
+"version": 2,
+"date": "2026-01-16",
+"lat": 34.297909,
+"lon": 132.320585,
+"tags": {
+"building": "yes",
+"building:levels": "3"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306168420,
+"version": 1,
+"date": "2024-08-07",
+"lat": 34.297344,
+"lon": 132.320937,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306168421,
+"version": 4,
+"date": "2026-03-17",
+"lat": 34.29618,
+"lon": 132.319833,
+"tags": {
+"highway": "footway",
+"layer": "1",
+"level": "1",
+"lit": "no",
+"tunnel": "building_passage"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306168422,
+"version": 3,
+"date": "2026-03-17",
+"lat": 34.295943,
+"lon": 132.319564,
+"tags": {
+"highway": "footway",
+"layer": "1",
+"level": "1",
+"tunnel": "building_passage"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306168423,
+"version": 4,
+"date": "2026-03-17",
+"lat": 34.296156,
+"lon": 132.319585,
+"tags": {
+"highway": "footway",
+"layer": "1",
+"level": "1",
+"lit": "no"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306168424,
+"version": 3,
+"date": "2026-08-13",
+"lat": 34.296638,
+"lon": 132.319835,
+"tags": {
+"highway": "footway",
+"layer": "0",
+"level": "0",
+"surface": "paving_stones"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306168425,
+"version": 4,
+"date": "2026-03-17",
+"lat": 34.296107,
+"lon": 132.319862,
+"tags": {
+"highway": "footway",
+"layer": "1",
+"level": "1",
+"lit": "no",
+"tunnel": "building_passage"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306168427,
+"version": 1,
+"date": "2024-08-07",
+"lat": 34.296656,
+"lon": 132.321027,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306168428,
+"version": 1,
+"date": "2024-08-07",
+"lat": 34.296638,
+"lon": 132.321059,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306168429,
+"version": 9,
+"date": "2026-11-26",
+"lat": 34.296424,
+"lon": 132.319552,
+"tags": {
+"boundary": "protected_area",
+"heritage": "1",
+"heritage:operator": "whc",
+"heritage:website": "https://whc.unesco.org/en/list/776",
+"landuse": "religious",
+"name": "厳島神社",
+"name:en": "Itsukushima Shrine",
+"name:es": "Santuario Itsukushima",
+"name:fr": "Sanctuaire d’Itsukushima",
+"name:it": "Santuario di Itsukushima",
+"name:ja-Hira": "いつくしまじんじゃ",
+"name:ja-Latn": "Itsukushima-jinja",
+"protect_class": "22",
+"ref:whc": "776",
+"religion": "shinto",
+"start_date": "593",
+"whc:criteria": "(i)(ii)(iv)(vi)",
+"whc:inscription_date": "1996",
+"wikidata": "Q191763",
+"wikimedia_commons": "Category:Itsukushima Shinto Shrine",
+"wikipedia": "ja:厳島神社"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306168430,
+"version": 2,
+"date": "2026-03-17",
+"lat": 34.29592,
+"lon": 132.319933,
+"tags": {
+"building": "roof",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"roof:orientation": "across",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306168431,
+"version": 6,
+"date": "2026-10-23",
+"lat": 34.29588,
+"lon": 132.319982,
+"tags": {
+"building": "shrine",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"name": "厳島神社本殿",
+"name:de": "Hauptheiligtum des Itsukushima-Schrein",
+"name:en": "Main Shrine of Itsukushima Shrine",
+"name:es": "Salón Principal del Santuario Itsukushima",
+"name:ja": "厳島神社本殿",
+"name:ja-Hira": "いつくしまじんじゃほんでん",
+"name:ja-Latn": "Itsukushima Jinja Honden",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306168432,
+"version": 2,
+"date": "2026-03-17",
+"lat": 34.296535,
+"lon": 132.320152,
+"tags": {
+"building": "roof",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"roof:orientation": "across",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306168433,
+"version": 7,
+"date": "2026-10-23",
+"lat": 34.296568,
+"lon": 132.320199,
+"tags": {
+"alt_name:ja-Hira": "きゃくじんじゃほんでん",
+"alt_name:ja-Latn": "Kyaku Jinja Honden",
+"building": "shrine",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"name": "客神社本殿",
+"name:de": "Haupthalle des Marebito-Schrein",
+"name:es": "Salón Principal del Santuario Marebito",
+"name:ja": "客神社本殿",
+"name:ja-Hira": "まれびとじんじゃほんでん",
+"name:ja-Latn": "Marebito Jinja Honden",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306168434,
+"version": 1,
+"date": "2024-08-07",
+"lat": 34.295428,
+"lon": 132.320199,
+"tags": {
+"highway": "footway",
+"layer": "1"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306168435,
+"version": 2,
+"date": "2026-03-17",
+"lat": 34.295705,
+"lon": 132.319294,
+"tags": {
+"building": "roof",
+"layer": "2",
+"level": "1",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306168436,
+"version": 4,
+"date": "2026-08-13",
+"lat": 34.295711,
+"lon": 132.319387,
+"tags": {
+"amenity": "stage",
+"building": "shrine",
+"layer": "2",
+"level": "1",
+"name": "能舞台",
+"name:es": "Escenario de Teatro Noh",
+"name:ja": "能舞台",
+"name:ja-Hira": "のうぶたい",
+"name:ja-Latn": "Nōbutai",
+"roof:shape": "gabled",
+"wikidata": "Q134598528"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306171242,
+"version": 3,
+"date": "2026-03-17",
+"lat": 34.296129,
+"lon": 132.320335,
+"tags": {
+"highway": "footway",
+"layer": "1",
+"level": "1",
+"lit": "no",
+"tunnel": "building_passage"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306171243,
+"version": 4,
+"date": "2026-03-17",
+"lat": 34.295523,
+"lon": 132.319331,
+"tags": {
+"highway": "footway",
+"layer": "1",
+"level": "1",
+"lit": "no",
+"tunnel": "building_passage"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306171244,
+"version": 3,
+"date": "2026-03-17",
+"lat": 34.295733,
+"lon": 132.319783,
+"tags": {
+"highway": "footway",
+"layer": "1",
+"level": "1",
+"lit": "no",
+"tunnel": "building_passage"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306171245,
+"version": 4,
+"date": "2026-03-17",
+"lat": 34.296082,
+"lon": 132.319697,
+"tags": {
+"building": "shrine",
+"building:levels": "1",
+"layer": "2",
+"level": "1",
+"roof:shape": "gabled"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306171247,
+"version": 2,
+"date": "2026-03-17",
+"lat": 34.296585,
+"lon": 132.319893,
+"tags": {
+"highway": "footway",
+"layer": "1",
+"level": "1",
+"tunnel": "building_passage"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1306171249,
+"version": 9,
+"date": "2026-08-13",
+"lat": 34.29618,
+"lon": 132.319574,
+"tags": {
+"amenity": "stage",
+"building:part": "stage",
+"covered": "no",
+"height": "1",
+"heritage:operator": "bunka",
+"historic": "yes",
+"layer": "2",
+"level": "1",
+"material": "wood",
+"name": "高舞台",
+"name:en": "Takabutai",
+"name:es": "Takabutai",
+"name:fr": "Takabutai",
+"name:ja": "高舞台",
+"name:ko": "다카부타이",
+"name:zh": "高舞台",
+"open_air": "yes",
+"outdoor": "yes",
+"roof:shape": "flat",
+"theatre:type": "open_air",
+"wikimedia_commons": "Category:Takabutai, Itsukushima Shinto Shrine"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1306280988,
+"version": 1,
+"date": "2024-08-08",
+"lat": 34.296471,
+"lon": 132.321288,
+"tags": {
+"landuse": "forest"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1317771296,
+"version": 1,
+"date": "2024-09-24",
+"lat": 34.295949,
+"lon": 132.317625,
+"tags": {
+"landuse": "forest"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1317771297,
+"version": 1,
+"date": "2024-09-24",
+"lat": 34.29594,
+"lon": 132.318445,
+"tags": {
+"natural": "tree_row"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1317771298,
+"version": 1,
+"date": "2024-09-24",
+"lat": 34.295972,
+"lon": 132.318586,
+"tags": {
+"natural": "tree_row"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1317771299,
+"version": 1,
+"date": "2024-09-24",
+"lat": 34.296293,
+"lon": 132.317927,
+"tags": {
+"natural": "tree_row"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1317771300,
+"version": 1,
+"date": "2024-09-24",
+"lat": 34.296449,
+"lon": 132.317582,
+"tags": {
+"natural": "tree_row"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1317771301,
+"version": 1,
+"date": "2024-09-24",
+"lat": 34.296336,
+"lon": 132.317554,
+"tags": {
+"natural": "tree_row"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1344889864,
+"version": 2,
+"date": "2026-03-17",
+"lat": 34.296083,
+"lon": 132.320404,
+"tags": {
+"building": "roof",
+"building:levels": "1",
+"layer": "2",
+"level": "1"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1344889865,
+"version": 1,
+"date": "2024-12-22",
+"lat": 34.296983,
+"lon": 132.320515,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1348635864,
+"version": 1,
+"date": "2025-01-05",
+"lat": 34.297334,
+"lon": 132.320958,
+"tags": {
+"highway": "unclassified"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1348635865,
+"version": 1,
+"date": "2025-01-05",
+"lat": 34.29731,
+"lon": 132.320976,
+"tags": {
+"highway": "unclassified",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1348635871,
+"version": 1,
+"date": "2025-01-05",
+"lat": 34.298352,
+"lon": 132.320837,
+"tags": {
+"highway": "unclassified",
+"lanes": "1",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1348635873,
+"version": 1,
+"date": "2025-01-05",
+"lat": 34.298093,
+"lon": 132.320625,
+"tags": {
+"highway": "unclassified",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1348635874,
+"version": 4,
+"date": "2026-08-13",
+"lat": 34.297693,
+"lon": 132.320364,
+"tags": {
+"highway": "secondary",
+"lanes": "1",
+"motor_vehicle": "no",
+"motor_vehicle:conditional": "yes @ (17:30-10:00)",
+"name": "厳島港厳島神社線",
+"name:en": "Itsukushima Port Itsukushima Shrine Line",
+"name:es": "Línea Puerto de Itsukushima - Santuario Itsukushima",
+"name:ja": "厳島港厳島神社線",
+"name:ja-Hira": "いつくしまこういつくしまじんじゃせん",
+"name:ja_rm": "Itsukushimakō Itsukushimajinja-sen",
+"ref": "170",
+"source": "Bing",
+"surface": "fine_gravel"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1348635875,
+"version": 2,
+"date": "2026-07-08",
+"lat": 34.295308,
+"lon": 132.320356,
+"tags": {
+"cycleway:both": "no",
+"highway": "unclassified",
+"lane_markings": "no",
+"motor_vehicle:conditional": "no @ (10:00-17:30)",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1348635876,
+"version": 1,
+"date": "2025-01-05",
+"lat": 34.295266,
+"lon": 132.319659,
+"tags": {
+"highway": "path",
+"surface": "compacted"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461685563,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295961,
+"lon": 132.317289,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461685850,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295743,
+"lon": 132.317097,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461687061,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296251,
+"lon": 132.316865,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461687062,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296246,
+"lon": 132.316842,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461688792,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296192,
+"lon": 132.317083,
+"tags": {
+"barrier": "fence",
+"fence_type": "chain_link",
+"material": "metal"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1461688793,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296206,
+"lon": 132.317196,
+"tags": {
+"barrier": "fence",
+"fence_type": "chain_link",
+"material": "metal"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1461688794,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296212,
+"lon": 132.317278,
+"tags": {
+"barrier": "fence",
+"fence_type": "chain_link",
+"material": "metal"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1461688795,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296213,
+"lon": 132.31732,
+"tags": {
+"barrier": "fence",
+"fence_type": "chain_link",
+"material": "metal"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1461693021,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296187,
+"lon": 132.31754,
+"tags": {
+"barrier": "fence",
+"fence_type": "chain_link",
+"material": "metal"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1461693951,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296141,
+"lon": 132.317718,
+"tags": {
+"barrier": "fence",
+"fence_type": "chain_link",
+"material": "metal"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1461694314,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296109,
+"lon": 132.317824,
+"tags": {
+"barrier": "fence",
+"fence_type": "chain_link",
+"material": "metal"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1461695659,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296132,
+"lon": 132.317882,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461695660,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.296118,
+"lon": 132.317922,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461699099,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295425,
+"lon": 132.318757,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461699328,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.29553,
+"lon": 132.318756,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461775286,
+"version": 2,
+"date": "2025-12-26",
+"lat": 34.295245,
+"lon": 132.318925,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461775287,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295254,
+"lon": 132.318916,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461776743,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295267,
+"lon": 132.31899,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461776744,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295282,
+"lon": 132.318989,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461777718,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295227,
+"lon": 132.318864,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461777719,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295252,
+"lon": 132.318822,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1461778461,
+"version": 1,
+"date": "2025-12-26",
+"lat": 34.295193,
+"lon": 132.318567,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1464477280,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296753,
+"lon": 132.319464,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464477428,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296839,
+"lon": 132.319471,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464477835,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296757,
+"lon": 132.319651,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464478139,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.296686,
+"lon": 132.319802,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464478417,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296755,
+"lon": 132.319916,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464479928,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296747,
+"lon": 132.319973,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464479929,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296709,
+"lon": 132.320501,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464481056,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.296847,
+"lon": 132.32001,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464482322,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296898,
+"lon": 132.320506,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464482919,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296202,
+"lon": 132.321034,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464482920,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296173,
+"lon": 132.321077,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464485145,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.296064,
+"lon": 132.321191,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464485376,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295584,
+"lon": 132.320913,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464485741,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.29557,
+"lon": 132.320778,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464486147,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295629,
+"lon": 132.321006,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464486398,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295539,
+"lon": 132.320702,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464488149,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.29554,
+"lon": 132.320575,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1464488820,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295573,
+"lon": 132.320382,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464489147,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295354,
+"lon": 132.320352,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464489148,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295374,
+"lon": 132.32041,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464492768,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295434,
+"lon": 132.320284,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464493352,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295384,
+"lon": 132.320146,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464496036,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295304,
+"lon": 132.319817,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464498594,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295183,
+"lon": 132.319677,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464498595,
+"version": 1,
+"date": "2026-01-06",
+"lat": 34.295186,
+"lon": 132.319621,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464956056,
+"version": 1,
+"date": "2026-01-07",
+"lat": 34.295262,
+"lon": 132.319595,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464956057,
+"version": 1,
+"date": "2026-01-07",
+"lat": 34.295234,
+"lon": 132.319594,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464956180,
+"version": 1,
+"date": "2026-01-07",
+"lat": 34.295251,
+"lon": 132.319586,
+"tags": {
+"barrier": "fence",
+"fence_type": "metal",
+"material": "metal"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1464956464,
+"version": 1,
+"date": "2026-01-07",
+"lat": 34.295306,
+"lon": 132.319364,
+"tags": {
+"barrier": "fence",
+"fence_type": "stone",
+"material": "stone"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1489626659,
+"version": 1,
+"date": "2026-03-17",
+"lat": 34.296161,
+"lon": 132.319605,
+"tags": {
+"highway": "steps",
+"incline": "up",
+"step_count": "2"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1489626660,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.296199,
+"lon": 132.319555,
+"tags": {
+"highway": "steps",
+"incline": "down",
+"step_count": "2"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1489626661,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.296245,
+"lon": 132.319498,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1489626662,
+"version": 1,
+"date": "2026-03-17",
+"lat": 34.296181,
+"lon": 132.319586,
+"tags": {
+"highway": "footway"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1489626663,
+"version": 1,
+"date": "2026-03-17",
+"lat": 34.296157,
+"lon": 132.319609,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1513248277,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.298077,
+"lon": 132.321185,
+"tags": {
+"highway": "secondary",
+"lanes": "1",
+"motor_vehicle": "no",
+"motor_vehicle:conditional": "yes @ (17:30-10:00)",
+"name": "厳島港厳島神社線",
+"name:en": "Itsukushima Port Itsukushima Shrine Line",
+"name:es": "Línea Puerto de Itsukushima - Santuario Itsukushima",
+"name:ja": "厳島港厳島神社線",
+"name:ja-Hira": "いつくしまこういつくしまじんじゃせん",
+"name:ja_rm": "Itsukushimakō Itsukushimajinja-sen",
+"ref": "170",
+"source": "Bing",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1513248279,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.298024,
+"lon": 132.321111,
+"tags": {
+"highway": "secondary",
+"lanes": "1",
+"motor_vehicle": "no",
+"motor_vehicle:conditional": "yes @ (17:30-10:00)",
+"name": "厳島港厳島神社線",
+"name:en": "Itsukushima Port Itsukushima Shrine Line",
+"name:es": "Línea Puerto de Itsukushima - Santuario Itsukushima",
+"name:ja": "厳島港厳島神社線",
+"name:ja-Hira": "いつくしまこういつくしまじんじゃせん",
+"name:ja_rm": "Itsukushimakō Itsukushimajinja-sen",
+"ref": "170",
+"source": "Bing",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1513248280,
+"version": 2,
+"date": "2026-08-13",
+"lat": 34.297704,
+"lon": 132.320539,
+"tags": {
+"highway": "secondary",
+"lanes": "1",
+"motor_vehicle": "no",
+"motor_vehicle:conditional": "yes @ (17:30-10:00)",
+"name": "厳島港厳島神社線",
+"name:en": "Itsukushima Port Itsukushima Shrine Line",
+"name:es": "Línea Puerto de Itsukushima - Santuario Itsukushima",
+"name:ja": "厳島港厳島神社線",
+"name:ja-Hira": "いつくしまこういつくしまじんじゃせん",
+"name:ja_rm": "Itsukushimakō Itsukushimajinja-sen",
+"ref": "170",
+"source": "Bing",
+"surface": "asphalt"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1513248281,
+"version": 1,
+"date": "2026-05-14",
+"lat": 34.297723,
+"lon": 132.320653,
+"tags": {
+"covered": "yes",
+"highway": "unclassified",
+"motor_vehicle:conditional": "no @ (10:00-17:30)",
+"sidewalk": "no"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1513456092,
+"version": 1,
+"date": "2026-05-14",
+"lat": 34.295967,
+"lon": 132.318089,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1513456093,
+"version": 1,
+"date": "2026-05-14",
+"lat": 34.29591,
+"lon": 132.31815,
+"tags": {
+"building": "yes"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1548208244,
+"version": 5,
+"date": "2026-09-12",
+"lat": 34.296729,
+"lon": 132.318866,
+"tags": {
+"access": "no",
+"foot:conditional": "yes @ low_tide",
+"ford": "stepping_stones",
+"highway": "path",
+"tidal": "yes"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344760,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.297279,
+"lon": 132.320996,
+"tags": {
+"barrier": "wall"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344761,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.295493,
+"lon": 132.31989,
+"tags": {
+"natural": "water",
+"water": "pond"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1549344762,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296669,
+"lon": 132.319822,
+"tags": {
+"barrier": "fence",
+"fence_type": "wood",
+"material": "wood"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344763,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296741,
+"lon": 132.319926,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344764,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296749,
+"lon": 132.319816,
+"tags": {
+"highway": "steps"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344765,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296765,
+"lon": 132.319755,
+"tags": {
+"highway": "steps"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344766,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296725,
+"lon": 132.319742,
+"tags": {
+"highway": "footway"
+},
+"closed": true
+},
+{
+"type": "way",
+"id": 1549344767,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296725,
+"lon": 132.319825,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344768,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296769,
+"lon": 132.319825,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344770,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.29564,
+"lon": 132.318953,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344771,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.295683,
+"lon": 132.319008,
+"tags": {
+"highway": "steps"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344772,
+"version": 2,
+"date": "2026-09-08",
+"lat": 34.295881,
+"lon": 132.318931,
+"tags": {
+"access": "conditional",
+"access:conditional": "yes @ low_tide",
+"highway": "path",
+"informal": "yes"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344773,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.29582,
+"lon": 132.318846,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344774,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296221,
+"lon": 132.318041,
+"tags": {
+"highway": "steps"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344775,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296185,
+"lon": 132.31801,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344777,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.29594,
+"lon": 132.318669,
+"tags": {
+"highway": "path"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549344778,
+"version": 5,
+"date": "2026-09-12",
+"lat": 34.296487,
+"lon": 132.318479,
+"tags": {
+"access": "no",
+"foot:conditional": "yes @ low_tide",
+"highway": "path",
+"informal": "yes",
+"tidal": "yes"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549426048,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.296877,
+"lon": 132.320395,
+"tags": {
+"highway": "steps"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1549426049,
+"version": 1,
+"date": "2026-08-13",
+"lat": 34.29686,
+"lon": 132.320395,
+"tags": {
+"highway": "footway"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1558332882,
+"version": 1,
+"date": "2026-09-12",
+"lat": 34.29691,
+"lon": 132.318984,
+"tags": {
+"access": "no",
+"foot:conditional": "yes @ low_tide",
+"highway": "path",
+"informal": "yes",
+"tidal": "yes"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1558332883,
+"version": 1,
+"date": "2026-09-12",
+"lat": 34.296686,
+"lon": 132.319129,
+"tags": {
+"waterway": "stream"
+},
+"closed": false
+},
+{
+"type": "way",
+"id": 1563153220,
+"version": 1,
+"date": "2026-09-28",
+"lat": 34.296378,
+"lon": 132.319489,
+"tags": {
+"area": "yes",
+"foot": "yes",
+"layer": "0",
+"level": "0",
+"name": "三笠浜 厳島神社入り江",
+"name:en": "Mikasahama Beach Shrine Inlet",
+"name:es": "Playa de Mikasahama - Ensenada del Santuario Itsukushima",
+"name:fr": "Plage de Mikasahama - Anse du sanctuaire d'Itsukushima",
+"name:ja": "三笠浜 厳島神社入り江",
+"name:ko": "미카사하마 해변 이츠쿠시마 신사 내해",
+"name:zh": "三笠滨 严岛神社海湾",
+"natural": "sand",
+"tidal": "yes",
+"wheelchair": "limited"
+},
+"closed": false
+}
+]
+}

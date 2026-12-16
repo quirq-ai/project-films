@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 668" fill="none" stroke="currentColor" data-plate="key" aria-label="The table: a label, and how to draw it">
+<g class="L-con" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M11,11L559,11L559,657L11,657Z"/>
+<g class="bar"><path d="M11,5.5L30.5,5.5M5.5,11L5.5,30.5M50,5.5L69.5,5.5M5.5,50L5.5,69.5M89,5.5L108.5,5.5M5.5,89L5.5,108.5M128,5.5L147.5,5.5M5.5,128L5.5,147.5M167,5.5L186.5,5.5M5.5,167L5.5,186.5M206,5.5L225.5,5.5"/><path d="M5.5,206L5.5,225.5M245,5.5L264.5,5.5M5.5,245L5.5,264.5M284,5.5L303.5,5.5M5.5,284L5.5,303.5M323,5.5L342.5,5.5M5.5,323L5.5,342.5M362,5.5L381.5,5.5M5.5,362L5.5,381.5M401,5.5L420.5,5.5M5.5,401L5.5,420.5"/><path d="M440,5.5L459.5,5.5M5.5,440L5.5,459.5M479,5.5L498.5,5.5M5.5,479L5.5,498.5M518,5.5L537.5,5.5M5.5,518L5.5,537.5M557,5.5L559,5.5M5.5,557L5.5,576.5M564.5,11L564.5,30.5M5.5,596L5.5,615.5M564.5,50L564.5,69.5"/><path d="M5.5,635L5.5,654.5M564.5,89L564.5,108.5M11,662.5L30.5,662.5M564.5,128L564.5,147.5M50,662.5L69.5,662.5M564.5,167L564.5,186.5M89,662.5L108.5,662.5M564.5,206L564.5,225.5M128,662.5L147.5,662.5M564.5,245L564.5,264.5M167,662.5L186.5,662.5"/><path d="M564.5,284L564.5,303.5M206,662.5L225.5,662.5M564.5,323L564.5,342.5M245,662.5L264.5,662.5M564.5,362L564.5,381.5M284,662.5L303.5,662.5M564.5,401L564.5,420.5M323,662.5L342.5,662.5M564.5,440L564.5,459.5M362,662.5L381.5,662.5M564.5,479L564.5,498.5"/><path d="M401,662.5L420.5,662.5M564.5,518L564.5,537.5M440,662.5L459.5,662.5M564.5,557L564.5,576.5M479,662.5L498.5,662.5M564.5,596L564.5,615.5M518,662.5L537.5,662.5M564.5,635L564.5,654.5M557,662.5L559,662.5"/></g>
+<path class="rl" d="M11,179H559"/>
+<path class="rl" d="M11,263H559"/>
+<path class="rl" d="M11,347H559"/>
+<path class="rl" d="M11,431H559"/>
+<path class="rl" d="M11,515H559"/>
+</g>
+<g class="L-main" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1,1L569,1L569,667L1,667Z"/>
+<path class="hl" d="M11,95H559"/>
+<path class="vl" d="M322,11V599"/>
+<path class="hl" d="M11,599H559"/>
+</g>
+<g class="L-det" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<g class="h-l"><text x="36" y="63" class="display" font-size="40" fill="currentColor" >A label</text></g>
+<g class="h-d"><text x="440.5" y="63" class="display" font-size="40" fill="currentColor" text-anchor="middle">How to draw it</text></g>
+</g>
+<g class="K K-l-tree" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text x="36" y="136" class="display" font-size="38" fill="currentColor" >tree</text>
+<text x="37" y="162" class="mono dim" font-size="17" fill="currentColor" letter-spacing="0.4">natural=tree</text>
+</g>
+<g class="K K-d-tree" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<g class="sg sg-tree" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="440.5" cy="137" r="24"/><path d="M440.5,148.52l11.52,-8.64"/></g>
+</g>
+<g class="K K-l-bench" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text x="36" y="220" class="display" font-size="38" fill="currentColor" >bench</text>
+<text x="37" y="246" class="mono dim" font-size="17" fill="currentColor" letter-spacing="0.4">amenity=bench</text>
+</g>
+<g class="K K-d-bench" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<g class="sg sg-bench" fill="currentColor" stroke="none" transform="translate(412.5 193.0) scale(4.0000)"><path d="m1,5 a.75,.75 0 0 0 0,1.5 h12 a.75,.75 0 0 0 0,-1.5 z m1,2 v3 h1.5 v-3 z m8.5,0 v3 h1.5 v-3 z"/></g>
+</g>
+<g class="K K-l-toilets" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text x="36" y="304" class="display" font-size="38" fill="currentColor" >toilets</text>
+<text x="37" y="330" class="mono dim" font-size="17" fill="currentColor" letter-spacing="0.4">amenity=toilets</text>
+</g>
+<g class="K K-d-toilets" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<g class="sg sg-toilets" fill="currentColor" stroke="none" transform="translate(412.5 277.0) scale(4.0000)"><path d="m 6.25,0 0,14 1.5,0 0,-14 -1.5,0 z M 2.5,1 C 1.671573,1 1,1.6715729 1,2.5 1,3.3284271 1.671573,4 2.5,4 3.328427,4 4,3.3284271 4,2.5 4,1.6715729 3.328427,1 2.5,1 z m 9,0 C 10.671573,1 10,1.6715729 10,2.5 10,3.3284271 10.671573,4 11.5,4 12.328427,4 13,3.3284271 13,2.5 13,1.6715729 12.328427,1 11.5,1 z m -10,4 c -0.599722,0 -1,0.568545 -1,1 0,0.5273339 1.25,1.496636 1.25,2 C 1.75,8.555974 0,9 0,11 l 1.75,0 0,3 1.5,0 0,-3 L 5,11 C 5,9 3.25,8.529509 3.25,8 3.25,7.470492 4.5,6.5513036 4.5,6 4.5,5.5925147 4.075273,5 3.5,5 l -2,0 z M 10,5 C 9.472666,5 9,5.4804699 9,6 c 0,1 1.75,4.016073 1.75,5 l 0,3 1.5,0 0,-3 C 12.25,10.035543 14,7 14,6 14,5.446616 13.551304,5 13,5 l -3,0 z"/></g>
+</g>
+<g class="K K-l-building" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text x="36" y="388" class="display" font-size="38" fill="currentColor" >building</text>
+<text x="37" y="414" class="mono dim" font-size="17" fill="currentColor" letter-spacing="0.4">building=...</text>
+</g>
+<g class="K K-d-building" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M394.5,367L452.5,367L452.5,381L486.5,381L486.5,411L394.5,411Z"/>
+<path class="kh" d="M394.5,367.8L395.3,367M394.5,377.7L405.2,367M394.5,387.6L415.1,367M394.5,397.5L425,367M394.5,407.4L434.9,367M400.8,411L444.8,367M410.7,411L452.5,369.2M420.6,411L452.5,379.1M430.5,411L460.5,381M440.4,411L470.4,381M450.3,411L480.3,381M460.2,411L486.5,384.7M470.1,411L486.5,394.6M480,411L486.5,404.5"/>
+</g>
+<g class="K K-l-fence" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text x="36" y="472" class="display" font-size="38" fill="currentColor" >gate</text>
+<text x="104" y="472" class="serif-i dim" font-size="27" fill="currentColor">in a fence</text>
+<text x="37" y="498" class="mono dim" font-size="17" fill="currentColor" letter-spacing="0.4">barrier=gate</text>
+</g>
+<g class="K K-d-fence" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<g class="sg sg-fence" fill="currentColor" stroke="none" transform="translate(413.5 450.5) scale(9.0000)"><path d="M0,1 6,1 6,2 0,2z"/><path d="M0,3 6,3 6,4 0,4z"/><path d="M4,0 1,5 2,5 5,0z"/></g>
+</g>
+<g class="K K-l-cgate" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text x="36" y="556" class="display" font-size="38" fill="currentColor" >ceremonial gate</text>
+<text x="37" y="582" class="mono dim" font-size="17" fill="currentColor" letter-spacing="0.4">man_made=ceremonial_gate</text>
+</g>
+<g class="K K-d-cgate" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<g class="sg sg-cgate" fill="currentColor" stroke="none" transform="translate(412.5 529.0) scale(4.0000)"><rect class="bar" x="3" y="0" width="1" height="14"/><rect class="bar" x="10" y="0" width="1" height="14"/><rect class="bar" x="0" y="2" width="14" height="1"/><rect class="bar" x="1" y="4" width="12" height="1"/><rect class="bar" x="2" y="6" width="10" height="1"/></g>
+</g>
+<g class="K K-wait" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25,528L32,528M25,586L32,586M38,528L45,528M38,586L45,586M51,528L58,528M51,586L58,586M64,528L71,528M64,586L71,586M77,528L84,528M77,586L84,586M90,528L97,528M90,586L97,586M103,528L110,528M103,586L110,586M116,528L123,528M116,586L123,586M129,528L136,528M129,586L136,586M142,528L149,528M142,586L149,586M155,528L162,528M155,586L162,586M168,528L175,528M168,586L175,586M181,528L188,528M181,586L188,586M194,528L201,528M194,586L201,586M207,528L214,528M207,586L214,586M220,528L227,528M220,586L227,586M233,528L240,528M233,586L240,586M246,528L253,528M246,586L253,586M259,528L266,528M259,586L266,586M272,528L279,528M272,586L279,586M285,528L292,528M285,586L292,586M298,528L305,528M298,586L305,586M25,528L25,535M308,528L308,535M25,541L25,548M308,541L308,548M25,554L25,561M308,554L308,561M25,567L25,574M308,567L308,574M25,580L25,586M308,580L308,586"/>
+<path d="M336,528L343,528M336,586L343,586M349,528L356,528M349,586L356,586M362,528L369,528M362,586L369,586M375,528L382,528M375,586L382,586M388,528L395,528M388,586L395,586M401,528L408,528M401,586L408,586M414,528L421,528M414,586L421,586M427,528L434,528M427,586L434,586M440,528L447,528M440,586L447,586M453,528L460,528M453,586L460,586M466,528L473,528M466,586L473,586M479,528L486,528M479,586L486,586M492,528L499,528M492,586L499,586M505,528L512,528M505,586L512,586M518,528L525,528M518,586L525,586M531,528L538,528M531,586L538,586M544,528L545,528M544,586L545,586M336,528L336,535M545,528L545,535M336,541L336,548M545,541L545,548M336,554L336,561M545,554L545,561M336,567L336,574M545,567L545,574M336,580L336,586M545,580L545,586"/>
+</g>
+</svg>
