@@ -1,0 +1,20 @@
+Thirty days, the slow half of the lab (sweep.py). macOS 15.4.1, a stand-in model.
+The ages are made by changing the dates on the files.
+
+=== 2.1.345 (Claude Code)
+   there before: 31 days old; 29 days old; new; 31 days old, from the desktop app
+   10.1 minutes into the next session, deleted: 31 days old
+   still there: 29 days old; new; 31 days old, from the desktop app
+   said about it on the screen: nothing
+   going back to the one 31 days old: No conversation found
+   going back to the one 29 days old: You asked: Use a round font.
+   going back to the one 31 days old, from the desktop app: You asked: Use a round font.
+
+=== 2.1.314 (Claude Code)
+   there before: 31 days old; 29 days old; new; 31 days old, from the desktop app
+   10.1 minutes into the next session, deleted: 31 days old
+   still there: 29 days old; new; 31 days old, from the desktop app
+   said about it on the screen: nothing
+   going back to the one 31 days old: No conversation found
+   going back to the one 29 days old: You asked: Use a round font.
+   going back to the one 31 days old, from the desktop app: You asked: Use a round font.

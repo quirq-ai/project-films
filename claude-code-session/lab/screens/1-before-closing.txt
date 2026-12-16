@@ -1,0 +1,25 @@
+ ▐▛███▛█   Claude Code v2.1.345
+▝▜██████▀  stand-in · API Usage Billing
+ ▝▝   ▝▝   ~/party
+⚠ Model "stand-in" isn't recognized · context assumed to be 1m tokens · update Claude Code, or see
+  https://code.claude.com/docs/en/model-config
+❯ Make a page for Ada's party. She is turning ninety, so make the letters large.
+⏺ I'll read your notes first.
+  Read 1 file
+⏺ Now the page, in large letters.
+⏺ Write(party.html)
+  ⎿  Wrote 5 lines to party.html
+      1 <h1 style="font-size: 96px">Ada's party</h1>
+      2 <p style="font-size: 48px">Saturday, four o'clock</p>
+      3 <a href="way.html">The way there</a>
+      4 <a href="food.html">What to bring</a>
+      5 <a href="songs.html">The songs</a>
+⏺ Now I'll check its links.
+  Ran 1 shell command
+⏺ The page opens with her name.
+  Under it are the day and the hour.
+                                                                                  ● high · /effort
+────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ accept edits on · 1 shell · esc to interrupt · ← for agents · ↓ to manage

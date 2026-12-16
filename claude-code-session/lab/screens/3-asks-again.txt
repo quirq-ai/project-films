@@ -1,0 +1,29 @@
+⏺ Write(party.html)
+  ⎿  Wrote 5 lines to party.html
+      1 <h1 style="font-size: 96px">Ada's party</h1>
+      2 <p style="font-size: 48px">Saturday, four o'clock</p>
+      3 <a href="way.html">The way there</a>
+      4 <a href="food.html">What to bring</a>
+      5 <a href="songs.html">The songs</a>
+⏺ Now I'll check its links.
+  Ran 1 shell command
+⏺ Background shell command didn't finish before the previous session ended
+❯ Why are the letters so large?
+⏺ Because you told me: She is turning ninety, so make the letters large.
+✻ Crunched for 0s · done 10:08 AM
+❯ Go on.
+⏺ The check never finished, so I'll run it again.
+⏺ Checking the links
+  ⎿  $ sh check.sh
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ Bash command
+ Check the links
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+ sh check.sh
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+ Do you want to proceed?
+ ❯ 1. Yes
+   2. Yes, and don’t ask again for: sh check.sh
+   3. Yes, and switch to auto mode · auto mode handles these prompts for you
+   4. No
+ tab to amend · esc to cancel

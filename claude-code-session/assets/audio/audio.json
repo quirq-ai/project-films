@@ -1,0 +1,190 @@
+{
+  "bed": {
+    "file": "assets/audio/music/bed.mp3",
+    "duration": 192.386,
+    "lufs": -20,
+    "true_peak_dbfs": -2.4,
+    "lra": 9.9,
+    "fade_in": 1.5,
+    "fade_out": 3,
+    "source": {
+      "library": "innernet",
+      "title": "The Innernet field guide score",
+      "file": "assets/audio/music/library/innernet.mp3",
+      "script": "assets/audio/music/bed.mjs"
+    },
+    "sections": [
+      {
+        "name": "Open: the question, and the page for Ada's party",
+        "from": "open",
+        "fit": "loop",
+        "start": 0,
+        "end": 28.464
+      },
+      {
+        "name": "Turn into I (swell)",
+        "from": "rise",
+        "fit": "stretch 0.746x",
+        "start": 28.464,
+        "end": 33.164
+      },
+      {
+        "name": "I: the desk, the lamp and the notebook",
+        "from": "pulse-2",
+        "fit": "loop",
+        "start": 33.164,
+        "end": 79.73
+      },
+      {
+        "name": "Turn into II (a lighter swell)",
+        "from": "lift",
+        "fit": "stretch 0.807x",
+        "start": 79.73,
+        "end": 84.43
+      },
+      {
+        "name": "II: a new program, the same file",
+        "from": "pluck",
+        "fit": "stretch 0.912x",
+        "start": 84.43,
+        "end": 121.71
+      },
+      {
+        "name": "Turn into III (swell into the night)",
+        "from": "dusk",
+        "fit": "stretch 0.880x",
+        "start": 121.71,
+        "end": 126.41
+      },
+      {
+        "name": "III: two windows, and a copy",
+        "from": "night",
+        "fit": "loop",
+        "start": 126.41,
+        "end": 164.599
+      },
+      {
+        "name": "Thirty days: build to the close",
+        "from": "predawn",
+        "fit": "stretch 1.059x",
+        "start": 164.599,
+        "end": 174.589
+      },
+      {
+        "name": "Close: a file with a name",
+        "from": "dawn+resolve",
+        "fit": "stretch 0.714x",
+        "start": 174.589,
+        "end": 192.386
+      }
+    ],
+    "turns": [
+      {
+        "at": 29.664,
+        "frame": "04",
+        "swell": "rises through the card, settles as the voice enters"
+      },
+      {
+        "at": 80.93,
+        "frame": "09",
+        "swell": "rises through the card, settles as the voice enters"
+      },
+      {
+        "at": 122.91,
+        "frame": "13",
+        "swell": "rises through the card, settles as the voice enters"
+      },
+      {
+        "at": 174.589,
+        "frame": "18",
+        "swell": "the close, then the resolve"
+      }
+    ],
+    "baked": "Already carved: -3 dB duck under every spoken line (0.6s in, 1.2s out), +1.5 dB lift across each chapter card, a speech-band dip (-2 dB at 1.2 kHz, -4 dB at 2.8 kHz), and on the close-in beat a low pass closing to 2000 Hz with -2 dB. Play it at a constant volume; do not add a second duck."
+  },
+  "sfx": {
+    "pencil": {
+      "file": "assets/audio/sfx/pencil.mp3",
+      "duration": 1.6,
+      "peak_dbfs": -6.4,
+      "rms_db": -24.3,
+      "use": "plate line work drawing on"
+    },
+    "bell": {
+      "file": "assets/audio/sfx/bell.mp3",
+      "duration": 2.5,
+      "peak_dbfs": -6.3,
+      "rms_db": -23.3,
+      "use": "chapter cards"
+    },
+    "keys": {
+      "file": "assets/audio/sfx/keys.mp3",
+      "duration": 1.4,
+      "peak_dbfs": -6.2,
+      "rms_db": -31.5,
+      "use": "typing a query or a command"
+    },
+    "whoosh": {
+      "file": "assets/audio/sfx/whoosh.mp3",
+      "duration": 0.7,
+      "peak_dbfs": -6.3,
+      "rms_db": -23.1,
+      "use": "plate cuts"
+    },
+    "seal": {
+      "file": "assets/audio/sfx/seal.mp3",
+      "duration": 0.9,
+      "peak_dbfs": -6.3,
+      "rms_db": -27.4,
+      "use": "a stamp or seal landing (a promise kept, the close)"
+    },
+    "page": {
+      "file": "assets/audio/sfx/page.mp3",
+      "duration": 1,
+      "peak_dbfs": -6.6,
+      "rms_db": -21,
+      "use": "camera pans across the sheet"
+    },
+    "tick": {
+      "file": "assets/audio/sfx/tick.mp3",
+      "duration": 0.25,
+      "peak_dbfs": -6.2,
+      "rms_db": -32.8,
+      "use": "the HUD counter ticking once"
+    },
+    "lock": {
+      "file": "assets/audio/sfx/lock.mp3",
+      "duration": 0.8,
+      "peak_dbfs": -6.7,
+      "rms_db": -38.3,
+      "use": "the HUD padlock closing (k.lockHud)"
+    }
+  },
+  "mix": {
+    "vo": 1,
+    "bed": 0.22,
+    "bed_range": [
+      0.18,
+      0.25
+    ],
+    "sfx": {
+      "pencil": 0.25,
+      "bell": 0.4,
+      "keys": 0.4,
+      "whoosh": 0.3,
+      "seal": 0.45,
+      "page": 0.25,
+      "tick": 0.35,
+      "lock": 0.45
+    },
+    "sfx_range": [
+      0.25,
+      0.5
+    ],
+    "notes": [
+      "Bed at one constant volume: its duck, card lifts and any close-in are baked in.",
+      "Sustained marks (pencil, page, whoosh) sit lower than the transients (keys, tick, lock, seal).",
+      "Bell on each chapter card start; it is tuned to A, which sits in the score's D major and B minor."
+    ]
+  }
+}

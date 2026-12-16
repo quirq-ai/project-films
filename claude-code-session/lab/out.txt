@@ -1,0 +1,103 @@
+A Claude Code session, the lab. 2.1.345 (Claude Code), macOS 15.4.1, a stand-in model.
+
+=== 1  THE TASK: written down as it happens
+   files before a word is said: 0
+   the file: ~/.claude/projects/.../e7d47c0e-2cef-4d8c-a48a-ca562b47ca96.jsonl
+   your sentence was in it 135 ms after Enter
+   "I'll read your notes first." was in it 109 ms after it was finished
+   'Now the page, in large letters.' was in it 115 ms after it was finished
+   "Now I'll check its links." was in it 111 ms after it was finished
+   lines in the file: 47, of which the talk itself: 10
+   line  6  you     Make a page for Ada's party. She is turning ninety, so make the letters large.
+   line 26  Claude  I'll read your notes first.
+   line 27  Claude  [Read] notes.txt
+   line 28  result  [came back] 1	Saturday, four o'clock.
+   line 37  Claude  Now the page, in large letters.
+   line 38  Claude  [Write] party.html
+   line 40  result  [came back] File created successfully at: ...
+   line 43  Claude  Now I'll check its links.
+   line 44  Claude  [Bash] sh check.sh
+   line 46  result  [came back] Command running in background with ID: bg9mjdpq3. Output is 
+
+=== 2  THE WINDOW CLOSES: the check is running, the answer is half said
+   on the screen: ⏺ The page opens with her name.
+   on the screen: Under it are the day and the hour.
+   the check is running: yes | small files for running sessions: 1
+   the program was gone after 0.4 s | lines in the file: 47, then 51
+   the check is running: no | small files for running sessions: 0
+   in the file, 'opens with her name': 0 times
+   in the file, 'the day and the hour': 0 times
+   in the file, 'ninety': yes | in the page: no | in the notes: no
+
+=== 3  GOING BACK: a new program, the same file
+   claude --resume e7d47c0e-2cef-4d8c-a48a-ca562b47ca96
+   on the screen: ❯ Make a page for Ada's party. She is turning ninety, so make the letters large.
+   on the screen: ⏺ I'll read your notes first.
+   on the screen: ⏺ Now the page, in large letters.
+   on the screen: ⏺ Now I'll check its links.
+   on the screen: ⏺ Background shell command didn't finish before the previous session ended
+   on the screen: ⏺ Because you told me: She is turning ninety, so make the letters large.
+   the letter to the model: 10 messages, 57,707 bytes. Its sentences and steps:
+      user      Make a page for Ada's party. She is turning ninety, so make the letters large.
+      assistant I'll read your notes first.
+      assistant [Read] notes.txt
+      user      [came back] 1	Saturday, four o'clock.
+      assistant Now the page, in large letters.
+      assistant [Write] party.html
+      user      [came back] File created successfully at: ...
+      assistant Now I'll check its links.
+      assistant [Bash] sh check.sh
+      user      [came back] Command running in background with ID: bg9mjdpq3. Output is 
+      assistant No response requested.
+      user      (a note from the program) Background shell command didn't finish before the previous session ended
+      user      Why are the letters so large?
+   on the screen: ⏺ The check never finished, so I'll run it again.
+   on the screen: ⎿  $ sh check.sh
+   on the screen: sh check.sh
+   on the screen: Do you want to proceed?
+   on the screen: ❯ 1. Yes
+   on the screen: 2. Yes, and don’t ask again for: sh check.sh
+   same file: yes | lines: 67
+
+=== 4  ONLY THE FILE
+   a home with nothing in it but that file: Because you told me: She is turning ninety, so make the letters large.
+   the talk it sent to the model: 12 pieces, the same as in step 3: yes
+   everything but that file: 11 files, among them .claude.json, .claude/history.jsonl, party/party.html
+   No conversation found with session ID: e7d47c0e-2cef-4d8c-a48a-ca562b47ca96 (exit 1)
+
+=== 5  TWO WINDOWS ON ONE FILE, then a third program is asked what was said
+   a warning in the second window: no
+   said first: 'Make it blue.', said last: 'Add a map.', closed first: window 1 | both in the file (93 lines): yes | the third knows: ['Make it blue.'] | missing: ['Add a map.']
+   said first: 'Make it blue.', said last: 'Add a map.', closed first: window 2 | both in the file (93 lines): yes | the third knows: ['Make it blue.'] | missing: ['Add a map.']
+   said first: 'Add a map.', said last: 'Make it blue.', closed first: window 1 | both in the file (93 lines): yes | the third knows: ['Make it blue.'] | missing: ['Add a map.']
+   said first: 'Add a map.', said last: 'Make it blue.', closed first: window 2 | both in the file (93 lines): yes | the third knows: ['Make it blue.'] | missing: ['Add a map.']
+   one side missing in 4 of 4
+   window 1 says nothing and is closed first | the third knows: ['Make it blue.', 'Add a map.']
+   window 1 says nothing and is closed last | the third knows: ['Make it blue.', 'Add a map.']
+
+=== 6  TWO COPIES INSTEAD
+   claude --resume e7d47c0e-2cef-4d8c-a48a-ca562b47ca96 --fork-session
+   'Make it blue.' -> The page is blue now.
+   'Add a map.' -> The page has a map now. I found it blue: yes. Somebody here asked for blue: no.
+   the first file: 51 lines, then 51; its fingerprint df39e87d6030, then df39e87d6030
+   a new file, b7ac2378-806a-41ef-93bd-bf226d479b63: 58 lines, 20 of the first one's 20 records in it | knows: ['Make it blue.']
+   a new file, 2c79b636-d218-487c-8de5-bbfba62be46f: 64 lines, 20 of the first one's 20 records in it | knows: ['Add a map.']
+   two windows, the second one on a copy: 1 new file
+   the first file, e7d47c0e-2cef-4d8c-a48a-ca562b47ca96: 69 lines, 20 of the 20 records of the talk so far | knows: ['Make it blue.']
+   the copy, be42bf61-1f2d-4633-a9bd-75772aa82f55: 56 lines, 20 of the 20 records of the talk so far | knows: ['Add a map.']
+   the one page they share:
+      <h1 style="color: blue; font-size: 96px">Ada's party</h1>
+      <p style="font-size: 48px">Saturday, four o'clock</p>
+      <img src="map.png">
+      <a href="way.html">The way there</a>
+      <a href="food.html">What to bring</a>
+      <a href="songs.html">The songs</a>
+
+=== 7  THE SAME TALK ONCE MORE, but Escape is pressed before the window closes
+   on the screen: ⏺ The page opens with her name.
+   on the screen: Under it are the day and the hour.
+   on the screen: Then come three links: the way there, what
+   on the screen: ∷ Interrupted · What should Claude do instead?
+   in the file, 'opens with her name': 1 times
+   in the file, 'the day and the hour': 1 times
+   in the file, 'Then come three links': 1 times
