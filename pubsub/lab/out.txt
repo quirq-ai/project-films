@@ -1,0 +1,113 @@
+######## REDIS
+== the server
+redis v=7.4.11
+default limit for a listener: pubsub 33554432 8388608 60
+
+== three listeners ask for sales
+listeners: 3
+
+== the report stops reading (the program is paused, not closed)
+one announcement, as sent (shortened):
+PUBLISH sales '{"sale":5000,"item":"kettle","paid":"yes","day":"2026-12-16","note":"..."}'
+
+== the shop announces the first 20,000 sales
+Redis answered 3 to 20000 of them
+what Redis is holding for each listener (bytes):
+  0
+  0
+  17982008
+
+== and the rest, up to 50000
+Redis answered 3 to 34988 of them
+Redis answered 2 to 15012 of them
+30,000 sales in 2.07 s; errors the shop saw: 0
+still connected: 2
+client_output_buffer_limit_disconnections:1
+the answer changed at sale 34989: 3 before it, 2 from then on
+
+== the report starts reading again
+Error: Server closed the connection
+receipt got 50000, box got 50000, report got 2702 (the last one: sale 2702)
+sales Redis answered 3 for: 34988
+of those, the report never saw: 32286
+the kettle, sale 5000: receipt 1, box 1, report 0
+
+== what the server wrote in its own log
+Client id=6 fd=12 name= age=4 idle=2 flags=P db=0 sub=1 psub=0 ssub=0 multi=-1 watch=0 ... oll=1637 omem=33565048 ... scheduled to be closed ASAP for overcoming of output buffer limits.
+
+######## THE SAME SALES IN A LOG (REDIS STREAMS)
+== the shop writes each sale once; three listeners read, each from its own place
+after 4,999 sales everyone is up to date, and the report stops reading
+the shop writes the kettle and 45,000 more; errors the shop saw: 0
+entries in the log: 50000
+  box: has read 50000, behind by 0
+  receipt: has read 50000, behind by 0
+  report: has read 4999, behind by 45001
+
+== the report comes back and takes the next message
+{"sale":5000,"item":"kettle", ...}
+then it goes quiet: no acknowledgement
+after 5 s a second copy of the report asks for anything unfinished for 10 s: 0 messages
+after 10 s it asks again:
+{"sale":5000,"item":"kettle", ...}
+times the kettle was handed to the report: 2
+
+######## POSTGRES
+
+== the server
+postgres 16.2
+each saved sale announces itself, from a trigger, in the same transaction
+
+== three listeners ask for sales
+receipt box report
+
+== the first 4,999 sales, then the report stops reading, then the kettle
+receipt 4999, box 4999, report 4999
+
+== the shop keeps selling
+queue 25% full, 265000 sales saved
+queue 50% full, 525000 sales saved
+queue 75% full, 790000 sales saved
+sale 1053500 was saved. It took 56 s to get here.
+
+== one more sale
+shop=# insert into sales values (1053501, 'lamp');
+ERROR:  too many notifications in the NOTIFY queue
+shop=# select count(*) from sales where sale = 1053501;
+0
+tried again ten times:
+refused 10 of 10
+
+== another program, another database, same server
+library=# notify loans, 'book 7 is back';
+ERROR:  too many notifications in the NOTIFY queue
+
+== what is holding it up
+queue usage: 0.9999923706054688
+on disk: 8193 MB in 32768 files
+box: Client ClientRead
+receipt: Client ClientRead
+report: Client ClientWrite
+receipt has read up to sale 1053500, box 1053500, report 4999
+
+== the report starts reading again
+receipt got 1053500 sales, the last one 1053500, gaps 0, kettles 1
+box got 1053500 sales, the last one 1053500, gaps 0, kettles 1
+report got 1053500 sales, the last one 1053500, gaps 0, kettles 1
+every listener has read everything. The shop tries the lamp again, once a second:
+refused 30 times
+shop=# select pg_notification_queue_usage();
+6.4849853515625e-05
+shop=# insert into sales values (1053501, 'lamp');
+saved: 1
+on disk: 2 MB
+
+== what the server wrote in its own log
+WARNING: NOTIFY queue is 50% full
+WARNING: NOTIFY queue is 61% full
+WARNING: NOTIFY queue is 70% full
+WARNING: NOTIFY queue is 80% full
+WARNING: NOTIFY queue is 89% full
+WARNING: NOTIFY queue is 99% full
+ERROR: too many notifications in the NOTIFY queue  (44 times)
+WARNING: NOTIFY queue is 100% full  (6 times)

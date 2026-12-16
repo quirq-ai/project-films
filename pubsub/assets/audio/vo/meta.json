@@ -1,0 +1,2587 @@
+{
+  "10": {
+    "text": "Postgres cuts nobody off. All its listeners share one pile, up to eight gigabytes, and a message stays until the slowest has read it.",
+    "said": "Post-gress cuts nobody off. All its listeners share one pile, up to eight gigabytes, and a message stays until the slowest has read it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 9.449,
+    "words": [
+      {
+        "text": "Postgres",
+        "start": 0,
+        "end": 0.88
+      },
+      {
+        "text": "cuts",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "nobody",
+        "start": 1.2,
+        "end": 1.76
+      },
+      {
+        "text": "off.",
+        "start": 1.76,
+        "end": 2.32
+      },
+      {
+        "text": "All",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "its",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "listeners",
+        "start": 2.88,
+        "end": 3.52
+      },
+      {
+        "text": "share",
+        "start": 3.52,
+        "end": 3.92
+      },
+      {
+        "text": "one",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "pile,",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "up",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "to",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "eight",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "gigabytes,",
+        "start": 5.44,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "a",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "message",
+        "start": 6.8,
+        "end": 7.2
+      },
+      {
+        "text": "stays",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "until",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "text": "the",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "slowest",
+        "start": 8.08,
+        "end": 8.72
+      },
+      {
+        "text": "has",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "read",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "it.",
+        "start": 9.12,
+        "end": 9.44
+      }
+    ],
+    "heard": "Postgres cuts nobody off. All its listeners share one pile, up to eight gigabytes, and a message stays until the slowest has read it."
+  },
+  "11": {
+    "text": "With the report stuck, we filled the pile. The next sale was a lamp. Here, saving a sale and announcing it are one step, so Postgres refused to save it.",
+    "said": "With the report stuck, we filled the pile. The next sale was a lamp. Here, saving a sale and announcing it are one step, so Post-gress refused to save it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 11.34,
+    "words": [
+      {
+        "text": "With",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "report",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "stuck,",
+        "start": 0.8,
+        "end": 1.44
+      },
+      {
+        "text": "we",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "filled",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "pile.",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "The",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "next",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "sale",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "was",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "a",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "lamp.",
+        "start": 4.4,
+        "end": 5.28
+      },
+      {
+        "text": "Here,",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "saving",
+        "start": 5.92,
+        "end": 6.4
+      },
+      {
+        "text": "a",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "sale",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "and",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "announcing",
+        "start": 7.04,
+        "end": 7.6
+      },
+      {
+        "text": "it",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "are",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "one",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "step,",
+        "start": 8.32,
+        "end": 8.88
+      },
+      {
+        "text": "so",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "Postgres",
+        "start": 9.12,
+        "end": 10.08
+      },
+      {
+        "text": "refused",
+        "start": 10.08,
+        "end": 10.56
+      },
+      {
+        "text": "to",
+        "start": 10.56,
+        "end": 10.64
+      },
+      {
+        "text": "save",
+        "start": 10.64,
+        "end": 10.96
+      },
+      {
+        "text": "it.",
+        "start": 10.96,
+        "end": 11.2
+      }
+    ],
+    "heard": "With the report stuck, we filled the pile. The next sale was a lamp. Here, saving a sale and announcing it are one step, so Postgres refused to save it."
+  },
+  "12": {
+    "text": "It refused everyone on that server with news to announce. So each time, the bill just moved: to the report, to the shop, to everyone. What if the pile were the plan?",
+    "said": "It refused everyone on that server with news to announce. So each time, the bill just moved: to the report, to the shop, to everyone. What if the pile were the plan?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 11.596,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "refused",
+        "start": 0.24,
+        "end": 0.88
+      },
+      {
+        "text": "everyone",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "on",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "that",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "server",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "with",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "news",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "to",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "announce.",
+        "start": 3.04,
+        "end": 3.92
+      },
+      {
+        "text": "So",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "each",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "time,",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "the",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "bill",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "just",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "moved:",
+        "start": 5.92,
+        "end": 6.8
+      },
+      {
+        "text": "to",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "the",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "report,",
+        "start": 7.28,
+        "end": 7.84
+      },
+      {
+        "text": "to",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "the",
+        "start": 8.08,
+        "end": 8.16
+      },
+      {
+        "text": "shop,",
+        "start": 8.16,
+        "end": 8.64
+      },
+      {
+        "text": "to",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "everyone.",
+        "start": 8.88,
+        "end": 9.6
+      },
+      {
+        "text": "What",
+        "start": 9.6,
+        "end": 9.92
+      },
+      {
+        "text": "if",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "the",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "pile",
+        "start": 10.32,
+        "end": 10.72
+      },
+      {
+        "text": "were",
+        "start": 10.72,
+        "end": 10.88
+      },
+      {
+        "text": "the",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "plan?",
+        "start": 11.04,
+        "end": 11.44
+      }
+    ],
+    "heard": "It refused everyone on that server with news to announce. So each time the bill just moved. To the report, to the shop, to everyone. What if the pile were the plan?"
+  },
+  "14": {
+    "text": "Add one more listener, whose only job is to write every message down, once, in order. That's a log, and Redis and NATS both have one.",
+    "said": "Add one more listener, whose only job is to write every message down, once, in order. That's a log, and Red-iss and NATS both have one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 9.979,
+    "words": [
+      {
+        "text": "Add",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "one",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "more",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "listener,",
+        "start": 0.88,
+        "end": 1.6
+      },
+      {
+        "text": "whose",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "only",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "job",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "is",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "to",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "write",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "every",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "message",
+        "start": 3.76,
+        "end": 4.32
+      },
+      {
+        "text": "down,",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "once,",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "in",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "order.",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "That's",
+        "start": 6.16,
+        "end": 6.56
+      },
+      {
+        "text": "a",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "log,",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "text": "and",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "Redis",
+        "start": 7.52,
+        "end": 8.32
+      },
+      {
+        "text": "and",
+        "start": 8.32,
+        "end": 8.4
+      },
+      {
+        "text": "NATS",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "both",
+        "start": 9.04,
+        "end": 9.36
+      },
+      {
+        "text": "have",
+        "start": 9.36,
+        "end": 9.52
+      },
+      {
+        "text": "one.",
+        "start": 9.52,
+        "end": 9.84
+      }
+    ],
+    "heard": "Add one more listener, whose only job is to write every message down once in order. That's a log, and Redis and Nats both have one."
+  },
+  "15": {
+    "text": "Now each listener needs a bookmark, not a pile. The report isn't cut off, just a long way behind, and the kettle is still there.",
+    "said": "Now each listener needs a bookmark, not a pile. The report isn't cut off, just a long way behind, and the kettle is still there.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 9.109,
+    "words": [
+      {
+        "text": "Now",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "each",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "listener",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "text": "needs",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "a",
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "text": "bookmark,",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "not",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "a",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "pile.",
+        "start": 2.8,
+        "end": 3.6
+      },
+      {
+        "text": "The",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "report",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "isn't",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "cut",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "off,",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "just",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "a",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "long",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "way",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "behind,",
+        "start": 6.72,
+        "end": 7.36
+      },
+      {
+        "text": "and",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "the",
+        "start": 7.6,
+        "end": 7.68
+      },
+      {
+        "text": "kettle",
+        "start": 7.68,
+        "end": 8.24
+      },
+      {
+        "text": "is",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "still",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "there.",
+        "start": 8.64,
+        "end": 8.96
+      }
+    ],
+    "heard": "Now each listener needs a bookmark, not a pile. The report isn't cut off, just a long way behind, and the kettle is still there."
+  },
+  "16": {
+    "text": "But say the report takes the kettle and goes quiet. Is it slow, or has it crashed? From the middle, they look the same.",
+    "said": "But say the report takes the kettle and goes quiet. Is it slow, or has it crashed? From the middle, they look the same.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 7.856,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "say",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "report",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "takes",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "text": "kettle",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "and",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "goes",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "quiet.",
+        "start": 2.24,
+        "end": 3.2
+      },
+      {
+        "text": "Is",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "it",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "slow,",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "or",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "has",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "it",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "crashed?",
+        "start": 5.04,
+        "end": 5.92
+      },
+      {
+        "text": "From",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "middle,",
+        "start": 6.32,
+        "end": 6.72
+      },
+      {
+        "text": "they",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "look",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "the",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "same.",
+        "start": 7.36,
+        "end": 7.76
+      }
+    ],
+    "heard": "But say the report takes the kettle and goes quiet. Is it slow or has it crashed? From the middle, they look the same."
+  },
+  "17": {
+    "text": "So Google's service only lends a message. If no one says done in time, it goes out again. Nothing is lost, but a slow report may count the kettle twice.",
+    "said": "So Google's service only lends a message. If no one says done in time, it goes out again. Nothing is lost, but a slow report may count the kettle twice.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 11.541,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "Google's",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "service",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "only",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "lends",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "a",
+        "start": 1.92,
+        "end": 2
+      },
+      {
+        "text": "message.",
+        "start": 2,
+        "end": 2.88
+      },
+      {
+        "text": "If",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "no",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "one",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "says",
+        "start": 3.6,
+        "end": 4.08
+      },
+      {
+        "text": "done",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "in",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "time,",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "it",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "goes",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "out",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "again.",
+        "start": 6.24,
+        "end": 6.96
+      },
+      {
+        "text": "Nothing",
+        "start": 6.96,
+        "end": 7.6
+      },
+      {
+        "text": "is",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "lost,",
+        "start": 7.84,
+        "end": 8.4
+      },
+      {
+        "text": "but",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "a",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "slow",
+        "start": 8.8,
+        "end": 9.2
+      },
+      {
+        "text": "report",
+        "start": 9.2,
+        "end": 9.68
+      },
+      {
+        "text": "may",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "count",
+        "start": 9.92,
+        "end": 10.24
+      },
+      {
+        "text": "the",
+        "start": 10.24,
+        "end": 10.4
+      },
+      {
+        "text": "kettle",
+        "start": 10.4,
+        "end": 10.96
+      },
+      {
+        "text": "twice.",
+        "start": 10.96,
+        "end": 11.44
+      }
+    ],
+    "heard": "So Google's service only lends a message. If no one says done in time, it goes out again. Nothing is lost, but a slow report may count the kettle twice."
+  },
+  "18": {
+    "text": "Even a planned pile has an end. Google keeps an unread message for seven days, unless you ask for longer. After the first day, it charges rent.",
+    "said": "Even a planned pile has an end. Google keeps an unread message for seven days, unless you ask for longer. After the first day, it charges rent.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 10.831,
+    "words": [
+      {
+        "text": "Even",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "planned",
+        "start": 0.48,
+        "end": 1.04
+      },
+      {
+        "text": "pile",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "has",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "an",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "end.",
+        "start": 1.92,
+        "end": 2.56
+      },
+      {
+        "text": "Google",
+        "start": 2.56,
+        "end": 3.12
+      },
+      {
+        "text": "keeps",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "an",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "unread",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "message",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "text": "for",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "seven",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "days,",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "unless",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "you",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "ask",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "for",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "longer.",
+        "start": 7.2,
+        "end": 8.16
+      },
+      {
+        "text": "After",
+        "start": 8.16,
+        "end": 8.56
+      },
+      {
+        "text": "the",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "first",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "day,",
+        "start": 9.04,
+        "end": 9.44
+      },
+      {
+        "text": "it",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "charges",
+        "start": 9.68,
+        "end": 10.24
+      },
+      {
+        "text": "rent.",
+        "start": 10.24,
+        "end": 10.72
+      }
+    ],
+    "heard": "Even a planned pile has an end. Google keeps an unread message for seven days, unless you ask for longer. After the first day, it charges rent."
+  },
+  "20": {
+    "text": "So far, the middle has held the pile. Some networks have no middle. Each computer tells a few neighbours, and they tell theirs, like gossip.",
+    "said": "So far, the middle has held the pile. Some networks have no middle. Each computer tells a few neighbours, and they tell theirs, like gossip.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/20.mp3",
+    "duration": 9.027,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "far,",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "the",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "middle",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "has",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "held",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "pile.",
+        "start": 1.84,
+        "end": 2.56
+      },
+      {
+        "text": "Some",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "networks",
+        "start": 2.96,
+        "end": 3.6
+      },
+      {
+        "text": "have",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "no",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "middle.",
+        "start": 4,
+        "end": 4.72
+      },
+      {
+        "text": "Each",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "computer",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "tells",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "a",
+        "start": 5.92,
+        "end": 6
+      },
+      {
+        "text": "few",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "neighbours,",
+        "start": 6.24,
+        "end": 6.96
+      },
+      {
+        "text": "and",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "they",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "tell",
+        "start": 7.36,
+        "end": 7.68
+      },
+      {
+        "text": "theirs,",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "like",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "gossip.",
+        "start": 8.32,
+        "end": 8.88
+      }
+    ],
+    "heard": "So far, the middle has held the pile. Some networks have no middle. Each computer tells a few neighbors, and they tell theirs like gossip."
+  },
+  "21": {
+    "text": "For a slow neighbour, each one keeps a small pile, then drops the rest. Fine for a live score, not for a sale.",
+    "said": "For a slow neighbour, each one keeps a small pile, then drops the rest. Fine for a live score, not for a sale.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/21.mp3",
+    "duration": 7.995,
+    "words": [
+      {
+        "text": "For",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "slow",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "neighbour,",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "text": "each",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "one",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "keeps",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "small",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "pile,",
+        "start": 2.56,
+        "end": 3.12
+      },
+      {
+        "text": "then",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "drops",
+        "start": 3.36,
+        "end": 3.92
+      },
+      {
+        "text": "the",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "rest.",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "Fine",
+        "start": 4.88,
+        "end": 5.44
+      },
+      {
+        "text": "for",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "a",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "live",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "score,",
+        "start": 6.16,
+        "end": 6.8
+      },
+      {
+        "text": "not",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "for",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "a",
+        "start": 7.2,
+        "end": 7.28
+      },
+      {
+        "text": "sale.",
+        "start": 7.28,
+        "end": 7.76
+      }
+    ],
+    "heard": "For a slow neighbor, each one keeps a small pile, then drops the rest. Fine for a live score, not for a sale."
+  },
+  "22": {
+    "text": "So when one of them is slow, somebody has to hold the messages, and somebody has to pay. Choose who, before the pile does.",
+    "said": "So when one of them is slow, somebody has to hold the messages, and somebody has to pay. Choose who, before the pile does.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/22.mp3",
+    "duration": 8.569,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "when",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "one",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "of",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "them",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "is",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "slow,",
+        "start": 1.12,
+        "end": 1.92
+      },
+      {
+        "text": "somebody",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "has",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "to",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "hold",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "the",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "messages,",
+        "start": 3.2,
+        "end": 4
+      },
+      {
+        "text": "and",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "somebody",
+        "start": 4.4,
+        "end": 4.96
+      },
+      {
+        "text": "has",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "to",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "pay.",
+        "start": 5.44,
+        "end": 6.24
+      },
+      {
+        "text": "Choose",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "who,",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "before",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "the",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "pile",
+        "start": 7.6,
+        "end": 8
+      },
+      {
+        "text": "does.",
+        "start": 8,
+        "end": 8.32
+      }
+    ],
+    "heard": "So when one of them is slow, somebody has to hold the messages and somebody has to pay. Choose who before the pile does."
+  },
+  "01": {
+    "text": "One message, many listeners. What happens when one of them is slow?",
+    "said": "One message, many listeners. What happens when one of them is slow?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 4.585,
+    "words": [
+      {
+        "text": "One",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "message,",
+        "start": 0.4,
+        "end": 1.12
+      },
+      {
+        "text": "many",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "listeners.",
+        "start": 1.52,
+        "end": 2.4
+      },
+      {
+        "text": "What",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "happens",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "when",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "one",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "of",
+        "start": 3.52,
+        "end": 3.6
+      },
+      {
+        "text": "them",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "is",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "slow?",
+        "start": 3.92,
+        "end": 4.4
+      }
+    ],
+    "heard": "One message, many listeners, what happens when one of them is slow?"
+  },
+  "03": {
+    "text": "One emails the receipt. One gets the box packed. The third writes the daily report, and today it has stopped reading.",
+    "said": "One emails the receipt. One gets the box packed. The third writes the daily report, and today it has stopped reading.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/03.mp3",
+    "duration": 8.502,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "emails",
+        "start": 0.48,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "receipt.",
+        "start": 1.28,
+        "end": 2.24
+      },
+      {
+        "text": "One",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "gets",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "the",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "box",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "packed.",
+        "start": 3.6,
+        "end": 4.56
+      },
+      {
+        "text": "The",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "third",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "writes",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "the",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "daily",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "report,",
+        "start": 6.08,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "today",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "it",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "has",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "stopped",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "text": "reading.",
+        "start": 7.92,
+        "end": 8.4
+      }
+    ],
+    "heard": "One emails the receipt, one gets the box packed, the third writes the daily report, and today it has stopped reading."
+  },
+  "02": {
+    "text": "A shop sells a kettle, and says so once, to a server in the middle. The server passes a copy to every program that asked to hear about sales. The shop publishes, the programs subscribe.",
+    "said": "A shop sells a kettle, and says so once, to a server in the middle. The server passes a copy to every program that asked to hear about sales. The shop publishes, the programs subscribe.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 13.541,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "shop",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "sells",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "kettle,",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "and",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "says",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "so",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "once,",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "to",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "a",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "server",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "in",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "middle.",
+        "start": 4.08,
+        "end": 4.72
+      },
+      {
+        "text": "The",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "server",
+        "start": 4.96,
+        "end": 5.52
+      },
+      {
+        "text": "passes",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "a",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "copy",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "to",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "every",
+        "start": 6.72,
+        "end": 7.04
+      },
+      {
+        "text": "program",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "that",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "asked",
+        "start": 7.68,
+        "end": 8.16
+      },
+      {
+        "text": "to",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "hear",
+        "start": 8.32,
+        "end": 8.72
+      },
+      {
+        "text": "about",
+        "start": 8.72,
+        "end": 9.04
+      },
+      {
+        "text": "sales.",
+        "start": 9.04,
+        "end": 10
+      },
+      {
+        "text": "The",
+        "start": 10,
+        "end": 10.24
+      },
+      {
+        "text": "shop",
+        "start": 10.24,
+        "end": 10.72
+      },
+      {
+        "text": "publishes,",
+        "start": 10.72,
+        "end": 11.68
+      },
+      {
+        "text": "the",
+        "start": 11.68,
+        "end": 11.92
+      },
+      {
+        "text": "programs",
+        "start": 11.92,
+        "end": 12.4
+      },
+      {
+        "text": "subscribe.",
+        "start": 12.64,
+        "end": 13.44
+      }
+    ],
+    "heard": "A shop sells a kettle and says so once to a server in the middle. The server passes a copy to every program that asked to hear about sales. The shop publishes, the programs subscribe."
+  },
+  "04": {
+    "text": "Sales keep coming, so its copies pile up in the middle. Who holds that pile, and who pays when it's full?",
+    "said": "Sales keep coming, so its copies pile up in the middle. Who holds that pile, and who pays when it's full?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.014,
+    "words": [
+      {
+        "text": "Sales",
+        "start": 0.08,
+        "end": 0.64
+      },
+      {
+        "text": "keep",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "coming,",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "so",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "its",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "copies",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "pile",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "up",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "in",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "the",
+        "start": 3.12,
+        "end": 3.2
+      },
+      {
+        "text": "middle.",
+        "start": 3.2,
+        "end": 3.84
+      },
+      {
+        "text": "Who",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "holds",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "that",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "pile,",
+        "start": 4.88,
+        "end": 5.28
+      },
+      {
+        "text": "and",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "who",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "pays",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "when",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "it's",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "full?",
+        "start": 6.48,
+        "end": 6.8
+      }
+    ],
+    "heard": "Sales keep coming, so its copies pile up in the middle. Who holds that pile and who pays when it's full?"
+  },
+  "06": {
+    "text": "Say the middle is Redis. It keeps a pile in memory for each listener. At thirty-two megabytes, it cuts the slow one off, and its pile is thrown away.",
+    "said": "Say the middle is Red-iss. It keeps a pile in memory for each listener. At thirty-two megabytes, it cuts the slow one off, and its pile is thrown away.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 10.493,
+    "words": [
+      {
+        "text": "Say",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "the",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "middle",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "Redis.",
+        "start": 0.8,
+        "end": 1.84
+      },
+      {
+        "text": "It",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "keeps",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "pile",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "in",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "memory",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "for",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "each",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "listener.",
+        "start": 4.08,
+        "end": 5.04
+      },
+      {
+        "text": "At",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "thirty-two",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "megabytes,",
+        "start": 5.92,
+        "end": 6.8
+      },
+      {
+        "text": "it",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "cuts",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "the",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "slow",
+        "start": 7.44,
+        "end": 7.84
+      },
+      {
+        "text": "one",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "off,",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "and",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "its",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "pile",
+        "start": 8.88,
+        "end": 9.28
+      },
+      {
+        "text": "is",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "thrown",
+        "start": 9.44,
+        "end": 9.84
+      },
+      {
+        "text": "away.",
+        "start": 9.84,
+        "end": 10.4
+      }
+    ],
+    "heard": "Say the middle is Redis. It keeps a pile in memory for each listener. At thirty two megabytes, it cuts the slow one off and its pile is thrown away."
+  },
+  "07": {
+    "text": "When we tried it, that was thirty-two thousand sales, the kettle among them. And for each one, Redis had told the shop it went to all three.",
+    "said": "When we tried it, that was thirty-two thousand sales, the kettle among them. And for each one, Red-iss had told the shop it went to all three.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 9.087,
+    "words": [
+      {
+        "text": "When",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "we",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "tried",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "it,",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "that",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "was",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "thirty-two",
+        "start": 1.36,
+        "end": 2
+      },
+      {
+        "text": "thousand",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "sales,",
+        "start": 2.56,
+        "end": 3.44
+      },
+      {
+        "text": "the",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "kettle",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "among",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "them.",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "And",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "for",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "each",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "one,",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "Redis",
+        "start": 6.16,
+        "end": 6.96
+      },
+      {
+        "text": "had",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "told",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "the",
+        "start": 7.36,
+        "end": 7.44
+      },
+      {
+        "text": "shop",
+        "start": 7.44,
+        "end": 7.84
+      },
+      {
+        "text": "it",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "text": "went",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "to",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "all",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "three.",
+        "start": 8.48,
+        "end": 8.96
+      }
+    ],
+    "heard": "When we tried it, that was thirty two thousand sales, the kettle among them. And for each one, Redis had told the shop it went to all three."
+  },
+  "08": {
+    "text": "Put NATS in the middle, and it slows the shop instead. Once the pile is three-quarters full, every new sale has to wait.",
+    "said": "Put NATS in the middle, and it slows the shop instead. Once the pile is three-quarters full, every new sale has to wait.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.425,
+    "words": [
+      {
+        "text": "Put",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "NATS",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "in",
+        "start": 0.8,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "middle,",
+        "start": 0.96,
+        "end": 1.44
+      },
+      {
+        "text": "and",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "it",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "slows",
+        "start": 1.76,
+        "end": 2.32
+      },
+      {
+        "text": "the",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "shop",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "instead.",
+        "start": 2.88,
+        "end": 3.92
+      },
+      {
+        "text": "Once",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "pile",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "is",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "three-quarters",
+        "start": 5.04,
+        "end": 6
+      },
+      {
+        "text": "full,",
+        "start": 6,
+        "end": 6.56
+      },
+      {
+        "text": "every",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "new",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "sale",
+        "start": 7.12,
+        "end": 7.6
+      },
+      {
+        "text": "has",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "to",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "wait.",
+        "start": 7.92,
+        "end": 8.32
+      }
+    ],
+    "heard": "Put gnats in the middle, and it slows the shop instead. Once the pile is three quarters full, every new sale has to wait."
+  },
+  "09": {
+    "text": "In one test, one stuck listener made the shop twenty times slower. After ten seconds, NATS cut the listener off anyway.",
+    "said": "In one test, one stuck listener made the shop twenty times slower. After ten seconds, NATS cut the listener off anyway.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 8.875,
+    "words": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "one",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "test,",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "one",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "stuck",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "listener",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "made",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "shop",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "twenty",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "times",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "slower.",
+        "start": 3.84,
+        "end": 4.96
+      },
+      {
+        "text": "After",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "ten",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "text": "seconds,",
+        "start": 5.84,
+        "end": 6.48
+      },
+      {
+        "text": "NATS",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "cut",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "the",
+        "start": 7.44,
+        "end": 7.52
+      },
+      {
+        "text": "listener",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "off",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "anyway.",
+        "start": 8.16,
+        "end": 8.72
+      }
+    ],
+    "heard": "In one test, one stuck listener made the shop twenty times slower. After 10 seconds, Nats cut the listener off anyway."
+  }
+}
