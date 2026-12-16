@@ -1,0 +1,2522 @@
+{
+  "10": {
+    "text": "When beacon is ready, copy it into a second project, called release. Harbor adds a few rows, and stores not one byte of the image again.",
+    "said": "When beacon is ready, copy it into a second project, called release. Harbor adds a few rows, and stores not one byte of the image again.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 9.516,
+    "words": [
+      {
+        "text": "When",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "beacon",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "ready,",
+        "start": 0.88,
+        "end": 1.44
+      },
+      {
+        "text": "copy",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "it",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "into",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.48
+      },
+      {
+        "text": "second",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "project,",
+        "start": 2.88,
+        "end": 3.68
+      },
+      {
+        "text": "called",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "release.",
+        "start": 4.08,
+        "end": 5.12
+      },
+      {
+        "text": "Harbor",
+        "start": 5.12,
+        "end": 5.84
+      },
+      {
+        "text": "adds",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "a",
+        "start": 6.08,
+        "end": 6.16
+      },
+      {
+        "text": "few",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "rows,",
+        "start": 6.4,
+        "end": 6.88
+      },
+      {
+        "text": "and",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "stores",
+        "start": 7.12,
+        "end": 7.6
+      },
+      {
+        "text": "not",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "one",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "byte",
+        "start": 8.08,
+        "end": 8.4
+      },
+      {
+        "text": "of",
+        "start": 8.4,
+        "end": 8.48
+      },
+      {
+        "text": "the",
+        "start": 8.48,
+        "end": 8.56
+      },
+      {
+        "text": "image",
+        "start": 8.56,
+        "end": 8.88
+      },
+      {
+        "text": "again.",
+        "start": 8.88,
+        "end": 9.36
+      }
+    ],
+    "heard": "When Beacon is ready, copy it into a second project, called release. Harbor adds a few rows and stores not one byte of the image again."
+  },
+  "11": {
+    "text": "So each project counts fifty megabytes, a hundred in all, while the disk holds only fifty.",
+    "said": "So each project counts fifty megabytes, a hundred in all, while the disk holds only fifty.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.251,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "each",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "project",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "counts",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "fifty",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "megabytes,",
+        "start": 1.84,
+        "end": 2.8
+      },
+      {
+        "text": "a",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "hundred",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "in",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "all,",
+        "start": 3.6,
+        "end": 4.08
+      },
+      {
+        "text": "while",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "the",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "disk",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "holds",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "only",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "fifty.",
+        "start": 5.52,
+        "end": 6.16
+      }
+    ],
+    "heard": "So each project counts fifty megabytes, a hundred in all, while the disc holds only fifty."
+  },
+  "12": {
+    "text": "Now delete beacon from dev. The claims go, so Harbor says the project uses nothing, and not one file is touched.",
+    "said": "Now delete beacon from dev. The claims go, so Harbor says the project uzes nothing, and not one file is touched.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 8.491,
+    "words": [
+      {
+        "text": "Now",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "delete",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "beacon",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "from",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "dev.",
+        "start": 1.44,
+        "end": 2.24
+      },
+      {
+        "text": "The",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "claims",
+        "start": 2.48,
+        "end": 3.12
+      },
+      {
+        "text": "go,",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "so",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "Harbor",
+        "start": 3.92,
+        "end": 4.48
+      },
+      {
+        "text": "says",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "the",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "project",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "uses",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "text": "nothing,",
+        "start": 5.84,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "not",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "one",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "file",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "is",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "touched.",
+        "start": 7.84,
+        "end": 8.4
+      }
+    ],
+    "heard": "Now delete beacon from dev. The claims go, so Harbor says the project uses nothing, and not one file is touched."
+  },
+  "13": {
+    "text": "That is not a mistake. The other project still uses the very same files, so all dev can give up is its claim.",
+    "said": "That is not a mistake. The other project still uzes the very same files, so all dev can give up is its claim.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 8.192,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "is",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "not",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "mistake.",
+        "start": 0.88,
+        "end": 1.84
+      },
+      {
+        "text": "The",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "other",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "project",
+        "start": 2.4,
+        "end": 3.04
+      },
+      {
+        "text": "still",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "uses",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "the",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "very",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "same",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "text": "files,",
+        "start": 4.72,
+        "end": 5.52
+      },
+      {
+        "text": "so",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "all",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "dev",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "can",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "give",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "up",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "is",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "its",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "claim.",
+        "start": 7.6,
+        "end": 8.08
+      }
+    ],
+    "heard": "That is not a mistake. The other project still uses the very same files, so all Dev can give up is its claim."
+  },
+  "14": {
+    "text": "But delete the copy too. Now no project claims the files, and all four are still there, because a delete only ever touches the rows.",
+    "said": "But delete the copy too. Now no project claims the files, and all four are still there, because a delete only ever touches the rows.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 9.493,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "delete",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "the",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "copy",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "too.",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "text": "Now",
+        "start": 2.08,
+        "end": 2.48
+      },
+      {
+        "text": "no",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "project",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "claims",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "the",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "files,",
+        "start": 4,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "all",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "four",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "are",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "still",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "there,",
+        "start": 6.08,
+        "end": 6.64
+      },
+      {
+        "text": "because",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "a",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "delete",
+        "start": 7.12,
+        "end": 7.68
+      },
+      {
+        "text": "only",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "ever",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "touches",
+        "start": 8.16,
+        "end": 8.64
+      },
+      {
+        "text": "the",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "rows.",
+        "start": 8.8,
+        "end": 9.36
+      }
+    ],
+    "heard": "But delete the copy too. Now no project claims the files, and all four are still there, because a delete only ever touches the rows."
+  },
+  "16": {
+    "text": "Clearing the disk is a separate job, called garbage collection. It goes through the files Harbor has on record, and asks of each one: does any project still claim it?",
+    "said": "Clearing the disk is a separate job, called garbage collection. It goes through the files Harbor has on record, and asks of each one: does any project still claim it?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 11.648,
+    "words": [
+      {
+        "text": "Clearing",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "the",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "disk",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "is",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "a",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "separate",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "job,",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "called",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "garbage",
+        "start": 2.96,
+        "end": 3.6
+      },
+      {
+        "text": "collection.",
+        "start": 3.6,
+        "end": 4.64
+      },
+      {
+        "text": "It",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "goes",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "through",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "the",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "files",
+        "start": 5.6,
+        "end": 6.16
+      },
+      {
+        "text": "Harbor",
+        "start": 6.16,
+        "end": 6.72
+      },
+      {
+        "text": "has",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "on",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "record,",
+        "start": 7.2,
+        "end": 7.76
+      },
+      {
+        "text": "and",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "asks",
+        "start": 8.08,
+        "end": 8.64
+      },
+      {
+        "text": "of",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "each",
+        "start": 8.8,
+        "end": 9.2
+      },
+      {
+        "text": "one:",
+        "start": 9.2,
+        "end": 9.68
+      },
+      {
+        "text": "does",
+        "start": 9.68,
+        "end": 10
+      },
+      {
+        "text": "any",
+        "start": 10,
+        "end": 10.32
+      },
+      {
+        "text": "project",
+        "start": 10.32,
+        "end": 10.72
+      },
+      {
+        "text": "still",
+        "start": 10.72,
+        "end": 10.96
+      },
+      {
+        "text": "claim",
+        "start": 10.96,
+        "end": 11.28
+      },
+      {
+        "text": "it?",
+        "start": 11.28,
+        "end": 11.52
+      }
+    ],
+    "heard": "Clearing the disc is a separate job called garbage collection. It goes through the files harbour has on record and asks of each one, does any project still claim it?"
+  },
+  "17": {
+    "text": "But a push sends its layers first and its list last, so the newest files may belong to no image yet. That is why anything touched in the last two hours is left alone.",
+    "said": "But a push sends its layers first and its list last, so the newest files may belong to no image yet. That is why anything touched in the last two hours is left alone.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 12.233,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "push",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "sends",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "its",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "layers",
+        "start": 1.28,
+        "end": 1.92
+      },
+      {
+        "text": "first",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "and",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "its",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "list",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "last,",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "so",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "newest",
+        "start": 4.4,
+        "end": 4.96
+      },
+      {
+        "text": "files",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "may",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "belong",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "to",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "no",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "image",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "yet.",
+        "start": 7.04,
+        "end": 7.84
+      },
+      {
+        "text": "That",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "is",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "why",
+        "start": 8.32,
+        "end": 8.64
+      },
+      {
+        "text": "anything",
+        "start": 8.64,
+        "end": 9.28
+      },
+      {
+        "text": "touched",
+        "start": 9.28,
+        "end": 9.68
+      },
+      {
+        "text": "in",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "the",
+        "start": 9.84,
+        "end": 10.08
+      },
+      {
+        "text": "last",
+        "start": 10.08,
+        "end": 10.4
+      },
+      {
+        "text": "two",
+        "start": 10.4,
+        "end": 10.64
+      },
+      {
+        "text": "hours",
+        "start": 10.64,
+        "end": 11.04
+      },
+      {
+        "text": "is",
+        "start": 11.04,
+        "end": 11.2
+      },
+      {
+        "text": "left",
+        "start": 11.2,
+        "end": 11.52
+      },
+      {
+        "text": "alone.",
+        "start": 11.52,
+        "end": 12
+      }
+    ],
+    "heard": "But a push sends its layers first and its list last, so the newest files may belong to no image yet. That is why anything touched in the last two hours is left alone."
+  },
+  "18": {
+    "text": "And nobody starts it for you. A new Harbor has no schedule for it, so the files stay until an administrator sets one, or runs it by hand.",
+    "said": "And nobody starts it for you. A new Harbor has no schedule for it, so the files stay until an administrator sets one, or runs it by hand.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 9.941,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "text": "nobody",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "starts",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "it",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "for",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "you.",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "A",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "new",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "Harbor",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "has",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "no",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "schedule",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "text": "for",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "it,",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "so",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "files",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "stay",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "until",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "an",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "administrator",
+        "start": 6.48,
+        "end": 7.28
+      },
+      {
+        "text": "sets",
+        "start": 7.28,
+        "end": 7.76
+      },
+      {
+        "text": "one,",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "or",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "runs",
+        "start": 8.48,
+        "end": 8.96
+      },
+      {
+        "text": "it",
+        "start": 8.96,
+        "end": 9.2
+      },
+      {
+        "text": "by",
+        "start": 9.2,
+        "end": 9.44
+      },
+      {
+        "text": "hand.",
+        "start": 9.44,
+        "end": 9.84
+      }
+    ],
+    "heard": "And nobody starts it for you. A new harbour has no schedule for it, so the files stay until an administrator sets one or runs it by hand."
+  },
+  "19": {
+    "text": "Then the four files go, and the disk gets its fifty megabytes back.",
+    "said": "Then the four files go, and the disk gets its fifty megabytes back.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/19.mp3",
+    "duration": 4.494,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "four",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "files",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "text": "go,",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "and",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "disk",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "gets",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "its",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "fifty",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "megabytes",
+        "start": 3.44,
+        "end": 4.08
+      },
+      {
+        "text": "back.",
+        "start": 4.08,
+        "end": 4.4
+      }
+    ],
+    "heard": "Then the four files go, and the disk gets its fifty megabytes back."
+  },
+  "20": {
+    "text": "One limit. Harbor believes its rows, even about trust. A signature should prove who made an image, but for Harbor a row is enough. Whether the signature is genuine is yours to check.",
+    "said": "One limit. Harbor believes its rows, even about trust. A signature should prove who made an image, but for Harbor a row is enough. Whether the signature is genuine is yours to check.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/20.mp3",
+    "duration": 13.05,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "limit.",
+        "start": 0.4,
+        "end": 1.04
+      },
+      {
+        "text": "Harbor",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "believes",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "its",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "rows,",
+        "start": 2.32,
+        "end": 2.96
+      },
+      {
+        "text": "even",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "about",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "trust.",
+        "start": 3.76,
+        "end": 4.56
+      },
+      {
+        "text": "A",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "signature",
+        "start": 4.8,
+        "end": 5.44
+      },
+      {
+        "text": "should",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "prove",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "who",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "made",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "an",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "image,",
+        "start": 6.72,
+        "end": 7.28
+      },
+      {
+        "text": "but",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "for",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "Harbor",
+        "start": 7.6,
+        "end": 8.08
+      },
+      {
+        "text": "a",
+        "start": 8.24,
+        "end": 8.32
+      },
+      {
+        "text": "row",
+        "start": 8.32,
+        "end": 8.72
+      },
+      {
+        "text": "is",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "enough.",
+        "start": 8.88,
+        "end": 9.6
+      },
+      {
+        "text": "Whether",
+        "start": 9.6,
+        "end": 10.08
+      },
+      {
+        "text": "the",
+        "start": 10.08,
+        "end": 10.24
+      },
+      {
+        "text": "signature",
+        "start": 10.24,
+        "end": 10.8
+      },
+      {
+        "text": "is",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "text": "genuine",
+        "start": 10.96,
+        "end": 11.68
+      },
+      {
+        "text": "is",
+        "start": 11.68,
+        "end": 11.92
+      },
+      {
+        "text": "yours",
+        "start": 11.92,
+        "end": 12.32
+      },
+      {
+        "text": "to",
+        "start": 12.32,
+        "end": 12.48
+      },
+      {
+        "text": "check.",
+        "start": 12.48,
+        "end": 12.96
+      }
+    ],
+    "heard": "One limit, Harbor believes it's rows, even about trust. A signature should prove who made an image, but for Harbor a row is enough. Whether the signature is genuine is yours to check."
+  },
+  "21": {
+    "text": "So the disk was still full because Harbor writes every push down twice: as files, and as rows, joined by a digest. You deleted the rows. The files wait for garbage collection.",
+    "said": "So the disk was still full because Harbor writes every push down twice: as files, and as rows, joined by a digest. You deleted the rows. The files wait for garbage collection.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/21.mp3",
+    "duration": 13.985,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "disk",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "was",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "still",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "full",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "because",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "Harbor",
+        "start": 1.6,
+        "end": 2.32
+      },
+      {
+        "text": "writes",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "every",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "push",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "down",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "twice:",
+        "start": 3.68,
+        "end": 4.72
+      },
+      {
+        "text": "as",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "files,",
+        "start": 5.04,
+        "end": 5.68
+      },
+      {
+        "text": "and",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "as",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "rows,",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "joined",
+        "start": 7.28,
+        "end": 7.84
+      },
+      {
+        "text": "by",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "text": "a",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "digest.",
+        "start": 8.24,
+        "end": 9.44
+      },
+      {
+        "text": "You",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "deleted",
+        "start": 9.68,
+        "end": 10.32
+      },
+      {
+        "text": "the",
+        "start": 10.32,
+        "end": 10.48
+      },
+      {
+        "text": "rows.",
+        "start": 10.48,
+        "end": 11.44
+      },
+      {
+        "text": "The",
+        "start": 11.44,
+        "end": 11.68
+      },
+      {
+        "text": "files",
+        "start": 11.68,
+        "end": 12.24
+      },
+      {
+        "text": "wait",
+        "start": 12.24,
+        "end": 12.56
+      },
+      {
+        "text": "for",
+        "start": 12.56,
+        "end": 12.72
+      },
+      {
+        "text": "garbage",
+        "start": 12.72,
+        "end": 13.28
+      },
+      {
+        "text": "collection.",
+        "start": 13.28,
+        "end": 13.84
+      }
+    ],
+    "heard": "So the disc was still full because Harbor writes every push down twice. As files and as rows joined by a digest. You deleted the rows. The files wait for garbage collection."
+  },
+  "01": {
+    "text": "You deleted an image. Your registry says the project now uses nothing. So why is the disk still full?",
+    "said": "You deleted an image. Your registry says the project now uzes nothing. So why is the disk still full?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.592,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "deleted",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "an",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "image.",
+        "start": 1.04,
+        "end": 1.76
+      },
+      {
+        "text": "Your",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "registry",
+        "start": 2.08,
+        "end": 2.72
+      },
+      {
+        "text": "says",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "the",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "project",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "now",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "uses",
+        "start": 4,
+        "end": 4.4
+      },
+      {
+        "text": "nothing.",
+        "start": 4.4,
+        "end": 5.28
+      },
+      {
+        "text": "So",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "why",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "is",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "the",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "disk",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "still",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "full?",
+        "start": 6.96,
+        "end": 7.44
+      }
+    ],
+    "heard": "You deleted an image. Your registry says the project now uses nothing. So why is the disc still full?"
+  },
+  "04": {
+    "text": "Sending beacon to Harbor is called a push. It arrives as four files: two layers, the settings, and a list that names the other three.",
+    "said": "Sending beacon to Harbor is called a push. It arrives as four files: two layers, the settings, and a list that names the other three.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 9.707,
+    "words": [
+      {
+        "text": "Sending",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "beacon",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "to",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "Harbor",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "is",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "called",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "a",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "push.",
+        "start": 2.08,
+        "end": 2.96
+      },
+      {
+        "text": "It",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "arrives",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "as",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "four",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "files:",
+        "start": 4.48,
+        "end": 5.28
+      },
+      {
+        "text": "two",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "layers,",
+        "start": 5.6,
+        "end": 6.4
+      },
+      {
+        "text": "the",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "settings,",
+        "start": 6.64,
+        "end": 7.36
+      },
+      {
+        "text": "and",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "a",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "list",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "that",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "names",
+        "start": 8.24,
+        "end": 8.64
+      },
+      {
+        "text": "the",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "other",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "three.",
+        "start": 9.04,
+        "end": 9.6
+      }
+    ],
+    "heard": "Sending beacon to harbor is called a push. It arrives as four files, two layers, the settings, and a list that names the other three."
+  },
+  "02": {
+    "text": "An image is a program packed with all it needs, and a registry is where a team keeps its images. Harbor is a registry you run yourself. Here it holds one image, beacon, in a project called dev.",
+    "said": "An image is a program packed with all it needs, and a registry is where a team keeps its images. Harbor is a registry you run yourself. Here it holds one image, beacon, in a project called dev.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 14.308,
+    "words": [
+      {
+        "text": "An",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "image",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "a",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "program",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "packed",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "with",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "all",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "it",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "needs,",
+        "start": 2.64,
+        "end": 3.28
+      },
+      {
+        "text": "and",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "a",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "registry",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "is",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "where",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "a",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "team",
+        "start": 4.88,
+        "end": 5.28
+      },
+      {
+        "text": "keeps",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "its",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "images.",
+        "start": 5.92,
+        "end": 6.96
+      },
+      {
+        "text": "Harbor",
+        "start": 6.96,
+        "end": 7.68
+      },
+      {
+        "text": "is",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "a",
+        "start": 7.84,
+        "end": 7.92
+      },
+      {
+        "text": "registry",
+        "start": 7.92,
+        "end": 8.56
+      },
+      {
+        "text": "you",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "run",
+        "start": 8.8,
+        "end": 9.12
+      },
+      {
+        "text": "yourself.",
+        "start": 9.12,
+        "end": 10.08
+      },
+      {
+        "text": "Here",
+        "start": 10.08,
+        "end": 10.4
+      },
+      {
+        "text": "it",
+        "start": 10.4,
+        "end": 10.56
+      },
+      {
+        "text": "holds",
+        "start": 10.56,
+        "end": 10.96
+      },
+      {
+        "text": "one",
+        "start": 10.96,
+        "end": 11.2
+      },
+      {
+        "text": "image,",
+        "start": 11.2,
+        "end": 11.6
+      },
+      {
+        "text": "beacon,",
+        "start": 11.76,
+        "end": 12.32
+      },
+      {
+        "text": "in",
+        "start": 12.48,
+        "end": 12.72
+      },
+      {
+        "text": "a",
+        "start": 12.72,
+        "end": 12.88
+      },
+      {
+        "text": "project",
+        "start": 12.88,
+        "end": 13.2
+      },
+      {
+        "text": "called",
+        "start": 13.2,
+        "end": 13.6
+      },
+      {
+        "text": "dev.",
+        "start": 13.6,
+        "end": 14.16
+      }
+    ],
+    "heard": "An image is a program packed with all it needs, and a registry is where a team keeps its images. Harbor is a registry you run yourself. Here it holds one image beacon in a project called Dev."
+  },
+  "06": {
+    "text": "But a fingerprint says nothing about whose image this is, what it is called, or who may download it.",
+    "said": "But a fingerprint says nothing about whose image this is, what it is called, or who may download it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.566,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "fingerprint",
+        "start": 0.32,
+        "end": 1.04
+      },
+      {
+        "text": "says",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "nothing",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "about",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "whose",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "image",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "this",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "is,",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "what",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "it",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "is",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "called,",
+        "start": 4.24,
+        "end": 4.96
+      },
+      {
+        "text": "or",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "who",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "may",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "download",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "it.",
+        "start": 6.24,
+        "end": 6.48
+      }
+    ],
+    "heard": "But a fingerprint says nothing about whose image this is, what it is called, or who may download it."
+  },
+  "05": {
+    "text": "On the disk, each file is named by a fingerprint of its own bytes, called a digest. The same bytes always get the same name, so they are kept only once.",
+    "said": "On the disk, each file is named by a fingerprint of its own bytes, called a digest. The same bytes always get the same name, so they are kept only once.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 11.043,
+    "words": [
+      {
+        "text": "On",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "disk,",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "each",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "file",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "is",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "named",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "by",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.48
+      },
+      {
+        "text": "fingerprint",
+        "start": 2.48,
+        "end": 3.2
+      },
+      {
+        "text": "of",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "its",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "own",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "bytes,",
+        "start": 3.76,
+        "end": 4.4
+      },
+      {
+        "text": "called",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "a",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "digest.",
+        "start": 4.88,
+        "end": 6.32
+      },
+      {
+        "text": "The",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "same",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "bytes",
+        "start": 6.88,
+        "end": 7.36
+      },
+      {
+        "text": "always",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "get",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "the",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "same",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "name,",
+        "start": 8.48,
+        "end": 9.04
+      },
+      {
+        "text": "so",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "they",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "are",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "kept",
+        "start": 9.68,
+        "end": 10.08
+      },
+      {
+        "text": "only",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "once.",
+        "start": 10.32,
+        "end": 10.64
+      }
+    ],
+    "heard": "On the disc, each file is named by a fingerprint of its own bytes, called a digest. The same bytes always get the same name, so they are kept only once."
+  },
+  "08": {
+    "text": "Nearly everything Harbor tells you comes from those rows. To say how much space a project uses, it adds up the claims.",
+    "said": "Nearly everything Harbor tells you comes from those rows. To say how much space a project uzes, it adds up the claims.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 8.163,
+    "words": [
+      {
+        "text": "Nearly",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "everything",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "Harbor",
+        "start": 0.96,
+        "end": 1.52
+      },
+      {
+        "text": "tells",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "you",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "comes",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "from",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "those",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "rows.",
+        "start": 2.8,
+        "end": 3.76
+      },
+      {
+        "text": "To",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "say",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "how",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "much",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "space",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "a",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "project",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "uses,",
+        "start": 5.84,
+        "end": 6.56
+      },
+      {
+        "text": "it",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "adds",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "up",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "the",
+        "start": 7.36,
+        "end": 7.44
+      },
+      {
+        "text": "claims.",
+        "start": 7.44,
+        "end": 8
+      }
+    ],
+    "heard": "Nearly everything Harbor tells you comes from those rows. To say how much space a project uses, it adds up the claims."
+  },
+  "07": {
+    "text": "So Harbor writes the push down a second time, as rows in a database. Four of them are claims: dev uses this file. What joins a row to its file is the digest.",
+    "said": "So Harbor writes the push down a second time, as rows in a database. Four of them are claims: dev uzes this file. What joins a row to its file is the digest.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 12.48,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "Harbor",
+        "start": 0.16,
+        "end": 0.8
+      },
+      {
+        "text": "writes",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.12
+      },
+      {
+        "text": "push",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "down",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "a",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "second",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "time,",
+        "start": 2.32,
+        "end": 2.88
+      },
+      {
+        "text": "as",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "rows",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "in",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "database.",
+        "start": 3.92,
+        "end": 5.28
+      },
+      {
+        "text": "Four",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "of",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "them",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "are",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "claims:",
+        "start": 6.16,
+        "end": 7.04
+      },
+      {
+        "text": "dev",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "text": "uses",
+        "start": 7.52,
+        "end": 8.08
+      },
+      {
+        "text": "this",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "file.",
+        "start": 8.32,
+        "end": 9.12
+      },
+      {
+        "text": "What",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "joins",
+        "start": 9.44,
+        "end": 9.92
+      },
+      {
+        "text": "a",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "row",
+        "start": 10.08,
+        "end": 10.48
+      },
+      {
+        "text": "to",
+        "start": 10.48,
+        "end": 10.64
+      },
+      {
+        "text": "its",
+        "start": 10.64,
+        "end": 10.88
+      },
+      {
+        "text": "file",
+        "start": 10.88,
+        "end": 11.2
+      },
+      {
+        "text": "is",
+        "start": 11.2,
+        "end": 11.36
+      },
+      {
+        "text": "the",
+        "start": 11.36,
+        "end": 11.52
+      },
+      {
+        "text": "digest.",
+        "start": 11.52,
+        "end": 12.32
+      }
+    ],
+    "heard": "So Harbor writes the push down a second time, as rows in a database. Four of them are claims. Dev uses this file. What joins a row to its file is the digest."
+  }
+}

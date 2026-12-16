@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="ledger" aria-label="The harbour master's ledger: a row for each file, a column for each project">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1070" y="327" width="740" height="455" rx="7"/>
+<rect x="1080" y="336" width="720" height="440" rx="2"/>
+<path d="M1104,336V776"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1110,410H1786"/>
+<path d="M1110,586H1786"/>
+<path d="M1110,590H1786"/>
+<path d="M1110,454H1786M1110,498H1786M1110,542H1786M1110,642H1786"/>
+<path d="M1452,352V642"/>
+<path d="M1621,352V642"/>
+<path d="M1085,358H1099M1085,402H1099M1085,446H1099M1085,490H1099M1085,534H1099M1085,578H1099M1085,622H1099M1085,666H1099M1085,710H1099M1085,754H1099"/>
+<path d="M1796,341V773M1793,345V768"/>
+<path d="M1104,327L1070,361M1776,327L1810,361"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+</svg>

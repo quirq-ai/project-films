@@ -1,0 +1,87 @@
+== 0. What ran, and when
+16 Dec 2026, 02:20 UTC
+docker 28.0.1, engine 28.0.4 (linux/arm64)
+a model: Harbor v2.16.0's tables, SQL and path rules, copied from its source; Harbor itself did not run
+
+== 1. One small image: debian:trixie, and one tiny program on top
+   FROM debian:trixie
+   COPY beacon /usr/local/bin/beacon
+   CMD ["beacon"]
+   docker run beacon:1.0 prints: beacon 1.0 is lit
+
+== 2. The files docker push would send
+   layer 1    49,673,846 bytes  sha256:018e5aeb5455  application/vnd.oci.image.layer.v1.tar+gzip
+   layer 2           193 bytes  sha256:1f0e018e8f13  application/vnd.docker.image.rootfs.diff.tar.gzip
+   settings          814 bytes  sha256:5e521124acf9  application/vnd.oci.image.config.v1+json
+   list              751 bytes  sha256:cfdadaa91091  application/vnd.oci.image.manifest.v1+json
+   together   49,675,604 bytes. Each file was hashed again here, and each name is right.
+   their names in full, which the film's seals are drawn from:
+      layer 1   sha256:018e5aeb5455352b2e96f5c9cb604b5767162ec71fcd22ca9d02b088cdeaf49d
+      layer 2   sha256:1f0e018e8f13d2fd023c554d1f9662927142ddd885f5a60cfbd12e2fe0154df6
+      settings  sha256:5e521124acf956f609b2766efc6cdd88bc2a975e9bda25af88b6d8acbb0e37d4
+      list      sha256:cfdadaa9109115a74dff61c09867d552416e76e1a85faa7d49815f634c1abf61
+   the list names 3 files, and they are the other three
+   on the disk, layer 1 is docker/registry/v2/blobs/sha256/01/018e5aeb5455352b2e96f5c9cb604b5767162ec71fcd22ca9d02b088cdeaf49d/data
+
+== 3. The life of beacon:1.0, step by step
+
+-- pushed to dev
+   disk:  8 files, 49,675,888 bytes: 4 data files of 49,675,604, 4 links of 284
+   rows:  15: repository 1, artifact 1, tag 1, blob 4, project_blob 4, artifact_blob 4
+   Harbor counts:  dev 49,675,604, release 0, together 49,675,604
+      a claim: dev uses sha256:018e5aeb5455 (49,673,846 bytes)
+      a claim: dev uses sha256:1f0e018e8f13 (193 bytes)
+      a claim: dev uses sha256:5e521124acf9 (814 bytes)
+      a claim: dev uses sha256:cfdadaa91091 (751 bytes)
+
+-- copied to release (0 files of data written)
+   disk:  12 files, 49,676,172 bytes (+284): 4 data files of 49,675,604, 8 links of 568
+   rows:  22 (+7): repository 2, artifact 2, tag 2, blob 4, project_blob 8, artifact_blob 4
+   Harbor counts:  dev 49,675,604 (same), release 49,675,604 (+49,675,604), together 99,351,208
+
+-- deleted from dev
+   disk:  12 files, 49,676,172 bytes (same): 4 data files of 49,675,604, 8 links of 568
+   rows:  17 (-5): repository 2, artifact 1, tag 1, blob 4, project_blob 4, artifact_blob 4, artifact_trash 1
+   Harbor counts:  dev 0 (-49,675,604), release 49,675,604 (same), together 49,675,604
+
+-- deleted from release too
+   disk:  12 files, 49,676,172 bytes (same): 4 data files of 49,675,604, 8 links of 568
+   rows:  12 (-5): repository 2, blob 4, artifact_blob 4, artifact_trash 2
+   Harbor counts:  dev 0 (same), release 0 (-49,675,604), together 0
+
+== 4. Garbage collection
+   run at once, it finds 0 files it may take: all were touched less than 2 hours ago
+   run 2 hours later (the model's clock was moved on 2 h 1 min, not waited for), it finds 4
+      sha256:018e5aeb5455 is claimed by 0 projects
+      sha256:1f0e018e8f13 is claimed by 0 projects
+      sha256:5e521124acf9 is claimed by 0 projects
+      sha256:cfdadaa91091 is claimed by 0 projects
+
+-- collected: 4 files, 49,675,604 bytes
+   disk:  6 files, 426 bytes (-49,675,746): 0 data files of 0, 6 links of 426
+   rows:  2 (-10): repository 2
+   Harbor counts:  dev 0 (same), release 0 (same), together 0
+      still there: repositories/dev/beacon/_layers/sha256/018e5aeb5455.../link
+      still there: repositories/dev/beacon/_layers/sha256/1f0e018e8f13.../link
+      still there: repositories/dev/beacon/_layers/sha256/5e521124acf9.../link
+      still there: repositories/release/beacon/_layers/sha256/018e5aeb5455.../link
+      still there: repositories/release/beacon/_layers/sha256/1f0e018e8f13.../link
+      still there: repositories/release/beacon/_layers/sha256/5e521124acf9.../link
+
+== 5. If a push arrives in the middle
+      skipped sha256:018e5aeb5455: the row had moved on
+   4 files were marked, a push asked for sha256:018e5aeb5455, and that file is still on the disk
+
+== 6. The film's opening: one project and one delete, on a new disk and in empty tables
+
+-- pushed to dev
+   disk:  8 files, 49,675,888 bytes: 4 data files of 49,675,604, 4 links of 284
+   rows:  15: repository 1, artifact 1, tag 1, blob 4, project_blob 4, artifact_blob 4
+   Harbor counts:  dev 49,675,604, release 0, together 49,675,604
+
+-- deleted from dev
+   disk:  8 files, 49,675,888 bytes (same): 4 data files of 49,675,604, 4 links of 284
+   rows:  10 (-5): repository 1, blob 4, artifact_blob 4, artifact_trash 1
+   Harbor counts:  dev 0 (-49,675,604), release 0 (same), together 0
+
+== left behind: 0 containers, 0 images

@@ -12,7 +12,7 @@
     {"id": "platonic-representations", "name": "Platonic representations", "essays": ["platonic-representations"], "finished": true},
     {"id": "llvm", "name": "LLVM", "essays": ["llvm"], "finished": true},
     {"id": "pubsub", "name": "Publish and subscribe", "essays": ["pubsub"], "finished": true},
-    {"id": "harbor", "name": "Harbor", "essays": ["harbor"]},
+    {"id": "harbor", "name": "Harbor", "essays": ["harbor"], "finished": true},
     {"id": "kafka", "name": "Kafka", "essays": ["kafka"], "finished": true},
     {"id": "terraform", "name": "Terraform", "essays": ["terraform"], "finished": true},
     {"id": "docker", "name": "Docker", "essays": ["docker"], "finished": true},
