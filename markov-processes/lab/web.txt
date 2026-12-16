@@ -1,0 +1,9 @@
+96 made-up pages, 216 links, a jump 15 times in 100
+   round  0: the shares still move by 9.00e-01 in all
+   round  1: the shares still move by 4.46e-01 in all
+   round  2: the shares still move by 2.21e-01 in all
+   round  5: the shares still move by 3.11e-02 in all
+   round 10: the shares still move by 1.59e-03 in all
+   round 20: the shares still move by 6.56e-06 in all
+   round 52: the shares still move by 2.25e-13 in all
+   the top page has 16.3% of the visits, 21 pages link to it

@@ -1,0 +1,128 @@
+{
+ "what": "times the column's article was opened from the row's, English Wikipedia",
+ "source": "https://wikinav.wmcloud.org/api/v1/en/{page}/destinations/{month}?limit=5000",
+ "read": "2026-12-16",
+ "pages": [
+  "Tiger",
+  "Lion",
+  "Leopard",
+  "Jaguar",
+  "Cheetah"
+ ],
+ "months": {
+  "2026-10": [
+   {
+    "from": "Tiger",
+    "to": [
+     0,
+     1233,
+     627,
+     692,
+     88
+    ],
+    "to_every_article": 62828
+   },
+   {
+    "from": "Lion",
+    "to": [
+     1165,
+     0,
+     596,
+     571,
+     218
+    ],
+    "to_every_article": 35743
+   },
+   {
+    "from": "Leopard",
+    "to": [
+     151,
+     142,
+     0,
+     475,
+     394
+    ],
+    "to_every_article": 19270
+   },
+   {
+    "from": "Jaguar",
+    "to": [
+     256,
+     251,
+     644,
+     0,
+     194
+    ],
+    "to_every_article": 25695
+   },
+   {
+    "from": "Cheetah",
+    "to": [
+     94,
+     238,
+     354,
+     97,
+     0
+    ],
+    "to_every_article": 18679
+   }
+  ],
+  "2026-11": [
+   {
+    "from": "Tiger",
+    "to": [
+     0,
+     853,
+     484,
+     486,
+     77
+    ],
+    "to_every_article": 42475
+   },
+   {
+    "from": "Lion",
+    "to": [
+     955,
+     0,
+     523,
+     450,
+     140
+    ],
+    "to_every_article": 30327
+   },
+   {
+    "from": "Leopard",
+    "to": [
+     115,
+     105,
+     0,
+     378,
+     296
+    ],
+    "to_every_article": 15512
+   },
+   {
+    "from": "Jaguar",
+    "to": [
+     184,
+     172,
+     493,
+     0,
+     157
+    ],
+    "to_every_article": 20871
+   },
+   {
+    "from": "Cheetah",
+    "to": [
+     52,
+     190,
+     289,
+     60,
+     0
+    ],
+    "to_every_article": 14539
+   }
+  ]
+ }
+}

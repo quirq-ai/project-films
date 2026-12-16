@@ -34,7 +34,7 @@
     {"id": "turborepo-vs-nx", "name": "Turborepo or Nx", "essays": ["turborepo-vs-nx"]},
     {"id": "where-the-json-lives", "name": "Where the JSON lives", "essays": ["where-the-json-lives"]},
     {"id": "game-timers", "name": "Game timers", "essays": ["game-timers"]},
-    {"id": "markov-processes", "name": "The state is enough", "essays": ["markov-processes"]},
+    {"id": "markov-processes", "name": "The state is enough", "essays": ["markov-processes"], "finished": true},
     {"id": "page-registries", "name": "A table with two columns", "essays": ["page-registries"]},
     {"id": "liveblocks-for-xo-space", "name": "One live room", "essays": ["liveblocks-for-xo-space"]},
     {"id": "hardest-problems", "name": "The ten hardest problems", "essays": ["hardest-problems"], "finished": true},
