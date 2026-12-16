@@ -59,7 +59,7 @@ export default {
     k.draw([$("#s06-src")], w("source") - 0.05, 0.6, 0, "power2.out");
     k.draw([$("#s06-r2"), $("#s06-r1")], w("change", 1) - 0.1, 0.5, 0.3, "power2.out");
     draw("same", w("points") - 0.2, 0.7, 0.1);
-    show(Array.from(g("same").querySelectorAll("text")), w("old") - 0.1);
+    show(Array.from(g("same").querySelectorAll("text")), w("points") + 0.05);
   },
   sfx(ctx) {
     return [
