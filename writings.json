@@ -42,6 +42,6 @@
     {"id": "agent-control-plane", "name": "One door, four agents", "essays": ["xo-space"]},
     {"id": "j-space", "name": "The J-Space", "essays": ["j-space"], "finished": true},
     {"id": "personal-memory-engine", "name": "A memory of your own", "essays": ["personal-memory-engine"]},
-    {"id": "unit-of-work", "name": "The quirq", "essays": ["what-is-quirq", "whitepaper"]}
+    {"id": "unit-of-work", "name": "The quirq", "essays": ["what-is-quirq", "whitepaper"], "finished": true}
   ]
 }

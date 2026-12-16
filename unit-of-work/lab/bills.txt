@@ -1,0 +1,45 @@
+Finished or failed: what did the agent use? Made from bills.jsonl (bills.sh, 16 Dec 2026).
+Tokens and cost are averages for one try. Cost is the run's own figure, '-' where it gives none.
+'same job' is failed / finished over only the jobs an agent failed in some tries and finished in others.
+'share' is how much of all the tokens a run used went into tries that failed.
+
+=== BANK JOBS, runs of 4 Aug 2026
+agent              finished failed  tokens, finished     failed  ratio  cost, finished   failed  same job  share
+Claude Opus 5           189    199         1,839,187  2,696,441   1.47          $10.65   $15.86      1.09  60.7%
+Claude Fable 5          150    185         1,045,198  1,565,850   1.50          $12.54   $19.02      0.92  64.9%
+GPT-5.6-sol             165    182           982,326  1,215,882   1.24           $1.18    $1.49      0.92  57.7%
+Grok 4.5                186    202         1,570,982  2,169,941   1.38               -        -      1.12  60.0%
+Qwen 3.8 Max            214    174         1,047,715  1,489,266   1.42               -        -      1.00  53.6%
+Claude Opus 4.8         154    234         1,077,749  1,795,051   1.67           $6.65   $11.20      0.85  71.7%
+Kimi K3                 144    244           782,872  1,275,382   1.63               -        -      0.98  73.4%
+GLM-5.2                 144    244         1,110,268  1,522,813   1.37               -        -      0.97  69.9%
+Inkling                  97    291         1,114,702  2,135,490   1.92               -        -      0.97  85.2%
+a failed try used more than a finished one in 9 of 9 runs
+1,955 of 3,398 graded tries failed (57.5%), and took 3.47 of 5.20 billion tokens (66.7%); more than half in 9 of 9 runs
+
+=== SHOP JOBS, runs of 26 Feb and 2 March 2026
+agent              finished failed  tokens, finished     failed  ratio  cost, finished   failed  same job  share
+Claude Opus 4.5         363     93            68,852     69,090   1.00           $0.39    $0.39      0.91  20.5%
+Claude Sonnet 4.5       330    126            81,082     73,397   0.91           $0.26    $0.24      0.79  25.7%
+GPT-5.2, high           372     84            55,651     60,803   1.09           $0.07    $0.08      0.93  19.8%
+GPT-5.2, none           308     97            54,020     59,475   1.10           $0.06    $0.06      0.91  25.7%
+GLM-5                   336    116            60,937     57,726   0.95               -        -      0.84  24.6%
+Qwen3.5                 385     71            88,381     86,872   0.98               -        -      0.90  15.3%
+Gemini 3 Flash          350    106            52,833     50,494   0.96           $0.02    $0.02      0.84  22.4%
+Gemini 3 Pro            346     90            54,086     54,678   1.01           $0.10    $0.10      0.86  20.8%
+a failed try used more than a finished one in 4 of 8 runs
+783 of 3,573 graded tries failed (21.9%), and took 0.05 of 0.23 billion tokens (21.6%); more than half in 0 of 8 runs
+
+=== AIRLINE JOBS, the same runs
+agent              finished failed  tokens, finished     failed  ratio  cost, finished   failed  same job  share
+Claude Opus 4.5         168     32            63,659     86,950   1.37           $0.37    $0.53      1.03  20.6%
+Claude Sonnet 4.5       144     56            83,623    112,522   1.35           $0.27    $0.36      0.77  34.4%
+GPT-5.2, high           166     34            47,160     75,133   1.59           $0.10    $0.18      1.31  24.6%
+GPT-5.2, none           161     39            57,247     72,620   1.27           $0.08    $0.13      1.21  23.5%
+GLM-5                   165     35            50,589     67,859   1.34               -        -      0.93  22.2%
+Qwen3.5                 163     37            95,369    146,458   1.54               -        -      1.14  25.8%
+Gemini 3 Flash          134     66            60,022     76,467   1.27           $0.03    $0.04      1.30  38.6%
+Gemini 3 Pro            161     36            48,662     80,688   1.66           $0.10    $0.18      1.08  27.0%
+a failed try used more than a finished one in 8 of 8 runs
+335 of 1,597 graded tries failed (21.0%), and took 0.03 of 0.11 billion tokens (27.5%); more than half in 0 of 8 runs
+

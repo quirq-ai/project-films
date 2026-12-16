@@ -1,0 +1,9 @@
+claude-opus-4-5_sierra_2026-02-26: 1 1 1 1
+claude-sonnet-4-5_sierra_2026-02-26: 1 1 1 1
+gpt-5-2_sierra_2026-02-26: 1 1 1 1
+gpt-5-2-none_sierra_2026-02-26: 1 1 1 1
+glm-5-think_sierra_2026-03-02: 1 1 1 1
+qwen3.5-397b-a17b-think_sierra_2026-03-02: 1 1 1 1
+gemini-3-flash_sierra_2026-03-02: 1 1 1 1
+gemini-3-pro_sierra_2026-03-02: 1 1 1 1
+32 of 32 tries finished
