@@ -46,7 +46,7 @@ export default {
 <div class="lab key" id="s07-key">ONE MARK IS TEN MESSAGES</div>
 <div class="pw" id="s07-pw">${ctx.plate("vault")}${ov(crank(VAULT, "s07-crank"))}</div>
 <div class="big one" id="s07-one"><span id="s07-o0" data-layout-allow-overlap>0</span><span id="s07-o1" data-layout-allow-overlap>1</span></div><div class="what w2" id="s07-w2" data-layout-allow-overlap>save</div>
-<div class="lab small" id="s07-sm">WHEN ITS FILE WAS FULL, AT 8 MiB.<br>AT THE DEFAULT, 1 GiB: NONE, BY THE CODE.</div>`;
+<div class="lab small" id="s07-sm">IT SAVES WHEN A FILE IS FULL,<br>HERE AT 8 MiB. AT THE DEFAULT,<br>1 GiB: NO SAVE, BY THE CODE.</div>`;
   },
   motion(tl, S, T, k, seg, el) {
     const $ = (s) => el.querySelector(s);
@@ -76,7 +76,7 @@ export default {
     tl.fromTo($("#s07-crank"), { rotation: 0, svgOrigin: $("#s07-crank").dataset.o }, { rotation: 360, duration: 1.25, ease: "power2.inOut" }, t);
     tl.fromTo($("#s07-o0"), { opacity: 1, y: 0 }, { opacity: 0, y: -30, duration: 0.2, ease: "power2.in", immediateRender: false }, w("just") - 0.1);
     k.pop($("#s07-o1"), w("just") + 0.05, { from: 0.6, dur: 0.5 });
-    k.rise($("#s07-sm"), w("once") - 0.05, { y: 8, dur: 0.4 });
+    k.rise($("#s07-sm"), w("messages") + 0.1, { y: 8, dur: 0.4 });
   },
   sfx(ctx) {
     return [

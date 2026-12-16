@@ -80,12 +80,13 @@ export default {
     gone($("#s14-a"), f);
     k.rise($("#s14-b"), w("than") - 0.1, { y: 14, dur: 0.4 });
     k.rise($("#s14-no"), w("refuses") - 0.15, { y: 20, dur: 0.45 });
-    k.rise($("#s14-k"), w("messages") - 0.1, { y: 8, dur: 0.4 });
+    k.rise($("#s14-k"), w("refuses") + 0.15, { y: 8, dur: 0.4 });
     k.counter(S, "COPIES", 3, 0.1);
     k.counter(w("one") - 0.05, "COPIES", 1, 0.3);
     // never decided: both go back to one
     const b = w("both") - 0.05, one = w("one") - 0.05;
-    gone([$("#s14-b"), $("#s14-no"), $("#s14-k"), $("#s14-r3"), $("#s14-r2")], w("never") - 0.1);
+    gone([$("#s14-b"), $("#s14-r3"), $("#s14-r2")], w("never") - 0.1);
+    gone([$("#s14-no"), $("#s14-k")], one - 0.15);
     k.rise($("#s14-x"), w("decide", 1) - 0.1, { y: 8, dur: 0.4 });
     turn(0, 96, 0, b, one - b, "power2.inOut");
     turn(1, 48, 0, b + 0.2, one - b - 0.2, "power2.inOut");

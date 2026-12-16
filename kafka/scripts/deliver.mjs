@@ -43,11 +43,23 @@ for (const seg of segs) {
     phrases.push({ start: seg.voStart + cur[0].start - 0.08, end: seg.voStart + cur.at(-1).end + 0.35, text: cur.map((w) => w.text).join(" ") });
     cur = [];
   };
-  for (const w of seg.vo.words) {
+  seg.vo.words.forEach((w, i, all) => {
     cur.push(w);
-    if (/[.,:;?!]$/.test(w.text) && cur.length >= 3) flush();
-    else if (cur.length >= 8) flush();
-  }
+    const ends = (re, k) => { let j = k; while (j < all.length && !re.test(all[j].text)) j++; return j; };
+    const next = ends(/[.,:;?!]$/, i + 1) - i; // words in the clause that follows
+    if (/[.?!]$/.test(w.text)) flush();
+    else if (/[,:;]$/.test(w.text)) { if (cur.length >= 3 && (/:$/.test(w.text) || next > 2 || cur.length + next > 9)) flush(); }
+    else if (cur.length >= 8 && next > 1) {
+      // break before a joining word if one of the last four is one
+      let b = cur.length;
+      for (let j = cur.length - 1; j >= 4; j--) if (/^(that|which|who|what|how|why|where|if|when|while|until|because|than|as|from|with|and|or|but|on|in|into|at|for|of|to|by)$/i.test(cur[j].text)) { b = j; break; }
+      // ... and never leave an "a", "the" or "is" behind at the end of a caption
+      while (b > 4 && /^(a|an|the|all|its|your|our|my|their|this|these|every|each|no|one|two|three|is|are|was|were|can|has|had|not|of|to|in|on|into|at|for|from|with|by|and|or|but|that|as|than)$/i.test(cur[b - 1].text)) b--;
+      const rest = cur.splice(b);
+      flush();
+      cur = rest;
+    }
+  });
   flush();
 }
 for (let i = 0; i < phrases.length - 1; i++) phrases[i].end = Math.min(phrases[i].end, phrases[i + 1].start);

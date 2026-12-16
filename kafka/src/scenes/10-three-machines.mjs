@@ -54,8 +54,8 @@ ${small("s10-s0", 0, "LEADER")}${small("s10-s1", 1, "FOLLOWER")}${small("s10-s2"
     k.draw([$("#s10-h1")], w("more") + 0.15, 0.2, 0);
     k.draw([$("#s10-h2")], w("copy") + 0.1, 0.2, 0);
     [1, 2].forEach((i) => {
-      k.rise($("#s10-d" + i), w("copy") - 0.1 + (i - 1) * 0.12, { y: 10, dur: 0.4 });
-      k.rise($("#s10-s" + i), w("them") - 0.1 + (i - 1) * 0.12, { y: 8, dur: 0.35 });
+      k.rise($("#s10-d" + i), w("two") + (i - 1) * 0.12, { y: 10, dur: 0.4 });
+      k.rise($("#s10-s" + i), w("more") + (i - 1) * 0.12, { y: 8, dur: 0.35 });
     });
   },
   sfx(ctx) {

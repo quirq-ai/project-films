@@ -68,7 +68,7 @@ ${ov(`<g id="s08-gh">${[2, 3, 4, 5, 6, 7].map((i) => cell(DESK, i - 2, { n: "", 
     tl.fromTo($("#s08-gh"), { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "none" }, w("newest") - 0.1);
     [7, 6, 5, 4, 3, 2].forEach((i, j) => tl.fromTo($("#s08-c" + i), { opacity: 1 }, { opacity: 0, duration: 0.45, ease: "power1.in" }, w("newest") - 0.1 + j * 0.16));
     k.rise($("#s08-r2"), w("newest") - 0.1, { y: 10, dur: 0.4 });
-    k.rise($("#s08-s2"), w("go") - 0.3, { y: 8, dur: 0.4 });
+    k.rise($("#s08-s2"), w("newest") + 0.2, { y: 8, dur: 0.4 });
   },
   sfx(ctx) {
     return [
