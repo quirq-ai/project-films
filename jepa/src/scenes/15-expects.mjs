@@ -45,7 +45,7 @@ ${[946, 1392].map((x, i) => `<div class="sep" id="s15-v${i}" style="left:${x}px"
 <div class="lab" id="s15-a0" style="left:706px;top:604px">SLIDE</div><div class="dis num" id="s15-b0" style="left:702px;top:640px">1</div><div class="src t" id="s15-c0" style="left:706px;top:728px">its usual error</div>
 <div class="lab" id="s15-a1" style="left:974px;top:604px">JUMP</div><div class="dis num" id="s15-b1" style="left:970px;top:640px">1,474 to 3,320</div><div class="src t" id="s15-c1" style="left:974px;top:728px">times the usual, five runs<br><span style="color:var(--muted);font-size:23px">with the round cloud, 156 to 232</span></div>
 <div class="lab" id="s15-a2" style="left:1420px;top:604px">NEW LEAVES</div><div class="dis num" id="s15-b2" style="left:1416px;top:640px">1.00 to 1.01</div><div class="src t" id="s15-c2" style="left:1420px;top:728px">times the usual<br><span style="color:var(--muted);font-size:23px">with the round cloud, 1.04 to 1.08</span></div>
-<div class="src s2" id="s15-s" style="left:706px;top:834px">Full size: V-JEPA spots 98% of impossible clips (IntPhys, 2025), but not every kind.</div>`;
+<div class="src s2" id="s15-s" style="left:706px;top:834px">Full size: given two clips, V-JEPA picks the impossible one 98% of the time (IntPhys, 2025), but not for every kind.</div>`;
   },
   motion(tl, S, T, k, seg, el) {
     const $ = (s) => el.querySelector(s);
