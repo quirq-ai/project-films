@@ -1,0 +1,2372 @@
+{
+  "10": {
+    "text": "So Git can put another desk beside the same history. It's called a worktree: a new folder, with its own papers, tray and sign. A note inside says where the history is.",
+    "said": "So Git can put another desk beside the same history. It's called a worktree: a new folder, with its own papers, tray and sign. A note inside says where the history is.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 12.139,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "Git",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "can",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "put",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "another",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "desk",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "beside",
+        "start": 1.68,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "same",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "history.",
+        "start": 2.48,
+        "end": 3.36
+      },
+      {
+        "text": "It's",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "called",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "a",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "worktree:",
+        "start": 4,
+        "end": 5.12
+      },
+      {
+        "text": "a",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "new",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "folder,",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "with",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "its",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "own",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "papers,",
+        "start": 6.88,
+        "end": 7.6
+      },
+      {
+        "text": "tray",
+        "start": 7.6,
+        "end": 8.08
+      },
+      {
+        "text": "and",
+        "start": 8.08,
+        "end": 8.4
+      },
+      {
+        "text": "sign.",
+        "start": 8.4,
+        "end": 9.28
+      },
+      {
+        "text": "A",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "note",
+        "start": 9.52,
+        "end": 9.84
+      },
+      {
+        "text": "inside",
+        "start": 9.92,
+        "end": 10.4
+      },
+      {
+        "text": "says",
+        "start": 10.4,
+        "end": 10.8
+      },
+      {
+        "text": "where",
+        "start": 10.8,
+        "end": 11.04
+      },
+      {
+        "text": "the",
+        "start": 11.04,
+        "end": 11.2
+      },
+      {
+        "text": "history",
+        "start": 11.2,
+        "end": 11.68
+      },
+      {
+        "text": "is.",
+        "start": 11.68,
+        "end": 12
+      }
+    ],
+    "heard": "So Git can put another desk beside the same history. It's called a work tree, a new folder with its own papers, tray, and sign. A note inside says where the history is."
+  },
+  "11": {
+    "text": "The same five jobs again, with a desk for each. A hundred rounds, five hundred commits, and not one is out of place.",
+    "said": "The same five jobs again, with a desk for each. A hundred rounds, five hundred commits, and not one is out of place.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 8.284,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "same",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "five",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "jobs",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "again,",
+        "start": 1.6,
+        "end": 2.16
+      },
+      {
+        "text": "with",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "desk",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "for",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "each.",
+        "start": 3.2,
+        "end": 3.92
+      },
+      {
+        "text": "A",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "hundred",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "rounds,",
+        "start": 4.56,
+        "end": 5.28
+      },
+      {
+        "text": "five",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "hundred",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "commits,",
+        "start": 5.92,
+        "end": 6.64
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "not",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "one",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "is",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "out",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "of",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "place.",
+        "start": 7.76,
+        "end": 8.16
+      }
+    ],
+    "heard": "The same five jobs again, with a desk for each. A hundred rounds, five hundred commits, and not one is out of place."
+  },
+  "13": {
+    "text": "The desks still share the branches, and a branch does change. So Git guards it. Ask for one that's open at another desk, and Git says no.",
+    "said": "The desks still share the branches, and a branch does change. So Git guards it. Ask for one that's open at another desk, and Git says no.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 9.702,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "desks",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "still",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "share",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "the",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "branches,",
+        "start": 1.36,
+        "end": 2
+      },
+      {
+        "text": "and",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "a",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "branch",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "does",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "change.",
+        "start": 3.2,
+        "end": 4
+      },
+      {
+        "text": "So",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "Git",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "guards",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "it.",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "Ask",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "for",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "one",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "that's",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "open",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "at",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "another",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "desk,",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "text": "and",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "Git",
+        "start": 8.32,
+        "end": 8.72
+      },
+      {
+        "text": "says",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "no.",
+        "start": 9.12,
+        "end": 9.68
+      }
+    ],
+    "heard": "The desks still share the branches, and a branch does change. So Git guards it. Ask for one that's open at another desk, and Git says no."
+  },
+  "14": {
+    "text": "But one thing they share has no guard. Git stash puts unfinished work on a pile, and takes back whatever is on top. There is one pile for all five desks, so the old trouble is back: three times out of four, an agent got somebody else's work.",
+    "said": "But one thing they share has no guard. Git stash puts unfinished work on a pile, and takes back whatever is on top. There is one pile for all five desks, so the old trouble is back: three times out of four, an agent got somebody else's work.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 17.067,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "one",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "thing",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "they",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "share",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "has",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "no",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "guard.",
+        "start": 1.84,
+        "end": 2.64
+      },
+      {
+        "text": "Git",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "stash",
+        "start": 3.2,
+        "end": 3.84
+      },
+      {
+        "text": "puts",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "unfinished",
+        "start": 4.08,
+        "end": 4.8
+      },
+      {
+        "text": "work",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "on",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "a",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "pile,",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "and",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "takes",
+        "start": 6.16,
+        "end": 6.56
+      },
+      {
+        "text": "back",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "whatever",
+        "start": 6.8,
+        "end": 7.36
+      },
+      {
+        "text": "is",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "on",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "text": "top.",
+        "start": 7.92,
+        "end": 8.64
+      },
+      {
+        "text": "There",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "is",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "one",
+        "start": 9.12,
+        "end": 9.36
+      },
+      {
+        "text": "pile",
+        "start": 9.36,
+        "end": 9.84
+      },
+      {
+        "text": "for",
+        "start": 9.84,
+        "end": 10
+      },
+      {
+        "text": "all",
+        "start": 10,
+        "end": 10.24
+      },
+      {
+        "text": "five",
+        "start": 10.24,
+        "end": 10.72
+      },
+      {
+        "text": "desks,",
+        "start": 10.72,
+        "end": 11.36
+      },
+      {
+        "text": "so",
+        "start": 11.36,
+        "end": 11.6
+      },
+      {
+        "text": "the",
+        "start": 11.6,
+        "end": 11.76
+      },
+      {
+        "text": "old",
+        "start": 11.76,
+        "end": 12
+      },
+      {
+        "text": "trouble",
+        "start": 12,
+        "end": 12.48
+      },
+      {
+        "text": "is",
+        "start": 12.48,
+        "end": 12.72
+      },
+      {
+        "text": "back:",
+        "start": 12.72,
+        "end": 13.28
+      },
+      {
+        "text": "three",
+        "start": 13.28,
+        "end": 13.68
+      },
+      {
+        "text": "times",
+        "start": 13.68,
+        "end": 14
+      },
+      {
+        "text": "out",
+        "start": 14,
+        "end": 14.16
+      },
+      {
+        "text": "of",
+        "start": 14.16,
+        "end": 14.32
+      },
+      {
+        "text": "four,",
+        "start": 14.32,
+        "end": 14.8
+      },
+      {
+        "text": "an",
+        "start": 14.8,
+        "end": 14.96
+      },
+      {
+        "text": "agent",
+        "start": 14.96,
+        "end": 15.44
+      },
+      {
+        "text": "got",
+        "start": 15.44,
+        "end": 15.68
+      },
+      {
+        "text": "somebody",
+        "start": 15.68,
+        "end": 16.16
+      },
+      {
+        "text": "else's",
+        "start": 16.16,
+        "end": 16.64
+      },
+      {
+        "text": "work.",
+        "start": 16.64,
+        "end": 16.96
+      }
+    ],
+    "heard": "But one thing they share has no guard. Git stash puts unfinished work on a pile and takes back whatever is on top. There is one pile for all five desks, so the old trouble is back. Three times out of four, an agent got somebody else's work."
+  },
+  "15": {
+    "text": "And no desk can tell you whether the work fits together. One job put prices in cents. One made delivery free over fifty. Each was right, and Git joined them without a conflict. Now one coffee counts as four hundred and fifty, and ships for free. Only the tests noticed.",
+    "said": "And no desk can tell you whether the work fits together. One job put prices in cents. One made delivery free over fifty. Each was right, and Git joined them without a conflict. Now one coffee counts as four hundred and fifty, and ships for free. Only the tests noticed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 20.131,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "no",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "desk",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "can",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "tell",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "you",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "whether",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "work",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "fits",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "together.",
+        "start": 2.48,
+        "end": 3.28
+      },
+      {
+        "text": "One",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "job",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "put",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "prices",
+        "start": 4.4,
+        "end": 4.96
+      },
+      {
+        "text": "in",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "cents.",
+        "start": 5.2,
+        "end": 6.08
+      },
+      {
+        "text": "One",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "made",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "delivery",
+        "start": 6.72,
+        "end": 7.44
+      },
+      {
+        "text": "free",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "over",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "fifty.",
+        "start": 8.08,
+        "end": 8.96
+      },
+      {
+        "text": "Each",
+        "start": 8.96,
+        "end": 9.44
+      },
+      {
+        "text": "was",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "right,",
+        "start": 9.68,
+        "end": 10.16
+      },
+      {
+        "text": "and",
+        "start": 10.16,
+        "end": 10.4
+      },
+      {
+        "text": "Git",
+        "start": 10.4,
+        "end": 10.88
+      },
+      {
+        "text": "joined",
+        "start": 10.88,
+        "end": 11.28
+      },
+      {
+        "text": "them",
+        "start": 11.28,
+        "end": 11.52
+      },
+      {
+        "text": "without",
+        "start": 11.52,
+        "end": 11.84
+      },
+      {
+        "text": "a",
+        "start": 11.84,
+        "end": 11.92
+      },
+      {
+        "text": "conflict.",
+        "start": 11.92,
+        "end": 12.96
+      },
+      {
+        "text": "Now",
+        "start": 12.96,
+        "end": 13.28
+      },
+      {
+        "text": "one",
+        "start": 13.28,
+        "end": 13.6
+      },
+      {
+        "text": "coffee",
+        "start": 13.6,
+        "end": 14.24
+      },
+      {
+        "text": "counts",
+        "start": 14.24,
+        "end": 14.64
+      },
+      {
+        "text": "as",
+        "start": 14.64,
+        "end": 14.88
+      },
+      {
+        "text": "four",
+        "start": 14.88,
+        "end": 15.2
+      },
+      {
+        "text": "hundred",
+        "start": 15.2,
+        "end": 15.44
+      },
+      {
+        "text": "and",
+        "start": 15.52,
+        "end": 15.6
+      },
+      {
+        "text": "fifty,",
+        "start": 15.68,
+        "end": 16.16
+      },
+      {
+        "text": "and",
+        "start": 16.24,
+        "end": 16.48
+      },
+      {
+        "text": "ships",
+        "start": 16.48,
+        "end": 17.04
+      },
+      {
+        "text": "for",
+        "start": 17.04,
+        "end": 17.2
+      },
+      {
+        "text": "free.",
+        "start": 17.2,
+        "end": 17.92
+      },
+      {
+        "text": "Only",
+        "start": 18.45,
+        "end": 18.69
+      },
+      {
+        "text": "the",
+        "start": 18.77,
+        "end": 19.01
+      },
+      {
+        "text": "tests",
+        "start": 19.01,
+        "end": 19.49
+      },
+      {
+        "text": "noticed.",
+        "start": 19.49,
+        "end": 19.97
+      }
+    ],
+    "heard": "And no desk can tell you whether the work fits together. One job put prices in cents. One made delivery free over fifty. Each was right, and Git joined them without a conflict. Now one coffee counts as four hundred and fifty and ships for free, only the tests noticed."
+  },
+  "16": {
+    "text": "So can five agents work in one project at once? Yes: one history for all of them, and a desk for each.",
+    "said": "So can five agents work in one project at once? Yes: one history for all of them, and a desk for each.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 7.563,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "can",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "five",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "agents",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "text": "work",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "in",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "one",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "project",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "at",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "once?",
+        "start": 2.8,
+        "end": 3.52
+      },
+      {
+        "text": "Yes:",
+        "start": 3.52,
+        "end": 4.48
+      },
+      {
+        "text": "one",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "history",
+        "start": 4.88,
+        "end": 5.44
+      },
+      {
+        "text": "for",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "all",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "of",
+        "start": 5.76,
+        "end": 5.84
+      },
+      {
+        "text": "them,",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "and",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "a",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "desk",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "for",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "each.",
+        "start": 7.04,
+        "end": 7.44
+      }
+    ],
+    "heard": "So can five agents work in one project at once? Yes. One history for all of them and a desk for each."
+  },
+  "01": {
+    "text": "You have five small jobs, five AI agents, and one project. Can they all work in it at once?",
+    "said": "You have five small jobs, five AI agents, and one project. Can they all work in it at once?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.968,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "have",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "five",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "small",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "jobs,",
+        "start": 1.36,
+        "end": 2.16
+      },
+      {
+        "text": "five",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "AI",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "agents,",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "and",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "one",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "project.",
+        "start": 4.24,
+        "end": 5.2
+      },
+      {
+        "text": "Can",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "they",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "all",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "work",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "in",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "it",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "at",
+        "start": 6.4,
+        "end": 6.48
+      },
+      {
+        "text": "once?",
+        "start": 6.48,
+        "end": 6.88
+      }
+    ],
+    "heard": "You have five small jobs, five AI agents and one project. Can they all work in it at once?"
+  },
+  "02": {
+    "text": "The project is a small shop, and Git keeps its history. One agent fixes the login, one turns prices into cents, one makes delivery free over fifty dollars. Each has its own file, so what could go wrong?",
+    "said": "The project is a small shop, and Git keeps its history. One agent fixes the login, one turns prices into cents, one makes delivery free over fifty dollars. Each has its own file, so what could go wrong?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 15.826,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "project",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "small",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "shop,",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "text": "and",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "Git",
+        "start": 2.4,
+        "end": 2.96
+      },
+      {
+        "text": "keeps",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "its",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "history.",
+        "start": 3.52,
+        "end": 4.56
+      },
+      {
+        "text": "One",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "agent",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "fixes",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "the",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "login,",
+        "start": 6.16,
+        "end": 7.04
+      },
+      {
+        "text": "one",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "turns",
+        "start": 7.28,
+        "end": 7.76
+      },
+      {
+        "text": "prices",
+        "start": 7.76,
+        "end": 8.32
+      },
+      {
+        "text": "into",
+        "start": 8.32,
+        "end": 8.64
+      },
+      {
+        "text": "cents,",
+        "start": 8.64,
+        "end": 9.36
+      },
+      {
+        "text": "one",
+        "start": 9.36,
+        "end": 9.6
+      },
+      {
+        "text": "makes",
+        "start": 9.6,
+        "end": 9.92
+      },
+      {
+        "text": "delivery",
+        "start": 9.92,
+        "end": 10.56
+      },
+      {
+        "text": "free",
+        "start": 10.56,
+        "end": 11.04
+      },
+      {
+        "text": "over",
+        "start": 11.04,
+        "end": 11.28
+      },
+      {
+        "text": "fifty",
+        "start": 11.28,
+        "end": 11.76
+      },
+      {
+        "text": "dollars.",
+        "start": 11.76,
+        "end": 12.72
+      },
+      {
+        "text": "Each",
+        "start": 12.72,
+        "end": 13.12
+      },
+      {
+        "text": "has",
+        "start": 13.12,
+        "end": 13.36
+      },
+      {
+        "text": "its",
+        "start": 13.36,
+        "end": 13.6
+      },
+      {
+        "text": "own",
+        "start": 13.6,
+        "end": 13.84
+      },
+      {
+        "text": "file,",
+        "start": 13.84,
+        "end": 14.4
+      },
+      {
+        "text": "so",
+        "start": 14.4,
+        "end": 14.64
+      },
+      {
+        "text": "what",
+        "start": 14.64,
+        "end": 14.88
+      },
+      {
+        "text": "could",
+        "start": 14.88,
+        "end": 15.04
+      },
+      {
+        "text": "go",
+        "start": 15.04,
+        "end": 15.2
+      },
+      {
+        "text": "wrong?",
+        "start": 15.2,
+        "end": 15.68
+      }
+    ],
+    "heard": "The project is a small shop, and Git keeps its history. One agent fixes the login, one turns prices into cents, one makes delivery free over fifty dollars. Each has its own file, so what could go wrong?"
+  },
+  "04": {
+    "text": "To find out, five scripts play the agents, all in one folder. Each starts a branch, a line of work of its own. It makes its change, and saves that as a commit. But all five commits are on one branch, and the other four are empty.",
+    "said": "To find out, five scripts play the agents, all in one folder. Each starts a branch, a line of work of its own. It makes its change, and saves that as a commit. But all five commits are on one branch, and the other four are empty.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 16.435,
+    "words": [
+      {
+        "text": "To",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "find",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "out,",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "five",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "scripts",
+        "start": 1.2,
+        "end": 1.76
+      },
+      {
+        "text": "play",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "agents,",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "text": "all",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "in",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "one",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "folder.",
+        "start": 3.52,
+        "end": 4.48
+      },
+      {
+        "text": "Each",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "starts",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "a",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "branch,",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "a",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "line",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "of",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "work",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "of",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "its",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "own.",
+        "start": 7.44,
+        "end": 8.08
+      },
+      {
+        "text": "It",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "makes",
+        "start": 8.32,
+        "end": 8.72
+      },
+      {
+        "text": "its",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "change,",
+        "start": 8.96,
+        "end": 9.52
+      },
+      {
+        "text": "and",
+        "start": 9.6,
+        "end": 9.92
+      },
+      {
+        "text": "saves",
+        "start": 9.92,
+        "end": 10.4
+      },
+      {
+        "text": "that",
+        "start": 10.4,
+        "end": 10.64
+      },
+      {
+        "text": "as",
+        "start": 10.64,
+        "end": 10.8
+      },
+      {
+        "text": "a",
+        "start": 10.8,
+        "end": 11.04
+      },
+      {
+        "text": "commit.",
+        "start": 11.04,
+        "end": 11.92
+      },
+      {
+        "text": "But",
+        "start": 11.92,
+        "end": 12.16
+      },
+      {
+        "text": "all",
+        "start": 12.16,
+        "end": 12.48
+      },
+      {
+        "text": "five",
+        "start": 12.48,
+        "end": 12.88
+      },
+      {
+        "text": "commits",
+        "start": 12.88,
+        "end": 13.44
+      },
+      {
+        "text": "are",
+        "start": 13.44,
+        "end": 13.6
+      },
+      {
+        "text": "on",
+        "start": 13.6,
+        "end": 13.76
+      },
+      {
+        "text": "one",
+        "start": 13.76,
+        "end": 14
+      },
+      {
+        "text": "branch,",
+        "start": 14,
+        "end": 14.4
+      },
+      {
+        "text": "and",
+        "start": 14.48,
+        "end": 14.72
+      },
+      {
+        "text": "the",
+        "start": 14.72,
+        "end": 14.88
+      },
+      {
+        "text": "other",
+        "start": 14.88,
+        "end": 15.12
+      },
+      {
+        "text": "four",
+        "start": 15.12,
+        "end": 15.44
+      },
+      {
+        "text": "are",
+        "start": 15.44,
+        "end": 15.6
+      },
+      {
+        "text": "empty.",
+        "start": 15.6,
+        "end": 16.16
+      }
+    ],
+    "heard": "To find out, five scripts play the agents all in one folder. Each starts a branch, a line of work of its own. It makes its change and saves that as a commit. But all five commits are on one branch and the other four are empty."
+  },
+  "05": {
+    "text": "That was no accident. In a hundred rounds, four commits out of five landed on another agent's branch. And each time, Git reported success.",
+    "said": "That was no accident. In a hundred rounds, four commits out of five landed on another agent's branch. And each time, Git reported success.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 10.347,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "was",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "no",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "accident.",
+        "start": 0.8,
+        "end": 1.76
+      },
+      {
+        "text": "In",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "a",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "hundred",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "rounds,",
+        "start": 2.56,
+        "end": 3.12
+      },
+      {
+        "text": "four",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "commits",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "text": "out",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "of",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "five",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "landed",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "on",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "another",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "agent's",
+        "start": 5.76,
+        "end": 6.4
+      },
+      {
+        "text": "branch.",
+        "start": 6.4,
+        "end": 7.28
+      },
+      {
+        "text": "And",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "each",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "time,",
+        "start": 7.92,
+        "end": 8.4
+      },
+      {
+        "text": "Git",
+        "start": 8.4,
+        "end": 8.88
+      },
+      {
+        "text": "reported",
+        "start": 9.04,
+        "end": 9.68
+      },
+      {
+        "text": "success.",
+        "start": 9.68,
+        "end": 10.16
+      }
+    ],
+    "heard": "That was no accident. In a hundred rounds, four commits out of five landed on another agent's branch, and each time, Git reported success."
+  },
+  "07": {
+    "text": "You can tell each agent to check the sign before it saves, and that helps. But the papers are shared too. While the login fix is half written, the shop's tests fail for all five.",
+    "said": "You can tell each agent to check the sign before it saves, and that helps. But the papers are shared too. While the login fix is half written, the shop's tests fail for all five.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 12.629,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "can",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "tell",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "each",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "agent",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "to",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "check",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "the",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "sign",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "before",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "it",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "saves,",
+        "start": 2.96,
+        "end": 3.76
+      },
+      {
+        "text": "and",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "that",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "helps.",
+        "start": 4.24,
+        "end": 4.96
+      },
+      {
+        "text": "But",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "the",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "papers",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "are",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "shared",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "too.",
+        "start": 6.8,
+        "end": 7.52
+      },
+      {
+        "text": "While",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "the",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "text": "login",
+        "start": 8,
+        "end": 8.56
+      },
+      {
+        "text": "fix",
+        "start": 8.56,
+        "end": 8.96
+      },
+      {
+        "text": "is",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "half",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "written,",
+        "start": 9.44,
+        "end": 10
+      },
+      {
+        "text": "the",
+        "start": 10,
+        "end": 10.24
+      },
+      {
+        "text": "shop's",
+        "start": 10.24,
+        "end": 10.8
+      },
+      {
+        "text": "tests",
+        "start": 10.8,
+        "end": 11.28
+      },
+      {
+        "text": "fail",
+        "start": 11.28,
+        "end": 11.6
+      },
+      {
+        "text": "for",
+        "start": 11.6,
+        "end": 11.76
+      },
+      {
+        "text": "all",
+        "start": 11.76,
+        "end": 12
+      },
+      {
+        "text": "five.",
+        "start": 12,
+        "end": 12.48
+      }
+    ],
+    "heard": "You can tell each agent to check the sign before it saves, and that helps. But the papers are shared too. While the login fix is half written, the shop's tests fail for all five."
+  },
+  "06": {
+    "text": "The trouble is that a folder is like a desk. It has one set of papers: the files. It has one tray, for the next commit. And it has one sign, for the branch you're on. Whoever turns it last turns it for everyone.",
+    "said": "The trouble is that a folder is like a desk. It has one set of papers: the files. It has one tray, for the next commit. And it has one sign, for the branch you're on. Whoever turns it last turns it for everyone.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 15.147,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "trouble",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "that",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "folder",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "is",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "like",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "a",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "desk.",
+        "start": 2.08,
+        "end": 2.8
+      },
+      {
+        "text": "It",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "has",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "one",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "set",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "of",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "papers:",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "text": "the",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "files.",
+        "start": 5.12,
+        "end": 6.16
+      },
+      {
+        "text": "It",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "has",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "one",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "tray,",
+        "start": 6.96,
+        "end": 7.52
+      },
+      {
+        "text": "for",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "the",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "next",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "commit.",
+        "start": 8.16,
+        "end": 9.04
+      },
+      {
+        "text": "And",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "it",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "has",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "one",
+        "start": 9.68,
+        "end": 10
+      },
+      {
+        "text": "sign,",
+        "start": 10,
+        "end": 10.32
+      },
+      {
+        "text": "for",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "the",
+        "start": 10.72,
+        "end": 10.88
+      },
+      {
+        "text": "branch",
+        "start": 10.88,
+        "end": 11.28
+      },
+      {
+        "text": "you're",
+        "start": 11.28,
+        "end": 11.76
+      },
+      {
+        "text": "on.",
+        "start": 11.76,
+        "end": 12.24
+      },
+      {
+        "text": "Whoever",
+        "start": 12.24,
+        "end": 12.8
+      },
+      {
+        "text": "turns",
+        "start": 12.8,
+        "end": 13.12
+      },
+      {
+        "text": "it",
+        "start": 13.28,
+        "end": 13.44
+      },
+      {
+        "text": "last",
+        "start": 13.44,
+        "end": 13.76
+      },
+      {
+        "text": "turns",
+        "start": 13.84,
+        "end": 14.24
+      },
+      {
+        "text": "it",
+        "start": 14.24,
+        "end": 14.4
+      },
+      {
+        "text": "for",
+        "start": 14.4,
+        "end": 14.56
+      },
+      {
+        "text": "everyone.",
+        "start": 14.56,
+        "end": 15.04
+      }
+    ],
+    "heard": "The trouble is that a folder is like a desk. It has one set of papers, the files, it has one tray for the next commit, and it has one sign for the branch you're on. Whoever turns it last turns it for everyone."
+  },
+  "09": {
+    "text": "You could copy the whole project five times. But then there are five histories, and no copy can see another's work. And the history was never the trouble. Git only adds to it, so all five can share one.",
+    "said": "You could copy the whole project five times. But then there are five histories, and no copy can see another's work. And the history was never the trouble. Git only adds to it, so all five can share one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 14.374,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "could",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "copy",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "the",
+        "start": 0.8,
+        "end": 0.88
+      },
+      {
+        "text": "whole",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "project",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "text": "five",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "times.",
+        "start": 2.32,
+        "end": 3.2
+      },
+      {
+        "text": "But",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "then",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "there",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "are",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "five",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "histories,",
+        "start": 4.64,
+        "end": 5.28
+      },
+      {
+        "text": "and",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "no",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "copy",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "can",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "see",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "another's",
+        "start": 6.88,
+        "end": 7.52
+      },
+      {
+        "text": "work.",
+        "start": 7.52,
+        "end": 8.08
+      },
+      {
+        "text": "And",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "the",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "history",
+        "start": 8.56,
+        "end": 8.96
+      },
+      {
+        "text": "was",
+        "start": 8.96,
+        "end": 9.2
+      },
+      {
+        "text": "never",
+        "start": 9.2,
+        "end": 9.52
+      },
+      {
+        "text": "the",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "trouble.",
+        "start": 9.76,
+        "end": 10.48
+      },
+      {
+        "text": "Git",
+        "start": 10.48,
+        "end": 11.04
+      },
+      {
+        "text": "only",
+        "start": 11.12,
+        "end": 11.36
+      },
+      {
+        "text": "adds",
+        "start": 11.36,
+        "end": 11.76
+      },
+      {
+        "text": "to",
+        "start": 11.76,
+        "end": 12
+      },
+      {
+        "text": "it,",
+        "start": 12,
+        "end": 12.32
+      },
+      {
+        "text": "so",
+        "start": 12.32,
+        "end": 12.56
+      },
+      {
+        "text": "all",
+        "start": 12.56,
+        "end": 12.88
+      },
+      {
+        "text": "five",
+        "start": 12.88,
+        "end": 13.28
+      },
+      {
+        "text": "can",
+        "start": 13.28,
+        "end": 13.52
+      },
+      {
+        "text": "share",
+        "start": 13.52,
+        "end": 13.92
+      },
+      {
+        "text": "one.",
+        "start": 13.92,
+        "end": 14.24
+      }
+    ],
+    "heard": "You could copy the whole project five times, but then there are five histories and no copy can see another's work, and the history was never the trouble. Git only adds to it, so all five can share one."
+  }
+}

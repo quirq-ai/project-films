@@ -20,7 +20,7 @@
     {"id": "chromium-deps", "name": "Building Chromium", "essays": ["chromium/deps-and-goma"], "finished": true},
     {"id": "chromium-ci", "name": "Shipping Chrome", "essays": ["chromium/ci-cd-and-releases"], "finished": true},
     {"id": "sea-of-nodes", "name": "The Sea of Nodes", "essays": ["chromium"], "finished": true},
-    {"id": "git-worktrees", "name": "Git worktrees", "essays": ["git-worktrees"]},
+    {"id": "git-worktrees", "name": "Git worktrees", "essays": ["git-worktrees"], "finished": true},
     {"id": "bash-parsing", "name": "Parsing bash", "essays": ["bash-parsing"], "finished": true},
     {"id": "nextjs-routing", "name": "Next.js routing", "essays": ["nextjs-routing"], "finished": true},
     {"id": "gh-cli", "name": "GitHub CLI", "essays": ["gh-cli"], "finished": true},

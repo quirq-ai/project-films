@@ -1,0 +1,554 @@
+git version 2.39.5 (Apple Git-154)
+node v23.3.0
+
+=== 1. five agents in one folder, a branch each
+shop$ git log --oneline
+a1bb046 The shop
+shop$ cat login.js
+const users = { ada: "tea" };
+export const login = (name, password) => users[name] === password;
+shop$ node --input-type=module -e 'import { login } from "./login.js"; console.log(login("eve"))'
+true
+shop$ node buy.js coffee
+{ items: '$4.50', delivery: '$5.00' }
+login$ git switch -c login
+Switched to a new branch 'login'
+prices$ git switch -c prices
+Switched to a new branch 'prices'
+delivery$ git switch -c delivery
+Switched to a new branch 'delivery'
+search$ git switch -c search
+Switched to a new branch 'search'
+help$ git switch -c help
+Switched to a new branch 'help'
+login$ cat .git/HEAD
+ref: refs/heads/help
+login: login.js is half written
+const users = { ada: "tea" };
+export const login = (name, password) => {
+  if (!(name in users)) return false;
+search: search.js is done
+search$ node test.js
+file://.../one/shop/login.js:4
+
+
+
+SyntaxError: Unexpected end of input
+...
+login: login.js is done, and so are the others
+login$ git commit -m "Fix the login"
+[help cebfc21] Fix the login
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+prices$ git commit -m "Prices in cents"
+[help 3ccbaf0] Prices in cents
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+delivery$ git commit -m "Free delivery over 50"
+[help 903a3b3] Free delivery over 50
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+search$ git commit -m "Search ignores capitals"
+[help 3420a55] Search ignores capitals
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+help$ git commit -m "Write the help page"
+[help 79953a9] Write the help page
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+shop$ git log --all --graph "--format=%h %s%d"
+* 79953a9 Write the help page (HEAD -> help)
+* 3420a55 Search ignores capitals
+* 903a3b3 Free delivery over 50
+* 3ccbaf0 Prices in cents
+* cebfc21 Fix the login
+* a1bb046 The shop (search, prices, main, login, delivery)
+shop$ git branch -v
+  delivery a1bb046 The shop
+* help     79953a9 Write the help page
+  login    a1bb046 The shop
+  main     a1bb046 The shop
+  prices   a1bb046 The shop
+  search   a1bb046 The shop
+
+=== 2. the same folder, and one agent that saves everything it sees
+login: login.js is half written
+prices: prices.js is done
+prices$ git add -A
+prices$ git commit -m "Prices in cents"
+[help 41532ce] Prices in cents
+ 2 files changed, 5 insertions(+), 4 deletions(-)
+prices$ git show --stat "--format=%h %an: %s"
+41532ce prices: Prices in cents
+
+ login.js  | 3 ++-
+ prices.js | 6 +++---
+ 2 files changed, 5 insertions(+), 4 deletions(-)
+prices$ git show --format= HEAD -- login.js
+diff --git a/login.js b/login.js
+index 40cc2c2..d10adaa 100644
+--- a/login.js
++++ b/login.js
+@@ -1,2 +1,3 @@
+ const users = { ada: "tea" };
+-export const login = (name, password) => users[name] === password;
++export const login = (name, password) => {
++  if (!(name in users)) return false;
+
+=== 3. five agents, a worktree each
+shop$ git worktree add ../login
+Preparing worktree (new branch 'login')
+HEAD is now at a1bb046 The shop
+shop$ git worktree add ../prices
+Preparing worktree (new branch 'prices')
+HEAD is now at a1bb046 The shop
+shop$ git worktree add ../delivery
+Preparing worktree (new branch 'delivery')
+HEAD is now at a1bb046 The shop
+shop$ git worktree add ../search
+Preparing worktree (new branch 'search')
+HEAD is now at a1bb046 The shop
+shop$ git worktree add ../help
+Preparing worktree (new branch 'help')
+HEAD is now at a1bb046 The shop
+login$ ls -A
+.git
+buy.js
+delivery.js
+help.html
+login.js
+order.js
+package.json
+prices.js
+search.js
+test.js
+login$ cat .git
+gitdir: .../five/shop/.git/worktrees/login
+shop$ ls
+HEAD
+ORIG_HEAD
+commondir
+gitdir
+index
+logs
+shop$ cat HEAD
+ref: refs/heads/login
+shop$ cat commondir
+../..
+shop$ cat gitdir
+.../five/login/.git
+login$ git rev-parse --git-path HEAD --git-path index --git-path objects --git-path refs/heads/login --git-path refs/stash
+.../five/shop/.git/worktrees/login/HEAD
+.../five/shop/.git/worktrees/login/index
+.../five/shop/.git/objects
+.../five/shop/.git/refs/heads/login
+.../five/shop/.git/refs/stash
+shop$ git worktree list
+.../five/shop      a1bb046 [main]
+.../five/delivery  a1bb046 [delivery]
+.../five/help      a1bb046 [help]
+.../five/login     a1bb046 [login]
+.../five/prices    a1bb046 [prices]
+.../five/search    a1bb046 [search]
+login: login.js is half written, on its own desk
+search: search.js is done
+search$ node test.js
+the tests pass
+login$ node test.js
+the tests pass
+prices$ node test.js
+the tests pass
+delivery$ node test.js
+the tests pass
+search$ node test.js
+the tests pass
+help$ node test.js
+the tests pass
+login$ node --input-type=module -e 'import { login } from "./login.js"; console.log(login("eve"))'
+false
+login$ git commit -m "Fix the login"
+[login cebfc21] Fix the login
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+prices$ git commit -m "Prices in cents"
+[prices bfb3073] Prices in cents
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+delivery$ git commit -m "Free delivery over 50"
+[delivery 7c432ac] Free delivery over 50
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+search$ git commit -m "Search ignores capitals"
+[search 8cb4e33] Search ignores capitals
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+help$ git commit -m "Write the help page"
+[help ed74bfe] Write the help page
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+shop$ git log --all --graph "--format=%h %s%d"
+* ed74bfe Write the help page (help)
+| * 8cb4e33 Search ignores capitals (search)
+|/  
+| * 7c432ac Free delivery over 50 (delivery)
+|/  
+| * bfb3073 Prices in cents (prices)
+|/  
+| * cebfc21 Fix the login (login)
+|/  
+* a1bb046 The shop (HEAD -> main)
+
+=== 4a. ask for a branch that another desk has
+prices$ git switch login
+fatal: 'login' is already checked out at '.../five/login'
+shop$ git worktree add ../spare login
+Preparing worktree (checking out 'login')
+fatal: 'login' is already checked out at '.../five/login'
+
+=== 4b. the settings are shared too
+login$ git config core.editor ed
+prices$ git config core.editor
+ed
+
+=== 4c. the pile: two desks put half-written work aside, then take it back
+login$ git status --short
+ M login.js
+login$ git stash
+Saved working directory and index state WIP on login: a1bb046 The shop
+prices$ git status --short
+ M prices.js
+prices$ git stash
+Saved working directory and index state WIP on prices: a1bb046 The shop
+search$ git stash list
+stash@{0}: WIP on prices: a1bb046 The shop
+stash@{1}: WIP on login: a1bb046 The shop
+login$ git stash pop
+On branch login
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   prices.js
+
+no changes added to commit (use "git add" and/or "git commit -a")
+Dropped refs/stash@{0} (9ce813e595011f78d5070f50b2f8fa9d3344216b)
+login$ git status --short
+ M prices.js
+prices$ git stash pop
+On branch prices
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   login.js
+
+no changes added to commit (use "git add" and/or "git commit -a")
+Dropped refs/stash@{0} (cd120dbc0025d9104fe93b9853873d5eb9720669)
+prices$ git status --short
+ M login.js
+
+=== 4d. both right, joined without a conflict, and broken
+prices$ node buy.js coffee
+{ items: '$4.50', delivery: '$5.00' }
+delivery$ node buy.js coffee
+{ items: '$4.50', delivery: '$5.00' }
+shop$ git merge --no-edit login
+Updating a1bb046..cebfc21
+Fast-forward
+ login.js | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+shop$ node test.js
+the tests pass
+shop$ git merge --no-edit search
+Merge made by the 'ort' strategy.
+ search.js | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+shop$ node test.js
+the tests pass
+shop$ git merge --no-edit help
+Merge made by the 'ort' strategy.
+ help.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+shop$ node test.js
+the tests pass
+shop$ git merge --no-edit prices
+Merge made by the 'ort' strategy.
+ prices.js | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+shop$ node test.js
+the tests pass
+shop$ git merge --no-edit delivery
+Merge made by the 'ort' strategy.
+ delivery.js | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+shop$ node test.js
+node:internal/modules/run_main:122
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   delivery: '$0.00',
+-   delivery: '$5.00',
+    items: '$4.50'
+  }
+
+    at file://.../five/shop/test.js:8:8
+...
+shop$ node buy.js coffee
+{ items: '$4.50', delivery: '$0.00' }
+shop$ cat prices.js
+// in cents
+export const price = { coffee: 450, tea: 300, beans: 1400, delivery: 500 };
+export const show = (amount) => "$" + (amount / 100).toFixed(2);
+shop$ cat delivery.js
+import { price } from "./prices.js";
+const FREE_FROM = 50;
+export const delivery = (total) => (total >= FREE_FROM ? 0 : price.delivery);
+shop$ git worktree remove ../login
+shop$ git worktree remove ../prices
+shop$ git worktree remove ../delivery
+shop$ git worktree remove ../search
+shop$ git worktree remove ../help
+shop$ git worktree list
+.../five/shop  926d971 [main]
+shop$ git log --oneline --graph
+*   926d971 Merge branch 'delivery'
+|\  
+| * 7c432ac Free delivery over 50
+* |   e4c1a02 Merge branch 'prices'
+|\ \  
+| * | bfb3073 Prices in cents
+| |/  
+* |   e4e2f7b Merge branch 'help'
+|\ \  
+| * | ed74bfe Write the help page
+| |/  
+* |   9715bc1 Merge branch 'search'
+|\ \  
+| * | 8cb4e33 Search ignores capitals
+| |/  
+* / cebfc21 Fix the login
+|/  
+* a1bb046 The shop
+
+=== 5a. what can break the tests: every mix of old, half-written and finished files
+  login, prices, delivery or search half written         passed   0, failed 195
+  none of those, but prices and delivery both finished   passed   0, failed  12
+  neither                                                passed  36, failed   0
+
+=== 5b. the same five jobs, 100 times, with pauses of up to 2 s between steps
+one of those rounds, in milliseconds from the start
+   237  prices    git switch -c prices                         Switched to a new branch 'prices'
+   308  help      git switch -c help                           Switched to a new branch 'help'
+   630  help      half written                                 
+   652  login     git switch -c login                          Switched to a new branch 'login'
+   996  prices    half written                                 
+  1128  delivery  git switch -c delivery                       Switched to a new branch 'delivery'
+  1327  search    git switch -c search                         Switched to a new branch 'search'
+  1502  login     half written                                 
+  1603  search    half written                                 
+  1960  login     done                                         
+  2237  delivery  half written                                 
+  2272  help      done                                         
+  2323  prices    done                                         
+  2762  help      node test.js                                 failed
+  3192  login     node test.js                                 failed
+  3202  prices    node test.js                                 failed
+  3313  login     git add login.js                             
+  3344  login     git commit -m Fix the login                  [search 8a24cd3] Fix the login
+  3521  search    done                                         
+  3937  search    node test.js                                 failed
+  4039  delivery  done                                         
+  4403  help      git add help.html                            
+  4454  help      git commit -m Write the help page            [search 8b92ae7] Write the help page
+  4570  prices    git add prices.js                            
+  4596  prices    git commit -m Prices in cents                [search bce1037] Prices in cents
+  4719  search    git add search.js                            
+  4745  search    git commit -m Search ignores capitals        [search b855310] Search ignores capitals
+  5476  delivery  node test.js                                 failed
+  6818  delivery  git add delivery.js                          
+  6840  delivery  git commit -m Free delivery over 50          [search 6580981] Free delivery over 50
+* delivery: Free delivery over 50 (HEAD -> search)
+* search: Search ignores capitals
+* prices: Prices in cents
+* help: Write the help page
+* login: Fix the login
+* shop: The shop (prices, main, login, help, delivery)
+
+one folder: an agent starts its branch, then commits its own file  (46 s)
+  jobs                                               500
+  commits                                            491
+  commits on the branch with its name                98
+  commits on some other branch                       393
+  commits holding another agent's work               7
+  tests that failed                                  482
+    of those, with another agent's code half written 190
+  times Git said no                                  13
+    6 times: git commit: no changes added to commit (use "git add" and/or "git commit -a")
+    4 times: git add: remove the file manually to continue.
+    1 times: git commit: fatal: cannot lock ref 'HEAD': is at f2b751dd1153ff66742d834597daedae15e098af but expected 6be1635fc63bb9f52134d4424916b8d98043bfc6
+    1 times: git commit: remove the file manually to continue.
+  each job's commit: o on its own branch, + there but holding another agent's file too, x on another agent's branch, - no commit
+    login     xxxoxxxxxxxxxxxoxxxxxxxxxxxxxx-xxoxxooxxxxxxoxxxxxxxxxoxxxoxxxxxxxxxxxxxxxxxoooxoxxxoxxxxxxxxxoxxoox
+    prices    xoxxxxxxoxxxoxoxxxxxxoxxxoooxoooxxxoxxoxxxxoxoxxxxxoxoxo-xxxxxxoxoooxxxxooxxxxxxxxxxxxoxxxxxooxoxxxx
+    delivery  oxoxxoxxxxxxxxxxxxxxxx-xxxxxxxxxox-xxxxoxoo-xxxooxoxxxxxxxxxxo+xoxxxxxooxxxxxxxoxxoxxxxooxxxxxxxoxxx
+    search    xxxxoxooxxooxoxxooxoxxxxoxxxoxxxxxxxxxxxoxxxxxxxxoxxxxxxxxxxxxxxxxxxoxxxxxxoxxxxxxxoxxxxxxxxxxxxxxxo
+    help      xxxxxxxxxoxxxxxx-xoxoxooxxxxxxxxxxxxxxxxxxxxxx-xxxxxox-xooxoox-xxxxxxoxxxxoxxxxxxoxxxoxxxoooxxxxxxxx
+  each job's tests: o passed, x failed
+    login     xxxxxxxxxxxxxxxxxxxoxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxxxxxxoxxxxxxxxxxxxx
+    prices    xxxxoxxxxxxoxxxxxxxxxxxxxxxxxxxxoxxxxxxxxxxxoxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxxxxxxxxxxxxxxxxxxxxx
+    delivery  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxxxxxoxxxxxxxxxxxxxxxxxxxxxxxxxx
+    search    xxxxoxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxxxxxxxxxxxxxxxxxxxoxxxxxoxxxxxxxxxxxxxoxxxxxxxxxxxxxxxxxxxxxxxxxx
+    help      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxxoxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxox
+
+one folder: an agent starts its branch, then commits its own file, and looks at the branch again just before it commits  (46 s)
+  jobs                                               500
+  commits                                            494
+  commits on the branch with its name                483
+  commits on some other branch                       11
+  commits holding another agent's work               5
+  tests that failed                                  399
+    of those, with another agent's code half written 188
+  times Git said no                                  10
+    3 times: git add: remove the file manually to continue.
+    3 times: git commit: no changes added to commit (use "git add" and/or "git commit -a")
+    2 times: git commit: remove the file manually to continue.
+    1 times: git switch: remove the file manually to continue.
+  each job's commit: o on its own branch, + there but holding another agent's file too, x on another agent's branch, - no commit
+    login     oooooooooooooooooooooooooooooo-oooooooooooooooooooooooooooooooooooooxooooooooooooooxoooooooooooooooo
+    prices    ooooooooooooooooooooooooooooooooooooooooooooooxooooooooo+ooooooooooooxoooooooooooooooooooooooooooxoo
+    delivery  ooooooooooooooooxooooooooooooooooooooooooooooooooooooooooooooo-ooooo-oooooooooooxooooooooooooooooooo
+    search    oooooooooooooooooooxooxoooooooxoooxooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    help      oooooooooooooooo-oo-oooooooooooooooooooooooooooooooooooo-ooooo+ooooooooooooooooooooooooooooooooooooo
+  each job's tests: o passed, x failed
+    login     xxxxxxxxxxoxxxxxxxoooxxxxxxxxoxxoxxoxxoxxoxxooxxxxxxxxxxxxxxxxxxxxxxxoxxxxxxoxxoxxxxxxoooxxxxxxxxxxo
+    prices    xoxxoxxxxxxoxxoxxxxxxxoxxxxxxoxxoxxxxxxxxxxxooxxxxxxoxxxxxxxxxxoxxooxxxxxoxxxxoxxxxxxxoxxxxxoxxxxxxx
+    delivery  xxxxoxxoxxxxxxxxxxxxxxxxxxxxxxxxoxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxoxoxoxoxxxxxooxxxxxxxxxxxxxxxxxoo
+    search    xxxooxxxxoxoxxxxoxoxxxxxoxxoxoxxooxxoxooxoxxxxxxxoxxxooxxxxoxoxoxxxxxxoxxoxxoxxxxxxxxxoxxxxxxoxxxxxx
+    help      xoxxxxxxxooxxxoxxxxxxxoxxxxoxxoxxoxxoxooxxxxxoxxxxxooxxooxxoxoxxoxxoxxxxxooxoxxooxxxxxoxxoxxxxxxxxox
+
+one folder: an agent starts its branch, then commits its own file, but saves everything it sees (git add -A)  (45 s)
+  jobs                                               500
+  commits                                            196
+  commits on the branch with its name                26
+  commits on some other branch                       170
+  commits holding another agent's work               187
+  tests that failed                                  481
+    of those, with another agent's code half written 188
+  times Git said no                                  306
+    299 times: git commit: nothing to commit, working tree clean
+    4 times: git commit: remove the file manually to continue.
+    2 times: git add: remove the file manually to continue.
+    1 times: git commit: no changes added to commit (use "git add" and/or "git commit -a")
+  each job's commit: o on its own branch, + there but holding another agent's file too, x on another agent's branch, - no commit
+    login     -x-+--xxxx-xxxx-x--x---xxx----x-----+-x-x-------xx-xx-+xx-+x-x---------xx--x---x---x--x---x--x-xx---
+    prices    ---x------xx------xx--x---------x---x-+xxx--x-x--x---+----x---x--+---xx---xx--xx+x--x-+xxx--------xx
+    delivery  -x----x---x-xxxxxx---x-----xxx-x-x-x--x+-+--+xx----xx-xxx------x+-xx-----xx-xx----+xx-x-+-----x-----
+    search    x---+x--xx-----xo---xxxx---------x-x-xx----xxxx------x---xxxx-x-xxxx+---xx--xxx-xx---x---x--x--x-xx-
+    help      x-x-xxxx---x------+-+--+--x-x---x-x------xx-x--xxxx------+x-ox-xx---x+-xx--------------xx-++x---x-xx
+  each job's tests: o passed, x failed
+    login     xxxxxxxxxxxxxxxxxxxoxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxxxxxxoxxxxxxxxxxxxx
+    prices    xxxxoxxxxxxoxxxxxxxxxxxxxxxxxxxxoxxxxxxxxxxxoxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxxxxxxxxxoxxxxxxxxxxx
+    delivery  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxxxxxoxxxxxxxxxxxxxxxxxxxxxxxxxx
+    search    xxxxoxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxxxxxxxxxxxxxxxxxxxoxxxxxoxxxxxxxxxxxxxoxxxxxxxxxxxxxxxxxxxxxxxxxx
+    help      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxoxxoxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxox
+
+one folder: an agent starts its branch, then commits its own file, but starts no branch: all five on main  (45 s)
+  jobs                                               500
+  commits                                            494
+  commits on the branch with its name                0
+  commits on some other branch                       494
+  commits holding another agent's work               5
+  tests that failed                                  480
+    of those, with another agent's code half written 188
+  times Git said no                                  7
+    3 times: git commit: no changes added to commit (use "git add" and/or "git commit -a")
+    2 times: git commit: nothing to commit, working tree clean
+    1 times: git add: remove the file manually to continue.
+    1 times: git commit: remove the file manually to continue.
+
+five desks: an agent starts its branch, then commits its own file  (48 s)
+  jobs                                               500
+  commits                                            500
+  commits on the branch with its name                500
+  commits on some other branch                       0
+  commits holding another agent's work               0
+  tests that failed                                  0
+    of those, with another agent's code half written 0
+  times Git said no                                  0
+  each job's commit: o on its own branch, + there but holding another agent's file too, x on another agent's branch, - no commit
+    login     oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    prices    oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    delivery  oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    search    oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    help      oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+  each job's tests: o passed, x failed
+    login     oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    prices    oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    delivery  oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    search    oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    help      oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+
+five desks: an agent starts its branch, then commits its own file, but saves everything it sees (git add -A)  (46 s)
+  jobs                                               500
+  commits                                            500
+  commits on the branch with its name                500
+  commits on some other branch                       0
+  commits holding another agent's work               0
+  tests that failed                                  0
+    of those, with another agent's code half written 0
+  times Git said no                                  0
+  each job's commit: o on its own branch, + there but holding another agent's file too, x on another agent's branch, - no commit
+    login     oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    prices    oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    delivery  oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    search    oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    help      oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+  each job's tests: o passed, x failed
+    login     oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    prices    oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    delivery  oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    search    oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+    help      oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+
+=== 6a. the pile, 100 times: each agent puts half-written work aside, runs the tests, takes it back
+  agents                                         500
+  got its own work back                          127
+  got somebody else's work                       373
+  got nothing                                    0
+  changes nobody got back                        11
+  left on the pile                               2
+  errors                                         0
+  each agent: o its own work back, x somebody else's, - nothing
+    login     xoxxxxoxxoxxoxxxxxxxoxoxooxoxoxoxoxxxxxxxxxxxxxxxxxoxoxxxxxoxxxoxxooxxxoxxoxoxoxooxoxxooxxxxxxxxooxx
+    prices    xxxooxxoxxxxxoxxoxxxxxxoxxoxxoxxxoxxxxxoxxxxxxxxxoxxxxxoxxoxxoxoxxxoxxxxxooxxxxxxxoxoxoxxxxxxxoxxoxx
+    delivery  ooxxoxxxxxxoxxxxoxoxxxoxoxooxoxxxoxooxxooxxxxxxoxxxoxxxxxxxxxxxoxxxxxxxxxxxoxxxxxoxxxxxxxxxxoxxxxxxx
+    search    xxoxxxxxooxxxxxxxxoxoxoooxxxoxxxxxxxoxxxxxoxxxxxxxoooxooxxxxxxooxxxxxoxxxxxxxoxxoxxxxxxoxxxxoxxxxxox
+    help      ooxooooxxoxxxxxxxxoxxxxoxxxoxxoxxxxxoxxxoxxxoxxoxxxxoxxxoxxoxoxoxxxxxooxoxoxxxooxxxxoxoxxxxxxxoxxxxx
+
+=== 6b. two desks take from the pile at the same instant, 200 times
+  login: modified prices.js; Dropped refs/stash@{0} (9ce813e595011f78d5070f50b2f8fa9d3344216b)
+  prices: modified prices.js; Dropped refs/stash@{0} (9ce813e595011f78d5070f50b2f8fa9d3344216b)
+  git fsck: dangling commit cd120dbc0025d9104fe93b9853873d5eb9720669, dangling commit 9ce813e595011f78d5070f50b2f8fa9d3344216b
+  both pieces came back                                                1
+  both desks got the same piece, and the other was still on the pile   180
+  both desks got the same piece, and the other was dropped             19
+  errors                                                               0
+
+=== 6c. all five move one branch, release, to their own commit at the same instant, 200 times
+git push . HEAD:release
+  200 rounds in which 1 of the five were told yes
+  one of the others was told:
+    remote: error: cannot lock ref 'refs/heads/release': is at cebfc21c5bdc867d2661d43862079a51591bea26 but expected a1bb0463ad34b3f7382d61f984a0da563f4c40ce        
+    To .
+     ! [remote rejected] HEAD -> release (failed to update ref)
+    error: failed to push some refs to '.'
+git branch -f release HEAD
+  200 rounds in which 5 of the five were told yes
+
+=== 6d. flat out: 200 commits at each of five desks, while a sixth process rewrites the list of branches
+  1000 commits in 3.6 s, 0 of them refused; the list was rewritten 313 times, and 0 times it had to give up
+  git fsck: clean
+
+=== 6e. five desks made at the same instant, 200 times
+  995 of 1000 were made
+  4 times: fatal: failed to read .git/worktrees/<another desk>/commondir: Undefined error: 0
+  1 times: fatal: failed to read .git/worktrees/<another desk>/commondir: No such file or directory
+
+=== 7. one more checkout of Git's own repository
+2b8f67cf02, Sun Dec 13 23:19:48 2026 -0800, Git 2.98-rc2
+  4880 files, 86694 commits
+  a full copy       412.1 MB,  348.2 MB of it history, 9.3 s from the same disk
+  a worktree         63.8 MB and 0.5 MB of its own records, 0.8 s (middle of 3)
+  a local clone      64.5 MB more (its history files are links to the first copy's), 0.8 s (middle of 3)
