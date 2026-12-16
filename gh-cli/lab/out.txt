@@ -1,0 +1,293 @@
+
+==============================================================================
+1. WHAT RUNS, AND PROOF THAT NOTHING LEAVES THIS MAC
+==============================================================================
+gh version 2.102.0 (2026-09-30)
+git version 2.39.5 (Apple Git-154)
+Home folder: empty, made for this run. Login: the made-up word "made-up-word".
+Every gh and git command below runs in this sandbox:
+
+  (version 1)
+  (allow default)
+  (deny network-outbound)
+  (deny file-read* (subpath "/Users"))
+  (deny process-exec (literal "/usr/bin/security"))
+  (deny mach-lookup (global-name "com.apple.SecurityServer"))
+  (deny file-write*)
+  (allow file-write* (subpath ".../home"))
+  (allow file-write* (subpath ".../config"))
+  (allow file-write* (subpath ".../you"))
+  (allow file-write* (subpath ".../tmp"))
+  (allow file-write* (subpath ".../log/git"))
+  (allow file-write* (subpath "/dev"))
+  (allow network-outbound (literal ".../gh.sock"))
+  (allow network-outbound (remote tcp "localhost:PORT"))
+
+Controls, in the same sandbox:
+
+$ curl -sS https://api.github.com
+curl: (6) Could not resolve host: api.github.com
+[exit 6]
+
+$ curl -sS http://1.1.1.1
+curl: (7) Failed to connect to 1.1.1.1 port 80 after 1 ms: Couldn't connect to server
+[exit 7]
+
+$ git -c http.proxy= ls-remote https://github.com/cli/cli.git
+fatal: unable to access 'https://github.com/cli/cli.git/': Could not resolve host: github.com
+[exit 128]
+
+
+==============================================================================
+2. BEFORE: THE HERON IS ONLY ON YOUR COMPUTER
+==============================================================================
+$ git log --oneline --all --decorate
+b12151c (HEAD -> heron) Add the heron
+1d1cfef (origin/main, origin/HEAD, main) Start the guide
+[exit 0]
+
+$ wc -c heron.png
+   69693 heron.png
+[exit 0]
+
+On the made-up GitHub, branches: main
+On the made-up GitHub, pull requests: 0
+
+What Git answers to three of the questions in part 4 (numbers 4, 1 and 9):
+
+$ git symbolic-ref --quiet HEAD
+refs/heads/heron
+[exit 0]
+
+$ git remote -v
+origin  https://github.com/heron-club/birds.git (fetch)
+origin  https://github.com/heron-club/birds.git (push)
+[exit 0]
+
+$ git show-ref --verify -- HEAD refs/remotes/origin/heron
+b12151c80d3aa85f05ea89850708da2a1df89770 HEAD
+fatal: 'refs/remotes/origin/heron' - not a valid ref
+[exit 128]
+
+
+==============================================================================
+3. gh pr create
+==============================================================================
+Typed: the command, then Enter at each of its four questions.
+
+$ gh pr create
+? Where should we push the 'heron' branch? heron-club/birds
+
+Creating pull request for heron into main in heron-club/birds
+
+? Title (required) Add the heron
+? Body <Received>
+? What's next? Submit
+To https://github.com/heron-club/birds.git
+ * [new branch]      HEAD -> heron
+branch 'heron' set up to track 'origin/heron'.
+https://github.com/heron-club/birds/pull/7
+[exit 0]
+
+
+==============================================================================
+4. WHAT gh DID
+==============================================================================
+gh started git 12 times: 11 questions, and 1 push.
+
+   1  git remote -v
+   2  git config --get-regexp ^remote\..*\.gh-resolved$
+   3  git status --porcelain
+   4  git symbolic-ref --quiet HEAD
+   5  git config --get-regexp ^branch\.heron\.(remote|merge|pushremote|gh-merge-base)$
+   6  git rev-parse --symbolic-full-name heron@{push}
+   7  git config push.default
+   8  git config remote.pushDefault
+   9  git show-ref --verify -- HEAD refs/remotes/origin/heron
+  10  git -c log.ShowSignature=false log --pretty=format:%H%x00%s%x00%b%x00 --cherry origin/main...heron
+  11  git rev-parse --show-toplevel
+  12  git -c credential.helper= -c credential.helper=!".../bin/gh" auth git-credential push --set-upstream origin HEAD:refs/heads/heron
+
+gh sent 6 messages to GitHub:
+
+  1  POST api.github.com/graphql  RepositoryNetwork       406 bytes
+  2  POST api.github.com/graphql  UserCurrent              45 bytes
+  3  POST api.github.com/graphql  RepositoryNetwork       406 bytes
+  4  POST api.github.com/graphql  PullRequestForBranch    572 bytes
+  5  POST api.github.com/graphql  PullRequestTemplates    195 bytes
+  6  POST api.github.com/graphql  PullRequestCreate       370 bytes
+
+In the order it happened (g: gh starts git, M: gh sends a message, P: the push):
+
+  g g M g g g g g g g M g M M M g P M
+
+git made these trips to GitHub:
+
+     GET  github.com/heron-club/birds.git/info/refs?service=git-receive-pack  0 bytes  (no login yet: GitHub asks for one, and git gets it from gh)
+     GET  github.com/heron-club/birds.git/info/refs?service=git-receive-pack  0 bytes
+     POST github.com/heron-club/birds.git/git-receive-pack  65784 bytes
+
+==============================================================================
+5. THE ONE MESSAGE THAT ASKS FOR THE PULL REQUEST
+==============================================================================
+370 bytes, 370 characters. (Its envelope, the lines that say where it goes and who sends it, is 401 more.)
+
+  POST /graphql HTTP/1.1
+  Host: api.github.com
+  User-Agent: GitHub CLI 2.102.0
+  Authorization: token made-up-word
+
+  mutation PullRequestCreate($input: CreatePullRequestInput!) {
+      createPullRequest(input: $input) {
+        pullRequest {
+          id
+          url
+        }
+      }
+  }
+
+  {
+    "baseRefName": "main",
+    "body": "",
+    "draft": false,
+    "headRefName": "heron",
+    "maintainerCanModify": true,
+    "repositoryId": "R_kgDOHeron7",
+    "title": "Add the heron"
+  }
+
+heron.png is 69,693 bytes. All 6 messages from gh together: 1,994 bytes.
+Cut the drawing into 5,807 pieces of 12 bytes and look for each in gh's messages, plain or as base64: 0 found.
+The branch that git carried: 65,784 bytes.
+Git's name for the drawing: here 85b503c89679, on the made-up GitHub 85b503c89679. The same.
+
+==============================================================================
+6. AFTER: WHERE IS THE PULL REQUEST?
+==============================================================================
+On the made-up GitHub: number 7, "Add the heron", OPEN, opened by you, from heron into main.
+
+On your computer, 39 files (home, settings, project, temp) and everything inside Git's store were searched.
+  for the pull request ("pull/7" or "PR_7"): 0 found
+  for the project's address ("heron-club/birds"), to show that the search works: 4 found
+  in the one other folder they could write to, Git's own log, which this lab switched on for part 4: 16 files, 0 found
+
+What the push left in the project's settings:
+  branch.heron.remote origin
+  branch.heron.merge refs/heads/heron
+
+Does Git know the word?
+
+$ git pr
+git: 'pr' is not a git command. See 'git --help'.
+
+The most similar command is
+        p4
+[exit 1]
+
+
+==============================================================================
+7. LONGER LEGS, SENT WITH GIT ALONE
+==============================================================================
+$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 65.43 KiB | 32.71 MiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/heron-club/birds.git
+   b12151c..8f6d1e6  heron -> heron
+[exit 0]
+
+Messages from gh: still 6. The branch on the made-up GitHub is now at: 8f6d1e6 Longer legs.
+The pull request still says: from heron into main. It names a branch, so it did not have to change.
+
+==============================================================================
+8. NO LINE TO GITHUB AT ALL
+==============================================================================
+The made-up GitHub is switched off.
+
+$ gh pr view 7
+Post "https://api.github.com/graphql": dial unix .../gh.sock: connect: connection refused
+[exit 1]
+
+$ git log --oneline -2
+8f6d1e6 (HEAD -> heron, origin/heron) Longer legs
+b12151c Add the heron
+[exit 0]
+
+
+==============================================================================
+9. THE LINE IS CUT JUST AFTER GITHUB OPENS THE PAGE
+==============================================================================
+A fresh start. The made-up GitHub does what it is asked, and hangs up before it answers.
+
+$ gh pr create
+? Where should we push the 'heron' branch? heron-club/birds
+
+Creating pull request for heron into main in heron-club/birds
+
+? Title (required) Add the heron
+? Body <Received>
+? What's next? Submit
+To https://github.com/heron-club/birds.git
+ * [new branch]      HEAD -> heron
+branch 'heron' set up to track 'origin/heron'.
+pull request create failed: Post "https://api.github.com/graphql": EOF
+[exit 1]
+
+gh asked for a pull request 1 time. On the made-up GitHub: number 7, "Add the heron", OPEN.
+
+The line is back. Look first:
+
+$ gh pr view --json number,title,state
+{"number":7,"state":"OPEN","title":"Add the heron"}
+[exit 0]
+
+Or ask again. For a pull request, gh looks first by itself:
+
+$ gh pr create
+a pull request for branch "heron" into branch "main" already exists:
+https://github.com/heron-club/birds/pull/7
+[exit 1]
+
+
+==============================================================================
+10. THE SAME CUT, WITH AN ISSUE
+==============================================================================
+An issue is a note on GitHub about something to fix. Here gh does not look first.
+
+$ gh issue create --title "The wren is missing a wing" --body "See page two."
+Creating issue in heron-club/birds
+
+Post "https://api.github.com/graphql": EOF
+[exit 1]
+
+$ gh issue create --title "The wren is missing a wing" --body "See page two."
+Creating issue in heron-club/birds
+
+https://github.com/heron-club/birds/issues/9
+[exit 0]
+
+On the made-up GitHub: issue 8, "The wren is missing a wing"; issue 9, "The wren is missing a wing".
+Two, for one note.
+
+==============================================================================
+11. gh WITHOUT GIT, AND gh WITHOUT A PERSON
+==============================================================================
+The same computer with no git on it:
+
+$ gh pr create
+unable to find git executable in PATH; please install git before retrying
+[exit 1]
+
+No terminal, so nobody to ask where to push:
+
+$ gh pr create --fill < /dev/null
+aborted: you must first push the current branch to a remote, or use the --head flag
+[exit 1]
+
+==============================================================================
+12. EVERY REQUEST, IN ALL THREE RUNS
+==============================================================================
+45 requests, all answered by the made-up GitHub on this Mac: 24 from gh through the socket file, 21 from git through the local port.

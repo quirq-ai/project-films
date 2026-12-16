@@ -1,0 +1,2382 @@
+{
+  "10": {
+    "text": "That leaves gh one thing to do: ask. Its message says, please take the branch heron into the main line. It's under four hundred characters, and none of it is your drawing.",
+    "said": "That leaves gee-aitch one thing to do: ask. Its message says, please take the branch heron into the main line. It's under four hundred characters, and none of it is your drawing.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 12.197,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "leaves",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "gh",
+        "start": 0.64,
+        "end": 1.36
+      },
+      {
+        "text": "one",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "thing",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "to",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "do:",
+        "start": 2.08,
+        "end": 2.72
+      },
+      {
+        "text": "ask.",
+        "start": 2.72,
+        "end": 3.6
+      },
+      {
+        "text": "Its",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "message",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "says,",
+        "start": 4.56,
+        "end": 5.2
+      },
+      {
+        "text": "please",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "take",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "branch",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "heron",
+        "start": 6.48,
+        "end": 7.12
+      },
+      {
+        "text": "into",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "the",
+        "start": 7.28,
+        "end": 7.36
+      },
+      {
+        "text": "main",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "line.",
+        "start": 7.76,
+        "end": 8.48
+      },
+      {
+        "text": "It's",
+        "start": 8.48,
+        "end": 8.8
+      },
+      {
+        "text": "under",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "four",
+        "start": 9.04,
+        "end": 9.302
+      },
+      {
+        "text": "hundred",
+        "start": 9.302,
+        "end": 9.76
+      },
+      {
+        "text": "characters,",
+        "start": 9.76,
+        "end": 10.4
+      },
+      {
+        "text": "and",
+        "start": 10.4,
+        "end": 10.56
+      },
+      {
+        "text": "none",
+        "start": 10.56,
+        "end": 10.8
+      },
+      {
+        "text": "of",
+        "start": 10.8,
+        "end": 10.88
+      },
+      {
+        "text": "it",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "is",
+        "start": 11.04,
+        "end": 11.2
+      },
+      {
+        "text": "your",
+        "start": 11.2,
+        "end": 11.44
+      },
+      {
+        "text": "drawing.",
+        "start": 11.44,
+        "end": 12
+      }
+    ],
+    "heard": "That leaves GH one thing to do. Ask. Its message says, please take the branch heron into the main line. It's under 400 characters, and none of it is your drawing."
+  },
+  "11": {
+    "text": "GitHub checks your login, opens pull request number seven, and sends back its address. gh prints that, and stops. Does it keep a copy of the page? We looked in every folder it could write to, and found none.",
+    "said": "GitHub checks your login, opens pull request number seven, and sends back its address. G.H. prints that, and stops. Does it keep a copy of the page? We looked in every folder it could write to, and found none.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 15.134,
+    "words": [
+      {
+        "text": "GitHub",
+        "start": 0,
+        "end": 0.72
+      },
+      {
+        "text": "checks",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "your",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "login,",
+        "start": 1.12,
+        "end": 1.84
+      },
+      {
+        "text": "opens",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "pull",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "request",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "number",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "seven,",
+        "start": 3.52,
+        "end": 3.92
+      },
+      {
+        "text": "and",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "sends",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "back",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "its",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "address.",
+        "start": 5.12,
+        "end": 6.24
+      },
+      {
+        "text": "gh",
+        "start": 6.24,
+        "end": 7.28
+      },
+      {
+        "text": "prints",
+        "start": 7.76,
+        "end": 8.32
+      },
+      {
+        "text": "that,",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "and",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "stops.",
+        "start": 8.8,
+        "end": 9.68
+      },
+      {
+        "text": "Does",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "it",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "keep",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "a",
+        "start": 10.32,
+        "end": 10.4
+      },
+      {
+        "text": "copy",
+        "start": 10.4,
+        "end": 10.72
+      },
+      {
+        "text": "of",
+        "start": 10.72,
+        "end": 10.88
+      },
+      {
+        "text": "the",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "page?",
+        "start": 11.04,
+        "end": 11.68
+      },
+      {
+        "text": "We",
+        "start": 11.68,
+        "end": 11.92
+      },
+      {
+        "text": "looked",
+        "start": 11.92,
+        "end": 12.24
+      },
+      {
+        "text": "in",
+        "start": 12.24,
+        "end": 12.4
+      },
+      {
+        "text": "every",
+        "start": 12.4,
+        "end": 12.64
+      },
+      {
+        "text": "folder",
+        "start": 12.64,
+        "end": 13.12
+      },
+      {
+        "text": "it",
+        "start": 13.12,
+        "end": 13.28
+      },
+      {
+        "text": "could",
+        "start": 13.28,
+        "end": 13.52
+      },
+      {
+        "text": "write",
+        "start": 13.52,
+        "end": 13.84
+      },
+      {
+        "text": "to,",
+        "start": 13.84,
+        "end": 14.08
+      },
+      {
+        "text": "and",
+        "start": 14.08,
+        "end": 14.24
+      },
+      {
+        "text": "found",
+        "start": 14.24,
+        "end": 14.56
+      },
+      {
+        "text": "none.",
+        "start": 14.56,
+        "end": 14.96
+      }
+    ],
+    "heard": "GitHub checks your login, opens pull request number seven, and sends back its address. G H prints that and stops. Does it keep a copy of the page? We looked in every folder it could write to and found none."
+  },
+  "12": {
+    "text": "All gh ever knows is what it hears back. What if the answer gets lost? We built a stand-in for GitHub, and cut the line just after it opened the page. gh reported a failure. The page was there all the same.",
+    "said": "All gee-aitch ever knows is what it hears back. What if the answer gets lost? We built a stand-in for GitHub, and cut the line just after it opened the page. gee-aitch reported a failure. The page was there all the same.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 15.827,
+    "words": [
+      {
+        "text": "All",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "gh",
+        "start": 0.32,
+        "end": 1.04
+      },
+      {
+        "text": "ever",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "knows",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "is",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "what",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "it",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "hears",
+        "start": 2.16,
+        "end": 2.72
+      },
+      {
+        "text": "back.",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "What",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "if",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "the",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "answer",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "gets",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "lost?",
+        "start": 4.64,
+        "end": 5.36
+      },
+      {
+        "text": "We",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "built",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "a",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "stand-in",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "for",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "GitHub,",
+        "start": 6.72,
+        "end": 7.6
+      },
+      {
+        "text": "and",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "cut",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "the",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "line",
+        "start": 8.32,
+        "end": 8.72
+      },
+      {
+        "text": "just",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "after",
+        "start": 8.96,
+        "end": 9.36
+      },
+      {
+        "text": "it",
+        "start": 9.36,
+        "end": 9.52
+      },
+      {
+        "text": "opened",
+        "start": 9.52,
+        "end": 10
+      },
+      {
+        "text": "the",
+        "start": 10,
+        "end": 10.24
+      },
+      {
+        "text": "page.",
+        "start": 10.24,
+        "end": 11.12
+      },
+      {
+        "text": "gh",
+        "start": 11.12,
+        "end": 11.92
+      },
+      {
+        "text": "reported",
+        "start": 11.92,
+        "end": 12.4
+      },
+      {
+        "text": "a",
+        "start": 12.4,
+        "end": 12.56
+      },
+      {
+        "text": "failure.",
+        "start": 12.56,
+        "end": 13.52
+      },
+      {
+        "text": "The",
+        "start": 13.52,
+        "end": 13.76
+      },
+      {
+        "text": "page",
+        "start": 13.76,
+        "end": 14.32
+      },
+      {
+        "text": "was",
+        "start": 14.32,
+        "end": 14.48
+      },
+      {
+        "text": "there",
+        "start": 14.48,
+        "end": 14.8
+      },
+      {
+        "text": "all",
+        "start": 14.8,
+        "end": 15.04
+      },
+      {
+        "text": "the",
+        "start": 15.04,
+        "end": 15.2
+      },
+      {
+        "text": "same.",
+        "start": 15.2,
+        "end": 15.52
+      }
+    ],
+    "heard": "All GH ever knows is what it hears back. What if the answer gets lost? We built a stand in for GitHub and cut the line just after it opened the page. GH reported a failure. The page was there all the same."
+  },
+  "13": {
+    "text": "So an error doesn't mean that nothing happened. Look before you ask again. For a pull request, gh does that by itself. For a bug report it didn't, and ours became two.",
+    "said": "So an error doesn't mean that nothing happened. Look before you ask again. For a pull request, gee-aitch does that by itself. For a bug report it didn't, and ours became two.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 12.373,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "an",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "error",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "doesn't",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "mean",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "that",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "nothing",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "happened.",
+        "start": 1.92,
+        "end": 2.8
+      },
+      {
+        "text": "Look",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "before",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "you",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "ask",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "again.",
+        "start": 4.08,
+        "end": 4.8
+      },
+      {
+        "text": "For",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "a",
+        "start": 5.04,
+        "end": 5.12
+      },
+      {
+        "text": "pull",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "request,",
+        "start": 5.6,
+        "end": 6.4
+      },
+      {
+        "text": "gh",
+        "start": 6.4,
+        "end": 7.12
+      },
+      {
+        "text": "does",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "that",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "by",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "itself.",
+        "start": 7.84,
+        "end": 8.8
+      },
+      {
+        "text": "For",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "a",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "bug",
+        "start": 9.2,
+        "end": 9.6
+      },
+      {
+        "text": "report",
+        "start": 9.6,
+        "end": 9.92
+      },
+      {
+        "text": "it",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "text": "didn't,",
+        "start": 10.16,
+        "end": 10.56
+      },
+      {
+        "text": "and",
+        "start": 10.56,
+        "end": 10.8
+      },
+      {
+        "text": "ours",
+        "start": 10.8,
+        "end": 11.28
+      },
+      {
+        "text": "became",
+        "start": 11.28,
+        "end": 11.68
+      },
+      {
+        "text": "two.",
+        "start": 11.68,
+        "end": 12.16
+      }
+    ],
+    "heard": "So an error doesn't mean that nothing happened. Look before you ask again. For a pull request, GH does that by itself. For a bug report it didn't, and ours became two."
+  },
+  "15": {
+    "text": "And since the page is at GitHub, your computer can be off. Your friend opens it on a phone, and writes: lovely bird, but the legs are too short.",
+    "said": "And since the page is at GitHub, your computer can be off. Your friend opens it on a phone, and writes: lovely bird, but the legs are too short.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 10.254,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "since",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "page",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "at",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "GitHub,",
+        "start": 1.12,
+        "end": 2.24
+      },
+      {
+        "text": "your",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "computer",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "can",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "be",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "off.",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "text": "Your",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "friend",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "opens",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "text": "it",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "on",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "a",
+        "start": 5.68,
+        "end": 5.76
+      },
+      {
+        "text": "phone,",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "and",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "writes:",
+        "start": 6.32,
+        "end": 6.96
+      },
+      {
+        "text": "lovely",
+        "start": 7.2,
+        "end": 7.92
+      },
+      {
+        "text": "bird,",
+        "start": 7.92,
+        "end": 8.48
+      },
+      {
+        "text": "but",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "the",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "legs",
+        "start": 8.88,
+        "end": 9.28
+      },
+      {
+        "text": "are",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "too",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "short.",
+        "start": 9.68,
+        "end": 10.16
+      }
+    ],
+    "heard": "And since the page is at GitHub, your computer can be off. Your friend opens it on a phone and writes Lovely bird, but the legs are too short."
+  },
+  "16": {
+    "text": "You draw longer legs, and send them with Git alone. The page shows the new heron, because your offer named a branch, not a drawing.",
+    "said": "You draw longer legs, and send them with Git alone. The page shows the new heron, because your offer named a branch, not a drawing.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 9.281,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "draw",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "longer",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "legs,",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "and",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "send",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "them",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "with",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "Git",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "alone.",
+        "start": 2.8,
+        "end": 3.76
+      },
+      {
+        "text": "The",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "page",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "shows",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 4.96
+      },
+      {
+        "text": "new",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "heron,",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "because",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "your",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "offer",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "named",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "a",
+        "start": 7.44,
+        "end": 7.52
+      },
+      {
+        "text": "branch,",
+        "start": 7.52,
+        "end": 8.16
+      },
+      {
+        "text": "not",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "a",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "drawing.",
+        "start": 8.48,
+        "end": 8.96
+      }
+    ],
+    "heard": "You draw longer legs and send them with git alone. The page shows the new heron because your offer named a branch, not a drawing."
+  },
+  "17": {
+    "text": "Your friend presses merge. GitHub joins your branch to the main line, and the heron is in the guide. gh had no part in it.",
+    "said": "Your friend presses merge. GitHub joins your branch to the main line, and the heron is in the guide. gee-aitch had no part in it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 9.205,
+    "words": [
+      {
+        "text": "Your",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "friend",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "presses",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "text": "merge.",
+        "start": 1.2,
+        "end": 2
+      },
+      {
+        "text": "GitHub",
+        "start": 2,
+        "end": 2.88
+      },
+      {
+        "text": "joins",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "your",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "branch",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "to",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "the",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "main",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "line,",
+        "start": 4.4,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "the",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "heron",
+        "start": 5.28,
+        "end": 5.84
+      },
+      {
+        "text": "is",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "in",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "guide.",
+        "start": 6.4,
+        "end": 7.28
+      },
+      {
+        "text": "gh",
+        "start": 7.28,
+        "end": 8.08
+      },
+      {
+        "text": "had",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "no",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "part",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "in",
+        "start": 8.72,
+        "end": 8.8
+      },
+      {
+        "text": "it.",
+        "start": 8.8,
+        "end": 9.04
+      }
+    ],
+    "heard": "Your friend presses merge. GitHub joins your branch to the main line, and the heron is in the guide. G H had no part in it."
+  },
+  "18": {
+    "text": "So who made the pull request? GitHub did. Git carried your work there. And gh? It asked.",
+    "said": "So who made the pull request? GitHub did. Git carried your work there. And gee-aitch? It asked.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 6.677,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "who",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "made",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "the",
+        "start": 0.56,
+        "end": 0.64
+      },
+      {
+        "text": "pull",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "request?",
+        "start": 1.04,
+        "end": 1.76
+      },
+      {
+        "text": "GitHub",
+        "start": 1.76,
+        "end": 2.48
+      },
+      {
+        "text": "did.",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "Git",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "carried",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "your",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "work",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "there.",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "And",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "gh?",
+        "start": 4.88,
+        "end": 5.76
+      },
+      {
+        "text": "It",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "asked.",
+        "start": 6,
+        "end": 6.64
+      }
+    ],
+    "heard": "So who made the pull request? GitHub did. Git carried your work there, and GH, it asked."
+  },
+  "01": {
+    "text": "You type gh pr create, and a moment later there's a pull request on GitHub. Who made it?",
+    "said": "You type gee-aitch, pee-are, create, and a moment later there's a pull request on GitHub. Who made it?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.016,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "type",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "gh",
+        "start": 0.56,
+        "end": 1.404
+      },
+      {
+        "text": "pr",
+        "start": 1.404,
+        "end": 2.08
+      },
+      {
+        "text": "create,",
+        "start": 2.08,
+        "end": 2.72
+      },
+      {
+        "text": "and",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "a",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "moment",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "later",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "there's",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "a",
+        "start": 4,
+        "end": 4.08
+      },
+      {
+        "text": "pull",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "request",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "on",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "GitHub.",
+        "start": 5.04,
+        "end": 6.08
+      },
+      {
+        "text": "Who",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "made",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "it?",
+        "start": 6.64,
+        "end": 6.88
+      }
+    ],
+    "heard": "You type G H P R Create, and a moment later there's a pull request on GitHub. Who made it?"
+  },
+  "02": {
+    "text": "Say you and a friend are making a guide to birds, and the shared copy is on GitHub. You've drawn a heron, and saved it with Git, on a branch of its own. So far, it's only on your computer.",
+    "said": "Say you and a friend are making a guide to birds, and the shared copy is on GitHub. You've drawn a heron, and saved it with Git, on a branch of its own. So far, it's only on your computer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 13.474,
+    "words": [
+      {
+        "text": "Say",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "you",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "and",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "friend",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "are",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "making",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "a",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "guide",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "to",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "birds,",
+        "start": 2.4,
+        "end": 3.04
+      },
+      {
+        "text": "and",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "shared",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "copy",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "is",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "on",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "GitHub.",
+        "start": 4.64,
+        "end": 5.84
+      },
+      {
+        "text": "You've",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "drawn",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "a",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "heron,",
+        "start": 6.72,
+        "end": 7.28
+      },
+      {
+        "text": "and",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "saved",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "it",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "with",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "Git,",
+        "start": 8.32,
+        "end": 8.8
+      },
+      {
+        "text": "on",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "a",
+        "start": 9.12,
+        "end": 9.28
+      },
+      {
+        "text": "branch",
+        "start": 9.28,
+        "end": 9.68
+      },
+      {
+        "text": "of",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "its",
+        "start": 9.84,
+        "end": 10.08
+      },
+      {
+        "text": "own.",
+        "start": 10.08,
+        "end": 10.8
+      },
+      {
+        "text": "So",
+        "start": 10.8,
+        "end": 11.12
+      },
+      {
+        "text": "far,",
+        "start": 11.12,
+        "end": 11.68
+      },
+      {
+        "text": "it's",
+        "start": 11.68,
+        "end": 12.08
+      },
+      {
+        "text": "only",
+        "start": 12.08,
+        "end": 12.32
+      },
+      {
+        "text": "on",
+        "start": 12.32,
+        "end": 12.56
+      },
+      {
+        "text": "your",
+        "start": 12.56,
+        "end": 12.72
+      },
+      {
+        "text": "computer.",
+        "start": 12.72,
+        "end": 13.36
+      }
+    ],
+    "heard": "Say you and a friend are making a guide to birds, and the shared copy is on GitHub. You've drawn a heron and saved it with Git on a branch of its own. So far, it's only on your computer."
+  },
+  "03": {
+    "text": "To get it into the guide, you make an offer: here's my work, please take it in. On GitHub, that's called a pull request.",
+    "said": "To get it into the guide, you make an offer: here's my work, please take it in. On GitHub, that's called a pull request.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/03.mp3",
+    "duration": 7.833,
+    "words": [
+      {
+        "text": "To",
+        "start": 0.08,
+        "end": 0.24
+      },
+      {
+        "text": "get",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "it",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "into",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "the",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "guide,",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "text": "you",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "make",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "an",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "offer:",
+        "start": 1.92,
+        "end": 2.64
+      },
+      {
+        "text": "here's",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "my",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "work,",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "please",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "take",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "it",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "in.",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "On",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "GitHub,",
+        "start": 5.36,
+        "end": 6.16
+      },
+      {
+        "text": "that's",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "called",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "a",
+        "start": 6.64,
+        "end": 6.72
+      },
+      {
+        "text": "pull",
+        "start": 6.72,
+        "end": 7.12
+      },
+      {
+        "text": "request.",
+        "start": 7.12,
+        "end": 7.68
+      }
+    ],
+    "heard": "To get it into the guide, you make an offer. Here's my work, please take it in. On GitHub, that's called a pull request."
+  },
+  "04": {
+    "text": "That means two things have to reach GitHub: the work, and the offer. Git is the railway, and carries the work. The telegraph beside it is gh, a program from GitHub, and it carries messages.",
+    "said": "That means two things have to reach GitHub: the work, and the offer. Git is the railway, and carries the work. The telegraph beside it is gee-aitch, a program from GitHub, and it carries messages.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 14.072,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "means",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "two",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "things",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "have",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "to",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "reach",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "GitHub:",
+        "start": 1.76,
+        "end": 2.96
+      },
+      {
+        "text": "the",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "work,",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "and",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "offer.",
+        "start": 4.08,
+        "end": 5.04
+      },
+      {
+        "text": "Git",
+        "start": 5.04,
+        "end": 5.52
+      },
+      {
+        "text": "is",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "the",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "railway,",
+        "start": 5.84,
+        "end": 6.48
+      },
+      {
+        "text": "and",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "carries",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "the",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "work.",
+        "start": 7.44,
+        "end": 8.08
+      },
+      {
+        "text": "The",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "telegraph",
+        "start": 8.32,
+        "end": 9.12
+      },
+      {
+        "text": "beside",
+        "start": 9.12,
+        "end": 9.52
+      },
+      {
+        "text": "it",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "is",
+        "start": 9.68,
+        "end": 10
+      },
+      {
+        "text": "gh,",
+        "start": 10,
+        "end": 10.88
+      },
+      {
+        "text": "a",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "program",
+        "start": 11.04,
+        "end": 11.36
+      },
+      {
+        "text": "from",
+        "start": 11.36,
+        "end": 11.6
+      },
+      {
+        "text": "GitHub,",
+        "start": 11.6,
+        "end": 12.32
+      },
+      {
+        "text": "and",
+        "start": 12.4,
+        "end": 12.56
+      },
+      {
+        "text": "it",
+        "start": 12.56,
+        "end": 12.72
+      },
+      {
+        "text": "carries",
+        "start": 12.72,
+        "end": 13.2
+      },
+      {
+        "text": "messages.",
+        "start": 13.2,
+        "end": 13.92
+      }
+    ],
+    "heard": "That means two things have to reach GitHub, the work and the offer. Git is the railway and carries the work. The telegraph beside it is GH, a program from GitHub and it carries messages."
+  },
+  "06": {
+    "text": "But gh starts by knowing nothing about your project. So it asks Git: which branch is this, and where's the shared copy? In our run, that took eleven questions.",
+    "said": "But gee-aitch starts by knowing nothing about your project. So it asks Git: which branch is this, and where's the shared copy? In our run, that took eleven questions.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 11.507,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "gh",
+        "start": 0.24,
+        "end": 0.88
+      },
+      {
+        "text": "starts",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "by",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "knowing",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "nothing",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "about",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "your",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "project.",
+        "start": 2.64,
+        "end": 3.52
+      },
+      {
+        "text": "So",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "it",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "asks",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "Git:",
+        "start": 4.48,
+        "end": 5.28
+      },
+      {
+        "text": "which",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "branch",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "is",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "this,",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "where's",
+        "start": 6.64,
+        "end": 7.12
+      },
+      {
+        "text": "the",
+        "start": 7.12,
+        "end": 7.2
+      },
+      {
+        "text": "shared",
+        "start": 7.2,
+        "end": 7.76
+      },
+      {
+        "text": "copy?",
+        "start": 7.76,
+        "end": 8.64
+      },
+      {
+        "text": "In",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "our",
+        "start": 8.88,
+        "end": 9.2
+      },
+      {
+        "text": "run,",
+        "start": 9.2,
+        "end": 9.68
+      },
+      {
+        "text": "that",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "took",
+        "start": 9.92,
+        "end": 10.16
+      },
+      {
+        "text": "eleven",
+        "start": 10.16,
+        "end": 10.56
+      },
+      {
+        "text": "questions.",
+        "start": 10.72,
+        "end": 11.12
+      }
+    ],
+    "heard": "But GH starts by knowing nothing about your project. So it asks Git, which branch is this and where's the shared copy? In our run, that took eleven questions."
+  },
+  "07": {
+    "text": "One answer matters most: your heron was never sent. Carrying it is no job for a telegraph. So gh starts Git once more, and Git takes the branch to GitHub.",
+    "said": "One answer matters most: your heron was never sent. Carrying it is no job for a telegraph. So gee-aitch starts Git once more, and Git takes the branch to GitHub.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 11.85,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "answer",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "matters",
+        "start": 0.88,
+        "end": 1.44
+      },
+      {
+        "text": "most:",
+        "start": 1.44,
+        "end": 2
+      },
+      {
+        "text": "your",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "heron",
+        "start": 2.24,
+        "end": 2.96
+      },
+      {
+        "text": "was",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "never",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "sent.",
+        "start": 3.44,
+        "end": 4.16
+      },
+      {
+        "text": "Carrying",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "it",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "is",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "no",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "job",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "for",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "a",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "telegraph.",
+        "start": 6.08,
+        "end": 7.12
+      },
+      {
+        "text": "So",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "gh",
+        "start": 7.44,
+        "end": 8.16
+      },
+      {
+        "text": "starts",
+        "start": 8.16,
+        "end": 8.56
+      },
+      {
+        "text": "Git",
+        "start": 8.56,
+        "end": 8.96
+      },
+      {
+        "text": "once",
+        "start": 8.96,
+        "end": 9.2
+      },
+      {
+        "text": "more,",
+        "start": 9.2,
+        "end": 9.52
+      },
+      {
+        "text": "and",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "Git",
+        "start": 9.76,
+        "end": 10.24
+      },
+      {
+        "text": "takes",
+        "start": 10.24,
+        "end": 10.48
+      },
+      {
+        "text": "the",
+        "start": 10.48,
+        "end": 10.56
+      },
+      {
+        "text": "branch",
+        "start": 10.56,
+        "end": 10.96
+      },
+      {
+        "text": "to",
+        "start": 10.96,
+        "end": 11.04
+      },
+      {
+        "text": "GitHub.",
+        "start": 11.04,
+        "end": 11.76
+      }
+    ],
+    "heard": "One answer matters most. Your heron was never sent. Carrying it is no job for a telegraph. So GH starts git once more, and git takes the branch to GitHub."
+  },
+  "08": {
+    "text": "Now GitHub has your heron, but there's still no offer. And Git can't make one: a pull request is a page at GitHub, and only GitHub can open it.",
+    "said": "Now GitHub has your heron, but there's still no offer. And Git can't make one: a pull request is a page at GitHub, and only GitHub can open it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 10.283,
+    "words": [
+      {
+        "text": "Now",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "GitHub",
+        "start": 0.24,
+        "end": 0.88
+      },
+      {
+        "text": "has",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "your",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "heron,",
+        "start": 1.12,
+        "end": 1.92
+      },
+      {
+        "text": "but",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "there's",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "still",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "no",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "offer.",
+        "start": 2.88,
+        "end": 3.76
+      },
+      {
+        "text": "And",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "Git",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "can't",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "make",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "one:",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "a",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "pull",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "request",
+        "start": 6.32,
+        "end": 6.8
+      },
+      {
+        "text": "is",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "a",
+        "start": 6.96,
+        "end": 7.04
+      },
+      {
+        "text": "page",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "at",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "GitHub,",
+        "start": 7.52,
+        "end": 8.4
+      },
+      {
+        "text": "and",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "only",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "GitHub",
+        "start": 8.8,
+        "end": 9.52
+      },
+      {
+        "text": "can",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "open",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "it.",
+        "start": 9.92,
+        "end": 10.24
+      }
+    ],
+    "heard": "Now GitHub has your heron, but there's still no offer. And Git can't make one. A pull request is a page at GitHub, and only GitHub can open it."
+  }
+}
