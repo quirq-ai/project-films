@@ -92,7 +92,7 @@ ${codeCard(ctx, "s10-q", { label: "bootstrap_linux.sh · v2.40.2", lines: ["BINA
       tl.fromTo(d, { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "none", immediateRender: false }, t + 0.5);
     });
     k.pop($("#s10-ok"), w("home") + 0.05, { from: 0.6 });
-    k.rise($("#s10-l3"), w("home") + 0.2, { y: 8, dur: 0.4 });
+    k.rise($("#s10-l3"), w("calls") - 0.1, { y: 8, dur: 0.4 });
   },
   sfx(ctx) {
     return [

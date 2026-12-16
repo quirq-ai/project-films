@@ -7,7 +7,7 @@ destination: embed
 aspect: 1920x1080
 language: en
 audience: people who have pressed a button and got a computer in the cloud, and never asked who built it; no knowledge of Coder, databases or Terraform needed
-length: 216s
+length: 219s
 angle: one workspace, my-ws, followed through one day, from the press of the button to the stop in the evening
 voice: kokoro:af_bella@0.85  # local, scripts/kokoro.mjs
 ---

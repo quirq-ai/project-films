@@ -1,7 +1,7 @@
 {
   "bed": {
     "file": "assets/audio/music/bed.mp3",
-    "duration": 216.072,
+    "duration": 218.672,
     "lufs": -20,
     "true_peak_dbfs": -2.6,
     "lra": 8.5,
@@ -33,49 +33,49 @@
         "from": "pluck",
         "fit": "loop",
         "start": 26.22,
-        "end": 84.115
+        "end": 85.015
       },
       {
         "name": "Turn into II (a lighter swell)",
         "from": "lift",
         "fit": "stretch 0.786x",
-        "start": 84.115,
-        "end": 88.515
+        "start": 85.015,
+        "end": 89.415
       },
       {
         "name": "II, the day: the template, and the wires",
         "from": "pulse-2",
         "fit": "loop",
-        "start": 88.515,
-        "end": 134.995
+        "start": 89.415,
+        "end": 137.595
       },
       {
         "name": "Turn into III (swell into the evening)",
         "from": "dusk",
         "fit": "stretch 0.854x",
-        "start": 134.995,
-        "end": 139.395
+        "start": 137.595,
+        "end": 141.995
       },
       {
         "name": "III, the evening: one cell, and the stop",
         "from": "night",
         "fit": "loop",
-        "start": 139.395,
-        "end": 185.94
+        "start": 141.995,
+        "end": 188.54
       },
       {
         "name": "Build to the close: the lost row",
         "from": "predawn",
         "fit": "stretch 0.742x",
-        "start": 185.94,
-        "end": 200.522
+        "start": 188.54,
+        "end": 203.122
       },
       {
         "name": "Close: a row that somebody picks up",
         "from": "dawn+resolve",
         "fit": "stretch 0.817x",
-        "start": 200.522,
-        "end": 216.072
+        "start": 203.122,
+        "end": 218.672
       }
     ],
     "turns": [
@@ -85,17 +85,17 @@
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 85.315,
+        "at": 86.215,
         "frame": "08",
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 136.195,
+        "at": 138.795,
         "frame": "12",
         "swell": "rises through the card, settles as the voice enters"
       },
       {
-        "at": 200.522,
+        "at": 203.122,
         "frame": "17",
         "swell": "the close, then the resolve"
       }

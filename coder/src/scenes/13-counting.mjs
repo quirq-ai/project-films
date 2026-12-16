@@ -102,7 +102,7 @@ export default {
 
     // ------------------------------------------------------------ nothing in there is counting
     on("ring", w("nothing") - 0.1, 0.5, 0.1); on("lead", w("nothing") + 0.35, 0.3, 0);
-    k.rise($("#s13-none"), w("workspace") - 0.35, { y: 14, dur: 0.6 });
+    k.rise($("#s13-none"), w("nothing") + 0.15, { y: 14, dur: 0.5 });
     hide([$("#s13-none"), g("lead")], back, 0.3);
     hide(g("ring"), back + 0.4, 0.5);
 

@@ -127,7 +127,7 @@ ${codeCard(ctx, "s09-q", { label: "templates/docker/main.tf · v2.40.2", lines: 
     // with a time to stop
     tl.fromTo(g("stop"), { opacity: 0, x: 34 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, w("time") - 0.05);
     tl.fromTo(g("stop"), { scale: 1, transformOrigin: "100% 60%" }, { scale: 1.16, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, w("stop"));
-    k.rise($("#s09-l4"), w("time") + 0.1, { y: 8, dur: 0.4 });
+    k.rise($("#s09-l4"), w("database") - 0.3, { y: 8, dur: 0.4 });
   },
   sfx(ctx) {
     return [

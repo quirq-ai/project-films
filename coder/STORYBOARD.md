@@ -1,6 +1,6 @@
 ---
 format: 1920x1080
-duration: 216
+duration: 219
 message: "One program, one database, and every start and every stop is a row that somebody picks up."
 arc: Hook → Where it happens → I Morning → II Day → III Evening (night) → Close (callback to the hook)
 audience: people who have pressed a button and got a computer in the cloud, and never asked who built it
@@ -105,7 +105,7 @@ The bell rings on "bell" and the heads come up, lamps on. On "fails" the bell ha
 
 Lines of the query light as the voice names them; a frame looks along the rows on "oldest" and stops on yours. The job goes up to the bench and the worker's badge comes down onto the row in the same 1.08 seconds; pending becomes running.
 
-## Frame 7: Twelve ask, none collide (1:06.9 to 1:25.3)
+## Frame 7: Twelve ask, none collide (1:06.9 to 1:26.2)
 
 - scene: plate "ask": first four halls over one table; then two grids of 300 squares, with a mark in a square for each worker that took the job.
 - duration: 18.42
@@ -116,7 +116,7 @@ Lines of the query light as the voice names them; a frame looks along the rows o
 
 On "ask at once" four lines go down together and each hops over the rows already held. The rule stands beside it: FOR UPDATE SKIP LOCKED. Then the lab's run: the first grid fills with one mark a square (0 taken twice), the second with five a square (5 workers took each job, on average). Where many workers come from is on screen: more servers, or workers of your own (Premium).
 
-## Frame 8: Day (1:25.3 to 1:27.9)
+## Frame 8: Day (1:26.2 to 1:28.8)
 
 - scene: chapter card. II, Day: a workspace that calls home
 - duration: 2.60
@@ -126,7 +126,7 @@ On "ask at once" four lines go down together and each hops over the rows already
 
 A silent card on a light leak, under a lighter swell.
 
-## Frame 9: A text file says what to make (1:27.9 to 1:47.7)
+## Frame 9: A text file says what to make (1:28.8 to 1:48.6)
 
 - scene: plate "crane": your worker in the cab of a crane, the plot, and Coder's own example template as a card at the left.
 - duration: 19.83
@@ -137,7 +137,7 @@ A silent card on a light leak, under a lighter swell.
 
 The card is the sheet in the worker's hands, opened: the two resource lines light on "container" and "disk". Terraform, named on the jib, lowers the container onto the plot and the disk goes into the ground. The result runs down to the row: succeeded, and 17:00:00 appears in the empty cell on "time to stop".
 
-## Frame 10: The workspace calls home (1:47.7 to 1:59.3)
+## Frame 10: The workspace calls home (1:48.6 to 2:00.7)
 
 - scene: plate "wires", first half: the house at the left, the container at the right, "0 doors to come in by".
 - duration: 11.58
@@ -148,7 +148,7 @@ The card is the sheet in the worker's hands, opened: the two resource lines ligh
 
 Three arrows bounce off the container on "nobody can reach". Then its own wire goes out to the house, a small copy of the house comes back along it and into the window on "copy", starts (the last line of bootstrap_linux.sh lights) and "connected" lands on "calls home".
 
-## Frame 11: What you type is never a row (1:59.3 to 2:16.2)
+## Frame 11: What you type is never a row (2:00.7 to 2:18.8)
 
 - scene: plate "wires", second half: the house slides between your laptop and the container; three empty tables lie under the ground.
 - duration: 16.87
@@ -159,7 +159,7 @@ Three arrows bounce off the container on "nobody can reach". Then its own wire g
 
 coder ssh my-ws is typed on the laptop. "allowed?" and "yes" over the house on "checks"; the two ends are named on "introduces"; the house moves aside onto a ground of its own on "aside". The letters of make test cross the straight wire one by one, the tables stay empty, and "never a row" lands on its words.
 
-## Frame 12: Evening (2:16.2 to 2:18.8)
+## Frame 12: Evening (2:18.8 to 2:21.4)
 
 - scene: chapter card. III, Evening: nobody is counting
 - duration: 2.60
@@ -169,7 +169,7 @@ coder ssh my-ws is typed on the laptop. "allowed?" and "yes" over the house on "
 
 A silent card while dusk falls.
 
-## Frame 13: Nobody is counting (2:18.8 to 2:38.7)
+## Frame 13: Nobody is counting (2:21.4 to 2:41.3)
 
 - scene: plate "street", at night: the lit office door, the workspace with its window on, and under the street one very large cell, deadline, with a ruler from 09:00 to 19:00.
 - duration: 19.95
@@ -180,7 +180,7 @@ A silent card while dusk falls.
 
 17:30: you walk out and the wire goes dark. The camera crosses to the workspace: where a clock would hang there is an empty ring, "no clock in here". It steps back, and the cell lies under everything. The day runs again from nine: 17:00:00 stands still until an hour from now is later, then moves 25 times, counted at the right, and stops at 18:27:30 as you walk out again. This frame has the most room in the film, and 2.4 seconds of stillness at its end.
 
-## Frame 14: Once a minute: whose time is up? (2:38.7 to 2:50.2)
+## Frame 14: Once a minute: whose time is up? (2:41.3 to 2:52.8)
 
 - scene: at the left the server's tower clock and the one table it asks; at the right "Whose time is up?", the line of the query, and a mark for each look, an hour a line.
 - duration: 11.45
@@ -191,7 +191,7 @@ A silent card while dusk falls.
 
 The clock's hands run from nine; the marks light minute by minute and the numeral counts to 567, "not yours". The last mark is taller and in the accent on "it is": 18:28, yours.
 
-## Frame 15: The stop is a row too (2:50.2 to 3:05.9)
+## Frame 15: The stop is a row too (2:52.8 to 3:08.5)
 
 - scene: the sheet of frame 04 again, at night, with the container lit and the three workers asleep.
 - duration: 15.74
@@ -202,7 +202,7 @@ The clock's hands run from nine; the marks light minute by minute and the numera
 
 The landing of frame 04 again, with the same time between the beats: my-ws is there already and lights, then 2 stop and build 2 fall. They can be read before the voice says "a second build that says stop". Then the bell of 05 and the hand-over of 06, the same bench. A crane's hook takes the container away on "goes"; the disk stays, in the accent, on "stays". The counter turns to 2.
 
-## Frame 16: Lose the row, and nobody comes (3:05.9 to 3:20.5)
+## Frame 16: Lose the row, and nobody comes (3:08.5 to 3:23.1)
 
 - scene: the same sheet at 12:30, the same day another way, labelled EXAMPLE.
 - duration: 14.58
@@ -213,7 +213,7 @@ The landing of frame 04 again, with the same time between the beats: my-ws is th
 
 A frame goes round the three tables on "all the server knows", and not round the container. The vault cracks on "breaks" and the rows go; a crate, LAST NIGHT'S COPY, brings back other people's rows, and yours have only a dashed empty place. The clock runs to 18:28 and on for seven days: late: 0. The container's window stays lit: "still running". The counter goes from 1 to 0, because that is what the database now says.
 
-## Frame 17: A row that somebody picks up (3:20.5 to 3:36.1)
+## Frame 17: A row that somebody picks up (3:23.1 to 3:38.7)
 
 - scene: the street of frame 01 again, by day; then the house opened, and one database under it with two rows, 1 start and 2 stop. The answer, the address of the essays, the writer's credit.
 - duration: 15.55

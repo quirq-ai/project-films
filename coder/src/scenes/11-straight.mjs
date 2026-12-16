@@ -119,7 +119,7 @@ ${letters}
     on("empty", w("never") - 0.15, 0.3, 0);
     tl.fromTo(g("empty"), { opacity: 1 }, { opacity: 0.25, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, w("never") + 0.25);
     k.rise($("#s11-never"), w("never") - 0.1, { y: 18, dur: 0.5 });
-    k.rise($("#s11-l3"), w("row") + 0.05, { y: 8, dur: 0.4 });
+    k.rise($("#s11-l3"), w("never") + 0.35, { y: 8, dur: 0.4 });
   },
   sfx(ctx) {
     return [

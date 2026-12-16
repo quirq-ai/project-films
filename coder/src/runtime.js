@@ -277,7 +277,9 @@
       else if (cur.length >= 8 && next > 1) {
         // break before a joining word if one of the last four is one
         let b = cur.length;
-        for (let j = cur.length - 1; j >= 4; j--) if (/^(that|which|if|when|from|with|and|or|but|on|in|into|for|of|to|by)$/i.test(cur[j].text)) { b = j; break; }
+        for (let j = cur.length - 1; j >= 4; j--) if (/^(that|which|who|what|how|why|where|if|when|while|until|because|than|as|from|with|and|or|but|on|in|into|at|for|of|to|by)$/i.test(cur[j].text)) { b = j; break; }
+        // ... and never leave an "a", "the" or "is" behind at the end of a caption
+        while (b > 4 && /^(a|an|the|all|its|your|our|my|their|this|these|every|each|no|one|two|three|is|are|was|were|can|has|had|not|of|to|in|on|into|at|for|from|with|by|and|or|but|that|as|than)$/i.test(cur[b - 1].text)) b--;
         const rest = cur.splice(b);
         flush();
         cur = rest;
