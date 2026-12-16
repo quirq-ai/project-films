@@ -305,6 +305,8 @@ Build it as SKILL.md says. What the first film taught:
   in it that is readable for less than that. Run it before the first render, and bring the text in
   earlier or give the frame a `hold`. An exception in small print needs longer: about a second
   for every 15 characters.
+- **A plate used in two scenes keeps its clipped art only in the first,** and you see it only in
+  the built film: both copies carry the same clip ids. Give the second copy ids of its own.
 - **An empty place waits as an empty place.** The box, the line or the slot that a word will
   fill is there from the first second (fabric draws an empty crate that becomes block 8).
 - **A clock that runs faster than life says so** ("shown 8 times faster"), or it runs in real

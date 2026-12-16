@@ -1,0 +1,78 @@
+python 3.12.7 numpy 2.5.4
+
+=== 1. seven, and the problems it can be shown on
+1/7 = 0.142857...  remainders go round 1 3 2 6 4 5 and back to 1: all six, so no run can be longer
+  3/7 = 0.428571...  the same ring, started elsewhere
+  2/7 = 0.285714...  the same ring, started elsewhere
+  6/7 = 0.857142...  the same ring, started elsewhere
+  4/7 = 0.571428...  the same ring, started elsewhere
+  5/7 = 0.714285...  the same ring, started elsewhere
+halve or triple and add one, from 7: 7 22 11 34 17 52 26 13 40 20 10 5 16 8 4 2 1  (16 steps, peak 52)
+primes two apart: 5 and 7.  ten as two primes: 3 + 7, or 5 + 5
+a right triangle with sides 24/5, 35/12 and 337/60 has area exactly 7
+the same triangle is the point (25, 120) on the curve y^2 = x^3 - 49x: both sides are 14400
+sums a + b = c without a common factor where the different primes inside multiply to less than c:
+  1 + 8 = 9: 6 is less than 9   (strength 1.226)
+  5 + 27 = 32: 30 is less than 32   (strength 1.019)
+  1 + 48 = 49: 42 is less than 49   (strength 1.041)
+  1 + 63 = 64: 42 is less than 64   (strength 1.113)
+  1 + 80 = 81: 30 is less than 81   (strength 1.292)
+  32 + 49 = 81: 42 is less than 81   (strength 1.176)
+  that is 6 of the 1,501 such sums below 100, and 31 below 1,000
+
+=== 2. how many primes are like seven: every prime below ten million
+1/p by hand
+  1/7   repeats after  6 of at most  6  FULL  142857
+  1/11  repeats after  2 of at most 10  short  09
+  1/13  repeats after  6 of at most 12  short  076923
+  1/17  repeats after 16 of at most 16  FULL  0588235294117647
+  1/19  repeats after 18 of at most 18  FULL  052631578947368421
+
+primes whose decimal runs the full length
+         below    primes      full  share
+           100        25         9  0.360000
+         1,000       168        60  0.357143
+        10,000     1,229       467  0.379984
+       100,000     9,592     3,617  0.377085
+     1,000,000    78,498    29,500  0.375806
+    10,000,000   664,579   248,881  0.374494
+  expected share if Hooley's theorem applies: 0.373956
+  below 100: [7, 17, 19, 23, 29, 47, 59, 61, 97]
+  largest found: 9,999,943
+  took 1 s
+
+=== 3. the puzzles on small numbers (trying is not proving)
+halve it or triple it and add one
+  from 7: 16 steps, peak 52    from 27: 111 steps, peak 9,232
+  every start up to 10,000,000 ends at 1
+primes two apart below 10,000,000: 58,980 pairs, the last (9999971, 9999973)
+every even number from 4 to 1,000,000 is a sum of two primes; hardest was 503,222, whose smaller prime is 523
+
+=== 4. finding against checking: what divides a row of nines?
+7 x 142,857 = 999,999
+a row of 17 nines = 9 x 2071723 x 5363222357
+   found in 0.01 s (1,024 steps), checked in 36 billionths of a second: finding took 187,324 times as long
+a row of 59 nines = 9 x 2559647034361 x 4340876285657460212144534289928559826755746751
+   found in 1.10 s (1,291,776 steps), checked in 40 billionths of a second: finding took 27,512,886 times as long
+
+=== 4b. one task of the kind called NP-hard, worked out exactly
+12 towns can be visited in 19,958,400 different round trips
+the shortest: 0 1 3 4 7 10 9 11 8 6 5 2 and back, length 775.9
+always going to the nearest town left gives 1015.0, 31% longer
+
+=== 5. the count behind the map
+the puzzles                    30   running total    30   collatz 6, twin-primes 19, goldbach 5
+physics                         7   running total    37   navier-stokes 2, yang-mills 5
+three bridges                  70   running total   107   hodge 11, birch-swinnerton-dyer 27, langlands 32
+abc                            84   running total   191
+Riemann                       811   running total 1,002
+P versus NP, said outright    403   running total 1,405
+the other eight entries together 191; Riemann alone 811: 4.25 times as many
+Riemann: 726 in number theory, 85 spread over 21 other subjects
+Riemann: 258 abstracts name only his own guess, 553 a wider form
+  200 of those name automorphic forms or elliptic curves, the part of the guess that is still open (a rough size, not a bound)
+ifs gone by 16 Dec 2026 (the form is proved and checked, and no second guess is named): Riemann 561 of 811 (226 his own guess, 335 a wider form), abc 51 of 84
+still waiting today, most first: P versus NP 403, Riemann 250, abc 33, Langlands 32, Birch and Swinnerton-Dyer 27
+the word NP-hard (or NP-hardness): arXiv's own search finds 9,616 abstracts. Read one by one, 9,627 contain it, in 105 subjects: computer science 7,113, mathematics 1,375, other 1,139
+most in: cs.DS 1,719, math.OC 739, cs.CC 733, cs.LG 660, cs.GT 553, cs.CG 508, quant-ph 486, math.CO 437
+first and last paper counted: 1996-10-11 to 2026-12-12

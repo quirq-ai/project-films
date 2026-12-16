@@ -1,0 +1,3 @@
+title: The ten hardest problems: which would change mathematics most?
+description: Which unsolved problem would change mathematics the most? This film counts the finished results that wait on each of ten famous problems, one dot for each on a map, and follows a single dot, about the number seven, until the autumn of 2026, when the Riemann hypothesis was proved in November and the wider form that this dot needed in December. The count (one sentence per arXiv abstract, read by one reader) and the state of every problem were checked on 16 December 2026. Made with Claude, the AI that also worked on the November proof.
+tags: ten hardest problems, unsolved problems in mathematics, riemann hypothesis, p versus np, prime numbers, abc conjecture, millennium prize problems
