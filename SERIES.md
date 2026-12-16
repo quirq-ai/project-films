@@ -323,6 +323,10 @@ Build it as SKILL.md says. What the first film taught:
   (`.hyperframes/dense-N.png`), and runs `verify.sh`. Other films are made beside yours, so
   never call `npm run render` yourself and never render before `npm run check` passes. Then look
   at every sheet and the last frame, fix what you see, and render again.
+- **Nothing flashes.** A picture that jumps for one frame and jumps back is unpleasant, and a
+  risk for some viewers, and a 2-second sheet cannot show it. After each render, from
+  `project-films`: `python3 -I scripts/flashes.py <id>` (five seconds). A large counter whose
+  digits change is listed too and is fine; look at anything else it lists.
 - **Write `PUBLISH.md`** for YouTube and qtube: `title:` (under 70 characters, with the topic's
   name in it, saying what the viewer learns, no clickbait), `description:` (two or three plain
   sentences), `tags:` (five to eight). Links and chapters are added later by a script.
