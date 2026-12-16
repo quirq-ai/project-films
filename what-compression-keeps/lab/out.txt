@@ -1,0 +1,125 @@
+This is Zip 3.0 (July 5th 2008), by Info-ZIP, with modifications by Apple Inc.
+UnZip 6.00 of 20 April 2009, by Info-ZIP, with modifications by Apple Inc.
+Python 3.9.6
+
+=== 1. the log: a line a minute for the lamp, the wind and the door
+night.log    43334 bytes
+2880 lines, 960 minutes
+16:00 lamp lit
+16:00 wind 13
+16:00 door shut
+...
+02:12 lamp lit
+02:12 wind 40
+02:12 door shut
+02:13 lamp dark
+02:13 wind 38
+02:13 door shut
+...
+04:26 lamp dark
+04:27 lamp lit
+...
+07:59 lamp lit
+07:59 wind 14
+07:59 door shut
+lamp dark in 134 lines, lit in 826
+
+=== 2. zip it, and unzip it
+night.zip     6948 bytes
+6.24 times smaller
+cmp: the same, all 43334 bytes
+94a47c1f91f54b4a9c03c2b7
+94a47c1f91f54b4a9c03c2b7
+
+=== 3. what each line costs inside the zip
+read every bit of the zip's 6832 bytes of DEFLATE and rebuilt the file from them
+43334 letters: 41031 copied by 3277 notes (94.7%), 2303 spelled out
+the codes for new letters run from 4 to 11 bits
+
+02:12 lamp lit   120 bits as plain text,  15.0 in the zip
+     go back 450, copy 15 '1 door shut|02:': 12 bits
+     new letter '1': 4 bits (0110)
+     go back 450, copy 14 '2 lamp lit|02:': 11 bits
+02:13 lamp dark  128 bits as plain text,  65.8 in the zip
+     go back 450, copy 15 '2 door shut|02:': 12 bits
+     go back 2700, copy 8 '13 lamp ': 19 bits
+     new letter 'd': 10 bits (1111110101)
+     new letter 'a': 11 bits (11111110000)
+     new letter 'r': 11 bits (11111111001)
+     new letter 'k': 11 bits (11111110011)
+     go back 16, copy 7 '|02:13 ': 10 bits
+
+the middle lamp line costs 15.0 bits; 02:13 lamp dark costs 65.8, 4.4 times as much
+the dearest lines of the night, its first minute aside:
+     02:13 lamp dark   65.8
+     00:00 wind 30     53.0
+     00:03 wind 33     53.0
+     00:11 wind 31     46.4
+the first minute, when nothing had been said before:
+     16:00 lamp lit   141.0
+     16:00 wind 13     83.4
+     16:00 door shut  100.9
+--- at zip's default level, without -9
+default.zip   6979 bytes
+02:12 lamp lit 15.0 bits, 02:13 lamp dark 65.8
+
+=== 4. zip the zip
+night.zip     6948 bytes
+second.zip    5072 bytes
+third.zip     5190 bytes
+fourth.zip    5262 bytes
+the second zip copies 3650 of the first zip's 6948 bytes (52.5%), with 727 notes
+in 687 of those notes, 3474 bytes, the bytes hold the same steps of the first zip, in the same order
+the longest, 18 bytes copied from 56 back, holds these steps both times:
+     copy 12 from 2700 back, new '7', copy 15 from 2700 back, new '7', copy 14 from 2700 back, new '7', copy 10 from 2700 back, new '2', copy 7 from 14 back, copy 14 from 45 back, copy 14 from 450 back, copy 9 from 2700 back
+--- the third zip finds nothing to shrink, so it keeps the second one whole
+    5072  Stored     5072   0% 12-16-2026 08:00 77767e4a  second.zip
+and adds 118 bytes of its own: names, dates, sizes and checks
+--- without -9, zip does not try: it stores any file named .zip as it is (man zip, -n)
+stored.zip    7064 bytes
+    6948  Stored     6948   0% 12-16-2026 08:00 705d29ad  night.zip
+
+=== 5. other programs, and a file with nothing to guess
+gzip -9 -n -c      6850 bytes
+bzip2 -9 -c        4468 bytes
+brotli -q 11 -c    3454 bytes
+zstd -19 -q -c     3252 bytes
+xz -9e -c          3100 bytes
+chance.bin   43334 bytes
+chance.zip   43462 bytes
+
+=== 6. compact it: keep the newest line about each thing
+$ tail -r night.log | awk '!seen[$2]++' | tail -r > small.log
+07:59 lamp lit
+07:59 wind 14
+07:59 door shut
+small.log       45 bytes
+2880 lines became 3
+the board, read from night.log: LAMP lit   WIND 14   DOOR shut
+the board, read from small.log: LAMP lit   WIND 14   DOOR shut
+
+=== 7. the morning after: was the lamp lit at thirteen minutes past two?
+$ grep '02:13 lamp' small.log
+(no such line)
+$ unzip -p night.zip | grep '02:13 lamp'
+02:13 lamp dark
+the zip and the small file together: 6993 bytes
+
+=== 8. forty other nights
+forty nights of 43334 bytes, each with its own made-up wind
+zipped:                   6913 to 7045 bytes, 6.2 to 6.3 times smaller
+the zip, zipped:          smaller in 40 of 40 (5005 to 5171 bytes)
+zipped a third time:      larger in 40 of 40
+the middle lamp line:     15.0 to 15.0 bits
+02:13 lamp dark:          58.3 to 71.4 bits
+the dearest line of the night, its first minute aside, in 40 of 40
+
+=== 9. what the drawings use: real codes, every line's cost, every note
+common letter  1      copy 1   used  275 times   4 bits  0110
+rare letter    k      copy 1   used    1 times  11 bits  11111110011
+common note    450    copy 14  used  628 times  11 bits  00101000001
+rare note      3240   copy 4   used    1 times  28 bits  1111110011111111111110010100
+lamp  960 lines, changed   2 times, 15.6 bits a line on average, 11.5 to 141.0
+wind  960 lines, changed 764 times, 23.4 bits a line on average, 13.8 to 83.4
+door  960 lines, changed   0 times, 17.5 bits a line on average, 12.7 to 100.9
+3277 notes, 1159 of them from 450 letters back
