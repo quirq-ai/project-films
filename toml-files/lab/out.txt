@@ -1,0 +1,177 @@
+LOCAL RUN. Programs already on this Mac, each in an empty folder, with no network and a made-up home.
+   black       24.8.0
+   isort       5.13.2
+   mypy        1.11.2
+   pylint      2.16.2
+   pytest      7.4.4
+   yapf        0.40.2
+   autopep8    2.0.4
+   pydocstyle  6.3.0
+   coverage    7.2.3
+   uv          0.6.14
+
+
+== 1. The file, and the tree it makes (Python's own tomllib)
+
+[project]
+name = "week"
+version = "1.0"
+
+[tool.balck]
+line-length = 40
+
+   project
+      name = 'week'   (a word)
+      version = '1.0'   (a word)
+   tool
+      balck
+         line-length = 40   (a number)
+
+   week.py: 1 line, 85 characters long
+
+
+== 2. Black, with the file as it is written
+
+   | All done! ✨ 🍰 ✨
+   | 1 file left unchanged.
+   exit 0. week.py: 1 line, 85 characters
+   what Black asked the file: opens .../pyproject.toml; tool? yes; tool.black? no; project? yes; project.requires-python? no
+   | All done! ✨ 🍰 ✨
+   | 1 file left unchanged.
+   | names Black knows: 28; its own line length: 88
+   | of those, it asked the file for: 0; times it asked for line_length: 0
+   | answered: none
+   | the names: code line_length target_version pyi ipynb python_cell_magics skip_source_first_line skip_string_normalization skip_magic_trailing_comma preview unstable enable ...
+
+
+== 3. Three slips, one program: how loud is it?
+
+   a wrong value: [tool.black] line-length = "forty"   exit 2, week.py: 1 line
+   | Error: Invalid value for '-l' / '--line-length': 'forty' is not a valid integer.
+   a wrong name: [tool.black] line-lenght = 40   exit 0, week.py: 1 line
+   | Invalid config keys detected: 'line_lenght' (in .../pyproject.toml)
+   | All done! ✨ 🍰 ✨
+   | 1 file left unchanged.
+   a wrong heading: [tool.balck] line-length = 40   exit 0, week.py: 1 line
+   | All done! ✨ 🍰 ✨
+   | 1 file left unchanged.
+
+
+== 4. All ten, with the file as it is written, and once more without its last two lines
+
+   black       says the same without them: yes.  asked: tool? yes; tool.black? no; project? yes; project.requires-python? no
+   isort       says the same without them: yes.  asked: tool? yes; tool.isort? no
+   mypy        says the same without them: yes.  asked: it opens the file, but its questions can't be written down this way
+   pylint      says the same without them: yes.  asked: tool? yes; tool.pylint? no
+   pytest      says the same without them: yes.  asked: tool? yes; tool.pytest? no
+   yapf        says the same without them: yes.  asked: tool? yes; tool.yapfignore? no; tool.yapf? no
+   autopep8    says the same without them: yes.  asked: tool? yes; tool.autopep8? no
+   pydocstyle  says the same without them: yes.  asked: takes everything on (the file); project? yes; tool? yes; tool.pydocstyle? no; tool.pep257? no
+   coverage    says the same without them: yes.  asked: tool? yes; tool.coverage? no
+   uv          says the same without them: yes.  asked: not a Python program, so we can't listen in. it did read the file: uv.lock now holds name = "week"
+
+   programs seen opening the file: 9, and uv. the same words with and without those two lines: 10 of 10. programs that mentioned them: 0
+
+
+== 5. uv, the same slip in a file that is shared, and in a file of its own
+
+   pyproject.toml, [tool.vu]: exit 0
+   | Using CPython 3.9.6 interpreter at: /Applications/Xcode.app/Contents/Developer/usr/bin/python3
+   | warning: No `requires-python` value found in the workspace. Defaulting to `>=3.9`.
+   | Resolved 1 package in N
+   uv.toml, [ppi]: exit 2
+   | error: Failed to parse: `uv.toml`
+   |   Caused by: TOML parse error at line 1, column 2
+   |   |
+   | 1 | [ppi]
+   |   |  ^^^
+   | unknown field `ppi`, expected one of `required-version`, `native-tls`, `offline`, `no-cache`, `cache-dir`, `preview`, `python-preference`, `python-downloads`, `concurrent ...
+
+
+== 6. "banana", with two letters of the heading changed round, and with the heading right
+
+   black       [tool.balck]: not a word.  [tool.black]: exit 2, Error: Invalid value for '-l' / '--line-length': 'banana' is not a valid integer.
+   isort       [tool.iosrt]: not a word.  [tool.isort]: exit 0, /opt/anaconda3/lib/python3.12/site-packages/isort/settings.py:785: UserWarning: Failed to pull configuration information from .../pyproject.toml
+   mypy        [tool.mpyy]: not a word.  [tool.mypy]: exit 0, pyproject.toml: [mypy]: strict: Not a boolean: banana
+   pylint      [tool.pyilnt]: not a word.  [tool.pylint]: exit 32, pylint: error: argument --max-line-length: invalid int value: 'banana'
+   pytest      [tool.pyetst.ini_options]: not a word.  [tool.pytest.ini_options]: exit 1, packaging.version.InvalidVersion: Invalid version: 'banana'
+   yapf        [tool.yafp]: not a word.  [tool.yapf]: exit 1, yapf: 'banana' is not a valid setting for COLUMN_LIMIT.
+   autopep8    [tool.autoepp8]: not a word.  [tool.autopep8]: exit 2, autopep8: error: argument --max-line-length: invalid int value: 'banana'
+   pydocstyle  [tool.pydocstlye]: not a word.  [tool.pydocstyle]: exit 2, ERROR: Illegal convention 'banana'. Possible conventions: pep257, numpy, google
+   coverage    [tool.covreage.report]: not a word.  [tool.coverage.report]: exit 1, Couldn't read config file pyproject.toml: Option [tool.coverage.report]fail_under couldn't convert to a float: 'banana'
+   uv          [tool.vu]: not a word.  [tool.uv]: exit 0, 6 | offline = "banana"
+
+   wrong heading: 10 of 10 say not a word. right heading: 10 of 10 complain
+
+   without quote marks TOML itself refuses, so Black never gets to ask: exit 1
+   | Error: Could not open file '.../pyproject.toml': Error reading configuration file: Invalid value (at line 6, column 15)
+
+
+== 7. A setting that is only asked for when it is needed (pytest)
+
+   no test needs it: exit 0
+   | .                                                                                                      [100%]
+   | 1 passed in N
+   one test needs it: exit 1
+   | ERROR test_week.py::test_week - ValueError: invalid truth value 'banana'
+
+
+== 8. The heading right, and forty again
+
+   | reformatted week.py
+   | All done! ✨ 🍰 ✨
+   | 1 file reformatted.
+   exit 0. week.py: 9 lines, the longest 16 characters
+
+   | week = [
+   |     "Monday",
+   |     "Tuesday",
+   |     "Wednesday",
+   |     "Thursday",
+   |     "Friday",
+   |     "Saturday",
+   |     "Sunday",
+   | ]
+
+   what Black asked the file: opens .../pyproject.toml; tool? yes; tool.black? yes; takes everything on tool.black; project? yes; project.requires-python? no
+   | reformatted week.py
+   | All done! ✨ 🍰 ✨
+   | 1 file reformatted.
+   | names Black knows: 28; its own line length: 88
+   | of those, it asked the file for: 25; times it asked for line_length: 1
+   | the ones it settles before it reads the file: config stdin_filename version
+   | answered: [('line_length', '40')]
+
+
+== 9. Two files: the one at home asks for forty, and the project has one of its own or not
+
+   a Git project with a pyproject.toml that says nothing to Black: opens .../pyproject.toml. week.py: 1 line
+   a Git project without a pyproject.toml: opens ~/.config/black. week.py: 9 lines
+   a folder inside a bigger Git project, its own pyproject.toml says nothing to Black: opens .../pyproject.toml; opens ~/.config/black. week.py: 9 lines
+
+
+== 10. What Black takes for a line length
+
+   40       exit 0  9 lines
+   "40"     exit 0  9 lines
+   4_0      exit 0  9 lines
+   0x28     exit 0  9 lines
+   40.5     exit 2  Error: Invalid value for '-l' / '--line-length': '40.5' is not a valid integer.
+   true     exit 2  Error: Invalid value for '-l' / '--line-length': 'True' is not a valid integer.
+   "forty"  exit 2  Error: Invalid value for '-l' / '--line-length': 'forty' is not a valid integer.
+   0        exit 0  9 lines
+   -5       exit 0  9 lines
+
+
+== 11. What Black will tell you itself: black --verbose
+
+   the heading wrong:
+   | Identified `...` as project root containing a .git directory.
+   | Found input source: "week.py"
+   | week.py already well formatted, good job.
+   the heading right:
+   | Identified `...` as project root containing a .git directory.
+   | Using configuration from project root.
+   | line_length: 40
+   | Found input source: "week.py"
+   | reformatted week.py

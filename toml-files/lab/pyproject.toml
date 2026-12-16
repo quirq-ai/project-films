@@ -1,0 +1,6 @@
+[project]
+name = "week"
+version = "1.0"
+
+[tool.balck]
+line-length = 40

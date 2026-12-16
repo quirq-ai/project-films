@@ -1,0 +1,2292 @@
+{
+  "10": {
+    "text": "So nobody asked for your forty. Black used its own number, the default: eighty-eight. Your long line is only eighty-five, so it really was all done.",
+    "said": "So nobody asked for your forty. Black used its own number, the default: eighty-eight. Your long line is only eighty-five, so it really was all done.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 10.642,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "nobody",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "asked",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "for",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "your",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "forty.",
+        "start": 1.6,
+        "end": 2.56
+      },
+      {
+        "text": "Black",
+        "start": 2.56,
+        "end": 3.12
+      },
+      {
+        "text": "used",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "its",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "own",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "number,",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "default:",
+        "start": 4.48,
+        "end": 5.36
+      },
+      {
+        "text": "eighty-eight.",
+        "start": 5.36,
+        "end": 6.56
+      },
+      {
+        "text": "Your",
+        "start": 6.56,
+        "end": 6.96
+      },
+      {
+        "text": "long",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "line",
+        "start": 7.28,
+        "end": 7.68
+      },
+      {
+        "text": "is",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "only",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "eighty-five,",
+        "start": 8.08,
+        "end": 9.04
+      },
+      {
+        "text": "so",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "it",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "really",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "was",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "all",
+        "start": 9.84,
+        "end": 10.08
+      },
+      {
+        "text": "done.",
+        "start": 10.08,
+        "end": 10.4
+      }
+    ],
+    "heard": "So nobody asked for your forty. Black used its own number, the default, eighty eight. Your long line is only eighty five, so it really was all done."
+  },
+  "11": {
+    "text": "Couldn't it have said something? When a value is wrong, it stops. When a name is wrong, it warns you. But it only checks its own branch.",
+    "said": "Couldn't it have said something? When a value is wrong, it stops. When a name is wrong, it warns you. But it only checks its own branch.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 8.896,
+    "words": [
+      {
+        "text": "Couldn't",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "it",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "have",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "said",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "something?",
+        "start": 0.88,
+        "end": 1.6
+      },
+      {
+        "text": "When",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "a",
+        "start": 1.84,
+        "end": 1.92
+      },
+      {
+        "text": "value",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "is",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "wrong,",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "it",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "stops.",
+        "start": 3.36,
+        "end": 4.24
+      },
+      {
+        "text": "When",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "a",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "name",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "is",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "wrong,",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "it",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "warns",
+        "start": 5.84,
+        "end": 6.4
+      },
+      {
+        "text": "you.",
+        "start": 6.4,
+        "end": 6.88
+      },
+      {
+        "text": "But",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "it",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "only",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "checks",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "its",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "own",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "branch.",
+        "start": 8.32,
+        "end": 8.8
+      }
+    ],
+    "heard": "Couldn't it have said something? When a value is wrong, it stops. When a name is wrong, it warns you, but it only checks its own branch."
+  },
+  "12": {
+    "text": "And this one might be somebody else's, because the tree is shared. We ran nine more programs that read the same file, and each one left it alone, without a word.",
+    "said": "And this one might be somebody else's, because the tree is shared. We ran nine more programs that read the same file, and each one left it alone, without a word.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 11.143,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "this",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "one",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "might",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "be",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "somebody",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "else's,",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "because",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "tree",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "is",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "shared.",
+        "start": 3.36,
+        "end": 4.32
+      },
+      {
+        "text": "We",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "ran",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "nine",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "more",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "programs",
+        "start": 5.68,
+        "end": 6.24
+      },
+      {
+        "text": "that",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "read",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "the",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "same",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "text": "file,",
+        "start": 7.52,
+        "end": 8.16
+      },
+      {
+        "text": "and",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "text": "each",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "one",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "left",
+        "start": 8.88,
+        "end": 9.28
+      },
+      {
+        "text": "it",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "alone,",
+        "start": 9.44,
+        "end": 10
+      },
+      {
+        "text": "without",
+        "start": 10,
+        "end": 10.4
+      },
+      {
+        "text": "a",
+        "start": 10.4,
+        "end": 10.64
+      },
+      {
+        "text": "word.",
+        "start": 10.64,
+        "end": 11.04
+      }
+    ],
+    "heard": "And this one might be somebody else's, because the tree is shared. We ran nine more programs that read the same file, and each one left it alone, without a word."
+  },
+  "14": {
+    "text": "So silence tells you nothing. But there's a simple way to find out if anyone is asking: write nonsense. Instead of forty, banana, in quote marks. TOML doesn't mind. And Black says: all done.",
+    "said": "So silence tells you nothing. But there's a simple way to find out if anyone is asking: write nonsense. Instead of forty, banana, in quote marks. TOML doesn't mind. And Black says: all done.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 14.272,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "silence",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "tells",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "you",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "nothing.",
+        "start": 1.44,
+        "end": 2.16
+      },
+      {
+        "text": "But",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "there's",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "a",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "simple",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "way",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "to",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "find",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "out",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "if",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "anyone",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "is",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "asking:",
+        "start": 5.04,
+        "end": 5.84
+      },
+      {
+        "text": "write",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "nonsense.",
+        "start": 6.32,
+        "end": 7.36
+      },
+      {
+        "text": "Instead",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "of",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "forty,",
+        "start": 8,
+        "end": 8.48
+      },
+      {
+        "text": "banana,",
+        "start": 8.64,
+        "end": 9.12
+      },
+      {
+        "text": "in",
+        "start": 9.2,
+        "end": 9.44
+      },
+      {
+        "text": "quote",
+        "start": 9.44,
+        "end": 9.76
+      },
+      {
+        "text": "marks.",
+        "start": 9.84,
+        "end": 10.64
+      },
+      {
+        "text": "TOML",
+        "start": 10.64,
+        "end": 11.28
+      },
+      {
+        "text": "doesn't",
+        "start": 11.44,
+        "end": 11.84
+      },
+      {
+        "text": "mind.",
+        "start": 11.84,
+        "end": 12.4
+      },
+      {
+        "text": "And",
+        "start": 12.4,
+        "end": 12.64
+      },
+      {
+        "text": "Black",
+        "start": 12.64,
+        "end": 13.12
+      },
+      {
+        "text": "says:",
+        "start": 13.12,
+        "end": 13.36
+      },
+      {
+        "text": "all",
+        "start": 13.52,
+        "end": 13.68
+      },
+      {
+        "text": "done.",
+        "start": 13.76,
+        "end": 14.16
+      }
+    ],
+    "heard": "So silence tells you nothing. But there's a simple way to find out if anyone is asking right nonsense. Instead of forty banana in quote marks, Toml doesn't mind, and Black says all done."
+  },
+  "15": {
+    "text": "So nobody is asking. Look one step back, at the heading. Put the two letters right, and run it again. Banana, it says, is not a number. Good. A complaint means somebody asked.",
+    "said": "So nobody is asking. Look one step back, at the heading. Put the two letters right, and run it again. Banana, it says, is not a number. Good. A complaint means somebody asked.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 12.913,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "nobody",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "asking.",
+        "start": 0.96,
+        "end": 1.84
+      },
+      {
+        "text": "Look",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "one",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "step",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "back,",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "at",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.28
+      },
+      {
+        "text": "heading.",
+        "start": 3.28,
+        "end": 4.16
+      },
+      {
+        "text": "Put",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "the",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "two",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "letters",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "right,",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "and",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "run",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "it",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "again.",
+        "start": 6.24,
+        "end": 6.96
+      },
+      {
+        "text": "Banana,",
+        "start": 6.96,
+        "end": 7.84
+      },
+      {
+        "text": "it",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "text": "says,",
+        "start": 8,
+        "end": 8.4
+      },
+      {
+        "text": "is",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "not",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "a",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "number.",
+        "start": 8.96,
+        "end": 9.68
+      },
+      {
+        "text": "Good.",
+        "start": 9.68,
+        "end": 10.48
+      },
+      {
+        "text": "A",
+        "start": 10.48,
+        "end": 10.64
+      },
+      {
+        "text": "complaint",
+        "start": 10.64,
+        "end": 11.28
+      },
+      {
+        "text": "means",
+        "start": 11.28,
+        "end": 11.76
+      },
+      {
+        "text": "somebody",
+        "start": 11.76,
+        "end": 12.24
+      },
+      {
+        "text": "asked.",
+        "start": 12.24,
+        "end": 12.72
+      }
+    ],
+    "heard": "So nobody is asking. Look one step back at the heading. Put the two letters right and run it again. Banana, it says, is not a number. Good. A complaint means somebody asked."
+  },
+  "16": {
+    "text": "So give it the forty back. It asks, it checks, and your long line folds: seven days, one under the other.",
+    "said": "So give it the forty back. It asks, it checks, and your long line folds: seven days, one under the other.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 7.219,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "give",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "it",
+        "start": 0.4,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "forty",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "back.",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "It",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "asks,",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "it",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "checks,",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "and",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "your",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "long",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "line",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "folds:",
+        "start": 4.24,
+        "end": 5.12
+      },
+      {
+        "text": "seven",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "days,",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "one",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "under",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "the",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "other.",
+        "start": 6.72,
+        "end": 6.96
+      }
+    ],
+    "heard": "So give it the forty back. It asks, it checks, and your long line folds, seven days one under the other."
+  },
+  "17": {
+    "text": "But banana can't tell you why nobody asked. It may be a wrong letter, or the wrong file: Black never opens the one you keep at home if your project has its own.",
+    "said": "But banana can't tell you why nobody asked. It may be a wrong letter, or the wrong file: Black never opens the one you keep at home if your project has its own.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 11.316,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "banana",
+        "start": 0.16,
+        "end": 0.8
+      },
+      {
+        "text": "can't",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "tell",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "you",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "why",
+        "start": 1.44,
+        "end": 1.84
+      },
+      {
+        "text": "nobody",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "asked.",
+        "start": 2.4,
+        "end": 3.28
+      },
+      {
+        "text": "It",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "may",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "be",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "a",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "wrong",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "letter,",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "or",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "wrong",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "file:",
+        "start": 5.92,
+        "end": 6.96
+      },
+      {
+        "text": "Black",
+        "start": 6.96,
+        "end": 7.52
+      },
+      {
+        "text": "never",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "opens",
+        "start": 7.84,
+        "end": 8.24
+      },
+      {
+        "text": "the",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "one",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "you",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "keep",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "at",
+        "start": 9.04,
+        "end": 9.12
+      },
+      {
+        "text": "home",
+        "start": 9.12,
+        "end": 9.36
+      },
+      {
+        "text": "if",
+        "start": 9.44,
+        "end": 9.6
+      },
+      {
+        "text": "your",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "text": "project",
+        "start": 9.84,
+        "end": 10.32
+      },
+      {
+        "text": "has",
+        "start": 10.32,
+        "end": 10.56
+      },
+      {
+        "text": "its",
+        "start": 10.56,
+        "end": 10.8
+      },
+      {
+        "text": "own.",
+        "start": 10.8,
+        "end": 11.12
+      }
+    ],
+    "heard": "But banana can't tell you why nobody asked. It may be a wrong letter or the wrong file. Black never opens the one you keep at home if your project has its own."
+  },
+  "18": {
+    "text": "So why did nothing change? Because a settings file gives no orders. It waits to be asked. TOML makes your answer clear. It can't make anyone ask.",
+    "said": "So why did nothing change? Because a settings file gives no orders. It waits to be asked. TOML makes your answer clear. It can't make anyone ask.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 10.432,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "why",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "did",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "nothing",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "change?",
+        "start": 1.2,
+        "end": 1.92
+      },
+      {
+        "text": "Because",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "settings",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "file",
+        "start": 3.04,
+        "end": 3.52
+      },
+      {
+        "text": "gives",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "no",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "orders.",
+        "start": 4.08,
+        "end": 4.8
+      },
+      {
+        "text": "It",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "waits",
+        "start": 5.04,
+        "end": 5.36
+      },
+      {
+        "text": "to",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "be",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "asked.",
+        "start": 5.76,
+        "end": 6.64
+      },
+      {
+        "text": "TOML",
+        "start": 6.64,
+        "end": 7.28
+      },
+      {
+        "text": "makes",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "your",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "answer",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "text": "clear.",
+        "start": 8.16,
+        "end": 8.72
+      },
+      {
+        "text": "It",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "can't",
+        "start": 8.96,
+        "end": 9.28
+      },
+      {
+        "text": "make",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "anyone",
+        "start": 9.44,
+        "end": 9.84
+      },
+      {
+        "text": "ask.",
+        "start": 9.84,
+        "end": 10.32
+      }
+    ],
+    "heard": "So why did nothing change? Because a settings file gives no orders. It waits to be asked. Toml makes your answer clear. It can't make anyone ask."
+  },
+  "01": {
+    "text": "You write a setting in a file, and run the program. All done, it says. But nothing has changed. Why?",
+    "said": "You write a setting in a file, and run the program. All done, it says. But nothing has changed. Why?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 6.79,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "write",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "setting",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "in",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.12
+      },
+      {
+        "text": "file,",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "and",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "run",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "the",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "program.",
+        "start": 2.08,
+        "end": 2.88
+      },
+      {
+        "text": "All",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "done,",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "it",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "says.",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "But",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "nothing",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "has",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "changed.",
+        "start": 5.2,
+        "end": 6.08
+      },
+      {
+        "text": "Why?",
+        "start": 6.08,
+        "end": 6.64
+      }
+    ],
+    "heard": "You write a setting in a file and run the program. All done, it says, but nothing has changed. Why?"
+  },
+  "02": {
+    "text": "Say you want short lines of code: at most forty characters. You write that in a format called TOML, for a program called Black, which tidies your code. Let's follow that forty.",
+    "said": "Say you want short lines of code: at most forty characters. You write that in a format called TOML, for a program called Black, which tidies your code. Let's follow that forty.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 12.523,
+    "words": [
+      {
+        "text": "Say",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "you",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "want",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "short",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "lines",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "of",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "code:",
+        "start": 1.68,
+        "end": 2.4
+      },
+      {
+        "text": "at",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "most",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "forty",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "characters.",
+        "start": 3.36,
+        "end": 4.4
+      },
+      {
+        "text": "You",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "write",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "that",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "in",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "a",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "format",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "called",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "TOML,",
+        "start": 6.24,
+        "end": 6.88
+      },
+      {
+        "text": "for",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "a",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "program",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "called",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "text": "Black,",
+        "start": 8.16,
+        "end": 8.8
+      },
+      {
+        "text": "which",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "tidies",
+        "start": 9.04,
+        "end": 9.76
+      },
+      {
+        "text": "your",
+        "start": 9.76,
+        "end": 9.92
+      },
+      {
+        "text": "code.",
+        "start": 9.92,
+        "end": 10.72
+      },
+      {
+        "text": "Let's",
+        "start": 10.72,
+        "end": 11.12
+      },
+      {
+        "text": "follow",
+        "start": 11.12,
+        "end": 11.44
+      },
+      {
+        "text": "that",
+        "start": 11.44,
+        "end": 11.6
+      },
+      {
+        "text": "forty.",
+        "start": 11.76,
+        "end": 12.32
+      }
+    ],
+    "heard": "Say you want short lines of code, at most forty characters. You write that in a format called Toml for a program called Black, which tidies your code. Let's follow that forty."
+  },
+  "04": {
+    "text": "In TOML, a heading in brackets makes a branch. A name, an equal sign and a value make one fruit on it.",
+    "said": "In TOML, a heading in brackets makes a branch. A name, an equal sign and a value make one fruit on it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 7.675,
+    "words": [
+      {
+        "text": "In",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "TOML,",
+        "start": 0.16,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.12
+      },
+      {
+        "text": "heading",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "in",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "brackets",
+        "start": 1.68,
+        "end": 2.32
+      },
+      {
+        "text": "makes",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "a",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "branch.",
+        "start": 2.72,
+        "end": 3.52
+      },
+      {
+        "text": "A",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "name,",
+        "start": 3.84,
+        "end": 4.48
+      },
+      {
+        "text": "an",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "equal",
+        "start": 4.64,
+        "end": 5.2
+      },
+      {
+        "text": "sign",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "and",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "a",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "value",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "make",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "one",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "fruit",
+        "start": 6.72,
+        "end": 7.12
+      },
+      {
+        "text": "on",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "it.",
+        "start": 7.28,
+        "end": 7.52
+      }
+    ],
+    "heard": "In Tamil, a heading in brackets makes a branch. A name, an equal sign, and a value make one fruit on it."
+  },
+  "05": {
+    "text": "So there's only one way to read your text: as a tree. This branch is for tools. This one is meant for Black. And your forty hangs at the end.",
+    "said": "So there's only one way to read your text: as a tree. This branch is for tools. This one is meant for Black. And your forty hangs at the end.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 10.283,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "there's",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "only",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "one",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "way",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "to",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "read",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "your",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "text:",
+        "start": 1.92,
+        "end": 2.64
+      },
+      {
+        "text": "as",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "a",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "tree.",
+        "start": 3.2,
+        "end": 4
+      },
+      {
+        "text": "This",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "branch",
+        "start": 4.32,
+        "end": 4.88
+      },
+      {
+        "text": "is",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "for",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "tools.",
+        "start": 5.36,
+        "end": 6.32
+      },
+      {
+        "text": "This",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "one",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "is",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "meant",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "for",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "Black.",
+        "start": 7.6,
+        "end": 8.24
+      },
+      {
+        "text": "And",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "your",
+        "start": 8.4,
+        "end": 8.48
+      },
+      {
+        "text": "forty",
+        "start": 8.64,
+        "end": 9.2
+      },
+      {
+        "text": "hangs",
+        "start": 9.2,
+        "end": 9.6
+      },
+      {
+        "text": "at",
+        "start": 9.6,
+        "end": 9.68
+      },
+      {
+        "text": "the",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "end.",
+        "start": 9.92,
+        "end": 10.16
+      }
+    ],
+    "heard": "So there's only one way to read your text, as a tree. This branch is for tools. This one is meant for black, and your forty hangs at the end."
+  },
+  "06": {
+    "text": "TOML even knows that's a number, and as far as it can tell, nothing is wrong. But its work ends here. A tree can't hand out its own fruit.",
+    "said": "TOML even knows that's a number, and as far as it can tell, nothing is wrong. But its work ends here. A tree can't hand out its own fruit.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 9.169,
+    "words": [
+      {
+        "text": "TOML",
+        "start": 0.08,
+        "end": 0.72
+      },
+      {
+        "text": "even",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "knows",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "that's",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "a",
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "text": "number,",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "and",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "as",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "far",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "as",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "it",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "can",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "tell,",
+        "start": 3.04,
+        "end": 3.52
+      },
+      {
+        "text": "nothing",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "is",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "wrong.",
+        "start": 4.24,
+        "end": 4.96
+      },
+      {
+        "text": "But",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "its",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "work",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "ends",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "here.",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "A",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "tree",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "can't",
+        "start": 7.36,
+        "end": 7.68
+      },
+      {
+        "text": "hand",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "out",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "its",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "own",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "fruit.",
+        "start": 8.56,
+        "end": 8.96
+      }
+    ],
+    "heard": "Tomil even knows that's a number, and as far as it can tell, nothing is wrong. But its work ends here. A tree can't hand out its own fruit."
+  },
+  "08": {
+    "text": "So the program has to come and ask, name by name. First for its own branch, then for each setting. Black never looks around to see what else is there.",
+    "said": "So the program has to come and ask, name by name. First for its own branch, then for each setting. Black never looks around to see what else is there.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 10.033,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "program",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "has",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "to",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "come",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "and",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "ask,",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "name",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "by",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "name.",
+        "start": 3.2,
+        "end": 3.92
+      },
+      {
+        "text": "First",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "for",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "its",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "own",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "branch,",
+        "start": 4.88,
+        "end": 5.44
+      },
+      {
+        "text": "then",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "for",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "each",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "setting.",
+        "start": 6.32,
+        "end": 7.12
+      },
+      {
+        "text": "Black",
+        "start": 7.12,
+        "end": 7.76
+      },
+      {
+        "text": "never",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "looks",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "around",
+        "start": 8.32,
+        "end": 8.64
+      },
+      {
+        "text": "to",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "see",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "what",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "else",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "is",
+        "start": 9.44,
+        "end": 9.6
+      },
+      {
+        "text": "there.",
+        "start": 9.6,
+        "end": 9.84
+      }
+    ],
+    "heard": "So the program has to come and ask, name by name, first for its own branch, then for each setting. Black never looks around to see what else is there."
+  },
+  "09": {
+    "text": "We wrote down its questions. Is there a branch for tools? Yes. Is there one for Black? No. Look at the heading again: B, A, L, C, K. Two letters have changed places.",
+    "said": "We wrote down its questions. Is there a branch for tools? Yes. Is there one for Black? No. Look at the heading again: B, A, L, C, K. Two letters have changed places.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 12.464,
+    "words": [
+      {
+        "text": "We",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "wrote",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "down",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "its",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "questions.",
+        "start": 0.96,
+        "end": 1.76
+      },
+      {
+        "text": "Is",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "there",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "a",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "branch",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "for",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "tools?",
+        "start": 3.04,
+        "end": 3.68
+      },
+      {
+        "text": "Yes.",
+        "start": 3.92,
+        "end": 4.48
+      },
+      {
+        "text": "Is",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "there",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "one",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "for",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "Black?",
+        "start": 5.36,
+        "end": 5.92
+      },
+      {
+        "text": "No.",
+        "start": 6.16,
+        "end": 6.96
+      },
+      {
+        "text": "Look",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "at",
+        "start": 7.28,
+        "end": 7.36
+      },
+      {
+        "text": "the",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "heading",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "again:",
+        "start": 7.92,
+        "end": 8.48
+      },
+      {
+        "text": "B,",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "text": "A,",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "L,",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "C,",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "K.",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "text": "Two",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "letters",
+        "start": 10.72,
+        "end": 11.12
+      },
+      {
+        "text": "have",
+        "start": 11.12,
+        "end": 11.28
+      },
+      {
+        "text": "changed",
+        "start": 11.28,
+        "end": 11.76
+      },
+      {
+        "text": "places.",
+        "start": 11.76,
+        "end": 12.16
+      }
+    ],
+    "heard": "We wrote down its questions. Is there a branch for tools? Yes. Is there one for black? No. Look at the heading again. B A L C K Two letters have changed places."
+  }
+}

@@ -1,0 +1,8 @@
+; The lock every program in this lab runs in: no network, and nothing under /Users but the lab's own folders.
+(version 1)
+(allow default)
+(deny network*)
+(deny file-read-data (subpath "/Users"))
+(deny file-write* (subpath "/Users"))
+(allow file-read-data (subpath (param "SCRATCH")) (subpath (param "LAB")))
+(allow file-write* (subpath (param "SCRATCH")))
