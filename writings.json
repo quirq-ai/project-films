@@ -40,7 +40,7 @@
     {"id": "hardest-problems", "name": "The ten hardest problems", "essays": ["hardest-problems"], "finished": true},
     {"id": "xo-space-architecture", "name": "A small operating system", "essays": ["xo-space-architecture"]},
     {"id": "agent-control-plane", "name": "One door, four agents", "essays": ["xo-space"]},
-    {"id": "j-space", "name": "The J-Space", "essays": ["j-space"]},
+    {"id": "j-space", "name": "The J-Space", "essays": ["j-space"], "finished": true},
     {"id": "personal-memory-engine", "name": "A memory of your own", "essays": ["personal-memory-engine"]},
     {"id": "unit-of-work", "name": "The quirq", "essays": ["what-is-quirq", "whitepaper"]}
   ]

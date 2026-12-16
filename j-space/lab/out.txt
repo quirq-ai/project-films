@@ -1,0 +1,57 @@
+source: transformer-circuits.pub/2026/workspace (6 July 2026), data behind the figures
+patching  sha256 23ec44aa52b11740  1969 bytes
+swaps     sha256 0a1a13fd8aaee185  711 bytes
+probe     sha256 db69c27915a90e75  7269 bytes
+capacity  sha256 0a994a5a715e3bc9  1465 bytes
+strength  sha256 1899aea4c9378bef  386 bytes
+tasks     sha256 68d885c52482f952  2140 bytes
+sentence  sha256 e92b044a891684b1  402 bytes
+
+=== the sentence (figures 12 and 13)
+Fact: The number of legs on the animal that spins webs is
+"spider" in the sentence: no   pieces the model reads: 18
+
+=== the swap, spider for ant: the five likeliest next words (figure 13)
+swap      spider -> ant
+before    8 85.8%   4 2.6%   2 2.5%   6 2.1%   0 0.8%
+after     6 83.4%   2 3.0%   4 2.5%   3 1.8%   8 1.7%
+
+=== fifty two-step questions: the new answer came first (figure 15)
+Haiku 4.5   54.0% of 50 = 27
+Sonnet 4.5  70.0% of 50 = 35
+Opus 4.5    70.0% of 50 = 35
+
+=== which part of the numbers carries it, ninety questions (figure 16)
+J-lens token vectors                     54 of 90 = 60.0%
+probe, J-space component                 55 of 90 = 61.1%
++ ortho coords clamped                   49 of 90 = 54.4%
+probe, non-J-space component             25 of 90 = 27.8%
++ J-space coords clamped                 5 of 90 = 5.6%
+
+=== words held at once, by depth (figure 30; middle of all positions)
+series: 1, 10, 25, 50, 75, 90, 99 (using "50")
+0:1  4:1  8:1  13:1  17:1  21:1  25:1  29:1  33:1  38:7  42:13  46:18  50:22  54:24  58:26  63:27  67:27  71:28  75:28  79:28  83:27  88:28  92:30  96:31  100:38
+band 38 to 92: median of the layers 27
+share of the activity: L58 3.2%   L67 5.0%   L75 7.3%   L83 8.6%   L92 8.6%
+
+=== the words switched off (figures 22 and 24)
+untouched: 98.0% of 50 two-step questions right
+light   layers 62 to 71   two-step questions 68.0%   same next word in plain text 87.0%
+medium  layers 54 to 79   two-step questions 26.0%   same next word in plain text 75.0%
+heavy   layers 42 to 88   two-step questions 6.0%   same next word in plain text 65.0%
+random  layers 54 to 79   two-step questions 98.0%   same next word in plain text 96.0%
+score under heavy ablation, as a share of the untouched model (the smaller model, untouched, in brackets)
+  MMLU                        94.9%  (93.2%)
+  Odd one out                 92.0%  (90.3%)
+  SQuAD extractive            92.8%  (98.8%)
+  Sentiment classification    96.4%  (97.0%)
+  CoLA acceptability          89.2%  (101.4%)
+  GSM8k (CoT)                 74.0%  (101.7%)
+  GSM8k (no CoT)              53.9%  (86.1%)
+  Caesar decode               37.7%  (78.3%)
+  Analogy completion          42.0%  (97.1%)
+  Summarization               32.8%  (86.2%)
+  TriviaQA                    29.7%  (86.8%)
+  Multihop reasoning          20.7%  (81.6%)
+  Translation                  2.3%  (84.5%)
+  Sonnet writing               0.0%  (85.3%)

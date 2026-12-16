@@ -1,0 +1,2502 @@
+{
+  "10": {
+    "text": "There's a test for that. If it's only an echo, changing it should change nothing. So take out spider, put in ant, and leave everything else alone.",
+    "said": "There's a test for that. If it's only an echo, changing it should change nothing. So take out spider, put in ant, and leave everything else alone.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 10.129,
+    "words": [
+      {
+        "text": "There's",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "test",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "for",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "that.",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "If",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "it's",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "only",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "an",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "echo,",
+        "start": 2.56,
+        "end": 3.28
+      },
+      {
+        "text": "changing",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "it",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "should",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "change",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "nothing.",
+        "start": 4.72,
+        "end": 5.52
+      },
+      {
+        "text": "So",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "take",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "out",
+        "start": 6.08,
+        "end": 6.4
+      },
+      {
+        "text": "spider,",
+        "start": 6.4,
+        "end": 7.12
+      },
+      {
+        "text": "put",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "in",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "ant,",
+        "start": 7.6,
+        "end": 8.16
+      },
+      {
+        "text": "and",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "text": "leave",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "everything",
+        "start": 8.72,
+        "end": 9.12
+      },
+      {
+        "text": "else",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "alone.",
+        "start": 9.44,
+        "end": 9.84
+      }
+    ],
+    "heard": "There's a test for that. If it's only an echo, changing it should change nothing. So take out spider, put in ant, and leave everything else alone."
+  },
+  "11": {
+    "text": "And the AI says six: the number of legs on an ant. It wasn't an echo. The answer was leaning on a word that nobody said.",
+    "said": "And the AI says six: the number of legs on an ant. It wasn't an echo. The answer was leaning on a word that nobody said.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 9.079,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "the",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "AI",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "says",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "six:",
+        "start": 1.28,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "number",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "of",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "legs",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "on",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "an",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "ant.",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "text": "It",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "wasn't",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "an",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "echo.",
+        "start": 4.96,
+        "end": 5.84
+      },
+      {
+        "text": "The",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "answer",
+        "start": 6.16,
+        "end": 6.56
+      },
+      {
+        "text": "was",
+        "start": 6.56,
+        "end": 6.8
+      },
+      {
+        "text": "leaning",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "text": "on",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "a",
+        "start": 7.44,
+        "end": 7.52
+      },
+      {
+        "text": "word",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "that",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "nobody",
+        "start": 8.08,
+        "end": 8.64
+      },
+      {
+        "text": "said.",
+        "start": 8.64,
+        "end": 8.96
+      }
+    ],
+    "heard": "And the AI says six, the number of legs on an ant. It wasn't an echo. The answer was leaning on a word that nobody said."
+  },
+  "12": {
+    "text": "Once could be luck. So they tried fifty questions that hide a step in the middle. The answer followed the new word seven times in ten.",
+    "said": "Once could be luck. So they tried fifty questions that hide a step in the middle. The answer followed the new word seven times in ten.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 8.991,
+    "words": [
+      {
+        "text": "Once",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "could",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "be",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "luck.",
+        "start": 0.8,
+        "end": 1.44
+      },
+      {
+        "text": "So",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "they",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "tried",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "fifty",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "questions",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "that",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "hide",
+        "start": 3.28,
+        "end": 3.76
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.84
+      },
+      {
+        "text": "step",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "in",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "middle.",
+        "start": 4.56,
+        "end": 5.28
+      },
+      {
+        "text": "The",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "answer",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "followed",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "the",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "new",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "word",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "seven",
+        "start": 7.36,
+        "end": 7.84
+      },
+      {
+        "text": "times",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "in",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "text": "ten.",
+        "start": 8.4,
+        "end": 8.8
+      }
+    ],
+    "heard": "Once could be luck, so they tried fifty questions that hide a step in the middle. The answer followed the new word seven times in ten."
+  },
+  "14": {
+    "text": "That leaves everything we didn't read. To see what it does, blank out the words. The AI still speaks fluently, but questions like ours go from nearly always right to mostly wrong. Plain talk gets by without the small space. Working something out in its head doesn't.",
+    "said": "That leaves everything we didn't read. To see what it does, blank out the words. The AI still speaks fluently, but questions like ours go from nearly always right to mostly wrong. Plain talk gets by without the small space. Working something out in its head doesn't.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 18.569,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "leaves",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "everything",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "we",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "didn't",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "read.",
+        "start": 1.6,
+        "end": 2.32
+      },
+      {
+        "text": "To",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "see",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "what",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "it",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "does,",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "blank",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "out",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "the",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "words.",
+        "start": 4.72,
+        "end": 5.44
+      },
+      {
+        "text": "The",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "AI",
+        "start": 5.76,
+        "end": 6.32
+      },
+      {
+        "text": "still",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "speaks",
+        "start": 6.72,
+        "end": 7.12
+      },
+      {
+        "text": "fluently,",
+        "start": 7.12,
+        "end": 8.08
+      },
+      {
+        "text": "but",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "questions",
+        "start": 8.32,
+        "end": 8.8
+      },
+      {
+        "text": "like",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "ours",
+        "start": 9.04,
+        "end": 9.6
+      },
+      {
+        "text": "go",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "text": "from",
+        "start": 9.84,
+        "end": 10.08
+      },
+      {
+        "text": "nearly",
+        "start": 10.08,
+        "end": 10.48
+      },
+      {
+        "text": "always",
+        "start": 10.48,
+        "end": 10.96
+      },
+      {
+        "text": "right",
+        "start": 10.96,
+        "end": 11.28
+      },
+      {
+        "text": "to",
+        "start": 11.28,
+        "end": 11.52
+      },
+      {
+        "text": "mostly",
+        "start": 11.52,
+        "end": 12
+      },
+      {
+        "text": "wrong.",
+        "start": 12,
+        "end": 12.88
+      },
+      {
+        "text": "Plain",
+        "start": 12.88,
+        "end": 13.44
+      },
+      {
+        "text": "talk",
+        "start": 13.44,
+        "end": 13.84
+      },
+      {
+        "text": "gets",
+        "start": 13.84,
+        "end": 14.24
+      },
+      {
+        "text": "by",
+        "start": 14.24,
+        "end": 14.48
+      },
+      {
+        "text": "without",
+        "start": 14.48,
+        "end": 14.8
+      },
+      {
+        "text": "the",
+        "start": 14.8,
+        "end": 14.96
+      },
+      {
+        "text": "small",
+        "start": 14.96,
+        "end": 15.44
+      },
+      {
+        "text": "space.",
+        "start": 15.44,
+        "end": 16.24
+      },
+      {
+        "text": "Working",
+        "start": 16.24,
+        "end": 16.8
+      },
+      {
+        "text": "something",
+        "start": 16.8,
+        "end": 17.2
+      },
+      {
+        "text": "out",
+        "start": 17.2,
+        "end": 17.36
+      },
+      {
+        "text": "in",
+        "start": 17.36,
+        "end": 17.52
+      },
+      {
+        "text": "its",
+        "start": 17.52,
+        "end": 17.68
+      },
+      {
+        "text": "head",
+        "start": 17.68,
+        "end": 18
+      },
+      {
+        "text": "doesn't.",
+        "start": 18,
+        "end": 18.48
+      }
+    ],
+    "heard": "That leaves everything we didn't read. To see what it does, blank out the words. The AI still speaks fluently, but questions like ours go from nearly always right to mostly wrong. Plain talk gets by without the small space. Working something out in its head doesn't."
+  },
+  "15": {
+    "text": "Even the part we did read has gaps. It misses thoughts that don't fit in one word, and it can't show how words join. You see spider, legs and eight, not that a spider has eight legs.",
+    "said": "Even the part we did read has gaps. It misses thoughts that don't fit in one word, and it can't show how words join. You see spider, legs and eight, not that a spider has eight legs.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 12.723,
+    "words": [
+      {
+        "text": "Even",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "the",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "part",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "we",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "did",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "read",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "has",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "gaps.",
+        "start": 1.52,
+        "end": 2.4
+      },
+      {
+        "text": "It",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "misses",
+        "start": 2.56,
+        "end": 3.12
+      },
+      {
+        "text": "thoughts",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "that",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "don't",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "fit",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "in",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "one",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "word,",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "and",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "it",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "can't",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "show",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "how",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "words",
+        "start": 6.48,
+        "end": 6.96
+      },
+      {
+        "text": "join.",
+        "start": 6.96,
+        "end": 7.84
+      },
+      {
+        "text": "You",
+        "start": 7.84,
+        "end": 8.16
+      },
+      {
+        "text": "see",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "text": "spider,",
+        "start": 8.56,
+        "end": 9.36
+      },
+      {
+        "text": "legs",
+        "start": 9.36,
+        "end": 9.68
+      },
+      {
+        "text": "and",
+        "start": 9.84,
+        "end": 10
+      },
+      {
+        "text": "eight,",
+        "start": 10,
+        "end": 10.64
+      },
+      {
+        "text": "not",
+        "start": 10.64,
+        "end": 10.88
+      },
+      {
+        "text": "that",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "a",
+        "start": 11.04,
+        "end": 11.2
+      },
+      {
+        "text": "spider",
+        "start": 11.2,
+        "end": 11.68
+      },
+      {
+        "text": "has",
+        "start": 11.68,
+        "end": 11.84
+      },
+      {
+        "text": "eight",
+        "start": 11.84,
+        "end": 12.16
+      },
+      {
+        "text": "legs.",
+        "start": 12.16,
+        "end": 12.56
+      }
+    ],
+    "heard": "Even the part we did read has gaps. It misses thoughts that don't fit in one word, and it can't show how words join. You see spider, legs and eight, not that a spider has eight legs."
+  },
+  "16": {
+    "text": "And most of this was measured by Anthropic, on its own AI, Claude. Others have tried AIs that anyone can open up. The spider turned up there too, but fewer swaps worked.",
+    "said": "And most of this was measured by Anthropic, on its own AI, Claude. Others have tried AIs that anyone can open up. The spider turned up there too, but fewer swaps worked.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 12.895,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "most",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "of",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "this",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "was",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "measured",
+        "start": 0.96,
+        "end": 1.52
+      },
+      {
+        "text": "by",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "Anthropic,",
+        "start": 1.76,
+        "end": 2.88
+      },
+      {
+        "text": "on",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "its",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "own",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "AI,",
+        "start": 3.6,
+        "end": 4.32
+      },
+      {
+        "text": "Claude.",
+        "start": 4.32,
+        "end": 5.28
+      },
+      {
+        "text": "Others",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "have",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "tried",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "AIs",
+        "start": 6.4,
+        "end": 7.04
+      },
+      {
+        "text": "that",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "anyone",
+        "start": 7.44,
+        "end": 7.84
+      },
+      {
+        "text": "can",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "open",
+        "start": 8.08,
+        "end": 8.64
+      },
+      {
+        "text": "up.",
+        "start": 8.64,
+        "end": 9.12
+      },
+      {
+        "text": "The",
+        "start": 9.12,
+        "end": 9.36
+      },
+      {
+        "text": "spider",
+        "start": 9.36,
+        "end": 9.92
+      },
+      {
+        "text": "turned",
+        "start": 9.92,
+        "end": 10.32
+      },
+      {
+        "text": "up",
+        "start": 10.32,
+        "end": 10.48
+      },
+      {
+        "text": "there",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "too,",
+        "start": 10.72,
+        "end": 11.12
+      },
+      {
+        "text": "but",
+        "start": 11.12,
+        "end": 11.36
+      },
+      {
+        "text": "fewer",
+        "start": 11.36,
+        "end": 11.76
+      },
+      {
+        "text": "swaps",
+        "start": 11.76,
+        "end": 12.4
+      },
+      {
+        "text": "worked.",
+        "start": 12.4,
+        "end": 12.8
+      }
+    ],
+    "heard": "And most of this was measured by anthropic, on its own AI, Claude. Others have tried AIs that anyone can open up. The spider turned up there too, but fewer swaps worked."
+  },
+  "17": {
+    "text": "And none of it tells us whether an AI feels anything. The authors say that themselves.",
+    "said": "And none of it tells us whether an AI feels anything. The authors say that themselves.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 5.653,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "none",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "of",
+        "start": 0.4,
+        "end": 0.48
+      },
+      {
+        "text": "it",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "tells",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "us",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "whether",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "an",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "AI",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "feels",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "anything.",
+        "start": 2.64,
+        "end": 3.44
+      },
+      {
+        "text": "The",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "authors",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "say",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "that",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "themselves.",
+        "start": 4.8,
+        "end": 5.44
+      }
+    ],
+    "heard": "And none of it tells us whether an AI feels anything. The authors say that themselves."
+  },
+  "18": {
+    "text": "So what is an AI thinking about before it answers? This time, a spider. Usually about twenty-five words at once, in a small space you can read, and even write to.",
+    "said": "So what is an AI thinking about before it answers? This time, a spider. Usually about twenty-five words at once, in a small space you can read, and even write to.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 12.094,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "what",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "is",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "an",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "AI",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "thinking",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "about",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "before",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "it",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "answers?",
+        "start": 2.56,
+        "end": 3.6
+      },
+      {
+        "text": "This",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "time,",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "a",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "spider.",
+        "start": 4.96,
+        "end": 6.08
+      },
+      {
+        "text": "Usually",
+        "start": 6.08,
+        "end": 6.8
+      },
+      {
+        "text": "about",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "twenty-five",
+        "start": 7.04,
+        "end": 7.76
+      },
+      {
+        "text": "words",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "text": "at",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "text": "once,",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "in",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "a",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "small",
+        "start": 9.12,
+        "end": 9.52
+      },
+      {
+        "text": "space",
+        "start": 9.52,
+        "end": 9.92
+      },
+      {
+        "text": "you",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "can",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "read,",
+        "start": 10.32,
+        "end": 10.72
+      },
+      {
+        "text": "and",
+        "start": 10.72,
+        "end": 10.96
+      },
+      {
+        "text": "even",
+        "start": 10.96,
+        "end": 11.2
+      },
+      {
+        "text": "write",
+        "start": 11.2,
+        "end": 11.68
+      },
+      {
+        "text": "to.",
+        "start": 11.68,
+        "end": 12
+      }
+    ],
+    "heard": "So what is an AI thinking about before it answers? This time a spider. Usually about twenty five words at once in a small space you can read and even write to."
+  },
+  "01": {
+    "text": "Ask an AI for the number of legs on the animal that spins webs. It says eight. Nobody said spider: not you, and not the AI. So what was it thinking about before it answered?",
+    "said": "Ask an AI for the number of legs on the animal that spins webs. It says eight. Nobody said spider: not you, and not the AI. So what was it thinking about before it answered?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 13.522,
+    "words": [
+      {
+        "text": "Ask",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "an",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "AI",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "for",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "text": "number",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "of",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "legs",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "on",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "animal",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "that",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "spins",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "webs.",
+        "start": 4,
+        "end": 4.88
+      },
+      {
+        "text": "It",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "says",
+        "start": 5.12,
+        "end": 5.6
+      },
+      {
+        "text": "eight.",
+        "start": 5.6,
+        "end": 6.4
+      },
+      {
+        "text": "Nobody",
+        "start": 6.4,
+        "end": 7.12
+      },
+      {
+        "text": "said",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "spider:",
+        "start": 7.44,
+        "end": 8.4
+      },
+      {
+        "text": "not",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "you,",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "and",
+        "start": 9.2,
+        "end": 9.44
+      },
+      {
+        "text": "not",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "the",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "AI.",
+        "start": 9.92,
+        "end": 10.88
+      },
+      {
+        "text": "So",
+        "start": 10.88,
+        "end": 11.12
+      },
+      {
+        "text": "what",
+        "start": 11.12,
+        "end": 11.36
+      },
+      {
+        "text": "was",
+        "start": 11.36,
+        "end": 11.6
+      },
+      {
+        "text": "it",
+        "start": 11.6,
+        "end": 11.76
+      },
+      {
+        "text": "thinking",
+        "start": 11.76,
+        "end": 12.16
+      },
+      {
+        "text": "about",
+        "start": 12.16,
+        "end": 12.4
+      },
+      {
+        "text": "before",
+        "start": 12.4,
+        "end": 12.72
+      },
+      {
+        "text": "it",
+        "start": 12.72,
+        "end": 12.88
+      },
+      {
+        "text": "answered?",
+        "start": 12.88,
+        "end": 13.36
+      }
+    ],
+    "heard": "Ask an AI for the number of legs on the animal that spins webs. It says eight. Nobody said spider, not you and not the AI. So what was it thinking about before it answered?"
+  },
+  "02": {
+    "text": "You could open it up and look. Your question climbs through layer after layer, and an answer comes out at the top. But each layer is only rows of numbers, with no labels.",
+    "said": "You could open it up and look. Your question climbs through layer after layer, and an answer comes out at the top. But each layer is only rows of numbers, with no labels.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 11.687,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "could",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "open",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "it",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "up",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "and",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "look.",
+        "start": 1.36,
+        "end": 2
+      },
+      {
+        "text": "Your",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "question",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "climbs",
+        "start": 2.8,
+        "end": 3.36
+      },
+      {
+        "text": "through",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "layer",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "after",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "layer,",
+        "start": 4.48,
+        "end": 5.12
+      },
+      {
+        "text": "and",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "an",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "answer",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "comes",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "out",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "at",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "the",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "top.",
+        "start": 7.04,
+        "end": 7.68
+      },
+      {
+        "text": "But",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "each",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "layer",
+        "start": 8.24,
+        "end": 8.72
+      },
+      {
+        "text": "is",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "only",
+        "start": 8.96,
+        "end": 9.2
+      },
+      {
+        "text": "rows",
+        "start": 9.2,
+        "end": 9.68
+      },
+      {
+        "text": "of",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "numbers,",
+        "start": 9.84,
+        "end": 10.4
+      },
+      {
+        "text": "with",
+        "start": 10.56,
+        "end": 10.8
+      },
+      {
+        "text": "no",
+        "start": 10.8,
+        "end": 11.04
+      },
+      {
+        "text": "labels.",
+        "start": 11.04,
+        "end": 11.6
+      }
+    ],
+    "heard": "You could open it up and look. Your question climbs through layer after layer, and an answer comes out at the top, but each layer is only rows of numbers with no labels."
+  },
+  "04": {
+    "text": "First, how to read them. Push the numbers a tiny bit, and see which words the AI becomes more likely to say. Researchers at Anthropic did that in a thousand texts, and kept the average.",
+    "said": "First, how to read them. Push the numbers a tiny bit, and see which words the AI becomes more likely to say. Researchers at Anthropic did that in a thousand texts, and kept the average.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 13.839,
+    "words": [
+      {
+        "text": "First,",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "how",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "to",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "read",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "them.",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "Push",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "the",
+        "start": 2.32,
+        "end": 2.4
+      },
+      {
+        "text": "numbers",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "a",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "tiny",
+        "start": 3.04,
+        "end": 3.52
+      },
+      {
+        "text": "bit,",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "and",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "see",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "which",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "words",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "AI",
+        "start": 5.52,
+        "end": 6.16
+      },
+      {
+        "text": "becomes",
+        "start": 6.24,
+        "end": 6.64
+      },
+      {
+        "text": "more",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "likely",
+        "start": 6.88,
+        "end": 7.36
+      },
+      {
+        "text": "to",
+        "start": 7.36,
+        "end": 7.68
+      },
+      {
+        "text": "say.",
+        "start": 7.68,
+        "end": 8.4
+      },
+      {
+        "text": "Researchers",
+        "start": 8.4,
+        "end": 9.28
+      },
+      {
+        "text": "at",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "Anthropic",
+        "start": 9.44,
+        "end": 10.48
+      },
+      {
+        "text": "did",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "that",
+        "start": 10.72,
+        "end": 10.88
+      },
+      {
+        "text": "in",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "a",
+        "start": 11.04,
+        "end": 11.28
+      },
+      {
+        "text": "thousand",
+        "start": 11.28,
+        "end": 11.68
+      },
+      {
+        "text": "texts,",
+        "start": 11.76,
+        "end": 12.32
+      },
+      {
+        "text": "and",
+        "start": 12.4,
+        "end": 12.64
+      },
+      {
+        "text": "kept",
+        "start": 12.64,
+        "end": 12.96
+      },
+      {
+        "text": "the",
+        "start": 12.96,
+        "end": 13.12
+      },
+      {
+        "text": "average.",
+        "start": 13.12,
+        "end": 13.68
+      }
+    ],
+    "heard": "First, how to read them. Push the numbers a tiny bit, and see which words the AI becomes more likely to say. Researchers at Anthropic did that in a thousand texts and kept the average."
+  },
+  "05": {
+    "text": "The average washes out whatever belongs to one text. What stays is one pattern for each word. When spider's pattern shows up, the AI is ready to say spider, even if it never does.",
+    "said": "The average washes out whatever belongs to one text. What stays is one pattern for each word. When spider's pattern shows up, the AI is ready to say spider, even if it never does.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 13.39,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "average",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "text": "washes",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "text": "out",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "whatever",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "belongs",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "to",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "one",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "text.",
+        "start": 2.96,
+        "end": 3.84
+      },
+      {
+        "text": "What",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "stays",
+        "start": 4.24,
+        "end": 4.88
+      },
+      {
+        "text": "is",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "one",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "pattern",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "for",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "each",
+        "start": 5.92,
+        "end": 6.4
+      },
+      {
+        "text": "word.",
+        "start": 6.4,
+        "end": 6.96
+      },
+      {
+        "text": "When",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "spider's",
+        "start": 7.28,
+        "end": 8.08
+      },
+      {
+        "text": "pattern",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "text": "shows",
+        "start": 8.56,
+        "end": 8.88
+      },
+      {
+        "text": "up,",
+        "start": 8.88,
+        "end": 9.28
+      },
+      {
+        "text": "the",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "AI",
+        "start": 9.52,
+        "end": 10.08
+      },
+      {
+        "text": "is",
+        "start": 10.08,
+        "end": 10.24
+      },
+      {
+        "text": "ready",
+        "start": 10.24,
+        "end": 10.56
+      },
+      {
+        "text": "to",
+        "start": 10.56,
+        "end": 10.72
+      },
+      {
+        "text": "say",
+        "start": 10.72,
+        "end": 11.04
+      },
+      {
+        "text": "spider,",
+        "start": 11.04,
+        "end": 11.92
+      },
+      {
+        "text": "even",
+        "start": 11.92,
+        "end": 12.24
+      },
+      {
+        "text": "if",
+        "start": 12.24,
+        "end": 12.4
+      },
+      {
+        "text": "it",
+        "start": 12.4,
+        "end": 12.56
+      },
+      {
+        "text": "never",
+        "start": 12.56,
+        "end": 12.88
+      },
+      {
+        "text": "does.",
+        "start": 12.88,
+        "end": 13.36
+      }
+    ],
+    "heard": "The average washes out whatever belongs to one text. What stays is one pattern for each word. When spider's pattern shows up, the AI is ready to say spider, even if it never does."
+  },
+  "06": {
+    "text": "So read our question, two thirds of the way up. One word comes out on top: spider. Higher up it's legs, and then eight. The spider was in there, unsaid.",
+    "said": "So read our question, two thirds of the way up. One word comes out on top: spider. Higher up it's legs, and then eight. The spider was in there, unsaid.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 11.037,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "read",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "our",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "question,",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "text": "two",
+        "start": 1.28,
+        "end": 1.36
+      },
+      {
+        "text": "thirds",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "of",
+        "start": 1.92,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "way",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "up.",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "One",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "word",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "comes",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "out",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "on",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "top:",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "spider.",
+        "start": 5.12,
+        "end": 6.08
+      },
+      {
+        "text": "Higher",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "up",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "it's",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "legs,",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "and",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "then",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "eight.",
+        "start": 7.76,
+        "end": 8.56
+      },
+      {
+        "text": "The",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "spider",
+        "start": 8.8,
+        "end": 9.36
+      },
+      {
+        "text": "was",
+        "start": 9.36,
+        "end": 9.6
+      },
+      {
+        "text": "in",
+        "start": 9.6,
+        "end": 9.76
+      },
+      {
+        "text": "there,",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "unsaid.",
+        "start": 10.16,
+        "end": 10.8
+      }
+    ],
+    "heard": "So read our question, two thirds of the way up. One word comes out on top, spider, higher up its legs, and then eight. The spider was in there unsaid."
+  },
+  "07": {
+    "text": "How many words does it hold like that at once? Usually about twenty-five. Words, not ideas: several can belong to one thought.",
+    "said": "How many words does it hold like that at once? Usually about twenty-five. Words, not ideas: several can belong to one thought.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 9.245,
+    "words": [
+      {
+        "text": "How",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "many",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "words",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "does",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "it",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "hold",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "like",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "that",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "at",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "once?",
+        "start": 2,
+        "end": 2.72
+      },
+      {
+        "text": "Usually",
+        "start": 2.72,
+        "end": 3.44
+      },
+      {
+        "text": "about",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "twenty-five.",
+        "start": 3.68,
+        "end": 5.12
+      },
+      {
+        "text": "Words,",
+        "start": 5.12,
+        "end": 5.92
+      },
+      {
+        "text": "not",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "ideas:",
+        "start": 6.24,
+        "end": 7.12
+      },
+      {
+        "text": "several",
+        "start": 7.12,
+        "end": 7.68
+      },
+      {
+        "text": "can",
+        "start": 7.68,
+        "end": 7.84
+      },
+      {
+        "text": "belong",
+        "start": 7.84,
+        "end": 8.24
+      },
+      {
+        "text": "to",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "one",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "thought.",
+        "start": 8.64,
+        "end": 9.12
+      }
+    ],
+    "heard": "How many words does it hold like that at once? Usually about twenty five. Words, not ideas, several can belong to one thought."
+  },
+  "08": {
+    "text": "The place they share is called the J-space, after the Jacobian, the maths of a tiny push. It's less than a tenth of all the activity. So is this where the thinking happens, or only an echo of it?",
+    "said": "The place they share is called the J-space, after the Jacobian, the maths of a tiny push. It's less than a tenth of all the activity. So is this where the thinking happens, or only an echo of it?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 13.973,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "place",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "they",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "share",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "is",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "called",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "J-space,",
+        "start": 1.6,
+        "end": 2.8
+      },
+      {
+        "text": "after",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "the",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "Jacobian,",
+        "start": 3.2,
+        "end": 4.56
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "maths",
+        "start": 4.72,
+        "end": 5.36
+      },
+      {
+        "text": "of",
+        "start": 5.36,
+        "end": 5.44
+      },
+      {
+        "text": "a",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "tiny",
+        "start": 5.6,
+        "end": 6.16
+      },
+      {
+        "text": "push.",
+        "start": 6.16,
+        "end": 6.96
+      },
+      {
+        "text": "It's",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "less",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "than",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "a",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "tenth",
+        "start": 8,
+        "end": 8.4
+      },
+      {
+        "text": "of",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "all",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "the",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "activity.",
+        "start": 8.96,
+        "end": 9.92
+      },
+      {
+        "text": "So",
+        "start": 9.92,
+        "end": 10.24
+      },
+      {
+        "text": "is",
+        "start": 10.24,
+        "end": 10.48
+      },
+      {
+        "text": "this",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "where",
+        "start": 10.72,
+        "end": 10.96
+      },
+      {
+        "text": "the",
+        "start": 10.96,
+        "end": 11.12
+      },
+      {
+        "text": "thinking",
+        "start": 11.12,
+        "end": 11.6
+      },
+      {
+        "text": "happens,",
+        "start": 11.6,
+        "end": 12.16
+      },
+      {
+        "text": "or",
+        "start": 12.32,
+        "end": 12.56
+      },
+      {
+        "text": "only",
+        "start": 12.56,
+        "end": 12.88
+      },
+      {
+        "text": "an",
+        "start": 12.88,
+        "end": 13.04
+      },
+      {
+        "text": "echo",
+        "start": 13.04,
+        "end": 13.44
+      },
+      {
+        "text": "of",
+        "start": 13.44,
+        "end": 13.6
+      },
+      {
+        "text": "it?",
+        "start": 13.6,
+        "end": 13.84
+      }
+    ],
+    "heard": "The place they share is called the J space, after the Jacobian, the maths of a tiny push. It's less than a tenth of all the activity. So is this where the thinking happens or only an echo of it?"
+  }
+}
