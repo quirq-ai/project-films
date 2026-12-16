@@ -1,0 +1,3 @@
+title: XO Space: how one screen knows what your AI agents are doing
+description: You start an AI agent in a new folder and open a screen, and the folder, the agent and its changes are all there, though nobody told it. This film shows how XO Space, an open source app, does it: one small part looks around your folders once a second, reads the log each agent keeps for itself from where it stopped, and writes short notes without any of the words. Then the whole app is switched off for ten minutes while the agent works on, which shows why looking can beat being told.
+tags: xo space, ai agents, claude code, polling vs events, agent monitoring, operating systems, software architecture, developer tools

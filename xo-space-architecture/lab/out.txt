@@ -1,0 +1,101 @@
+
+=== 1. nine folders are there; how soon is a new one written down?
+20 empty folders: written down 0.18 to 1.18 s later, 0.56 s on average
+what it put inside tea-shop: peers.json project.json todos.json workitems.json
+{
+  "schema": 2,
+  "pid": "c8175264-9487-403d-b07c-8a964137b635",
+  "name": "tea-shop",
+  "owner_user_id": "local",
+  "created_at": "2026-12-16T04:25:45Z",
+  "display_name": "tea-shop",
+  "description": ""
+}
+
+=== 1. a quiet minute, with these ten folders
+this Mac was busy with other work: load 111.58 73.80 64.75, 16 cores
+58 looks in 60 s; one look: 26 ms in the middle, 18 to 271; all of them together 1.87 s
+processor time of the whole app, looks and all: 1.58 s
+files changed or new in that time: dashboard.json, graph.json, heartbeat.json
+
+=== 2. an agent starts work in it, in a plain shell; nobody tells XO Space
+   23:26:48  session.started  
+   23:26:52  file.created     menu.html
+   23:26:55  file.created     style.css
+   23:26:58  file.edited      menu.html
+the notes grew 4 times, 0.49 to 0.63 s after the log did
+what the page is given, if you open it now:
+   open: tea-shop claude_code
+   file.edited menu.html
+   file.created style.css
+   file.created menu.html
+   session.started 
+
+=== 3. the watcher switched off; the agent works on
+   off        23:27:11
+   notes: 4
+   agent done 23:37:29
+   notes: 4
+
+=== 3. and on again
+   on         23:37:29
+10 notes; the look that brought them was number 1 since it came back, and took 394 ms
+   23:26:48  session.started  
+   23:26:52  file.created     menu.html
+   23:26:55  file.created     style.css
+   23:26:58  file.edited      menu.html
+   23:29:04  session.started  
+   23:29:04  file.created     cakes.html
+   23:31:10  file.edited      cakes.html
+   23:33:16  file.edited      style.css
+   23:35:22  file.created     hours.html
+   23:37:28  file.edited      menu.html
+the agent's log    53 lines  173,064 bytes
+the notes          10 lines    2,293 bytes
+one change, in the log (1,596 bytes) and in the notes (232):
+   {"file_path": "<lab>/projects/tea-shop/menu.html", "content": "<!doctype html>\n<title>The Corner Tea Shop</title>\n<link rel=\"stylesheet\" href=\"style.css\">\n<h1>The Corner Tea Shop</h1>\n<ul>\n  <li>Assam</li>\n  <li>Earl Grey</li>\n  <li>Mint</li>\n</ul>\n"}
+   {"ts": "2026-12-16T04:26:52.038Z", "type": "file.created", "pid": "c8175264-9487-403d-b07c-8a964137b635", "session_id": "28ff4bf6-15cd-4791-b9f7-9460096ac8d4", "runtime": "claude_code", "path": "menu.html", "project_id": "tea-shop"}
+the bookmark:
+{
+  "schema": 1,
+  "offsets": {
+    "<lab>/home/.claude/projects/-lab-projects-tea-shop/28ff4bf6-15cd-4791-b9f7-9460096ac8d4.jsonl": {
+      "offset": 173064,
+      "inode": 233742525
+    }
+  }
+}
+the words of the question, in the watcher's notes: 0 times; in anything else the app keeps:
+   state/usage/telemetry.db-wal
+
+=== 4. is the page only reading the notes? one more line, written in them by hand
+what the page is given first:
+{"project_id":null,"events":[{"ts":"2026-12-16T04:37:45.000Z","type":"file.created","project_id":"tea-shop","path":"never-existed.html"}],"next_cursor":"2026-12-16T04:37:45.000Z"}
+in the folder: cakes.html hours.html menu.html style.css
+
+=== 5. the folder renamed, and one more job in it
+the notes kept for this folder alone, under its number, not its name:
+   23:26:48  session.started  
+   23:26:52  file.created     menu.html
+   23:26:55  file.created     style.css
+   23:26:58  file.edited      menu.html
+   23:29:04  session.started  
+   23:29:04  file.created     cakes.html
+   23:31:10  file.edited      cakes.html
+   23:33:16  file.edited      style.css
+   23:35:22  file.created     hours.html
+   23:37:28  file.edited      menu.html
+   23:37:59  session.started  
+   23:38:02  file.created     notes.md
+
+=== 6. where it does not look
+an agent in a folder somewhere else: notes.md is there, 0 notes
+a file written by hand, in the folder: sign.txt is there, 0 notes
+a file the agent made with a shell command: shopping.txt is there, and noted:
+   23:38:18  session.started  
+
+=== 7. the same quiet minute with a hundred folders
+this Mac was busy with other work: load 34.70 52.38 62.84, 16 cores
+39 looks in 60 s; one look: 378 ms in the middle, 261 to 2694; all of them together 19.94 s
+processor time of the whole app, looks and all: 11.44 s
+files changed or new in that time: dashboard.json, graph.json, heartbeat.json, sessions.json
