@@ -31,7 +31,7 @@
     {"id": "claude-code-mods", "name": "Claude Code mods", "essays": ["claude-code-mods"], "finished": true},
     {"id": "codex-session", "name": "A Codex session", "essays": ["codex-session"], "finished": true},
     {"id": "claude-code-session", "name": "A Claude Code session", "essays": ["claude-code-session"], "finished": true},
-    {"id": "turborepo-vs-nx", "name": "Turborepo or Nx", "essays": ["turborepo-vs-nx"]},
+    {"id": "turborepo-vs-nx", "name": "Turborepo or Nx", "essays": ["turborepo-vs-nx"], "finished": true},
     {"id": "where-the-json-lives", "name": "Where the JSON lives", "essays": ["where-the-json-lives"], "finished": true},
     {"id": "game-timers", "name": "Game timers", "essays": ["game-timers"]},
     {"id": "markov-processes", "name": "The state is enough", "essays": ["markov-processes"], "finished": true},

@@ -1,0 +1,232 @@
+The output of lab/run.sh on 16 Dec 2026: all.mjs (parts 1 to 6) at 10:57, then times.mjs (part 7) twice.
+The lines in square brackets were added by hand.
+
+turbo 2.11.7, nx 23.2.1, typescript 5.9.3, node 23.3.0, npm 10.9.0, darwin arm64
+twelve parts, two built at a time, each build works for 0.4 s; our own count of builds comes from the build step itself
+
+=== 1. The promise. Every list is right, every setting is right.
+--- turbo, first build
+    exit 0; built 12, from memory 0; 4810 ms; ran: tax money colors dates price button calendar product cart receipt delivery shop
+      | Tasks:    12 successful, 12 total
+      | Cached:    0 cached, 12 total
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+--- turbo, nothing changed, but every finished part thrown away
+    exit 0; built 0, from memory 12; 16 ms; ran: nothing
+      | Tasks:    12 successful, 12 total
+      | Cached:    12 cached, 12 total
+      | Time:    8ms >>> FULL TURBO
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+--- turbo, the tax goes from 20 to 21
+    exit 0; built 6, from memory 6; 3765 ms; ran: tax price product cart receipt shop
+      | Tasks:    12 successful, 12 total
+      | Cached:    6 cached, 12 total
+    the shop says: lamp 121.00 [add, green] / to pay 121.00 [pay, green] / paid 121.00 on day 1
+--- nx, first build
+    exit 0; built 12, from memory 0; 9389 ms; ran: tax money colors dates price button calendar product cart receipt delivery shop
+      | NX   Successfully ran target build for 12 projects
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+--- nx, nothing changed, but every finished part thrown away
+    exit 0; built 0, from memory 12; 1066 ms; ran: nothing
+      | > nx run @shop/colors:build  [local cache]
+      | > nx run @shop/dates:build  [local cache]
+      | > nx run @shop/tax:build  [local cache]
+      | > nx run @shop/money:build  [local cache]
+      | > nx run @shop/price:build  [local cache]
+      | > nx run @shop/button:build  [local cache]
+      | > nx run @shop/calendar:build  [local cache]
+      | > nx run @shop/delivery:build  [local cache]
+      | > nx run @shop/product:build  [local cache]
+      | > nx run @shop/receipt:build  [local cache]
+      | > nx run @shop/cart:build  [local cache]
+      | > nx run @shop/shop:build  [local cache]
+      | NX   Successfully ran target build for 12 projects
+      | Nx read the output from the cache instead of running the command for 12 out of 12 tasks.
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+--- nx, the tax goes from 20 to 21
+    exit 0; built 6, from memory 6; 6591 ms; ran: tax price product cart receipt shop
+      | > nx run @shop/colors:build  [local cache]
+      | > nx run @shop/dates:build  [local cache]
+      | > nx run @shop/money:build  [local cache]
+      | > nx run @shop/button:build  [local cache]
+      | > nx run @shop/calendar:build  [local cache]
+      | > nx run @shop/delivery:build  [local cache]
+      | NX   Successfully ran target build for 12 projects
+      | Nx read the output from the cache instead of running the command for 6 out of 12 tasks.
+    the shop says: lamp 121.00 [add, green] / to pay 121.00 [pay, green] / paid 121.00 on day 1
+
+=== 2. A line forgotten. price uses the tax, and its list does not say so.
+--- turbo: it thinks price uses: @shop/money
+--- turbo, the line is gone, nothing else changed
+    exit 0; built 5, from memory 7; 2676 ms; ran: price product cart receipt shop
+      | Tasks:    12 successful, 12 total
+      | Cached:    7 cached, 12 total
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+--- turbo, the tax goes from 20 to 21
+    exit 0; built 1, from memory 11; 654 ms; ran: tax
+      | Tasks:    12 successful, 12 total
+      | Cached:    11 cached, 12 total
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+--- turbo boundaries: exit 1
+      | Checking packages...
+      | Checked 12 files in 12 packages, 1 issue found
+      | • turbo 2.11.7
+      |   x cannot import package `@shop/tax` because it is not a dependency
+      |    ,-[.../forgot-turbo-alone/packages/price/src/index.js:1:21]
+      |  1 | import { TAX } from "@shop/tax";
+      |    :                     ^^^^^|^^^^^
+      |    :                          `-- package imported here
+      |  2 | import { money } from "@shop/money";
+      |    `----
+--- nx, its JavaScript plugin is in the project: it thinks price uses: @shop/money (static) @shop/tax (static)
+--- nx, the line is gone, nothing else changed, its JavaScript plugin is in the project
+    exit 0; built 0, from memory 12; 712 ms; ran: nothing
+      | > nx run @shop/colors:build  [local cache]
+      | > nx run @shop/dates:build  [local cache]
+      | > nx run @shop/tax:build  [local cache]
+      | > nx run @shop/money:build  [local cache]
+      | > nx run @shop/button:build  [local cache]
+      | > nx run @shop/price:build  [local cache]
+      | > nx run @shop/calendar:build  [local cache]
+      | > nx run @shop/receipt:build  [local cache]
+      | > nx run @shop/product:build  [local cache]
+      | > nx run @shop/delivery:build  [local cache]
+      | > nx run @shop/cart:build  [local cache]
+      | > nx run @shop/shop:build  [local cache]
+      | NX   Successfully ran target build for 12 projects
+      | Nx read the output from the cache instead of running the command for 12 out of 12 tasks.
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+--- nx, the tax goes from 20 to 21, its JavaScript plugin is in the project
+    exit 0; built 6, from memory 6; 5165 ms; ran: tax price product cart receipt shop
+      | > nx run @shop/colors:build  [local cache]
+      | > nx run @shop/dates:build  [local cache]
+      | > nx run @shop/money:build  [local cache]
+      | > nx run @shop/button:build  [local cache]
+      | > nx run @shop/calendar:build  [local cache]
+      | > nx run @shop/delivery:build  [local cache]
+      | NX   Successfully ran target build for 12 projects
+      | Nx read the output from the cache instead of running the command for 6 out of 12 tasks.
+    the shop says: lamp 121.00 [add, green] / to pay 121.00 [pay, green] / paid 121.00 on day 1
+--- nx, nx alone: it thinks price uses: @shop/money (static)
+--- nx, the line is gone, nothing else changed, nx alone
+    exit 0; built 5, from memory 7; 4655 ms; ran: price product cart receipt shop
+      | > nx run @shop/colors:build  [local cache]
+      | > nx run @shop/dates:build  [local cache]
+      | > nx run @shop/money:build  [local cache]
+      | > nx run @shop/tax:build  [local cache]
+      | > nx run @shop/button:build  [local cache]
+      | > nx run @shop/calendar:build  [local cache]
+      | > nx run @shop/delivery:build  [local cache]
+      | NX   Successfully ran target build for 12 projects
+      | Nx read the output from the cache instead of running the command for 7 out of 12 tasks.
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+--- nx, the tax goes from 20 to 21, nx alone
+    exit 0; built 1, from memory 11; 1795 ms; ran: tax
+      | > nx run @shop/colors:build  [local cache]
+      | > nx run @shop/dates:build  [local cache]
+      | > nx run @shop/money:build  [local cache]
+      | > nx run @shop/button:build  [local cache]
+      | > nx run @shop/price:build  [local cache]
+      | > nx run @shop/calendar:build  [local cache]
+      | > nx run @shop/product:build  [local cache]
+      | > nx run @shop/receipt:build  [local cache]
+      | > nx run @shop/delivery:build  [local cache]
+      | > nx run @shop/cart:build  [local cache]
+      | > nx run @shop/shop:build  [local cache]
+      | NX   Successfully ran target build for 12 projects
+      | Nx read the output from the cache instead of running the command for 11 out of 12 tasks.
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+
+=== 3. A word left out. The lists are right; Nx is told that only a part's own code counts.
+--- nx, first build, "inputs": ["src"]
+    exit 0; built 12, from memory 0; 7764 ms; ran: tax money colors dates price button calendar product cart receipt delivery shop
+      | NX   Successfully ran target build for 12 projects
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+--- nx, the tax goes from 20 to 21
+    exit 0; built 1, from memory 11; 1573 ms; ran: tax
+      | > nx run @shop/colors:build  [local cache]
+      | > nx run @shop/dates:build  [local cache]
+      | > nx run @shop/money:build  [local cache]
+      | > nx run @shop/button:build  [local cache]
+      | > nx run @shop/calendar:build  [local cache]
+      | > nx run @shop/delivery:build  [local cache]
+      | > nx run @shop/price:build  [local cache]
+      | > nx run @shop/product:build  [local cache]
+      | > nx run @shop/receipt:build  [local cache]
+      | > nx run @shop/cart:build  [local cache]
+      | > nx run @shop/shop:build  [local cache]
+      | NX   Successfully ran target build for 12 projects
+      | Nx read the output from the cache instead of running the command for 11 out of 12 tasks.
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+--- nx, the word is back, "inputs": ["src", "^src"]
+    exit 0; built 12, from memory 0; 7495 ms; ran: tax money colors dates price button calendar product cart receipt delivery shop
+      | NX   Successfully ran target build for 12 projects
+    the shop says: lamp 121.00 [add, green] / to pay 121.00 [pay, green] / paid 121.00 on day 1
+
+=== 4. Three controls.
+--- nx, no inputs written at all, which is Nx's own default; the tax goes from 20 to 21
+    exit 0; built 6, from memory 6; 5798 ms; ran: tax price product cart receipt shop
+      | > nx run @shop/colors:build  [local cache]
+      | > nx run @shop/dates:build  [local cache]
+      | > nx run @shop/money:build  [local cache]
+      | > nx run @shop/button:build  [local cache]
+      | > nx run @shop/calendar:build  [local cache]
+      | > nx run @shop/delivery:build  [local cache]
+      | NX   Successfully ran target build for 12 projects
+      | Nx read the output from the cache instead of running the command for 6 out of 12 tasks.
+    the shop says: lamp 121.00 [add, green] / to pay 121.00 [pay, green] / paid 121.00 on day 1
+--- turbo, no inputs written at all; the tax goes from 20 to 21
+    exit 0; built 6, from memory 6; 3329 ms; ran: tax price product cart receipt shop
+      | Tasks:    12 successful, 12 total
+      | Cached:    6 cached, 12 total
+    the shop says: lamp 121.00 [add, green] / to pay 121.00 [pay, green] / paid 121.00 on day 1
+--- turbo, right lists, but no "dependsOn": ["^build"]; the tax goes from 20 to 21
+    exit 0; built 1, from memory 11; 714 ms; ran: tax
+      | Tasks:    12 successful, 12 total
+      | Cached:    11 cached, 12 total
+    the shop says: lamp 120.00 [add, green] / to pay 120.00 [pay, green] / paid 120.00 on day 1
+
+=== 5. What looking cannot find: a name put together while the program runs.
+--- nx, reading the code: it thinks price uses: @shop/money (static)
+
+=== 6. pnpm in place of npm: the forgotten line is refused when price is built.
+--- pnpm 10.33.0 install: exit 0
+--- build price, the tax is not on its list: exit 1; Error: Cannot find module '@shop/tax'
+--- build price, the tax is on its list: exit 0; it built
+
+[part 7, first time, 10:49 to 10:55. The Mac was doing other work too: load average 17 to 24, on 16 cores]
+=== 7. Times, the middle of 7 runs, in ms (the spread after it)
+turbo                              first build        4998   (4765 to 5356); built 12; exit 0
+turbo                              nothing changed      12   (11 to 20); built 0; exit 0
+turbo                              the tax changed    3341   (3267 to 4117); built 6; exit 0
+nx, helper on                      first build        8115   (7363 to 8814); built 12; exit 0
+nx, helper on                      nothing changed     564   (489 to 759); built 0; exit 0
+nx, helper on                      the tax changed    5657   (5092 to 6791); built 6; exit 0
+nx, helper off                     first build        7791   (7396 to 11873); built 12; exit 0
+nx, helper off                     nothing changed     773   (707 to 1459); built 0; exit 0
+nx, helper off                     the tax changed    5316   (5178 to 6940); built 6; exit 0
+nx, helper on, one word left out   first build        8071   (7912 to 9326); built 12; exit 0
+nx, helper on, one word left out   nothing changed     522   (481 to 646); built 0; exit 0
+nx, helper on, one word left out   the tax changed    1543   (1508 to 1919); built 1; exit 0
+nx, helper off, one word left out  first build        7995   (7511 to 9863); built 12; exit 0
+nx, helper off, one word left out  nothing changed     724   (710 to 1439); built 0; exit 0
+nx, helper off, one word left out  the tax changed    1606   (1587 to 2376); built 1; exit 0
+turbo, one line forgotten          the tax changed     658   (634 to 726); built 1; exit 0
+
+[part 7, second time, 10:59 to 11:08. Other work filled the Mac: load average 137 at the end. Same order, same builds]
+=== 7. Times, the middle of 7 runs, in ms (the spread after it)
+turbo                              first build        5082   (4917 to 6660); built 12; exit 0
+turbo                              nothing changed      17   (12 to 66); built 0; exit 0
+turbo                              the tax changed    4301   (3290 to 5311); built 6; exit 0
+nx, helper on                      first build        9803   (7660 to 14036); built 12; exit 0
+nx, helper on                      nothing changed     835   (524 to 1945); built 0; exit 0
+nx, helper on                      the tax changed    5780   (5152 to 8335); built 6; exit 0
+nx, helper off                     first build        9192   (7824 to 13614); built 12; exit 0
+nx, helper off                     nothing changed     976   (751 to 2359); built 0; exit 0
+nx, helper off                     the tax changed    6712   (5245 to 12824); built 6; exit 0
+nx, helper on, one word left out   first build       10882   (7595 to 12785); built 12; exit 0
+nx, helper on, one word left out   nothing changed     700   (553 to 941); built 0; exit 0
+nx, helper on, one word left out   the tax changed    2231   (1555 to 2569); built 1; exit 0
+nx, helper off, one word left out  first build        9675   (7487 to 10710); built 12; exit 0
+nx, helper off, one word left out  nothing changed    1128   (802 to 2375); built 0; exit 0
+nx, helper off, one word left out  the tax changed    2563   (1731 to 3986); built 1; exit 0
+turbo, one line forgotten          the tax changed     848   (656 to 977); built 1; exit 0

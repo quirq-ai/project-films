@@ -1,0 +1,3 @@
+title: Turborepo or Nx: one trusts your lists, the other goes and looks
+description: Two tools make the same promise: change one file, and only what it touches is built again. This film gives both of them the same online shop of twelve parts and makes the same small change three times: with everything written down, with one line missing from a list, and with one word missing from a setting. What tells the two apart is who draws the map of your project, and that also tells you which one you need.
+tags: turborepo, nx, monorepo, build tools, build cache, javascript, software engineering, developer tools
