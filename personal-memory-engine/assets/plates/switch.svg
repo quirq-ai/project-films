@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="none" stroke="currentColor" data-plate="switch" aria-label="The one switch">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-board" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<rect class="solid" x="1050" y="706" width="178" height="96" rx="4"/><path d="M1056,808L1234,808L1234,714"/><rect class="solid" x="1077" y="743" width="30" height="22" rx="2"/><rect class="solid" x="1173" y="741" width="26" height="26" rx="2"/>
+<g stroke-width="1.1"><rect x="1057" y="713" width="164" height="82" rx="2"/><circle cx="1066" cy="722" r="4"/><path d="M1063.4,719.4L1068.6,724.6"/><circle cx="1212" cy="722" r="4"/><path d="M1209.4,719.4L1214.6,724.6"/><circle cx="1066" cy="786" r="4"/><path d="M1063.4,783.4L1068.6,788.6"/><circle cx="1212" cy="786" r="4"/><path d="M1209.4,783.4L1214.6,788.6"/><path d="M1173,749.5L1199,749.5"/><path d="M1173,758.5L1199,758.5"/><path d="M1050,754L1077,754"/><path d="M1199,754L1228,754"/></g>
+</g>
+<g class="K K-blade" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path class="solid" d="M1086,749.5L1204,749.5L1204,758.5L1086,758.5Z"/>
+<circle class="solid" cx="1092" cy="754" r="5.5"/>
+<path class="solid" d="M1204,746h24q9,8 0,16h-24Z"/>
+</g>
+</svg>

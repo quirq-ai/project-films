@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="none" stroke="currentColor" data-plate="bus" aria-label="She takes the bus now">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-bus" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<rect class="solid" x="-40" y="-113" width="76" height="10" rx="2"/><path class="solid" d="M-118,-15V-91Q-118,-104 -105,-104H82Q97,-104 103,-91L115,-54Q118,-46 118,-38V-15Z"/><rect x="-105" y="-87" width="28" height="29" rx="4"/><rect x="-70" y="-87" width="28" height="29" rx="4"/><rect x="-35" y="-87" width="28" height="29" rx="4"/><path d="M42,-87H78Q84,-87 87,-81L98,-57H42Z"/><rect x="1" y="-89" width="33" height="73" rx="3"/>
+<g stroke-width="1.1"><path d="M17.5,-87L17.5,-18"/><rect x="5" y="-84" width="9" height="40" rx="2"/><rect x="21" y="-84" width="9" height="40" rx="2"/><path d="M-117,-98L98,-98"/><path d="M-117,-47L-2,-47M-117,-41L-2,-41M37,-47L116,-47M37,-41L117,-41"/><path d="M-8.5,-39L-8.5,-18M-17.5,-39L-17.5,-18M-26.5,-39L-26.5,-18M-35.5,-39L-35.5,-18M-44.5,-39L-44.5,-18M-53.5,-39L-53.5,-18M-62.5,-39L-62.5,-18M-71.5,-39L-71.5,-18M-80.5,-39L-80.5,-18M-89.5,-39L-89.5,-18M-98.5,-39L-98.5,-18M-107.5,-39L-107.5,-18"/><rect x="109" y="-35" width="7" height="10" rx="2"/><path d="M118,-20L123,-20L123,-14L100,-14"/><path d="M-30,-108L26,-108"/></g>
+<path class="solid" d="M-94,-15A22,22 0 0 1 -50,-15Z"/>
+<path class="solid" d="M54,-15A22,22 0 0 1 98,-15Z"/>
+</g>
+<g class="K K-w1" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<circle class="solid" cx="-72" cy="-16" r="16"/>
+<circle cx="-72" cy="-16" r="5"/>
+<g stroke-width="1.1"><circle cx="-72" cy="-16" r="11"/><path d="M-67.2,-14.5L-61.5,-12.7M-71.9,-11L-71.8,-5M-76.7,-14.4L-82.4,-12.5M-75,-20L-78.6,-24.8M-69.1,-20.1L-65.7,-25"/></g>
+</g>
+<g class="K K-w2" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<circle class="solid" cx="76" cy="-16" r="16"/>
+<circle cx="76" cy="-16" r="5"/>
+<g stroke-width="1.1"><circle cx="76" cy="-16" r="11"/><path d="M80.8,-14.5L86.5,-12.7M76.1,-11L76.2,-5M71.3,-14.4L65.6,-12.5M73,-20L69.4,-24.8M78.9,-20.1L82.3,-25"/></g>
+</g>
+<g class="K K-kid" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-66,-58Q-64,-64 -56,-64Q-48,-64 -46,-58"/>
+<circle class="solid" cx="-55.5" cy="-71" r="7"/>
+<path d="M-50,-75q-6,-6 -13,-1l-3,7"/>
+</g>
+</svg>

@@ -1,0 +1,3 @@
+title: How a personal memory engine works: AI that remembers you at home
+description: You tell an AI agent one small private thing, and this film follows it for two weeks through iai-memory, an open project that keeps an agent's memory on your own machine. The remark is caught in a file, locked, turned into numbers, sorted at night, found again and corrected. The film also shows the limits, measured or read in the source: what gets deleted, when the outdated sentence still comes first, and the two things that do leave home.
+tags: ai agents, ai memory, personal memory engine, iai-memory, privacy, local first, embeddings, encryption

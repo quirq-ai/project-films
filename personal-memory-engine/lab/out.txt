@@ -1,0 +1,75 @@
+macOS 15.4.1 (24E263), Apple M4 Max, node v23.3.0
+network: off for every step below
+86 lines, 512 numbers each from the model that reads in context, 512 from the older one
+
+== 1. caught: one line, added to a file
+{"text":"No calls before ten. I walk my daughter to school.","tier":"episodic","role":"user","ts":"2026-06-02T10:12:00Z"}
+lines with "daughter" in the file: 1 (it waits in plain text until the next pass)
+
+== 2. locked: AES-256-GCM, in the project's own envelope
+iai:enc:v1:1O+d4/cr5245twt2VBDwj72kkWJVYbO21yFXjKtyv8QBu3YRTeVc06j9RImMsch0KrbnBIryahCGvnZqA/37Q5c1rI3193+Hnkm9+HWwwpii/ofGK9e0IA==
+lines with "daughter" in the store: 0, in the inbox: 0
+the right key: opens: No calls before ten. I walk my daughter to school.
+another key: refused
+the right key, the line moved to another row: refused
+
+== 3. what it is about, as numbers
+512 numbers, the first six: -0.028  0.002  -0.006  -0.042  0.002  0.048
+
+== 4. at night: the summary no AI writes
+Cluster summary (3 records, lang=en): Find a costume for the school play by the 12th.; School closes at noon on Friday.; No calls before ten. I walk my daughter to school.
+
+== 5. a week later, among 40 remarks
+asked: Can the client phone me at nine on Thursday?
+words it shares with the remark: none
+ 1  0.918  No calls before ten. I walk my daughter to school.
+ 2  0.893  Call the plant shop about the broken delivery.
+ 3  0.879  The test server is slow after lunch.
+ 4  0.878  Ana prefers a phone call to an email.
+the remark comes 1 of 40; with the older model 10 of 40
+asked in ten ways, its place each time: 1 1 2 1 1 1 1 1 7 1
+the same with the older model: 10 10 27 9 16 18 27 7 23 30
+
+== 6. then life changes
+new: She takes the bus now. Nine is fine.
+asked again: Can the client phone me at nine on Thursday?
+ 1  0.918  No calls before ten. I walk my daughter to school.
+ 2  0.898  She takes the bus now. Nine is fine.
+ 3  0.893  Call the plant shop about the broken delivery.
+ 4  0.879  The test server is slow after lunch.
+the old remark stands above the change in 6 of 6 wordings of the change
+with the new one filed as its correction, and the rule that the old one may not stand above it:
+ 1  0.898  She takes the bus now. Nine is fine.
+ 2  0.898  No calls before ten. I walk my daughter to school.
+ 3  0.893  Call the plant shop about the broken delivery.
+ 4  0.879  The test server is slow after lunch.
+
+== 7. the project's ten changed facts, read by this Mac's model
+new first  0.791 0.812  When does the product launch?
+new first  0.888 0.902  Who is the current CEO?
+new first  0.851 0.868  Where are the headquarters?
+new first  0.867 0.890  What does the annual subscription cost?
+old first  0.884 0.866  Who supplies our components?
+old first  0.893 0.880  What is the current API version?
+old first  0.927 0.887  Where will the annual conference be held?
+old first  0.901 0.850  When does the fix ship?
+old first  0.893 0.825  Which crypto library do we use?
+old first  0.908 0.890  What is the Q3 budget ceiling?
+old first: 6 of 10
+
+== 8. the project's own test, 17 June 2026, counted again from its raw rows
+1500 questions about what is true now, 1500 for the old wording; 10 changed facts, 3 seeds
+api_version       164 runs  correction at 1, plain search 1  first: API rolled forward to version 3.0.
+budget_ceiling    154 runs  correction at 2, plain search 2  first: Q3 budget ceiling is $50k.
+bug_fix_eta       154 runs  correction at 2, plain search 2  first: The fix ships in week 14.
+ceo_name          144 runs  correction at 1, plain search 1  first: Update: the actual CEO is Marcus Chen.
+conference_city   148 runs  correction at 2, plain search 2  first: Annual conference will be in Berlin.
+dependency_lib    166 runs  correction at 2, plain search 2  first: We use OpenSSL for crypto.
+hq_city           136 runs  correction at 2, plain search 2  first: Headquarters in Austin, Texas.
+launch_date       172 runs  correction at 2, plain search 2  first: The product launches on 2026-06-01.
+price_usd         106 runs  correction at 2, plain search 1  first: Annual subscription is $499.
+supplier_name     156 runs  correction at 2, plain search 2  first: We source components from Acme Industries.
+the old sentence came first for 8 facts of 10; with plain search for 7
+a warning that two memories disagree came with 1500 of the 1500 answers
+what is true now: in the first ten, engine 1500/1500, plain search 1500/1500
+the old wording: in the first ten, engine 1500/1500, plain search 1070/1500

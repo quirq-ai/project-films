@@ -1,0 +1,2632 @@
+{
+  "10": {
+    "text": "It groups what belongs together: the morning walk, the school play, the early closing on Friday. The group gets a summary no AI writes: just the first words of each, with links back.",
+    "said": "It groups what belongs together: the morning walk, the school play, the early closing on Friday. The group gets a summary no AI writes: just the first words of each, with links back.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 12.729,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "groups",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "what",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "belongs",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "together:",
+        "start": 1.2,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "morning",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "walk,",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "school",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "play,",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "early",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "closing",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "on",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "Friday.",
+        "start": 5.6,
+        "end": 6.56
+      },
+      {
+        "text": "The",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "group",
+        "start": 6.72,
+        "end": 7.12
+      },
+      {
+        "text": "gets",
+        "start": 7.12,
+        "end": 7.36
+      },
+      {
+        "text": "a",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "summary",
+        "start": 7.52,
+        "end": 8.16
+      },
+      {
+        "text": "no",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "AI",
+        "start": 8.48,
+        "end": 8.88
+      },
+      {
+        "text": "writes:",
+        "start": 9.12,
+        "end": 10
+      },
+      {
+        "text": "just",
+        "start": 10,
+        "end": 10.32
+      },
+      {
+        "text": "the",
+        "start": 10.32,
+        "end": 10.48
+      },
+      {
+        "text": "first",
+        "start": 10.48,
+        "end": 10.8
+      },
+      {
+        "text": "words",
+        "start": 10.8,
+        "end": 11.12
+      },
+      {
+        "text": "of",
+        "start": 11.12,
+        "end": 11.28
+      },
+      {
+        "text": "each,",
+        "start": 11.28,
+        "end": 11.52
+      },
+      {
+        "text": "with",
+        "start": 11.6,
+        "end": 11.84
+      },
+      {
+        "text": "links",
+        "start": 11.84,
+        "end": 12.32
+      },
+      {
+        "text": "back.",
+        "start": 12.32,
+        "end": 12.64
+      }
+    ],
+    "heard": "It groups what belongs together, the morning walk, the school play, the early closing on Friday. The group gets a summary no AI writes, just the first words of each with links back."
+  },
+  "11": {
+    "text": "It also lets go, or the heap would only grow. What nobody needs for thirty days is set aside, and a week later it's deleted, unless you pinned it.",
+    "said": "It also lets go, or the heap would only grow. What nobody needs for thirty days is set aside, and a week later it's deleted, unless you pinned it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 10.783,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "also",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "lets",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "go,",
+        "start": 1.04,
+        "end": 1.6
+      },
+      {
+        "text": "or",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "the",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "heap",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "would",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "only",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "grow.",
+        "start": 3.04,
+        "end": 3.84
+      },
+      {
+        "text": "What",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "nobody",
+        "start": 4.24,
+        "end": 4.8
+      },
+      {
+        "text": "needs",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "for",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "thirty",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "days",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "is",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "set",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "aside,",
+        "start": 6.64,
+        "end": 7.36
+      },
+      {
+        "text": "and",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "a",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "week",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "later",
+        "start": 8.08,
+        "end": 8.4
+      },
+      {
+        "text": "it's",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "deleted,",
+        "start": 8.72,
+        "end": 9.52
+      },
+      {
+        "text": "unless",
+        "start": 9.52,
+        "end": 9.84
+      },
+      {
+        "text": "you",
+        "start": 9.84,
+        "end": 10
+      },
+      {
+        "text": "pinned",
+        "start": 10,
+        "end": 10.48
+      },
+      {
+        "text": "it.",
+        "start": 10.48,
+        "end": 10.72
+      }
+    ],
+    "heard": "It also lets go, or the heap would only grow. What nobody needs for thirty days is set aside, and a week later it's deleted, unless you pinned it."
+  },
+  "13": {
+    "text": "This remark is needed sooner. After seven days you ask: can the client phone me at nine on Thursday? Not one word is the same, but as numbers the two are close. Your sentence comes back, and the agent says: better after ten.",
+    "said": "This remark is needed sooner. After seven days you ask: can the client phone me at nine on Thursday? Not one word is the same, but as numbers the two are close. Your sentence comes back, and the agent says: better after ten.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 16.553,
+    "words": [
+      {
+        "text": "This",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "remark",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "needed",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "sooner.",
+        "start": 1.36,
+        "end": 2.32
+      },
+      {
+        "text": "After",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "seven",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "days",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "you",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "ask:",
+        "start": 3.84,
+        "end": 4.48
+      },
+      {
+        "text": "can",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "the",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "client",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "phone",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "me",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "at",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "nine",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "on",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "Thursday?",
+        "start": 6.72,
+        "end": 7.76
+      },
+      {
+        "text": "Not",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "one",
+        "start": 8.08,
+        "end": 8.4
+      },
+      {
+        "text": "word",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "is",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "the",
+        "start": 8.88,
+        "end": 9.04
+      },
+      {
+        "text": "same,",
+        "start": 9.04,
+        "end": 9.52
+      },
+      {
+        "text": "but",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "as",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "numbers",
+        "start": 10,
+        "end": 10.48
+      },
+      {
+        "text": "the",
+        "start": 10.56,
+        "end": 10.72
+      },
+      {
+        "text": "two",
+        "start": 10.72,
+        "end": 10.96
+      },
+      {
+        "text": "are",
+        "start": 10.96,
+        "end": 11.2
+      },
+      {
+        "text": "close.",
+        "start": 11.2,
+        "end": 12
+      },
+      {
+        "text": "Your",
+        "start": 12,
+        "end": 12.48
+      },
+      {
+        "text": "sentence",
+        "start": 12.48,
+        "end": 13.04
+      },
+      {
+        "text": "comes",
+        "start": 13.04,
+        "end": 13.36
+      },
+      {
+        "text": "back,",
+        "start": 13.36,
+        "end": 13.52
+      },
+      {
+        "text": "and",
+        "start": 13.6,
+        "end": 13.84
+      },
+      {
+        "text": "the",
+        "start": 13.84,
+        "end": 14
+      },
+      {
+        "text": "agent",
+        "start": 14,
+        "end": 14.48
+      },
+      {
+        "text": "says:",
+        "start": 14.48,
+        "end": 15.12
+      },
+      {
+        "text": "better",
+        "start": 15.12,
+        "end": 15.6
+      },
+      {
+        "text": "after",
+        "start": 15.6,
+        "end": 15.92
+      },
+      {
+        "text": "ten.",
+        "start": 15.92,
+        "end": 16.32
+      }
+    ],
+    "heard": "This remark is needed sooner. After seven days you ask, Can the client phone me at nine on Thursday? Not one word is the same, but as numbers the two are close. Your sentence comes back and the agent says, better after ten."
+  },
+  "14": {
+    "text": "Then life changes. You say: she takes the bus now, nine is fine. Nothing is overwritten, so two sentences disagree. Which one comes back first?",
+    "said": "Then life changes. You say: she takes the bus now, nine is fine. Nothing is overwritten, so two sentences disagree. Which one comes back first?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 10.923,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "life",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "changes.",
+        "start": 0.72,
+        "end": 1.6
+      },
+      {
+        "text": "You",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "say:",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "she",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "takes",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "the",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "bus",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "now,",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "nine",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "is",
+        "start": 4.48,
+        "end": 4.8
+      },
+      {
+        "text": "fine.",
+        "start": 4.8,
+        "end": 5.6
+      },
+      {
+        "text": "Nothing",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "is",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "overwritten,",
+        "start": 6.24,
+        "end": 7.04
+      },
+      {
+        "text": "so",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "two",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "sentences",
+        "start": 7.52,
+        "end": 8.24
+      },
+      {
+        "text": "disagree.",
+        "start": 8.24,
+        "end": 9.2
+      },
+      {
+        "text": "Which",
+        "start": 9.2,
+        "end": 9.52
+      },
+      {
+        "text": "one",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "comes",
+        "start": 9.76,
+        "end": 10.08
+      },
+      {
+        "text": "back",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "first?",
+        "start": 10.32,
+        "end": 10.72
+      }
+    ],
+    "heard": "Then life changes. You say she takes the bus now, nine is fine. Nothing is overwritten, so two sentences disagree. Which one comes back first?"
+  },
+  "15": {
+    "text": "Often, the old one. In the project's own test, the outdated sentence came first for eight changed facts out of ten. The numbers say what a sentence is about, not whether it's still true.",
+    "said": "Often, the old one. In the project's own test, the outdated sentence came first for eight changed facts out of ten. The numbers say what a sentence is about, not whether it's still true.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 13.074,
+    "words": [
+      {
+        "text": "Often,",
+        "start": 0.16,
+        "end": 0.64
+      },
+      {
+        "text": "the",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "old",
+        "start": 0.8,
+        "end": 1.28
+      },
+      {
+        "text": "one.",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "In",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "project's",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "own",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "test,",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "the",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "outdated",
+        "start": 3.92,
+        "end": 4.64
+      },
+      {
+        "text": "sentence",
+        "start": 4.64,
+        "end": 5.2
+      },
+      {
+        "text": "came",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "first",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "for",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "eight",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "changed",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "facts",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "text": "out",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "of",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "ten.",
+        "start": 7.92,
+        "end": 8.72
+      },
+      {
+        "text": "The",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "numbers",
+        "start": 8.88,
+        "end": 9.44
+      },
+      {
+        "text": "say",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "what",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "a",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "sentence",
+        "start": 10.08,
+        "end": 10.56
+      },
+      {
+        "text": "is",
+        "start": 10.56,
+        "end": 10.8
+      },
+      {
+        "text": "about,",
+        "start": 10.8,
+        "end": 11.36
+      },
+      {
+        "text": "not",
+        "start": 11.36,
+        "end": 11.6
+      },
+      {
+        "text": "whether",
+        "start": 11.6,
+        "end": 11.92
+      },
+      {
+        "text": "it's",
+        "start": 11.92,
+        "end": 12.24
+      },
+      {
+        "text": "still",
+        "start": 12.24,
+        "end": 12.48
+      },
+      {
+        "text": "true.",
+        "start": 12.48,
+        "end": 12.88
+      }
+    ],
+    "heard": "Often the old one. In the project's own test, the outdated sentence came first for eight changed facts out of ten. The numbers say what a sentence is about, not whether it's still true."
+  },
+  "16": {
+    "text": "So the program has to know what the numbers can't. Once the agent files the new sentence as a correction, the old one is marked out of date. It may no longer stand above the new one.",
+    "said": "So the program has to know what the numbers can't. Once the agent files the new sentence as a correction, the old one is marked out of date. It may no longer stand above the new one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 11.892,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "program",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "has",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "to",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "know",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "what",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "numbers",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "can't.",
+        "start": 2.4,
+        "end": 3.28
+      },
+      {
+        "text": "Once",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "the",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "agent",
+        "start": 3.92,
+        "end": 4.48
+      },
+      {
+        "text": "files",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "the",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "new",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "sentence",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "as",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "a",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "correction,",
+        "start": 6.16,
+        "end": 7.04
+      },
+      {
+        "text": "the",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "old",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "one",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "is",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "marked",
+        "start": 7.92,
+        "end": 8.4
+      },
+      {
+        "text": "out",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "of",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "date.",
+        "start": 8.8,
+        "end": 9.52
+      },
+      {
+        "text": "It",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "may",
+        "start": 9.68,
+        "end": 10
+      },
+      {
+        "text": "no",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "text": "longer",
+        "start": 10.16,
+        "end": 10.48
+      },
+      {
+        "text": "stand",
+        "start": 10.48,
+        "end": 10.8
+      },
+      {
+        "text": "above",
+        "start": 10.8,
+        "end": 11.12
+      },
+      {
+        "text": "the",
+        "start": 11.12,
+        "end": 11.28
+      },
+      {
+        "text": "new",
+        "start": 11.28,
+        "end": 11.52
+      },
+      {
+        "text": "one.",
+        "start": 11.52,
+        "end": 11.76
+      }
+    ],
+    "heard": "So the program has to know what the numbers can't. Once the agent files the new sentence as a correction, the old one is marked out of date. It may no longer stand above the new one."
+  },
+  "17": {
+    "text": "Two things still leave. To use a memory, the agent shows it to its model, which may run in the cloud. And at night, one short note about your day goes there too, unless you switch that off. That's nobody new. But it isn't nobody.",
+    "said": "Two things still leave. To use a memory, the agent shows it to its model, which may run in the cloud. And at night, one short note about your day goes there too, unless you switch that off. That's nobody new. But it isn't nobody.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 15.888,
+    "words": [
+      {
+        "text": "Two",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "things",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "still",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "leave.",
+        "start": 1.12,
+        "end": 1.92
+      },
+      {
+        "text": "To",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "use",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "a",
+        "start": 2.48,
+        "end": 2.56
+      },
+      {
+        "text": "memory,",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "the",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "agent",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "shows",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "it",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "to",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "its",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "model,",
+        "start": 4.64,
+        "end": 5.2
+      },
+      {
+        "text": "which",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "may",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "run",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "in",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "cloud.",
+        "start": 6.32,
+        "end": 7.28
+      },
+      {
+        "text": "And",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "at",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "night,",
+        "start": 7.76,
+        "end": 8.32
+      },
+      {
+        "text": "one",
+        "start": 8.32,
+        "end": 8.64
+      },
+      {
+        "text": "short",
+        "start": 8.64,
+        "end": 9.12
+      },
+      {
+        "text": "note",
+        "start": 9.12,
+        "end": 9.36
+      },
+      {
+        "text": "about",
+        "start": 9.36,
+        "end": 9.6
+      },
+      {
+        "text": "your",
+        "start": 9.6,
+        "end": 9.76
+      },
+      {
+        "text": "day",
+        "start": 9.76,
+        "end": 10.08
+      },
+      {
+        "text": "goes",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "there",
+        "start": 10.32,
+        "end": 10.48
+      },
+      {
+        "text": "too,",
+        "start": 10.56,
+        "end": 10.96
+      },
+      {
+        "text": "unless",
+        "start": 10.96,
+        "end": 11.36
+      },
+      {
+        "text": "you",
+        "start": 11.36,
+        "end": 11.52
+      },
+      {
+        "text": "switch",
+        "start": 11.52,
+        "end": 12
+      },
+      {
+        "text": "that",
+        "start": 12,
+        "end": 12.32
+      },
+      {
+        "text": "off.",
+        "start": 12.32,
+        "end": 12.88
+      },
+      {
+        "text": "That's",
+        "start": 12.88,
+        "end": 13.36
+      },
+      {
+        "text": "nobody",
+        "start": 13.36,
+        "end": 13.84
+      },
+      {
+        "text": "new.",
+        "start": 13.84,
+        "end": 14.48
+      },
+      {
+        "text": "But",
+        "start": 14.48,
+        "end": 14.72
+      },
+      {
+        "text": "it",
+        "start": 14.72,
+        "end": 14.8
+      },
+      {
+        "text": "isn't",
+        "start": 14.8,
+        "end": 15.12
+      },
+      {
+        "text": "nobody.",
+        "start": 15.12,
+        "end": 15.76
+      }
+    ],
+    "heard": "Two things still leave. To use a memory, the agent shows it to its model, which may run in the cloud. And at night, one short note about your day goes there too, unless you switch that off. That's nobody new, but it isn't nobody."
+  },
+  "18": {
+    "text": "So that's how an agent can remember you and tell nobody new. Keep your own words at home, let the night sort them, and hand over only the few lines it needs.",
+    "said": "So that's how an agent can remember you and tell nobody new. Keep your own words at home, let the night sort them, and hand over only the few lines it needs.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 10.705,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "that's",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "how",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "an",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "agent",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "can",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "remember",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "you",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "and",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "tell",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "nobody",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "new.",
+        "start": 3.44,
+        "end": 4.16
+      },
+      {
+        "text": "Keep",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "your",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "own",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "words",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "at",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "home,",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "let",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "the",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "night",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "sort",
+        "start": 6.88,
+        "end": 7.36
+      },
+      {
+        "text": "them,",
+        "start": 7.36,
+        "end": 7.76
+      },
+      {
+        "text": "and",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "hand",
+        "start": 8.08,
+        "end": 8.4
+      },
+      {
+        "text": "over",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "only",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "the",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "few",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "lines",
+        "start": 9.44,
+        "end": 9.92
+      },
+      {
+        "text": "it",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "needs.",
+        "start": 10.08,
+        "end": 10.56
+      }
+    ],
+    "heard": "So that's how an agent can remember you and tell nobody new. Keep your own words at home, let the night sort them, and hand over only the few lines it needs."
+  },
+  "01": {
+    "text": "How can an AI agent remember you without telling anyone? Say you tell it: No calls before ten. I walk my daughter to school. It's a small remark, and it says where a child is every morning.",
+    "said": "How can an AI agent remember you without telling anyone? Say you tell it: No calls before ten. I walk my daughter to school. It's a small remark, and it says where a child is every morning.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 13.629,
+    "words": [
+      {
+        "text": "How",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "can",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "an",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "AI",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "agent",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "remember",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "you",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "without",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "telling",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "anyone?",
+        "start": 3.04,
+        "end": 3.84
+      },
+      {
+        "text": "Say",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "you",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "tell",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "it:",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "No",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "calls",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "before",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "ten.",
+        "start": 6.48,
+        "end": 7.12
+      },
+      {
+        "text": "I",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "walk",
+        "start": 7.6,
+        "end": 8
+      },
+      {
+        "text": "my",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "daughter",
+        "start": 8.16,
+        "end": 8.56
+      },
+      {
+        "text": "to",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "school.",
+        "start": 8.8,
+        "end": 9.44
+      },
+      {
+        "text": "It's",
+        "start": 9.44,
+        "end": 9.76
+      },
+      {
+        "text": "a",
+        "start": 9.76,
+        "end": 9.84
+      },
+      {
+        "text": "small",
+        "start": 9.84,
+        "end": 10.24
+      },
+      {
+        "text": "remark,",
+        "start": 10.24,
+        "end": 10.88
+      },
+      {
+        "text": "and",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "it",
+        "start": 11.04,
+        "end": 11.2
+      },
+      {
+        "text": "says",
+        "start": 11.2,
+        "end": 11.44
+      },
+      {
+        "text": "where",
+        "start": 11.6,
+        "end": 11.76
+      },
+      {
+        "text": "a",
+        "start": 11.92,
+        "end": 12.08
+      },
+      {
+        "text": "child",
+        "start": 12.08,
+        "end": 12.48
+      },
+      {
+        "text": "is",
+        "start": 12.48,
+        "end": 12.72
+      },
+      {
+        "text": "every",
+        "start": 12.72,
+        "end": 12.96
+      },
+      {
+        "text": "morning.",
+        "start": 12.96,
+        "end": 13.52
+      }
+    ],
+    "heard": "How can an AI agent remember you without telling anyone? Say you tell it. No calls before ten. I walk my daughter to school. It's a small remark, and it says where a child is every morning."
+  },
+  "04": {
+    "text": "First, catch it at home. In an open project called iai-memory, a small script adds your message to a file on your disk as you press Enter.",
+    "said": "First, catch it at home. In an open project called IAI memory, a small script adds your message to a file on your disk as you press Enter.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 10.12,
+    "words": [
+      {
+        "text": "First,",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "catch",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "it",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "at",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "home.",
+        "start": 1.44,
+        "end": 2.08
+      },
+      {
+        "text": "In",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "an",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "open",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "project",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "called",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "iai-memory,",
+        "start": 3.84,
+        "end": 5.52
+      },
+      {
+        "text": "a",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "small",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "script",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "adds",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "your",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "message",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "to",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "a",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "file",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "text": "on",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "your",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "disk",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "as",
+        "start": 8.88,
+        "end": 9.04
+      },
+      {
+        "text": "you",
+        "start": 9.04,
+        "end": 9.12
+      },
+      {
+        "text": "press",
+        "start": 9.12,
+        "end": 9.6
+      },
+      {
+        "text": "Enter.",
+        "start": 9.6,
+        "end": 10
+      }
+    ],
+    "heard": "First, catch it at home. In an open project called IAI Memory, a small script adds your message to a file on your disk as you press enter."
+  },
+  "02": {
+    "text": "The model inside it keeps nothing between conversations, so something has to write that down. The easy place is another company's server, and then somebody new knows.",
+    "said": "The model inside it keeps nothing between conversations, so something has to write that down. The easy place is another company's server, and then somebody new knows.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 11.389,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "model",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "inside",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "it",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "keeps",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "nothing",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "between",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "conversations,",
+        "start": 2.64,
+        "end": 3.84
+      },
+      {
+        "text": "so",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "something",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "has",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "to",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "write",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "that",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "down.",
+        "start": 5.76,
+        "end": 6.48
+      },
+      {
+        "text": "The",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "easy",
+        "start": 6.72,
+        "end": 7.28
+      },
+      {
+        "text": "place",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "is",
+        "start": 7.6,
+        "end": 7.76
+      },
+      {
+        "text": "another",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "company's",
+        "start": 8.08,
+        "end": 8.72
+      },
+      {
+        "text": "server,",
+        "start": 8.72,
+        "end": 9.44
+      },
+      {
+        "text": "and",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "then",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "somebody",
+        "start": 9.92,
+        "end": 10.4
+      },
+      {
+        "text": "new",
+        "start": 10.4,
+        "end": 10.8
+      },
+      {
+        "text": "knows.",
+        "start": 10.8,
+        "end": 11.12
+      }
+    ],
+    "heard": "The model inside it keeps nothing between conversations, so something has to write that down. The easy place is another company's server, and then somebody new knows."
+  },
+  "05": {
+    "text": "It keeps your own words, not a summary. A summary would have to guess today what you'll need next week.",
+    "said": "It keeps your own words, not a summary. A summary would have to guess today what you'll need next week.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.102,
+    "words": [
+      {
+        "text": "It",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "keeps",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "your",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "own",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "words,",
+        "start": 0.88,
+        "end": 1.52
+      },
+      {
+        "text": "not",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "a",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "summary.",
+        "start": 1.92,
+        "end": 2.8
+      },
+      {
+        "text": "A",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "summary",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "would",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "have",
+        "start": 3.76,
+        "end": 3.84
+      },
+      {
+        "text": "to",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "guess",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "today",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "what",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "you'll",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "need",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "next",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "week.",
+        "start": 5.6,
+        "end": 5.84
+      }
+    ],
+    "heard": "It keeps your own words, not a summary. A summary would have to guess today what you'll need next week."
+  },
+  "06": {
+    "text": "But your own words are private. So each message is soon locked, with a key made on your machine. Without it, the words are noise. A few working copies stay open, so it's only as safe as your own computer.",
+    "said": "But your own words are private. So each message is soon locked, with a key made on your machine. Without it, the words are noise. A few working copies stay open, so it's only as safe as your own computer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 14.119,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "your",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "own",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "words",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "are",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "private.",
+        "start": 1.12,
+        "end": 1.92
+      },
+      {
+        "text": "So",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "each",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "message",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "is",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "soon",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "locked,",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "with",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "a",
+        "start": 4.4,
+        "end": 4.48
+      },
+      {
+        "text": "key",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "made",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "on",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "your",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "machine.",
+        "start": 5.52,
+        "end": 6.48
+      },
+      {
+        "text": "Without",
+        "start": 6.48,
+        "end": 6.96
+      },
+      {
+        "text": "it,",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "the",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "words",
+        "start": 7.44,
+        "end": 7.84
+      },
+      {
+        "text": "are",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "text": "noise.",
+        "start": 8,
+        "end": 9.04
+      },
+      {
+        "text": "A",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "few",
+        "start": 9.2,
+        "end": 9.6
+      },
+      {
+        "text": "working",
+        "start": 9.6,
+        "end": 10
+      },
+      {
+        "text": "copies",
+        "start": 10,
+        "end": 10.56
+      },
+      {
+        "text": "stay",
+        "start": 10.56,
+        "end": 10.88
+      },
+      {
+        "text": "open,",
+        "start": 10.88,
+        "end": 11.52
+      },
+      {
+        "text": "so",
+        "start": 11.52,
+        "end": 11.76
+      },
+      {
+        "text": "it's",
+        "start": 11.76,
+        "end": 12
+      },
+      {
+        "text": "only",
+        "start": 12,
+        "end": 12.16
+      },
+      {
+        "text": "as",
+        "start": 12.16,
+        "end": 12.4
+      },
+      {
+        "text": "safe",
+        "start": 12.4,
+        "end": 12.8
+      },
+      {
+        "text": "as",
+        "start": 12.8,
+        "end": 12.96
+      },
+      {
+        "text": "your",
+        "start": 12.96,
+        "end": 13.2
+      },
+      {
+        "text": "own",
+        "start": 13.2,
+        "end": 13.44
+      },
+      {
+        "text": "computer.",
+        "start": 13.44,
+        "end": 14
+      }
+    ],
+    "heard": "But your own words are private, so each message is soon locked, with a key made on your machine. Without it, the words are noise. A few working copies stay open, so it's only as safe as your own computer."
+  },
+  "07": {
+    "text": "Next week, though, you'll use other words. So a small model turns the message into numbers that say what it's about. That happens at home too, because such numbers can often be turned back into words.",
+    "said": "Next week, though, you'll use other words. So a small model turns the message into numbers that say what it's about. That happens at home too, because such numbers can often be turned back into words.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 13.233,
+    "words": [
+      {
+        "text": "Next",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "week,",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "though,",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "text": "you'll",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "use",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "other",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "words.",
+        "start": 2.24,
+        "end": 3.04
+      },
+      {
+        "text": "So",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "a",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "small",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "model",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "turns",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "the",
+        "start": 4.72,
+        "end": 4.8
+      },
+      {
+        "text": "message",
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "text": "into",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "numbers",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "that",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "say",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "what",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "it's",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "about.",
+        "start": 7.04,
+        "end": 7.68
+      },
+      {
+        "text": "That",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "happens",
+        "start": 7.92,
+        "end": 8.48
+      },
+      {
+        "text": "at",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "text": "home",
+        "start": 8.64,
+        "end": 8.96
+      },
+      {
+        "text": "too,",
+        "start": 9.04,
+        "end": 9.76
+      },
+      {
+        "text": "because",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "such",
+        "start": 10,
+        "end": 10.32
+      },
+      {
+        "text": "numbers",
+        "start": 10.32,
+        "end": 10.8
+      },
+      {
+        "text": "can",
+        "start": 10.8,
+        "end": 11.04
+      },
+      {
+        "text": "often",
+        "start": 11.04,
+        "end": 11.44
+      },
+      {
+        "text": "be",
+        "start": 11.44,
+        "end": 11.6
+      },
+      {
+        "text": "turned",
+        "start": 11.6,
+        "end": 12
+      },
+      {
+        "text": "back",
+        "start": 12,
+        "end": 12.32
+      },
+      {
+        "text": "into",
+        "start": 12.32,
+        "end": 12.56
+      },
+      {
+        "text": "words.",
+        "start": 12.56,
+        "end": 13.12
+      }
+    ],
+    "heard": "Next week, though, you'll use other words. So a small model turns the message into numbers that say what it's about. That happens at home too, because such numbers can often be turned back into words."
+  },
+  "09": {
+    "text": "By the seventh night there are forty remarks, in the order you typed them. That's a heap, not a memory. So the program learns when you're usually away, and sorts then.",
+    "said": "By the seventh night there are forty remarks, in the order you typed them. That's a heap, not a memory. So the program learns when you're usually away, and sorts then.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 11.03,
+    "words": [
+      {
+        "text": "By",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "seventh",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "night",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "there",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "are",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "forty",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "remarks,",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "in",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "the",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "order",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "you",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "typed",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "them.",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "That's",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "a",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "heap,",
+        "start": 5.12,
+        "end": 5.68
+      },
+      {
+        "text": "not",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "a",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "memory.",
+        "start": 6.08,
+        "end": 6.88
+      },
+      {
+        "text": "So",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "the",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "program",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "learns",
+        "start": 7.84,
+        "end": 8.32
+      },
+      {
+        "text": "when",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "you're",
+        "start": 8.48,
+        "end": 8.8
+      },
+      {
+        "text": "usually",
+        "start": 8.8,
+        "end": 9.28
+      },
+      {
+        "text": "away,",
+        "start": 9.28,
+        "end": 9.68
+      },
+      {
+        "text": "and",
+        "start": 9.68,
+        "end": 10
+      },
+      {
+        "text": "sorts",
+        "start": 10,
+        "end": 10.56
+      },
+      {
+        "text": "then.",
+        "start": 10.56,
+        "end": 10.8
+      }
+    ],
+    "heard": "By the seventh night there are forty remarks in the order you typed them. That's a heap, not a memory. So the program learns when you're usually away and sorts then."
+  }
+}
