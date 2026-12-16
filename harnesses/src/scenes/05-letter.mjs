@@ -104,7 +104,7 @@ THE LETTER INSTEAD.</div>`;
     k.rise($("#s05-t1"), w("tools") - 0.1, { y: 10, dur: 0.4 });
     k.rise($("#s05-t2"), w("tools") + 0.25, { y: 10, dur: 0.4 });
     k.pop([$("#s05-u1"), $("#s05-u2")], w("ask") - 0.1, { dur: 0.35, stagger: 0.12 });
-    k.fade($("#s05-sm"), w("ask") - 0.6, 0.5);
+    k.fade($("#s05-sm"), w("tools") + 0.35, 0.5);
   },
   sfx(ctx) {
     return [

@@ -27,9 +27,12 @@
   const NIGHT = D.palette.night;
   const dusk = D.segs.find((s) => s.card && s.theme === "night");
   const close = D.segs[D.segs.length - 1];
+  // The day comes back with the first frame after the night chapter (the next day chapter's
+  // card), or with the close when the night runs to the end.
+  const dawn = (dusk && D.segs.find((s) => s.start > dusk.start && s.theme !== "night")) || close;
   // Dusk and dawn take about a second; text crosses from dark to light in the middle
   // fifth of that, so no line of type ever sits on a background of its own tone.
-  const nightAt = (t) => (dusk ? smooth(dusk.start - 0.25, dusk.start + 0.75, t) - smooth(close.start - 0.15, close.start + 0.9, t) : 0);
+  const nightAt = (t) => (dusk ? smooth(dusk.start - 0.25, dusk.start + 0.75, t) - smooth(dawn.start - 0.15, dawn.start + 0.9, t) : 0);
   const mix = (a, b, k) => a.map((v, i) => Math.round(v + (b[i] - v) * k));
   const rgb = (c, a) => (a === undefined ? `rgb(${c[0]},${c[1]},${c[2]})` : `rgba(${c[0]},${c[1]},${c[2]},${a})`);
   let lastNight = -1;
@@ -87,7 +90,9 @@
       if (!(total > 0)) return null;
       let mx = 0;
       for (const sd of subs) mx = Math.max(mx, this.len(sd));
-      return { end: Math.max(0, 100 - (100 * mx) / total) };
+      // rounded down: GSAP rounds px values to whole numbers, and 93.75 rounded up to 94 would
+      // leave every one of sixteen lines 4% short of its end
+      return { end: Math.floor(Math.max(0, 100 - (100 * mx) / total)) };
     },
     /** Draw els on from `at`, element i starting at at + i * each. */
     drawOn(els, at, dur, each, ease) {
@@ -253,7 +258,9 @@
   // The opening counts up from nothing.
   if (counterEvents[0]) counterEvents[0].from = 0;
 
-  // Captions: phrases of up to ~7 words, split at punctuation.
+  // Captions: phrases of up to ~8 words. A sentence always ends its caption; a comma does when
+  // three words or more are up and the next clause is not a short tail; a long clause breaks
+  // before a joining word, and its last word is never left alone.
   const phrases = [];
   for (const seg of D.segs) {
     if (!seg.vo) continue;
@@ -263,10 +270,22 @@
       phrases.push({ start: seg.voStart + cur[0].start - 0.08, end: seg.voStart + cur[cur.length - 1].end + 0.35, words: cur.map((w) => ({ text: w.text, t: seg.voStart + w.start })) });
       cur = [];
     };
-    seg.vo.words.forEach((w) => {
+    seg.vo.words.forEach((w, i, all) => {
       cur.push(w);
-      if (/[.,:;?!]$/.test(w.text) && cur.length >= 3) flush();
-      else if (cur.length >= 8) flush();
+      const ends = (re, k) => { let j = k; while (j < all.length && !re.test(all[j].text)) j++; return j; };
+      const next = ends(/[.,:;?!]$/, i + 1) - i; // words in the clause that follows
+      if (/[.?!]$/.test(w.text)) flush();
+      else if (/[,:;]$/.test(w.text)) { if (cur.length >= 3 && (/:$/.test(w.text) || next > 2 || cur.length + next > 9)) flush(); }
+      else if (cur.length >= 8 && next > 1) {
+        // break before a joining word if one of the last four is one
+        let b = cur.length;
+        for (let j = cur.length - 1; j >= 4; j--) if (/^(that|which|who|what|how|why|where|if|when|while|until|because|than|as|from|with|and|or|but|on|in|into|at|for|of|to|by)$/i.test(cur[j].text)) { b = j; break; }
+        // ... and never leave an "a", "the" or "is" behind at the end of a caption
+        while (b > 4 && /^(a|an|the|all|its|your|our|my|their|this|these|every|each|no|one|two|three|is|are|was|were|can|has|had|not|of|to|in|on|into|at|for|from|with|by|and|or|but|that|as|than)$/i.test(cur[b - 1].text) && !(/^(one|two|three)$/i.test(cur[b - 1].text) && /^(if|when|while|until|because|from|and|or|but)$/i.test(cur[b]?.text ?? ""))) b--; // a number may end one: "add one | if it's odd"
+        const rest = cur.splice(b);
+        flush();
+        cur = rest;
+      }
     });
     flush();
   }
