@@ -1,0 +1,137 @@
+{
+ "table": [
+  [
+   "/",
+   "^/(?:/)?$"
+  ],
+  [
+   "/_global-error",
+   "^/_global\\-error(?:/)?$"
+  ],
+  [
+   "/_not-found",
+   "^/_not\\-found(?:/)?$"
+  ],
+  [
+   "/stars/tonight",
+   "^/stars/tonight(?:/)?$"
+  ],
+  [
+   "/stars/[name]",
+   "^/stars/([^/]+?)(?:/)?$"
+  ]
+ ],
+ "view": [
+  {
+   "at": 342,
+   "bytes": 629,
+   "url": "/stars/bootes",
+   "shape": true
+  },
+  {
+   "at": 342,
+   "bytes": 633,
+   "url": "/stars/cassiopeia",
+   "shape": true
+  },
+  {
+   "at": 447,
+   "bytes": 628,
+   "url": "/stars/crux",
+   "shape": true
+  },
+  {
+   "at": 447,
+   "bytes": 629,
+   "url": "/stars/cygnus",
+   "shape": true
+  },
+  {
+   "at": 558,
+   "bytes": 2141,
+   "url": "/stars/bootes",
+   "shape": false
+  },
+  {
+   "at": 558,
+   "bytes": 2023,
+   "url": "/stars/cassiopeia",
+   "shape": false
+  },
+  {
+   "at": 559,
+   "bytes": 1986,
+   "url": "/stars/crux",
+   "shape": false
+  },
+  {
+   "at": 559,
+   "bytes": 2071,
+   "url": "/stars/cygnus",
+   "shape": false
+  },
+  {
+   "at": 667,
+   "bytes": 2205,
+   "url": "/stars/gemini",
+   "shape": false
+  },
+  {
+   "at": 667,
+   "bytes": 2160,
+   "url": "/stars/leo",
+   "shape": false
+  },
+  {
+   "at": 667,
+   "bytes": 2041,
+   "url": "/stars/lyra",
+   "shape": false
+  },
+  {
+   "at": 667,
+   "bytes": 2121,
+   "url": "/stars/orion",
+   "shape": false
+  },
+  {
+   "at": 775,
+   "bytes": 2095,
+   "url": "/stars/pegasus",
+   "shape": false
+  },
+  {
+   "at": 775,
+   "bytes": 2277,
+   "url": "/stars/scorpius",
+   "shape": false
+  },
+  {
+   "at": 775,
+   "bytes": 2111,
+   "url": "/stars/taurus",
+   "shape": false
+  },
+  {
+   "at": 776,
+   "bytes": 2107,
+   "url": "/stars/ursa-major",
+   "shape": false
+  }
+ ],
+ "click0": 30.5,
+ "click100": 30,
+ "plain0": 29,
+ "plain100": 136.89990234375,
+ "late": 123,
+ "tonight": 119.699951171875,
+ "new": {
+  "shared": 12.39990234375,
+  "own": 119.5,
+  "requests": 5,
+  "pages": 1,
+  "shapes": 4,
+  "bytes": 4713,
+  "list": 7309
+ }
+}

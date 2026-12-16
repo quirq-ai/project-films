@@ -1,0 +1,123 @@
+Next.js 16.5.1, Node v23.3.0, Chrome 159.0.8154.59, Apple M4 Max, macOS 15.4.1
+A made-up star guide: app/layout.js  app/page.js  app/stars/[name]/page.js  app/stars/tonight/page.js
+
+== 1. The build
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├   /stars/[name]
+│ ├ ● /stars/bootes
+│ ├ ● /stars/cassiopeia
+│ ├ ● /stars/crux
+│ └ ● [+9 more paths]
+└ ƒ /stars/tonight
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
+The table it wrote (.next/routes-manifest.json), in the order it is kept:
+  /                  ^/(?:/)?$
+  /_global-error     ^/_global\-error(?:/)?$
+  /_not-found        ^/_not\-found(?:/)?$
+  /stars/tonight     ^/stars/tonight(?:/)?$
+  /stars/[name]      ^/stars/([^/]+?)(?:/)?$
+  /stars/tonight fits 2 of them: /stars/tonight and /stars/[name]. The first one is the right one.
+
+The files it made for /stars/orion (.next/server/app/stars):
+   9,264 bytes  orion.html
+     879 bytes  orion.meta
+   5,577 bytes  orion.rsc
+     301 bytes  orion.segments/_tree.segment.rsc
+   4,661 bytes  orion.segments/stars/$d$name/__PAGE__.segment.rsc
+  12 of 12 star pages are files already. tonight.html: not made, nobody has asked yet
+
+== 2. The folders are deleted, then the server is started
+
+  left in the site's folder: .next  next.config.mjs  node_modules  package.json
+  Ready in 74ms
+  14 of 14 addresses answer 200, and 14 of them send the same bytes as before the folders went
+  a new folder, app/planets, while the server runs:  /planets answers 404
+  the same folder, after building again:             /planets answers 200
+  the folders are back, and whatever looks at them is killed: ls is stopped by SIGKILL; the server answers 14 of 14 and is still running
+  orion left off the list of names: not made by the build; first visit MISS (made then), second visit HIT (the saved copy)
+  a plain file server, for comparison: /stars/orion/ answers 200, and 404 once the folder is deleted
+
+== 3. Links come into view (the folders are still deleted)
+
+  twelve star links in view: 12 pages fetched early, plus 4 small questions about the shape of a page
+  together 16 requests, 27,857 bytes on the wire; the list page itself is 7,240
+  nobody has clicked. When each was asked, with the server 100 ms away:
+      342 ms     629 bytes  /stars/bootes  (its shape)
+      342 ms     633 bytes  /stars/cassiopeia  (its shape)
+      447 ms     628 bytes  /stars/crux  (its shape)
+      447 ms     629 bytes  /stars/cygnus  (its shape)
+      558 ms   2,141 bytes  /stars/bootes
+      558 ms   2,023 bytes  /stars/cassiopeia
+      559 ms   1,986 bytes  /stars/crux
+      559 ms   2,071 bytes  /stars/cygnus
+      667 ms   2,205 bytes  /stars/gemini
+      667 ms   2,160 bytes  /stars/leo
+      667 ms   2,041 bytes  /stars/lyra
+      667 ms   2,121 bytes  /stars/orion
+      775 ms   2,095 bytes  /stars/pegasus
+      775 ms   2,277 bytes  /stars/scorpius
+      775 ms   2,111 bytes  /stars/taurus
+      776 ms   2,107 bytes  /stars/ursa-major
+  before any of that, the first visit loads 6 script files, 142,578 bytes on the wire
+  a window the size of a phone (390 by 844): 10 pages at first (bootes, cassiopeia, crux, cygnus, gemini, leo, lyra, orion, pegasus, scorpius)
+  after scrolling down, the other 2 (taurus, ursa-major)
+
+== 4. The click on Orion (the folders are still deleted)
+
+  "rigel" was typed in the search box before the click. After it: "rigel", page title "Orion"
+  the same document: true, the same header: true, the same search box: true
+  (this one in the window of the film's pictures, 960 by 600: 12 pages fetched early, 0 requests after the click; the clicks below in 1440 by 810)
+  server 0 ms away: requests after the click 0, from the pointer resting on the link 0; new title on screen after 31 ms (23 to 37, 25 clicks)
+  server 100 ms away: requests after the click 0, from the pointer resting on the link 0; new title on screen after 30 ms (25 to 35, 25 clicks)
+  ordinary web links on the same site: the same document: false; the typed word after the click: ""
+    server 0 ms away: requests after the click 1 (/stars/orion); new title on screen after 29 ms (13 to 49, 25 clicks)
+    server 100 ms away: requests after the click 1 (/stars/orion); new title on screen after 137 ms (129 to 161, 25 clicks)
+  Next.js links with the early asking turned off: 0 early requests, after the click 1; new title after 123 ms (118 to 128, 25 clicks)
+
+== 5. The page that depends on the time: /stars/tonight
+
+  requests after the click 1; on screen after 120 ms (116 to 134, 25 clicks), server 100 ms away
+  the typed word after it: "rigel"
+  fetched early for it: 570 bytes and 951 bytes, without the list of stars
+
+== 6. The same page with a picture in a file of its own
+
+  the picture was asked for before the click (448 ms after the visit began); requests after the click: none
+
+== 7. The same site with the two settings of a new project (cacheComponents: true, partialPrefetching: true)
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├   /stars/[name]
+│ ├ ◐ /stars/[name]
+│ ├ ○ /stars/bootes
+│ ├ ○ /stars/cassiopeia
+│ └ ○ [+10 more paths]
+└ ◐ /stars/tonight
+
+
+○  (Static)             prerendered as static content
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+
+  twelve star links in view: 1 page fetched early (/stars/bootes), plus 4 small questions; 5 requests, 4,713 bytes
+  the click on Orion: 1 request, 2,316 bytes
+  the shared part "Opening the page" shows after 12 ms (6 to 16, 25 clicks); Orion's own title after 120 ms (115 to 122, 25 clicks), server 100 ms away
+  the click on Tonight: 1 request; "Opening the page" after 13 ms (5 to 19, 25 clicks), the list of stars after 118 ms (111 to 133, 25 clicks)
+
+== 8. While the site is being written (next dev)
+
+  /planets answers 404; the folder app/planets is added while it runs; /planets answers 200
+  star pages fetched early in this mode: 0
+
+== 9. The same site on Next.js 16.4.0
+
+  folders deleted; 12 pages fetched early, 15 requests, 27,373 bytes; requests after the click 0; the typed word after it "rigel"
