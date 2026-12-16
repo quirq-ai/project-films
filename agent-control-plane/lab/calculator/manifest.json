@@ -1,0 +1,8 @@
+{
+  "name": "calculator",
+  "binary": "/usr/bin/bc",
+  "home_dir": "~/.calculator",
+  "env_file": "~/.calculator/.env",
+  "config_file": "~/.calculator/config.json",
+  "agents_dir": "~/.calculator/agents"
+}

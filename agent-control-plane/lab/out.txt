@@ -1,0 +1,129 @@
+
+=== 1. xo-space v2.3.0, sorted the way its own check sorts it
+core          489 files, 109,059 lines
+the door      services/cowork_agent/adapters/loader.py, 106 lines, 41 of them code; the core goes to it in 54 places in 31 files
+translators   163 files, 30,561 lines, for 7 agents
+   antigravity   7,235 lines in 38 files    card  49 lines, starts agy
+   codex         7,051 lines in 32 files    card  47 lines, starts codex
+   claude_code   6,073 lines in 32 files    card  83 lines, starts claude
+   hermes        5,594 lines in 22 files    card 146 lines, starts hermes
+   openclaw      2,938 lines in 20 files    card 143 lines, starts openclaw
+   grokbot       1,088 lines in  8 files    card  54 lines, starts nothing, its host is already running
+   grok_build      582 lines in 11 files    card  22 lines, starts grok
+the film's four: 21,656 lines of translators
+
+=== 2. one question, one address, four agents
+
+-- claude_code
+   the app sent   POST /api/chat/prompt  {"text": "What is 17 times 23?", "agent": "claude_code"}
+   it listened at /api/chat/sessions/<id>/stream
+   events         session native.input turn.started block.started block.updated block.finished turn.finished
+   the door opened claude_code.runtime (raw_log: nobody there)
+   the app showed 391
+
+-- codex
+   the app sent   POST /api/chat/prompt  {"text": "What is 17 times 23?", "agent": "codex"}
+   it listened at /api/chat/sessions/<id>/stream
+   events         session native.input turn.started block.started block.updated block.finished turn.finished
+   the door opened codex.runtime codex.raw_log
+   the app showed 391
+
+-- hermes
+   the app sent   POST /api/chat/prompt  {"text": "What is 17 times 23?", "agent": "hermes"}
+   it listened at /api/chat/stream/<id>
+   events         session-created text-delta done
+   the door opened (runtime: nobody there) hermes.chat hermes.adapter
+   the app showed 391
+
+-- openclaw
+   the app sent   POST /api/chat/prompt  {"text": "What is 17 times 23?", "agent": "openclaw"}
+   it listened at /api/chat/stream/<id>
+   events         session-created text-delta done
+   the door opened (runtime: nobody there) openclaw.chat openclaw.adapter
+   the app showed 391
+
+=== 2. and one this copy has never heard of
+
+-- calculator
+   the app sent   POST /api/chat/prompt  {"text": "What is 17 times 23?", "agent": "calculator"}
+   refused        404  {"detail": {"code": "unknown_runtime", "message": "No agent is named 'calculator'; GET /api/chat/runtimes lists the runtimes."}}
+
+=== 2. the same question as each agent needs it, and the same answer as each one gives it
+
+-- claude: a program on this Mac, started by its translator
+   handed over   {"type": "user", "message": {"role": "user", "content": [{"type": "text", "text": "What is 17 times 23?"}]}, "parent_tool_use_id": null}
+   came back     {"type":"stream_event","event":{"type":"content_block_delta","index":0,"delta":{"type":"text_delta","text":"391"}},"session_id":"f573...","parent_tool_use_id":null,"uuid":"6233...","api_message_id":"msg_1"}
+   lines it wrote to say it: 14
+
+-- codex: a program on this Mac, started by its translator
+   handed over   {"id":3,"method":"turn/start","params":{"threadId":"01a2...","input":[{"type":"text","text":"What is 17 times 23?"}],"approvalPolicy":"on-request","approvalsReviewer":"auto_review","sandboxPolicy":{"type":"workspaceWrite"}}}
+   came back     {"method":"item/agentMessage/delta","params":{"threadId":"01a2...","turnId":"01a2...","itemId":"msg_1","delta":"391"},"emittedAtMs":1797392380419}
+   lines it wrote to say it: 16
+
+-- hermes: a web address on this Mac (a stand-in), /v1/chat/completions
+   handed over   {"model": "hermes-agent", "stream": true, "messages": [{"role": "user", "content": "What is 17 times 23?"}]}
+   with a header X-Hermes-Session-Id: 60bf...
+   came back     data: {"choices":[{"index":0,"delta":{"content":"391"},"finish_reason":null}]}
+   with a header X-Hermes-Session-Id: api-391
+
+-- openclaw: a web address on this Mac (a stand-in), /v1/chat/completions
+   handed over   {"model": "openclaw/default", "stream": true, "messages": [{"role": "user", "content": "What is 17 times 23?"}]}
+   with a header x-openclaw-session-key: agent:main:web:98df777e
+   came back     data: {"choices":[{"index":0,"delta":{"content":"391"},"finish_reason":null}]}
+
+-- and what reached the app
+   claude_code  data: {"type":"block.updated","id":null,"seq":null,"ts":null,"chat_id":null,"session_id":"cse_637f397fef4e4246","thread_ts":null,"turn_id":"turn_06bf6e36c45d46d0","run_id":null,"data":{"block_id":"msg_1:0","type":"text","append":"391"}}
+   codex        data: {"type":"block.updated","id":null,"seq":null,"ts":null,"chat_id":null,"session_id":"cse_084c9b478b1f4e00","thread_ts":null,"turn_id":"01a2...","run_id":null,"data":{"block_id":"msg_1","type":"text","append":"391"}}
+   hermes       data: {"text": "391"}
+   openclaw     data: {"session_id": "0000...", "text": "391"}
+
+=== 3. plug in a calculator: its card (two small files of data) and its translator
+?? config/agents/calculator/manifest.json
+?? config/agents/calculator/settings.json
+?? services/cowork_agent/adapters/calculator/adapter.py
+       8 config/agents/calculator/manifest.json
+       1 config/agents/calculator/settings.json
+      17 services/cowork_agent/adapters/calculator/adapter.py
+      26 total
+before: 489 core files, sha256 4c3b67ec0002eea6
+after:  489 core files, sha256 4c3b67ec0002eea6
+
+-- calculator
+   the app sent   POST /api/chat/prompt  {"text": "What is 17 times 23?", "agent": "calculator"}
+   it listened at /api/chat/stream/<id>
+   events         session-created text-delta done
+   the door opened (runtime: nobody there) (chat: nobody there) calculator.adapter
+   the app showed 391
+
+the core asks for 21 jobs: account_listeners adapter agents channels_status chat lifecycle models models_status oneshot_prompt persona_import providers_status raw_log remote_control routes runtime session_prompts sessions skill_roots turn_usage usage visualizer_source
+   claude_code  fills 17
+   codex        fills 16
+   antigravity  fills 13
+   hermes       fills 12
+   openclaw     fills 12
+   grok_build   fills  8
+   grokbot      fills  2
+   calculator   fills  1
+
+=== 4. the check that keeps names out of the core, with the calculator plugged in
+Ran 3 tests in 1.776s
+
+OK
+
+=== 4. the same, after its name is written into one core file
+AssertionError: core code names an agent; reach it through the capability loader or the runtime contract's features instead (DEVELOPING.md §6):
+  services/cowork_agent/engine/dispatcher.py:39: calculator (string)
+FAILED (failures=1)
+put back: 489 core files, sha256 4c3b67ec0002eea6
+
+=== 5. the app with nothing but the calculator: what works, and what is simply missing
+
+-- no agent named
+   the app sent   POST /api/chat/prompt  {"text": "What is 17 times 23?"}
+   it listened at /api/chat/stream/<id>
+   events         session-created text-delta done
+   the app showed 391
+   GET /api/models        []  (200)
+   GET /api/agents        []  (200)
+   GET /models/status     {"detail":{"ok":false,"error":"no live models-status source for agent 'calculator'","agent":"calculator"}}  (501)
+   GET /channels/status   {"detail":{"ok":false,"error":"no live channels-status source for agent 'calculator'","agent":"calculator"}}  (501)
