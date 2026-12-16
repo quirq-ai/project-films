@@ -1,0 +1,32 @@
+Chromium's public records, read 16 Dec 2026
+
+1. The change in PDFium
+   c74b422056ff 02 Dec 2026 21:31 UTC | Decode eight white or black JBIG2 generic region pixels at once
+   its author's measurement: > 2x on one kind of scan; one big file 1.52s, now 0.73s, on their laptop
+
+2. The robot's change to the list: Roll PDFium from 5a24338b9bbe to 98cc8bd132c4 (9 revisions)
+   written 2026-12-03 09:14:26 UTC, in Chromium's main 2026-12-03 09:48:05 UTC, 33 min 39 s later, as 3245701e3354
+   - 'pdfium_revision': '5a24338b9bbe8c466b1f705a9dd5a67432b3a447',
+   + 'pdfium_revision': '98cc8bd132c4fc7d2e8d2ffce7b231d7a0276474',
+   - Subproject commit 5a24338b9bbe8c466b1f705a9dd5a67432b3a447
+   + Subproject commit 98cc8bd132c4fc7d2e8d2ffce7b231d7a0276474
+   line 347 of 4,996 in the list, which has 433 entries {'gcs': 31, 'cipd': 130, 'git': 272}
+
+3. Chromium's main on 2026-12-03 (UTC): 1,298 changes, 260 of them by the roll robots; 171 of those changed the list
+
+4. Building Chrome with the new PDFium (C and C++ files; the rest of the plan was still good on that machine)
+   Linux     looked up 44,686 | on the shelf 44,580 | compiled  106 | PDFium's 100 | 4m32.49s | steps in the plan 129,462 {'noexec': 1323, 'local': 351, 'remote': 133, 'cache': 44622, 'skip': 83033}
+   Mac       looked up 44,292 | on the shelf 44,182 | compiled  110 | PDFium's 100 | 1m43.87s | steps in the plan 128,515 {'noexec': 301, 'local': 1664, 'remote': 100, 'cache': 44194, 'skip': 82256}
+   Windows   looked up 44,603 | on the shelf 44,516 | compiled   87 | PDFium's  80 | 3m46.93s | steps in the plan 126,520 {'noexec': 1307, 'local': 331, 'remote': 96, 'cache': 44560, 'skip': 80226}
+   ChromeOS  looked up  3,426 | on the shelf  3,326 | compiled  100 | PDFium's 100 | 1m41.94s | steps in the plan 154,169 {'noexec': 213, 'local': 475, 'remote': 135, 'cache': 3331, 'skip': 150015}
+
+5. The day the compiler changed, 11 Dec 2026, the same Linux builder
+   looked up 82,000 | on the shelf 8,582 | compiled 73,418 | 9m59.36s | steps in the plan 174,356 {'noexec': 3093, 'local': 1169, 'remote': 74544, 'cache': 9244, 'skip': 86306}
+   sent to other machines: 74,544 steps of 2.79 s each on average, 57.8 hours of work in all; at most 640 at a time
+   whose files they are: chrome 14,321, components 11,609, third_party/blink 11,490, content 3,039, third_party/perfetto 2,875, ui 2,818, v8 2,367, services 2,308, third_party/dawn 1,841, base 1,745, third_party/swiftshader 1,553, third_party/pdfium 1,508, media 1,464, net 1,433, ... | PDFium 1,508
+
+6. The compiler change put in, then taken out again, on one machine
+   Android size check compile (with patch)       9m50.42s {'noexec': 7, 'local': 8023, 'remote': 114443, 'cache': 926, 'skip': 101193}
+   Android size check compile (without patch)    5m31.01s {'noexec': 1, 'local': 7711, 'remote': 0, 'cache': 114472, 'skip': 102408}
+   Linux size check   compile (with patch)      18m50.47s {'noexec': 2200, 'local': 704, 'remote': 47730, 'cache': 207, 'skip': 47262}
+   Linux size check   compile (without patch)    2m30.19s {'noexec': 2200, 'local': 694, 'remote': 0, 'cache': 47934, 'skip': 47275}

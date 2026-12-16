@@ -1,0 +1,2352 @@
+{
+  "10": {
+    "text": "You know that name before you do the work. So first, look on a shared shelf. If the piece is there, take it. Here the file pays off: same versions, same names, on every machine.",
+    "said": "You know that name before you do the work. So first, look on a shared shelf. If the piece is there, take it. Here the file pays off: same versions, same names, on every machine.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 12.295,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "know",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "that",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "name",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "before",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "you",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "do",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "the",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "work.",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "So",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "first,",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "look",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "on",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "a",
+        "start": 3.52,
+        "end": 3.6
+      },
+      {
+        "text": "shared",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "text": "shelf.",
+        "start": 4.16,
+        "end": 4.8
+      },
+      {
+        "text": "If",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "the",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "piece",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "is",
+        "start": 5.6,
+        "end": 5.76
+      },
+      {
+        "text": "there,",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "take",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "it.",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "Here",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "the",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "text": "file",
+        "start": 7.6,
+        "end": 8.08
+      },
+      {
+        "text": "pays",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "text": "off:",
+        "start": 8.56,
+        "end": 9.12
+      },
+      {
+        "text": "same",
+        "start": 9.12,
+        "end": 9.52
+      },
+      {
+        "text": "versions,",
+        "start": 9.52,
+        "end": 10.32
+      },
+      {
+        "text": "same",
+        "start": 10.32,
+        "end": 10.64
+      },
+      {
+        "text": "names,",
+        "start": 10.64,
+        "end": 11.04
+      },
+      {
+        "text": "on",
+        "start": 11.12,
+        "end": 11.28
+      },
+      {
+        "text": "every",
+        "start": 11.28,
+        "end": 11.6
+      },
+      {
+        "text": "machine.",
+        "start": 11.6,
+        "end": 12.16
+      }
+    ],
+    "heard": "You know that name before you do the work. So first look on a shared shelf. If the piece is there, take it. Here the file pays off, same versions, same names on every machine."
+  },
+  "11": {
+    "text": "So before each file, someone asks: has anyone compiled this already? First a helper called goma asked, in a language of its own. Then reclient asked, in an open one, so any company could answer. Now the build program, Siso, asks for itself.",
+    "said": "So before each file, someone asks: has anyone compiled this already? First a helper called goma asked, in a language of its own. Then re-client asked, in an open one, so any company could answer. Now the build program, sheeso, asks for itself.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 17.677,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "before",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "each",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "file,",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "someone",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "asks:",
+        "start": 1.6,
+        "end": 2.4
+      },
+      {
+        "text": "has",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "anyone",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "compiled",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "this",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "already?",
+        "start": 3.92,
+        "end": 4.72
+      },
+      {
+        "text": "First",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "a",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "helper",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "called",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "goma",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "asked,",
+        "start": 6.72,
+        "end": 7.12
+      },
+      {
+        "text": "in",
+        "start": 7.2,
+        "end": 7.36
+      },
+      {
+        "text": "a",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "language",
+        "start": 7.52,
+        "end": 7.92
+      },
+      {
+        "text": "of",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "its",
+        "start": 8.08,
+        "end": 8.4
+      },
+      {
+        "text": "own.",
+        "start": 8.4,
+        "end": 9.04
+      },
+      {
+        "text": "Then",
+        "start": 9.04,
+        "end": 9.36
+      },
+      {
+        "text": "reclient",
+        "start": 9.36,
+        "end": 10.4
+      },
+      {
+        "text": "asked,",
+        "start": 10.4,
+        "end": 10.88
+      },
+      {
+        "text": "in",
+        "start": 10.88,
+        "end": 11.12
+      },
+      {
+        "text": "an",
+        "start": 11.12,
+        "end": 11.28
+      },
+      {
+        "text": "open",
+        "start": 11.28,
+        "end": 11.6
+      },
+      {
+        "text": "one,",
+        "start": 11.6,
+        "end": 11.76
+      },
+      {
+        "text": "so",
+        "start": 11.84,
+        "end": 12.08
+      },
+      {
+        "text": "any",
+        "start": 12.08,
+        "end": 12.4
+      },
+      {
+        "text": "company",
+        "start": 12.4,
+        "end": 12.8
+      },
+      {
+        "text": "could",
+        "start": 12.8,
+        "end": 13.04
+      },
+      {
+        "text": "answer.",
+        "start": 13.04,
+        "end": 14
+      },
+      {
+        "text": "Now",
+        "start": 14,
+        "end": 14.32
+      },
+      {
+        "text": "the",
+        "start": 14.32,
+        "end": 14.48
+      },
+      {
+        "text": "build",
+        "start": 14.48,
+        "end": 14.96
+      },
+      {
+        "text": "program,",
+        "start": 14.96,
+        "end": 15.44
+      },
+      {
+        "text": "Siso,",
+        "start": 15.44,
+        "end": 16.48
+      },
+      {
+        "text": "asks",
+        "start": 16.48,
+        "end": 16.88
+      },
+      {
+        "text": "for",
+        "start": 16.88,
+        "end": 17.04
+      },
+      {
+        "text": "itself.",
+        "start": 17.04,
+        "end": 17.52
+      }
+    ],
+    "heard": "So before each file someone asks, has anyone compiled this already? First a helper called Goma asked in a language of its own. Then re client asked, in an open one so any company could answer. Now the build program, She so, asks for itself."
+  },
+  "12": {
+    "text": "How many files did the build have to compile that morning? Out of eighty thousand, a hundred and six. A hundred of those were PDFium's.",
+    "said": "How many files did the build have to compile that morning? Out of eighty thousand, a hundred and six. A hundred of those were PD effium's.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 9.458,
+    "words": [
+      {
+        "text": "How",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "many",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "files",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "did",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "build",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "have",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "to",
+        "start": 1.92,
+        "end": 2.08
+      },
+      {
+        "text": "compile",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "that",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "morning?",
+        "start": 2.8,
+        "end": 3.6
+      },
+      {
+        "text": "Out",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "of",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "eighty",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "thousand,",
+        "start": 4.56,
+        "end": 5.28
+      },
+      {
+        "text": "a",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "hundred",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "text": "and",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "six.",
+        "start": 6,
+        "end": 6.8
+      },
+      {
+        "text": "A",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "hundred",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "of",
+        "start": 7.44,
+        "end": 7.52
+      },
+      {
+        "text": "those",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "were",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "PDFium's.",
+        "start": 8,
+        "end": 9.28
+      }
+    ],
+    "heard": "How many files did the build have to compile that morning? Out of eighty thousand, one hundred and six. A hundred of those were PDFs."
+  },
+  "13": {
+    "text": "The whole build took four and a half minutes. Thirty-four minutes after that one line changed, the new PDFium was in.",
+    "said": "The whole build took four and a half minutes. Thirty-four minutes after that one line changed, the new PD effium was in.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 8.012,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "whole",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "build",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "took",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "four",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "and",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "a",
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "text": "half",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "minutes.",
+        "start": 2.08,
+        "end": 2.8
+      },
+      {
+        "text": "Thirty-four",
+        "start": 2.8,
+        "end": 3.6
+      },
+      {
+        "text": "minutes",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "after",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "that",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "one",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "line",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "changed,",
+        "start": 5.2,
+        "end": 5.92
+      },
+      {
+        "text": "the",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "new",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "PDFium",
+        "start": 6.32,
+        "end": 7.6
+      },
+      {
+        "text": "was",
+        "start": 7.6,
+        "end": 7.68
+      },
+      {
+        "text": "in.",
+        "start": 7.68,
+        "end": 7.92
+      }
+    ],
+    "heard": "The whole build took four and a half minutes. Thirty four minutes after that one line changed, the new PD Efium was in."
+  },
+  "15": {
+    "text": "But the file lists the compiler too, and the compiler is part of every name. Eight days later, that entry changed, and nothing else. New compiler, new names: seventy-three thousand files had to be compiled.",
+    "said": "But the file lists the compiler too, and the compiler is part of every name. Eight days later, that entry changed, and nothing else. New compiler, new names: seventy-three thousand files had to be compiled.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 14.861,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "file",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "lists",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.2
+      },
+      {
+        "text": "compiler",
+        "start": 1.2,
+        "end": 1.76
+      },
+      {
+        "text": "too,",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "and",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "the",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "compiler",
+        "start": 2.88,
+        "end": 3.6
+      },
+      {
+        "text": "is",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "part",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "of",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "every",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "name.",
+        "start": 4.64,
+        "end": 5.36
+      },
+      {
+        "text": "Eight",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "days",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "later,",
+        "start": 6.08,
+        "end": 6.56
+      },
+      {
+        "text": "that",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "entry",
+        "start": 6.88,
+        "end": 7.44
+      },
+      {
+        "text": "changed,",
+        "start": 7.44,
+        "end": 8.08
+      },
+      {
+        "text": "and",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "nothing",
+        "start": 8.32,
+        "end": 8.8
+      },
+      {
+        "text": "else.",
+        "start": 8.8,
+        "end": 9.6
+      },
+      {
+        "text": "New",
+        "start": 9.6,
+        "end": 9.76
+      },
+      {
+        "text": "compiler,",
+        "start": 10,
+        "end": 10.8
+      },
+      {
+        "text": "new",
+        "start": 10.8,
+        "end": 11.12
+      },
+      {
+        "text": "names:",
+        "start": 11.12,
+        "end": 11.84
+      },
+      {
+        "text": "seventy-three",
+        "start": 11.84,
+        "end": 12.64
+      },
+      {
+        "text": "thousand",
+        "start": 12.64,
+        "end": 13.04
+      },
+      {
+        "text": "files",
+        "start": 13.12,
+        "end": 13.6
+      },
+      {
+        "text": "had",
+        "start": 13.6,
+        "end": 13.84
+      },
+      {
+        "text": "to",
+        "start": 13.84,
+        "end": 14
+      },
+      {
+        "text": "be",
+        "start": 14,
+        "end": 14.16
+      },
+      {
+        "text": "compiled.",
+        "start": 14.16,
+        "end": 14.72
+      }
+    ],
+    "heard": "But the file lists the compiler too, and the compiler is part of every name. Eight days later, that entry changed, and nothing else. New compiler, new names, seventy three thousand files had to be compiled."
+  },
+  "16": {
+    "text": "At home, your first build is always like that. Anyone can copy the file, and the open code it points to. But Chrome's own shelf is by invitation, and yours starts out empty.",
+    "said": "At home, your first build is always like that. Anyone can copy the file, and the open code it points to. But Chrome's own shelf is by invitation, and yours starts out empty.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 12.914,
+    "words": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "home,",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "your",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "first",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "build",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "is",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "always",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "like",
+        "start": 2.16,
+        "end": 2.48
+      },
+      {
+        "text": "that.",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "Anyone",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "can",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "copy",
+        "start": 3.84,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "file,",
+        "start": 4.56,
+        "end": 5.12
+      },
+      {
+        "text": "and",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "open",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "code",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "it",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "points",
+        "start": 6.48,
+        "end": 6.96
+      },
+      {
+        "text": "to.",
+        "start": 6.96,
+        "end": 7.6
+      },
+      {
+        "text": "But",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "Chrome's",
+        "start": 7.84,
+        "end": 8.56
+      },
+      {
+        "text": "own",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "shelf",
+        "start": 8.8,
+        "end": 9.28
+      },
+      {
+        "text": "is",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "by",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "invitation,",
+        "start": 9.76,
+        "end": 10.8
+      },
+      {
+        "text": "and",
+        "start": 10.8,
+        "end": 11.12
+      },
+      {
+        "text": "yours",
+        "start": 11.12,
+        "end": 11.6
+      },
+      {
+        "text": "starts",
+        "start": 11.6,
+        "end": 12
+      },
+      {
+        "text": "out",
+        "start": 12,
+        "end": 12.24
+      },
+      {
+        "text": "empty.",
+        "start": 12.24,
+        "end": 12.8
+      }
+    ],
+    "heard": "At home, your first build is always like that. Anyone can copy the file and the open code it points to. But Chrome's own shelf is by invitation, and yours starts out empty."
+  },
+  "17": {
+    "text": "So how do you build one browser from hundreds of projects? Write every version down in one file, and never compile the same thing twice.",
+    "said": "So how do you build one browser from hundreds of projects? Write every version down in one file, and never compile the same thing twice.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 9.249,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "how",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "do",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "you",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "build",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "one",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "browser",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "from",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "hundreds",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "of",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "projects?",
+        "start": 2.72,
+        "end": 3.76
+      },
+      {
+        "text": "Write",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "every",
+        "start": 4.16,
+        "end": 4.56
+      },
+      {
+        "text": "version",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "down",
+        "start": 4.96,
+        "end": 5.28
+      },
+      {
+        "text": "in",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "one",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "file,",
+        "start": 5.84,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "never",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "compile",
+        "start": 7.12,
+        "end": 7.68
+      },
+      {
+        "text": "the",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "same",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "thing",
+        "start": 8.16,
+        "end": 8.56
+      },
+      {
+        "text": "twice.",
+        "start": 8.56,
+        "end": 9.12
+      }
+    ],
+    "heard": "So how do you build one browser from hundreds of projects? Write every version down in one file and never compile the same thing twice."
+  },
+  "01": {
+    "text": "Open a scanned letter in Chrome, and a separate project draws the page. Its name is PDFium, and there are hundreds more inside. How do you build one browser from hundreds of projects?",
+    "said": "Open a scanned letter in Chrome, and a separate project draws the page. Its name is PD effium, and there are hundreds more inside. How do you build one browser from hundreds of projects?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 13.563,
+    "words": [
+      {
+        "text": "Open",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "a",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "scanned",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "letter",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "in",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "Chrome,",
+        "start": 1.6,
+        "end": 2.32
+      },
+      {
+        "text": "and",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "a",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "separate",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "project",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "draws",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "page.",
+        "start": 4.48,
+        "end": 5.28
+      },
+      {
+        "text": "Its",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "name",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "is",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "PDFium,",
+        "start": 6.16,
+        "end": 7.68
+      },
+      {
+        "text": "and",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "there",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "are",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "hundreds",
+        "start": 8.24,
+        "end": 8.8
+      },
+      {
+        "text": "more",
+        "start": 8.8,
+        "end": 9.12
+      },
+      {
+        "text": "inside.",
+        "start": 9.12,
+        "end": 10.16
+      },
+      {
+        "text": "How",
+        "start": 10.16,
+        "end": 10.48
+      },
+      {
+        "text": "do",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "you",
+        "start": 10.72,
+        "end": 10.88
+      },
+      {
+        "text": "build",
+        "start": 10.88,
+        "end": 11.2
+      },
+      {
+        "text": "one",
+        "start": 11.2,
+        "end": 11.44
+      },
+      {
+        "text": "browser",
+        "start": 11.44,
+        "end": 12
+      },
+      {
+        "text": "from",
+        "start": 12,
+        "end": 12.24
+      },
+      {
+        "text": "hundreds",
+        "start": 12.24,
+        "end": 12.64
+      },
+      {
+        "text": "of",
+        "start": 12.64,
+        "end": 12.8
+      },
+      {
+        "text": "projects?",
+        "start": 12.8,
+        "end": 13.36
+      }
+    ],
+    "heard": "Open a scanned letter in Chrome, and a separate project draws the page. Its name is PDF, and there are hundreds more inside. How do you build one browser from hundreds of projects?"
+  },
+  "02": {
+    "text": "The trouble is, they keep changing. If everyone just took the newest of each, two people starting ten minutes apart would build two different browsers.",
+    "said": "The trouble is, they keep changing. If everyone just took the newest of each, two people starting ten minutes apart would build two different browsers.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 9.971,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "trouble",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "is,",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "they",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "keep",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "changing.",
+        "start": 1.84,
+        "end": 2.88
+      },
+      {
+        "text": "If",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "everyone",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "just",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "took",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "the",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "newest",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "of",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "each,",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "two",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "people",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "starting",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "ten",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "minutes",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "apart",
+        "start": 7.36,
+        "end": 7.84
+      },
+      {
+        "text": "would",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "build",
+        "start": 8.08,
+        "end": 8.4
+      },
+      {
+        "text": "two",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "different",
+        "start": 8.64,
+        "end": 9.04
+      },
+      {
+        "text": "browsers.",
+        "start": 9.04,
+        "end": 9.84
+      }
+    ],
+    "heard": "The trouble is they keep changing. If everyone just took the newest of each, two people starting ten minutes apart would build two different browsers."
+  },
+  "04": {
+    "text": "So every version is written down, in one long file. This line is PDFium's: forty digits that stand for one exact copy of its code. Follow the file, and every machine gets the same copy.",
+    "said": "So every version is written down, in one long file. This line is PD effium's: forty digits that stand for one exact copy of its code. Follow the file, and every machine gets the same copy.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 15.106,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "every",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "version",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "is",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "written",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "down,",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "in",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "one",
+        "start": 2.32,
+        "end": 2.64
+      },
+      {
+        "text": "long",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "file.",
+        "start": 3.12,
+        "end": 4.08
+      },
+      {
+        "text": "This",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "line",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "is",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "PDFium's:",
+        "start": 4.96,
+        "end": 6.72
+      },
+      {
+        "text": "forty",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "digits",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "that",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "stand",
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "text": "for",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "one",
+        "start": 8.48,
+        "end": 8.8
+      },
+      {
+        "text": "exact",
+        "start": 8.8,
+        "end": 9.28
+      },
+      {
+        "text": "copy",
+        "start": 9.28,
+        "end": 9.68
+      },
+      {
+        "text": "of",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "its",
+        "start": 9.92,
+        "end": 10.16
+      },
+      {
+        "text": "code.",
+        "start": 10.16,
+        "end": 11.12
+      },
+      {
+        "text": "Follow",
+        "start": 11.12,
+        "end": 11.6
+      },
+      {
+        "text": "the",
+        "start": 11.6,
+        "end": 11.84
+      },
+      {
+        "text": "file,",
+        "start": 11.84,
+        "end": 12.4
+      },
+      {
+        "text": "and",
+        "start": 12.4,
+        "end": 12.72
+      },
+      {
+        "text": "every",
+        "start": 12.72,
+        "end": 13.04
+      },
+      {
+        "text": "machine",
+        "start": 13.04,
+        "end": 13.52
+      },
+      {
+        "text": "gets",
+        "start": 13.52,
+        "end": 13.84
+      },
+      {
+        "text": "the",
+        "start": 13.84,
+        "end": 14
+      },
+      {
+        "text": "same",
+        "start": 14,
+        "end": 14.32
+      },
+      {
+        "text": "copy.",
+        "start": 14.32,
+        "end": 14.96
+      }
+    ],
+    "heard": "So every version is written down in one long file. This line is PDFs, forty digits that stand for one exact copy of its code. Follow the file, and every machine gets the same copy."
+  },
+  "05": {
+    "text": "But a written version goes stale. On the second of December, PDFium learned to open some scans twice as fast. Chrome's file still named the older copy.",
+    "said": "But a written version goes stale. On the second of December, PD effium learned to open some scans twice as fast. Chrome's file still named the older copy.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 11.353,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "written",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "version",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "goes",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "stale.",
+        "start": 1.44,
+        "end": 2.4
+      },
+      {
+        "text": "On",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "the",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "second",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "of",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "December,",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "PDFium",
+        "start": 4,
+        "end": 5.2
+      },
+      {
+        "text": "learned",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "to",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "open",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "some",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "scans",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "text": "twice",
+        "start": 6.88,
+        "end": 7.36
+      },
+      {
+        "text": "as",
+        "start": 7.36,
+        "end": 7.68
+      },
+      {
+        "text": "fast.",
+        "start": 7.68,
+        "end": 8.32
+      },
+      {
+        "text": "Chrome's",
+        "start": 8.32,
+        "end": 9.12
+      },
+      {
+        "text": "file",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "still",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "text": "named",
+        "start": 9.84,
+        "end": 10.16
+      },
+      {
+        "text": "the",
+        "start": 10.16,
+        "end": 10.32
+      },
+      {
+        "text": "older",
+        "start": 10.32,
+        "end": 10.64
+      },
+      {
+        "text": "copy.",
+        "start": 10.64,
+        "end": 11.04
+      }
+    ],
+    "heard": "But a written version goes stale. On the second of December, PD Ephium learned to open some scans twice as fast. Chrome's file still named the older copy."
+  },
+  "06": {
+    "text": "So the next morning, a robot changed that one line: forty digits out, forty digits in. That day alone, robots changed the file more than a hundred and seventy times.",
+    "said": "So the next morning, a robot changed that one line: forty digits out, forty digits in. That day alone, robots changed the file more than a hundred and seventy times.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 12.277,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "next",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "morning,",
+        "start": 0.64,
+        "end": 1.2
+      },
+      {
+        "text": "a",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "robot",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "changed",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "that",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "one",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "line:",
+        "start": 2.88,
+        "end": 3.68
+      },
+      {
+        "text": "forty",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "digits",
+        "start": 4.08,
+        "end": 4.64
+      },
+      {
+        "text": "out,",
+        "start": 4.64,
+        "end": 5.12
+      },
+      {
+        "text": "forty",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "digits",
+        "start": 5.6,
+        "end": 6.24
+      },
+      {
+        "text": "in.",
+        "start": 6.24,
+        "end": 6.88
+      },
+      {
+        "text": "That",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "day",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "alone,",
+        "start": 7.52,
+        "end": 8.24
+      },
+      {
+        "text": "robots",
+        "start": 8.24,
+        "end": 8.88
+      },
+      {
+        "text": "changed",
+        "start": 8.88,
+        "end": 9.28
+      },
+      {
+        "text": "the",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "file",
+        "start": 9.44,
+        "end": 10
+      },
+      {
+        "text": "more",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "text": "than",
+        "start": 10.16,
+        "end": 10.4
+      },
+      {
+        "text": "a",
+        "start": 10.4,
+        "end": 10.56
+      },
+      {
+        "text": "hundred",
+        "start": 10.56,
+        "end": 10.88
+      },
+      {
+        "text": "and",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "seventy",
+        "start": 11.04,
+        "end": 11.52
+      },
+      {
+        "text": "times.",
+        "start": 11.52,
+        "end": 11.92
+      }
+    ],
+    "heard": "So the next morning, a robot changed that one line. Forty digits out, forty digits in. That day alone, robots changed the file more than a hundred and seventy times."
+  },
+  "08": {
+    "text": "But does Chrome still work with the new PDFium? To find out, you first have to compile eighty thousand files: turn each one from code into something a computer can run. On a laptop, that's a whole working day.",
+    "said": "But does Chrome still work with the new PD effium? To find out, you first have to compile eighty thousand files: turn each one from code into something a computer can run. On a laptop, that's a whole working day.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 15.104,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "does",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "Chrome",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "still",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "work",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "with",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "new",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "PDFium?",
+        "start": 2.08,
+        "end": 3.6
+      },
+      {
+        "text": "To",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "find",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "out,",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "you",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "first",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "have",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "to",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "compile",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "eighty",
+        "start": 6.08,
+        "end": 6.526
+      },
+      {
+        "text": "thousand",
+        "start": 6.526,
+        "end": 7.12
+      },
+      {
+        "text": "files:",
+        "start": 7.12,
+        "end": 8.08
+      },
+      {
+        "text": "turn",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "text": "each",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "one",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "from",
+        "start": 9.04,
+        "end": 9.36
+      },
+      {
+        "text": "code",
+        "start": 9.36,
+        "end": 9.84
+      },
+      {
+        "text": "into",
+        "start": 9.84,
+        "end": 10.08
+      },
+      {
+        "text": "something",
+        "start": 10.08,
+        "end": 10.48
+      },
+      {
+        "text": "a",
+        "start": 10.48,
+        "end": 10.64
+      },
+      {
+        "text": "computer",
+        "start": 10.64,
+        "end": 11.2
+      },
+      {
+        "text": "can",
+        "start": 11.2,
+        "end": 11.52
+      },
+      {
+        "text": "run.",
+        "start": 11.52,
+        "end": 12.24
+      },
+      {
+        "text": "On",
+        "start": 12.24,
+        "end": 12.48
+      },
+      {
+        "text": "a",
+        "start": 12.48,
+        "end": 12.64
+      },
+      {
+        "text": "laptop,",
+        "start": 12.64,
+        "end": 13.44
+      },
+      {
+        "text": "that's",
+        "start": 13.44,
+        "end": 13.84
+      },
+      {
+        "text": "a",
+        "start": 13.84,
+        "end": 13.92
+      },
+      {
+        "text": "whole",
+        "start": 13.92,
+        "end": 14.24
+      },
+      {
+        "text": "working",
+        "start": 14.24,
+        "end": 14.64
+      },
+      {
+        "text": "day.",
+        "start": 14.64,
+        "end": 14.96
+      }
+    ],
+    "heard": "But does Chrome still work with the new PD Ephium? To find out, you first have to compile 80,000 files. Turn each one from code into something a computer can run. On a laptop, that's a whole working day."
+  },
+  "09": {
+    "text": "But only PDFium is new. Nearly everything else has been compiled before, on some machine. So give each finished piece a name, made from what goes in: the command, the compiler, and every file it reads.",
+    "said": "But only PD effium is new. Nearly everything else has been compiled before, on some machine. So give each finished piece a name, made from what goes in: the command, the compiler, and every file it reads.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 14.928,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "only",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "PDFium",
+        "start": 0.48,
+        "end": 1.6
+      },
+      {
+        "text": "is",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "new.",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "Nearly",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "everything",
+        "start": 2.88,
+        "end": 3.28
+      },
+      {
+        "text": "else",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "has",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "been",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "compiled",
+        "start": 4.08,
+        "end": 4.8
+      },
+      {
+        "text": "before,",
+        "start": 4.8,
+        "end": 5.28
+      },
+      {
+        "text": "on",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "some",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "machine.",
+        "start": 5.84,
+        "end": 6.8
+      },
+      {
+        "text": "So",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "give",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "each",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "finished",
+        "start": 7.76,
+        "end": 8.24
+      },
+      {
+        "text": "piece",
+        "start": 8.24,
+        "end": 8.56
+      },
+      {
+        "text": "a",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "name,",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "made",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "from",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "what",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "goes",
+        "start": 9.92,
+        "end": 10.32
+      },
+      {
+        "text": "in:",
+        "start": 10.32,
+        "end": 10.96
+      },
+      {
+        "text": "the",
+        "start": 10.96,
+        "end": 11.2
+      },
+      {
+        "text": "command,",
+        "start": 11.2,
+        "end": 12
+      },
+      {
+        "text": "the",
+        "start": 12,
+        "end": 12.24
+      },
+      {
+        "text": "compiler,",
+        "start": 12.24,
+        "end": 13.04
+      },
+      {
+        "text": "and",
+        "start": 13.04,
+        "end": 13.28
+      },
+      {
+        "text": "every",
+        "start": 13.28,
+        "end": 13.6
+      },
+      {
+        "text": "file",
+        "start": 13.6,
+        "end": 14.08
+      },
+      {
+        "text": "it",
+        "start": 14.08,
+        "end": 14.24
+      },
+      {
+        "text": "reads.",
+        "start": 14.24,
+        "end": 14.72
+      }
+    ],
+    "heard": "But only PDF is new. Nearly everything else has been compiled before on some machine. So give each finished piece a name made from what goes in. The command, the compiler, and every file it reads."
+  }
+}

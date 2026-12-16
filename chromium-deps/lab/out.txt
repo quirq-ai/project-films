@@ -1,0 +1,37 @@
+== 1. How many projects is the Chrome on this Mac built from?
+Chrome/159.0.8154.59 on this Mac, chrome://credits: 471 entries, 463 different names
+among them: ANGLE, ffmpeg, harfbuzz, PDFium, Skia, sqlite, V8 JavaScript Engine, WebRTC
+
+== 2. One list, two machines, one shelf
+A toy browser on this Mac: 5 made-up projects, 31 files to compile
+Compiler: Apple clang version 17.0.0 (clang-1700.0.13.5)
+
+The list, one exact version a line:
+window    b99969d19d1caae408c279785980ce14871f843b
+text      209887322224b605731af47c061985dd5f665abc
+network   027c502862cd52cbe46ec93ab886fb72c82e4c36
+pictures  185e5dc006a941937b537b9874a3ea5c70f589cf
+pages     64ede2889d51904c0cd6eff7fccd839f1aaf56f0
+
+Two machines, one list, one shelf:
+desk      first build                         31 compiled    0 from the shelf
+laptop    first build, same list               0 compiled   31 from the shelf
+laptop    compiled them all anyway: 31 of 31 results are the same, byte for byte
+
+One small file, pages/pages_1.cc: 6 lines
+  it reads 872 files: 3 of ours and 869 that came with the compiler
+  its name on desk   fea5f3f92973f2f2b534a423c5e98f347912538a77fbe7dd538e8ec87a78d5da
+  its name on laptop fea5f3f92973f2f2b534a423c5e98f347912538a77fbe7dd538e8ec87a78d5da
+laptop    pages moved on, the list did not     0 compiled   31 from the shelf
+
+One line of the list changes:
+- pages     64ede2889d51904c0cd6eff7fccd839f1aaf56f0
++ pages     92a4265ad958d3c28fb6d9fe16cf8db93ee9a36d
+laptop    one line changed                     3 compiled   28 from the shelf
+          compiled: pages/pages_0.cc, pages/pages_1.cc, pages/pages_2.cc
+          the name of pages/pages_1.cc is now 1e1a9df33f4b89624d40736a295d283975fa751054ee8abd9b3ed74ca276f49f
+desk      one line changed                     0 compiled   31 from the shelf
+
+The compiler's version is a word in every command. Only that word changes:
+laptop    a new compiler                      31 compiled    0 from the shelf
+laptop    back to the old compiler             0 compiled   31 from the shelf
