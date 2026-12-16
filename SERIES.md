@@ -300,6 +300,11 @@ Build it as SKILL.md says. What the first film taught:
   a frame waiting half empty, text on top of a drawing, a label up for under two seconds. Make a
   preview sheet of the whole film at 2-second steps with `scripts/frame.mjs` and fix all of it
   before the first render.
+- **Nothing to read is up for under two seconds.** `node scripts/text-times.mjs <id>` (from
+  `project-films`, after `node src/film.mjs`; it takes three seconds) lists every text with a word
+  in it that is readable for less than that. Run it before the first render, and bring the text in
+  earlier or give the frame a `hold`. An exception in small print needs longer: about a second
+  for every 15 characters.
 - **An empty place waits as an empty place.** The box, the line or the slot that a word will
   fill is there from the first second (fabric draws an empty crate that becomes block 8).
 - **A clock that runs faster than life says so** ("shown 8 times faster"), or it runs in real

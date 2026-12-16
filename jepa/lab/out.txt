@@ -1,0 +1,95 @@
+Python 3.12.7, torch 2.15.0, Darwin arm64, device mps
+5 seeds, 1200 steps of 256 clips each; a description is 8 numbers
+
+draw      seed 0  error 0.24, 0.040471 at step 100, 0.026217 at the end;  descriptions 2.87 apart, then 9.8520;  cup moves one 9.9894, leaves 0.0946;  finds the cup 100.0%;  reaches the goal 100%
+draw      seed 1  error 0.24, 0.039105 at step 100, 0.025680 at the end;  descriptions 2.79 apart, then 10.4592;  cup moves one 10.6011, leaves 0.0901;  finds the cup 100.0%;  reaches the goal 100%
+draw      seed 2  error 0.24, 0.040165 at step 100, 0.025797 at the end;  descriptions 2.79 apart, then 9.5647;  cup moves one 9.7286, leaves 0.0957;  finds the cup 100.0%;  reaches the goal 99%
+draw      seed 3  error 0.25, 0.039437 at step 100, 0.026032 at the end;  descriptions 2.85 apart, then 12.3016;  cup moves one 12.5065, leaves 0.0866;  finds the cup 100.0%;  reaches the goal 100%
+draw      seed 4  error 0.25, 0.039811 at step 100, 0.025936 at the end;  descriptions 2.80 apart, then 9.5397;  cup moves one 9.6509, leaves 0.0665;  finds the cup 100.0%;  reaches the goal 100%
+none      seed 0  error 1.00, 0.000173 at step 100, 0.000009 at the end;  descriptions 2.82 apart, then 0.0083;  cup moves one 0.0014, leaves 0.0083;  finds the cup 4.4%;  reaches the goal 9%
+none      seed 1  error 1.00, 0.000435 at step 100, 0.000008 at the end;  descriptions 2.82 apart, then 0.0084;  cup moves one 0.0014, leaves 0.0081;  finds the cup 5.0%;  reaches the goal 17%
+none      seed 2  error 1.01, 0.000289 at step 100, 0.000011 at the end;  descriptions 2.83 apart, then 0.0092;  cup moves one 0.0015, leaves 0.0089;  finds the cup 3.6%;  reaches the goal 11%
+none      seed 3  error 1.01, 0.000419 at step 100, 0.000010 at the end;  descriptions 2.82 apart, then 0.0088;  cup moves one 0.0013, leaves 0.0087;  finds the cup 4.4%;  reaches the goal 10%
+none      seed 4  error 1.01, 0.000383 at step 100, 0.000008 at the end;  descriptions 2.83 apart, then 0.0078;  cup moves one 0.0012, leaves 0.0079;  finds the cup 3.4%;  reaches the goal 9%
+copy      seed 0  error 1.00, 0.003724 at step 100, 0.002870 at the end;  descriptions 2.82 apart, then 2.6608;  cup moves one 2.6690, leaves 0.0151;  finds the cup 100.0%;  reaches the goal 100%
+copy      seed 1  error 1.00, 0.022110 at step 100, 0.001902 at the end;  descriptions 2.82 apart, then 2.6685;  cup moves one 2.6518, leaves 0.0122;  finds the cup 100.0%;  reaches the goal 100%
+copy      seed 2  error 1.01, 0.072839 at step 100, 0.002281 at the end;  descriptions 2.83 apart, then 2.7882;  cup moves one 2.7834, leaves 0.0107;  finds the cup 100.0%;  reaches the goal 99%
+copy      seed 3  error 1.01, 0.107005 at step 100, 0.003298 at the end;  descriptions 2.82 apart, then 2.8010;  cup moves one 2.7946, leaves 0.0132;  finds the cup 100.0%;  reaches the goal 100%
+copy      seed 4  error 1.01, 0.017035 at step 100, 0.001241 at the end;  descriptions 2.83 apart, then 2.7679;  cup moves one 2.7705, leaves 0.0109;  finds the cup 100.0%;  reaches the goal 100%
+quick     seed 0  error 1.00, 0.038283 at step 100, 0.000023 at the end;  descriptions 2.82 apart, then 0.0127;  cup moves one 0.0091, leaves 0.0092;  finds the cup 30.6%;  reaches the goal 13%
+quick     seed 1  error 1.00, 0.005703 at step 100, 0.014521 at the end;  descriptions 2.82 apart, then 2.4233;  cup moves one 2.3671, leaves 0.0478;  finds the cup 100.0%;  reaches the goal 100%
+quick     seed 2  error 1.01, 0.000934 at step 100, 0.000149 at the end;  descriptions 2.83 apart, then 0.0388;  cup moves one 0.0376, leaves 0.0125;  finds the cup 57.9%;  reaches the goal 21%
+quick     seed 3  error 1.01, 0.002949 at step 100, 0.000130 at the end;  descriptions 2.82 apart, then 0.0343;  cup moves one 0.0336, leaves 0.0099;  finds the cup 55.1%;  reaches the goal 20%
+quick     seed 4  error 1.01, 0.006586 at step 100, 0.000038 at the end;  descriptions 2.83 apart, then 0.0173;  cup moves one 0.0142, leaves 0.0093;  finds the cup 47.3%;  reaches the goal 24%
+shape     seed 0  error 1.01, 0.235777 at step 100, 0.006065 at the end;  descriptions 2.87 apart, then 2.5711;  cup moves one 2.5603, leaves 0.0942;  finds the cup 100.0%;  reaches the goal 100%
+shape     seed 1  error 0.91, 0.304431 at step 100, 0.008464 at the end;  descriptions 2.79 apart, then 2.5430;  cup moves one 2.5319, leaves 0.1018;  finds the cup 100.0%;  reaches the goal 98%
+shape     seed 2  error 1.00, 0.228569 at step 100, 0.007088 at the end;  descriptions 2.79 apart, then 2.5718;  cup moves one 2.5633, leaves 0.1035;  finds the cup 100.0%;  reaches the goal 99%
+shape     seed 3  error 0.94, 0.237191 at step 100, 0.006693 at the end;  descriptions 2.85 apart, then 2.5668;  cup moves one 2.5599, leaves 0.0954;  finds the cup 100.0%;  reaches the goal 94%
+shape     seed 4  error 0.98, 0.234249 at step 100, 0.005386 at the end;  descriptions 2.80 apart, then 2.5646;  cup moves one 2.5536, leaves 0.0810;  finds the cup 100.0%;  reaches the goal 84%
+untrained seed 0  descriptions 2.87 apart, then 2.8707;  cup moves one 1.6860, leaves 2.2899;  finds the cup 31.3%;  reaches the goal 4%
+untrained seed 1  descriptions 2.79 apart, then 2.7862;  cup moves one 1.7681, leaves 2.1912;  finds the cup 43.1%;  reaches the goal 21%
+untrained seed 2  descriptions 2.79 apart, then 2.7880;  cup moves one 1.8707, leaves 2.1639;  finds the cup 46.1%;  reaches the goal 49%
+untrained seed 3  descriptions 2.85 apart, then 2.8493;  cup moves one 1.7916, leaves 2.1105;  finds the cup 38.8%;  reaches the goal 34%
+untrained seed 4  descriptions 2.80 apart, then 2.7982;  cup moves one 1.8545, leaves 2.1724;  finds the cup 41.0%;  reaches the goal 24%
+
+=== all 5 seeds, lowest to highest
+draw      error at step 0 0.24 to 0.25;  at step 100 0.039105 to 0.040471;  at the end 0.025680 to 0.026217
+none      error at step 0 1.00 to 1.01;  at step 100 0.000173 to 0.000435;  at the end 0.000008 to 0.000011
+copy      error at step 0 1.00 to 1.01;  at step 100 0.003724 to 0.107005;  at the end 0.001241 to 0.003298
+quick     error at step 0 1.00 to 1.01;  at step 100 0.000934 to 0.038283;  at the end 0.000023 to 0.014521
+shape     error at step 0 0.91 to 1.01;  at step 100 0.228569 to 0.304431;  at the end 0.005386 to 0.008464
+none      finds the cup in a fresh picture 3.4 to 5.0% (pure guessing: 4%);  the cup's place moves a description 0.2 to 0.2 times as far as new leaves
+copy      finds the cup in a fresh picture 100.0 to 100.0% (pure guessing: 4%);  the cup's place moves a description 176.6 to 260.5 times as far as new leaves
+quick     finds the cup in a fresh picture 30.6 to 100.0% (pure guessing: 4%);  the cup's place moves a description 1.0 to 49.5 times as far as new leaves
+shape     finds the cup in a fresh picture 100.0 to 100.0% (pure guessing: 4%);  the cup's place moves a description 24.8 to 31.5 times as far as new leaves
+draw      finds the cup in a fresh picture 100.0 to 100.0% (pure guessing: 4%);  the cup's place moves a description 101.7 to 145.0 times as far as new leaves
+untrained finds the cup in a fresh picture 31.3 to 46.1% (pure guessing: 4%);  the cup's place moves a description 0.7 to 0.9 times as far as new leaves
+draw      share of the error at the end that is in the window 88.7 to 89.3%
+copy      error at the end 148 to 335 times that of none, seed by seed
+shape     error at the end 639 to 1034 times that of none, seed by seed
+
+=== surprise: the error on the third picture, as a multiple of the usual error
+none      every leaf shaken x0.97 to 1.04;  the cup jumps 12 places x1.0 to 1.0
+copy      every leaf shaken x1.00 to 1.01;  the cup jumps 12 places x1473.9 to 3319.7
+shape     every leaf shaken x1.04 to 1.08;  the cup jumps 12 places x156.2 to 232.1
+draw      every leaf shaken x1.00 to 1.00;  the cup jumps 12 places x2.5 to 2.5
+
+=== plan: the cup ends within 1 pixel of the goal, tries out of 100 in each seed
+none      9 to 17
+copy      99 to 100
+quick     13 to 100
+shape     84 to 100
+draw      99 to 100
+untrained 4 to 49
+random    3 to 13
+
+=== seed 0: the descriptions of three pictures, before and after
+none   step    0  cup left   +0.021  -0.777  -0.017  -0.736  +0.003  +2.229  +0.540  -1.263
+none   step    0  cup right  +0.994  -0.324  +1.342  +0.366  +0.852  -0.403  -1.206  -1.621
+none   step    0  no cup     -1.382  -1.031  +0.789  +0.775  +0.891  +0.046  -1.270  +1.181
+none   step 1200  cup left   +1.623  +0.588  -0.012  -1.176  -0.687  +1.035  +0.075  -1.445
+none   step 1200  cup right  +1.623  +0.590  -0.007  -1.181  -0.684  +1.029  +0.075  -1.445
+none   step 1200  no cup     +1.621  +0.586  -0.009  -1.177  -0.689  +1.038  +0.073  -1.444
+copy   step    0  cup left   +0.021  -0.777  -0.017  -0.736  +0.003  +2.229  +0.540  -1.263
+copy   step    0  cup right  +0.994  -0.324  +1.342  +0.366  +0.852  -0.403  -1.206  -1.621
+copy   step    0  no cup     -1.382  -1.031  +0.789  +0.775  +0.891  +0.046  -1.270  +1.181
+copy   step 1200  cup left   -0.366  -0.079  -0.065  -0.756  +1.738  +0.271  +1.028  -1.770
+copy   step 1200  cup right  +1.199  -0.880  -1.598  +0.903  -0.448  -0.566  +0.013  +1.377
+copy   step 1200  no cup     -1.080  -1.278  -0.571  +2.110  +0.370  +0.028  -0.102  +0.524
+shape  step    0  cup left   -0.041  -0.678  -0.071  -0.645  -0.055  +1.721  +0.373  -1.065
+shape  step    0  cup right  +1.582  -0.201  +2.053  +0.732  +1.390  -0.307  -1.394  -1.956
+shape  step    0  no cup     -0.885  -0.576  +1.029  +1.017  +1.118  +0.374  -0.786  +1.374
+shape  step 1200  cup left   +0.151  +0.375  -0.183  +0.071  -2.289  +0.485  +0.739  +0.043
+shape  step 1200  cup right  -1.006  +0.368  -0.736  -0.398  -0.225  -1.359  -1.620  -0.469
+shape  step 1200  no cup     -1.385  +0.375  -0.593  -0.481  +0.375  -0.497  +1.315  +1.114
+
+=== seed 0: how far apart the descriptions of 312 pictures are, by step
+none   0:2.8239  10:0.4891  20:0.1908  30:0.1171  40:0.0865  60:0.0577  80:0.0398  100:0.0303  150:0.0194  200:0.0154  300:0.0124  400:0.0111  600:0.0096  800:0.0088  1000:0.0084  1200:0.0083
+copy   0:2.8239  10:2.7917  20:2.2975  30:1.3856  40:0.8188  60:0.39  80:0.2362  100:0.1807  150:0.2306  200:0.4401  300:1.2149  400:2.0206  600:2.5832  800:2.6447  1000:2.6577  1200:2.6608
+quick  0:2.8239  10:0.5694  20:0.2286  30:0.1446  40:0.1068  60:0.0738  80:0.0354  100:0.0238  150:0.0186  200:0.0166  300:0.0147  400:0.0139  600:0.0132  800:0.0129  1000:0.0128  1200:0.0127
+shape  0:2.8707  10:2.1197  20:1.7298  30:1.7671  40:1.8257  60:2.0426  80:2.0188  100:2.2791  150:2.3496  200:2.3952  300:2.4589  400:2.4657  600:2.5626  800:2.5667  1000:2.5797  1200:2.5711
+
+=== seed 0: from place 3 to the goal picture's place 20
+none   places after each push [3, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];  the first 300 plans end 0.0115 to 0.0153 from the goal
+copy   places after each push [3, 6, 8, 11, 14, 17, 20, 21, 21, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20];  the first 300 plans end 0.0567 to 5.9721 from the goal
+shape  places after each push [3, 6, 8, 11, 13, 16, 19, 20, 20, 19, 19, 19, 19, 18, 18, 18, 19, 19, 19];  the first 300 plans end 1.4103 to 5.3833 from the goal

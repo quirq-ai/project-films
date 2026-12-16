@@ -1,0 +1,36 @@
+none  same networks as data.json: largest difference in the three descriptions 0.00005
+none  clip 8, 10, 12   written about picture 3  +1.62 +0.59 -0.01 -1.18 -0.69 +1.03 +0.08 -1.45
+                       guessed from 1 and 2     +1.62 +0.58 -0.01 -1.18 -0.69 +1.03 +0.08 -1.45   error 0.000009
+none  cup at place 12         +1.62 +0.58 -0.00 -1.18 -0.69 +1.04 +0.08 -1.45
+      no cup                  +1.62 +0.59 -0.01 -1.18 -0.69 +1.04 +0.07 -1.44
+none  trace, cup at         4  5  6  7  8  9 10 11 12 13 14  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2
+      its guess points to  18 18 18 18  2  2 18 18 18 18  2 18 18 18 18 18 18 18 18  4 18 18  4 18 18 18  4 18 18
+      it reads             19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19  0 10 11 15 12  5 11  2  4  9 11 14
+none  trace slide 11 pictures, error 0.000007 to 0.000008
+none  trace jump   1 pictures, error 0.000008 to 0.000008   [0.0]
+none  trace rest   5 pictures, error 0.000008 to 0.000008   [0.0, 0.0, 0.0, 0.0, 0.0]
+none  trace shake 12 pictures, error 0.000003 to 0.000021
+copy  same networks as data.json: largest difference in the three descriptions 0.00005
+copy  clip 8, 10, 12   written about picture 3  -0.09 +0.66 +0.61 +1.75 -1.51 +0.33 -0.54 -1.20
+                       guessed from 1 and 2     -0.14 +0.64 +0.58 +1.74 -1.50 +0.32 -0.45 -1.20   error 0.001597
+copy  cup at place 12         -0.09 +0.65 +0.61 +1.76 -1.50 +0.33 -0.54 -1.21
+      no cup                  -1.08 -1.28 -0.57 +2.11 +0.37 +0.03 -0.10 +0.52
+copy  trace, cup at         4  5  6  7  8  9 10 11 12 13 14  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2
+      its guess points to   4  5  6  7  8  9 10 11 12 13 14 15  0  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2
+      it reads              4  5  6  7  8  9 10 11 12 13 14  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2
+copy  trace slide 11 pictures, error 0.000655 to 0.006066
+copy  trace jump   1 pictures, error 3.416965 to 3.416965   [3.417]
+copy  trace rest   5 pictures, error 0.000532 to 3.338752   [3.3388, 0.0005, 0.0005, 0.0005, 0.0005]
+copy  trace shake 12 pictures, error 0.000317 to 0.000955
+shape same networks as data.json: largest difference in the three descriptions 0.00005
+shape clip 8, 10, 12   written about picture 3  +0.32 -0.45 +0.77 -0.43 +1.32 +1.42 -0.05 +0.84
+                       guessed from 1 and 2     +0.33 -0.56 +0.69 -0.41 +1.25 +1.26 -0.01 +0.84   error 0.006314
+shape cup at place 12         +0.26 -0.47 +0.84 -0.45 +1.32 +1.36 -0.07 +0.82
+      no cup                  -1.38 +0.38 -0.59 -0.48 +0.37 -0.50 +1.32 +1.11
+shape trace, cup at         4  5  6  7  8  9 10 11 12 13 14  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2
+      its guess points to   4  5  6  7  8  9 10 11 12 13 14 15  0  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2
+      it reads              4  5  6  7  8  9 10 11 12 13 14  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2
+shape trace slide 11 pictures, error 0.001360 to 0.005959
+shape trace jump   1 pictures, error 1.516824 to 1.516824   [1.5168]
+shape trace rest   5 pictures, error 0.001853 to 6.495259   [6.4953, 0.0019, 0.0019, 0.0019, 0.0019]
+shape trace shake 12 pictures, error 0.001420 to 0.005612
