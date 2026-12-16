@@ -1,0 +1,13 @@
+(version 1)
+; Everything in this lab runs in here: no network but this Mac's own loopback, no keychain, no file
+; under /Users but the scratch folder and the installed program itself, no writing outside the scratch
+; folder. (The Harness film's lock, with sockets allowed inside the scratch folder.)
+(allow default)
+(deny network*)
+(allow network* (local ip "localhost:*") (remote ip "localhost:*"))
+(allow network* (local unix-socket (subpath (param "SCRATCH"))) (remote unix-socket (subpath (param "SCRATCH"))))
+(deny mach-lookup (global-name "com.apple.SecurityServer") (global-name "com.apple.securityd") (global-name "com.apple.securityd.xpc") (global-name "com.apple.security.agent"))
+(deny file-read-data (subpath (param "PEOPLE")))
+(allow file-read-data (subpath (param "SCRATCH")) (subpath (param "PROGRAM")))
+(deny file-write*)
+(allow file-write* (subpath (param "SCRATCH")) (subpath "/dev") (subpath "/private/var/folders"))

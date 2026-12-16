@@ -1,0 +1,2407 @@
+{
+  "11": {
+    "text": "Taking a message back touches only the thread. You would think it cuts off the last turn. It cuts nothing.",
+    "said": "Taking a message back touches only the thread. You would think it cuts off the last turn. It cuts nothing.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 6.94,
+    "words": [
+      {
+        "text": "Taking",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "a",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "message",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "back",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "touches",
+        "start": 1.36,
+        "end": 2
+      },
+      {
+        "text": "only",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "the",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "thread.",
+        "start": 2.48,
+        "end": 3.28
+      },
+      {
+        "text": "You",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "would",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "think",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "it",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "cuts",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "off",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "the",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "last",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "turn.",
+        "start": 5.04,
+        "end": 5.76
+      },
+      {
+        "text": "It",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "cuts",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "nothing.",
+        "start": 6.4,
+        "end": 6.8
+      }
+    ],
+    "heard": "Taking a message back touches only the thread. You would think it cuts off the last turn. It cuts nothing."
+  },
+  "12": {
+    "text": "Instead, it starts a new file, and the first line says: read the old one, up to here. We compared the old file before and after. Not one byte had changed.",
+    "said": "Instead, it starts a new file, and the first line says: read the old one, up to here. We compared the old file before and after. Not one byte had changed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 10.972,
+    "words": [
+      {
+        "text": "Instead,",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "it",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "starts",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "a",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "new",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "file,",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "and",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "the",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "first",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "line",
+        "start": 2.56,
+        "end": 2.96
+      },
+      {
+        "text": "says:",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "read",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "the",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "old",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "one,",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "up",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "to",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "here.",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "We",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "compared",
+        "start": 6.32,
+        "end": 6.96
+      },
+      {
+        "text": "the",
+        "start": 6.96,
+        "end": 7.04
+      },
+      {
+        "text": "old",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "file",
+        "start": 7.28,
+        "end": 7.76
+      },
+      {
+        "text": "before",
+        "start": 7.76,
+        "end": 8.24
+      },
+      {
+        "text": "and",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "after.",
+        "start": 8.48,
+        "end": 9.2
+      },
+      {
+        "text": "Not",
+        "start": 9.2,
+        "end": 9.44
+      },
+      {
+        "text": "one",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "byte",
+        "start": 9.68,
+        "end": 10.08
+      },
+      {
+        "text": "had",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "changed.",
+        "start": 10.32,
+        "end": 10.88
+      }
+    ],
+    "heard": "Instead it starts a new file and the first line says read the old one up to here. We compared the old file before and after. Not one byte had changed."
+  },
+  "13": {
+    "text": "So the turn you took back still hangs there, a loose end. Codex just stops reading before it.",
+    "said": "So the turn you took back still hangs there, a loose end. Codex just stops reading before it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 6.227,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "turn",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "you",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "took",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "back",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "still",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "hangs",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "there,",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "a",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "loose",
+        "start": 2.56,
+        "end": 3.04
+      },
+      {
+        "text": "end.",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "Codex",
+        "start": 3.76,
+        "end": 4.48
+      },
+      {
+        "text": "just",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "stops",
+        "start": 4.64,
+        "end": 5.04
+      },
+      {
+        "text": "reading",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "text": "before",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "it.",
+        "start": 5.76,
+        "end": 6.08
+      }
+    ],
+    "heard": "So the turn you took back still hangs there, a loose end. Codex just stops reading before it."
+  },
+  "15": {
+    "text": "Now you ask again, in better words: move lunch an hour later. Nothing Codex reads tells it about the first try.",
+    "said": "Now you ask again, in better words: move lunch an hour later. Nothing Codex reads tells it about the first try.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 7.929,
+    "words": [
+      {
+        "text": "Now",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "you",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "ask",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "again,",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "in",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "better",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "words:",
+        "start": 1.92,
+        "end": 2.64
+      },
+      {
+        "text": "move",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "lunch",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "an",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "hour",
+        "start": 3.76,
+        "end": 4.08
+      },
+      {
+        "text": "later.",
+        "start": 4.08,
+        "end": 4.72
+      },
+      {
+        "text": "Nothing",
+        "start": 4.72,
+        "end": 5.28
+      },
+      {
+        "text": "Codex",
+        "start": 5.28,
+        "end": 5.92
+      },
+      {
+        "text": "reads",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "tells",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "it",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "about",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "the",
+        "start": 6.96,
+        "end": 7.04
+      },
+      {
+        "text": "first",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "try.",
+        "start": 7.36,
+        "end": 7.84
+      }
+    ],
+    "heard": "Now you ask again, in better words, move lunch an hour later. Nothing codex reads tells it about the first try."
+  },
+  "16": {
+    "text": "So it opens the plan, finds lunch at one, and moves it to two. That makes two moves, and Codex knows of one.",
+    "said": "So it opens the plan, finds lunch at one, and moves it to two. That makes two moves, and Codex knows of one.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 8.01,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "it",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "opens",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "the",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "plan,",
+        "start": 1.04,
+        "end": 1.68
+      },
+      {
+        "text": "finds",
+        "start": 1.68,
+        "end": 2.16
+      },
+      {
+        "text": "lunch",
+        "start": 2.16,
+        "end": 2.56
+      },
+      {
+        "text": "at",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "one,",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "and",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "moves",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "it",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "to",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "two.",
+        "start": 4,
+        "end": 4.72
+      },
+      {
+        "text": "That",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "makes",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "two",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "moves,",
+        "start": 5.6,
+        "end": 6.08
+      },
+      {
+        "text": "and",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "Codex",
+        "start": 6.32,
+        "end": 6.96
+      },
+      {
+        "text": "knows",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "text": "of",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "one.",
+        "start": 7.6,
+        "end": 7.92
+      }
+    ],
+    "heard": "So it opens the plan, finds lunch at one, and moves it to two. That makes two moves, and Codex knows of one."
+  },
+  "17": {
+    "text": "Then you ask for the old times back. But the oldest on its thread are nine, eleven, and one. Eight, ten, and twelve hang on the loose end.",
+    "said": "Then you ask for the old times back. But the oldest on its thread are nine, eleven, and one. Eight, ten, and twelve hang on the loose end.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 9.863,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "you",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "ask",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "for",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "old",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "times",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "back.",
+        "start": 1.84,
+        "end": 2.4
+      },
+      {
+        "text": "But",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "the",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "oldest",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "on",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "its",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "thread",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "are",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "nine,",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "eleven,",
+        "start": 4.88,
+        "end": 5.52
+      },
+      {
+        "text": "and",
+        "start": 5.52,
+        "end": 5.84
+      },
+      {
+        "text": "one.",
+        "start": 5.84,
+        "end": 6.56
+      },
+      {
+        "text": "Eight,",
+        "start": 6.56,
+        "end": 7.2
+      },
+      {
+        "text": "ten,",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "and",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "twelve",
+        "start": 7.84,
+        "end": 8.32
+      },
+      {
+        "text": "hang",
+        "start": 8.32,
+        "end": 8.64
+      },
+      {
+        "text": "on",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "the",
+        "start": 8.8,
+        "end": 8.88
+      },
+      {
+        "text": "loose",
+        "start": 8.88,
+        "end": 9.28
+      },
+      {
+        "text": "end.",
+        "start": 9.28,
+        "end": 9.52
+      }
+    ],
+    "heard": "Then you ask for the old times back, but the oldest on its thread are nine, eleven, and one. Eight, ten, and twelve hang on the loose end."
+  },
+  "18": {
+    "text": "So, back to the first mistake. This time, leave the message where it is, and say what you meant: only lunch, put the others back. The thread still holds the old times, so Codex can.",
+    "said": "So, back to the first mistake. This time, leave the message where it is, and say what you meant: only lunch, put the others back. The thread still holds the old times, so Codex can.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 13.137,
+    "words": [
+      {
+        "text": "So,",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "back",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "to",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "the",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "first",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "mistake.",
+        "start": 1.36,
+        "end": 2.4
+      },
+      {
+        "text": "This",
+        "start": 2.4,
+        "end": 2.72
+      },
+      {
+        "text": "time,",
+        "start": 2.72,
+        "end": 3.36
+      },
+      {
+        "text": "leave",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "the",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "message",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "where",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "it",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "is,",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "and",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "say",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "what",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "you",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "meant:",
+        "start": 6.08,
+        "end": 6.8
+      },
+      {
+        "text": "only",
+        "start": 6.8,
+        "end": 7.2
+      },
+      {
+        "text": "lunch,",
+        "start": 7.2,
+        "end": 7.76
+      },
+      {
+        "text": "put",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "the",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "others",
+        "start": 8.16,
+        "end": 8.72
+      },
+      {
+        "text": "back.",
+        "start": 8.72,
+        "end": 9.28
+      },
+      {
+        "text": "The",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "thread",
+        "start": 9.52,
+        "end": 10
+      },
+      {
+        "text": "still",
+        "start": 10,
+        "end": 10.32
+      },
+      {
+        "text": "holds",
+        "start": 10.32,
+        "end": 10.64
+      },
+      {
+        "text": "the",
+        "start": 10.64,
+        "end": 10.8
+      },
+      {
+        "text": "old",
+        "start": 10.8,
+        "end": 11.2
+      },
+      {
+        "text": "times,",
+        "start": 11.2,
+        "end": 11.68
+      },
+      {
+        "text": "so",
+        "start": 11.68,
+        "end": 11.92
+      },
+      {
+        "text": "Codex",
+        "start": 11.92,
+        "end": 12.64
+      },
+      {
+        "text": "can.",
+        "start": 12.72,
+        "end": 13.12
+      }
+    ],
+    "heard": "So back to the first mistake. This time, leave the message where it is and say what you meant. Only lunch put the others back. The thread still holds the old times, so Codex can."
+  },
+  "19": {
+    "text": "But it can only put back what it wrote down. If it deletes a list of friends it never opened, the thread holds the command, not the names. So keep your own copy.",
+    "said": "But it can only put back what it wrote down. If it deletes a list of friends it never opened, the thread holds the command, not the names. So keep your own copy.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/19.mp3",
+    "duration": 11.104,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "it",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "can",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "only",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "put",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "back",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "what",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "it",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "wrote",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "down.",
+        "start": 2.08,
+        "end": 2.72
+      },
+      {
+        "text": "If",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "it",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "deletes",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "a",
+        "start": 3.68,
+        "end": 3.76
+      },
+      {
+        "text": "list",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "of",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "friends",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "it",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "never",
+        "start": 4.72,
+        "end": 5.04
+      },
+      {
+        "text": "opened,",
+        "start": 5.04,
+        "end": 5.84
+      },
+      {
+        "text": "the",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "thread",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "holds",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "the",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "command,",
+        "start": 7.12,
+        "end": 8
+      },
+      {
+        "text": "not",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "the",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "names.",
+        "start": 8.48,
+        "end": 9.36
+      },
+      {
+        "text": "So",
+        "start": 9.36,
+        "end": 9.68
+      },
+      {
+        "text": "keep",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "your",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "own",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "copy.",
+        "start": 10.32,
+        "end": 10.88
+      }
+    ],
+    "heard": "But it can only put back what it wrote down. If it deletes a list of friends it never opened, the thread holds the command, not the names. So keep your own copy."
+  },
+  "20": {
+    "text": "So you take the message back. What goes back? What Codex knows. Not what it did.",
+    "said": "So you take the message back. What goes back? What Codex knows. Not what it did.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/20.mp3",
+    "duration": 5.483,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "you",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "take",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "the",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "message",
+        "start": 0.8,
+        "end": 1.36
+      },
+      {
+        "text": "back.",
+        "start": 1.36,
+        "end": 1.92
+      },
+      {
+        "text": "What",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "goes",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "back?",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "What",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "Codex",
+        "start": 3.36,
+        "end": 4.08
+      },
+      {
+        "text": "knows.",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "Not",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "what",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "it",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "did.",
+        "start": 5.04,
+        "end": 5.36
+      }
+    ],
+    "heard": "So you take the message back. What goes back? What codex knows, not what it did."
+  },
+  "01": {
+    "text": "You ask Codex for one small change, and it changes too much. So you take the message back. What goes back?",
+    "said": "You ask Codex for one small change, and it changes too much. So you take the message back. What goes back?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.291,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "ask",
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "text": "Codex",
+        "start": 0.48,
+        "end": 1.12
+      },
+      {
+        "text": "for",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "one",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "small",
+        "start": 1.52,
+        "end": 1.84
+      },
+      {
+        "text": "change,",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "and",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "it",
+        "start": 2.56,
+        "end": 2.72
+      },
+      {
+        "text": "changes",
+        "start": 2.72,
+        "end": 3.28
+      },
+      {
+        "text": "too",
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "text": "much.",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "So",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "you",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "take",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "the",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "message",
+        "start": 5.12,
+        "end": 5.68
+      },
+      {
+        "text": "back.",
+        "start": 5.68,
+        "end": 6.16
+      },
+      {
+        "text": "What",
+        "start": 6.16,
+        "end": 6.48
+      },
+      {
+        "text": "goes",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "back?",
+        "start": 6.8,
+        "end": 7.12
+      }
+    ],
+    "heard": "You ask codex for one small change, and it changes too much. So you take the message back. What goes back?"
+  },
+  "03": {
+    "text": "First Codex writes you a packing list, and that's fine. Then you type: move it an hour later. You mean lunch. It moves the whole day.",
+    "said": "First Codex writes you a packing list, and that's fine. Then you type: move it an hour later. You mean lunch. It moves the whole day.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/03.mp3",
+    "duration": 8.982,
+    "words": [
+      {
+        "text": "First",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "Codex",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "writes",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "you",
+        "start": 1.28,
+        "end": 1.36
+      },
+      {
+        "text": "a",
+        "start": 1.36,
+        "end": 1.44
+      },
+      {
+        "text": "packing",
+        "start": 1.44,
+        "end": 1.92
+      },
+      {
+        "text": "list,",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "and",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "that's",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "fine.",
+        "start": 2.88,
+        "end": 3.6
+      },
+      {
+        "text": "Then",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "you",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "type:",
+        "start": 4.16,
+        "end": 4.88
+      },
+      {
+        "text": "move",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "it",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "an",
+        "start": 5.44,
+        "end": 5.52
+      },
+      {
+        "text": "hour",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "later.",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "text": "You",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "mean",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "lunch.",
+        "start": 6.8,
+        "end": 7.44
+      },
+      {
+        "text": "It",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "moves",
+        "start": 7.6,
+        "end": 8
+      },
+      {
+        "text": "the",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "whole",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "text": "day.",
+        "start": 8.4,
+        "end": 8.64
+      }
+    ],
+    "heard": "First, Codex writes you a packing list and that's fine. Then you type, move it an hour later, you mean lunch. It moves the whole day."
+  },
+  "02": {
+    "text": "Codex is a helper you type to, and it works on your files. This file is a plan for a day at the lake: breakfast at eight, a swim at ten, lunch at twelve.",
+    "said": "Codex is a helper you type to, and it works on your files. This file is a plan for a day at the lake: breakfast at eight, a swim at ten, lunch at twelve.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 11.246,
+    "words": [
+      {
+        "text": "Codex",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "text": "helper",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "you",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "type",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "to,",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "and",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "it",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "works",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "on",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "your",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "files.",
+        "start": 3.04,
+        "end": 4.16
+      },
+      {
+        "text": "This",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "file",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "is",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "a",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "plan",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "for",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "a",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "day",
+        "start": 6,
+        "end": 6.24
+      },
+      {
+        "text": "at",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "the",
+        "start": 6.4,
+        "end": 6.48
+      },
+      {
+        "text": "lake:",
+        "start": 6.48,
+        "end": 7.2
+      },
+      {
+        "text": "breakfast",
+        "start": 7.2,
+        "end": 7.76
+      },
+      {
+        "text": "at",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "eight,",
+        "start": 7.92,
+        "end": 8.4
+      },
+      {
+        "text": "a",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "swim",
+        "start": 8.72,
+        "end": 9.12
+      },
+      {
+        "text": "at",
+        "start": 9.12,
+        "end": 9.28
+      },
+      {
+        "text": "ten,",
+        "start": 9.28,
+        "end": 9.92
+      },
+      {
+        "text": "lunch",
+        "start": 9.92,
+        "end": 10.32
+      },
+      {
+        "text": "at",
+        "start": 10.32,
+        "end": 10.48
+      },
+      {
+        "text": "twelve.",
+        "start": 10.48,
+        "end": 11.04
+      }
+    ],
+    "heard": "Codex is a helper you type to, and it works on your files. This file is a plan for a day at the lake, breakfast at eight, a swim at ten, lunch at twelve."
+  },
+  "04": {
+    "text": "So you press Escape twice, then Enter. Your words jump back into the box, and its answer is gone, as if you'd never asked.",
+    "said": "So you press Escape twice, then Enter. Your words jump back into the box, and its answer is gone, as if you'd never asked.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 8.618,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "you",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "press",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "Escape",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "twice,",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "text": "then",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "Enter.",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "Your",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "words",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "jump",
+        "start": 3.92,
+        "end": 4.4
+      },
+      {
+        "text": "back",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "into",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "the",
+        "start": 4.8,
+        "end": 4.88
+      },
+      {
+        "text": "box,",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "text": "and",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "its",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "answer",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "is",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "gone,",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "as",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "if",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "you'd",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "never",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "asked.",
+        "start": 8,
+        "end": 8.48
+      }
+    ],
+    "heard": "So you press escape twice, then enter. Your words jump back into the box, and its answer is gone, as if you'd never asked."
+  },
+  "05": {
+    "text": "But lunch is still at one. One small line even tells you: file changes are unchanged. Why take back the words, and leave the work?",
+    "said": "But lunch is still at one. One small line even tells you: file changes are unchanged. Why take back the words, and leave the work?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 9.643,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "lunch",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "is",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "still",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "at",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "one.",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "One",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "small",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "line",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "even",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "tells",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "you:",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "file",
+        "start": 4.32,
+        "end": 4.96
+      },
+      {
+        "text": "changes",
+        "start": 4.96,
+        "end": 5.52
+      },
+      {
+        "text": "are",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "unchanged.",
+        "start": 5.68,
+        "end": 6.96
+      },
+      {
+        "text": "Why",
+        "start": 6.96,
+        "end": 7.44
+      },
+      {
+        "text": "take",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "back",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "the",
+        "start": 8,
+        "end": 8.16
+      },
+      {
+        "text": "words,",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "and",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "leave",
+        "start": 8.72,
+        "end": 9.04
+      },
+      {
+        "text": "the",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "work?",
+        "start": 9.2,
+        "end": 9.52
+      }
+    ],
+    "heard": "But lunch is still at one. One small line even tells you file changes are unchanged. Why take back the words and leave the work?"
+  },
+  "07": {
+    "text": "Because they are kept in different places. The plan is your file. The conversation is a file too, one of Codex's own, on your disk, and it grows line by line.",
+    "said": "Because they are kept in different places. The plan is your file. The conversation is a file too, one of Codex's own, on your disk, and it grows line by line.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 11.553,
+    "words": [
+      {
+        "text": "Because",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "they",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "are",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "kept",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "in",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "different",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "places.",
+        "start": 1.68,
+        "end": 2.48
+      },
+      {
+        "text": "The",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "plan",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "is",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "your",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "file.",
+        "start": 3.68,
+        "end": 4.56
+      },
+      {
+        "text": "The",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "conversation",
+        "start": 4.8,
+        "end": 5.52
+      },
+      {
+        "text": "is",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "a",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "file",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "too,",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "text": "one",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "of",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "Codex's",
+        "start": 7.2,
+        "end": 8.16
+      },
+      {
+        "text": "own,",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "on",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "your",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "disk,",
+        "start": 8.96,
+        "end": 9.52
+      },
+      {
+        "text": "and",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "it",
+        "start": 9.76,
+        "end": 9.92
+      },
+      {
+        "text": "grows",
+        "start": 9.92,
+        "end": 10.32
+      },
+      {
+        "text": "line",
+        "start": 10.32,
+        "end": 10.72
+      },
+      {
+        "text": "by",
+        "start": 10.72,
+        "end": 10.96
+      },
+      {
+        "text": "line.",
+        "start": 10.96,
+        "end": 11.44
+      }
+    ],
+    "heard": "Because they are kept in different places. The plan is your file. The conversation is a file too, one of Codex's own on your disc, and it grows line by line."
+  },
+  "08": {
+    "text": "Codex calls it a thread. One message, and all that comes of it, is a turn. Each thing that happens is an item: your words, a look at the plan, the change.",
+    "said": "Codex calls it a thread. One message, and all that comes of it, is a turn. Each thing that happens is an item: your words, a look at the plan, the change.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 11.023,
+    "words": [
+      {
+        "text": "Codex",
+        "start": 0.08,
+        "end": 0.72
+      },
+      {
+        "text": "calls",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "it",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.2
+      },
+      {
+        "text": "thread.",
+        "start": 1.2,
+        "end": 2
+      },
+      {
+        "text": "One",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "message,",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "and",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "all",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "that",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "comes",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "of",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "text": "it,",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "is",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "a",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "turn.",
+        "start": 4.56,
+        "end": 5.44
+      },
+      {
+        "text": "Each",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "text": "thing",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "that",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "happens",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "is",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "an",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "item:",
+        "start": 7.2,
+        "end": 7.92
+      },
+      {
+        "text": "your",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "words,",
+        "start": 8.24,
+        "end": 8.88
+      },
+      {
+        "text": "a",
+        "start": 8.88,
+        "end": 9.04
+      },
+      {
+        "text": "look",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "at",
+        "start": 9.28,
+        "end": 9.44
+      },
+      {
+        "text": "the",
+        "start": 9.44,
+        "end": 9.6
+      },
+      {
+        "text": "plan,",
+        "start": 9.6,
+        "end": 10.08
+      },
+      {
+        "text": "the",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "change.",
+        "start": 10.32,
+        "end": 10.8
+      }
+    ],
+    "heard": "Codex calls it a thread. One message and all that comes of it is a turn. Each thing that happens is an item, your words, a look at the plan, the change."
+  },
+  "09": {
+    "text": "So the change is on the thread too. But that item is only a note: lunch was at twelve, now it's at one. The note is not the plan.",
+    "said": "So the change is on the thread too. But that item is only a note: lunch was at twelve, now it's at one. The note is not the plan.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 9.365,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "change",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "is",
+        "start": 0.8,
+        "end": 0.96
+      },
+      {
+        "text": "on",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "the",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "thread",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "too.",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "But",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "that",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "item",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "is",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "only",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "a",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "note:",
+        "start": 4.08,
+        "end": 4.72
+      },
+      {
+        "text": "lunch",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "was",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "at",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "twelve,",
+        "start": 5.52,
+        "end": 6.24
+      },
+      {
+        "text": "now",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "it's",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "at",
+        "start": 6.72,
+        "end": 6.96
+      },
+      {
+        "text": "one.",
+        "start": 6.96,
+        "end": 7.36
+      },
+      {
+        "text": "The",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "note",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "is",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "not",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "text": "the",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "plan.",
+        "start": 8.8,
+        "end": 9.28
+      }
+    ],
+    "heard": "So the change is on the thread too. But that item is only a note. Lunch was at twelve, now it's at one. The note is not the plan."
+  }
+}

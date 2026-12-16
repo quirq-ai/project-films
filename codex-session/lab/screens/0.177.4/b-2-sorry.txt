@@ -1,0 +1,19 @@
+› Write a packing list for the lake: towel, hat, water.
+• Done. The packing list is in bag.txt.
+› Move it an hour later.
+▸ Worked for <1s • 11:22 AM
+• Done. Breakfast 9:00, swim 11:00, lunch 1:00.
+› I meant only lunch. Put the others back.
+▸ Worked for <1s • 11:22 AM
+• Done. Breakfast 8:00, swim 10:00, lunch 1:00.
+› Delete friends.txt.
+▸ Worked for <1s • 11:22 AM
+• Done. friends.txt is gone.
+› Sorry. Put friends.txt back.
+• I never read friends.txt, so I can't write it again.
+  Worked for <1s • 11:22 AM
+────────────────────────────────────────────────────────────────────────────────────────────
+› Ask Codex to do anything
+────────────────────────────────────────────────────────────────────────────────────────────
+  stand-in default · ~/lake · Write a packing list for the lake: towel, hat, water.
+  ← for agents · ? for shortcuts

@@ -1,0 +1,87 @@
+
+=== A. take the message back
+codex-cli 0.160.1
+the plan   breakfast 8:00, swim 10:00, lunch 12:00
+you type   Write a packing list for the lake: towel, hat, water.
+it says    Done. The packing list is in bag.txt.
+the plan   breakfast 8:00, swim 10:00, lunch 12:00
+notes      3 on the disk
+you type   Move it an hour later.
+it says    Done. Breakfast 9:00, swim 11:00, lunch 1:00.
+the plan   breakfast 9:00, swim 11:00, lunch 1:00
+notes      7 on the disk
+the record 1 file: 38 lines, 60,221 bytes, fingerprint 133411ef3849
+           turn 1: 3 items: UserMessage, FileChange, AgentMessage
+           turn 2: 4 items: UserMessage, CommandExecution, FileChange, AgentMessage
+           what the items of turn 2 hold:
+             UserMessage: Move it an hour later.
+             CommandExecution: cat plan.txt -> breakfast 8:00 | swim 10:00 | lunch 12:00
+             FileChange: @@ -1,3 +1,3 @@ | -breakfast 8:00 | -swim 10:00 | -lunch 12:00 | +breakfast 9:00 | +swim 11:00 | +lunch 1:00
+             AgentMessage: Done. Breakfast 9:00, swim 11:00, lunch 1:00.
+
+you press  Escape, Escape, Enter
+it says    Conversation reverted to this point. File changes are unchanged.
+on screen  the packing list: yes   'Move it an hour later.' as a message: no   back in the box: yes
+the plan   breakfast 9:00, swim 11:00, lunch 1:00
+notes      7 on the disk
+the record 2 files
+           old: 38 lines, 60,221 bytes, fingerprint 133411ef3849   the same, byte for byte
+           new: 3 lines, 26,676 bytes, fingerprint 3d484efc0d15
+           its first line says: read the old file up to line 19.   Whole lines in that part: 19; turns in it: 1; turns after it: 1 (19 lines, 12,723 bytes)
+           the line itself: {"ordinal": 19, "type": "session_meta", "payload": {"id": "01a27d67...", "history_base": {"thread_id": "01a27d67...", "end_ordinal_exclusive": 19, "end_byte_offset": 47498}}}
+           still the same chat: yes
+
+you type   Move lunch an hour later.
+it says    Done. Breakfast 9:00, swim 11:00, lunch 2:00.
+the plan   breakfast 9:00, swim 11:00, lunch 2:00
+notes      11 on the disk
+the letter sent with that ask holds   the packing list: yes   'Move it an hour later.': no   lunch at 12:00: no   a word about taking back: no
+
+moves of lunch   in the plan, read after every step: 12:00 to 1:00, 1:00 to 2:00   in the last letter: 1:00 to 2:00
+
+you type   Put the old times back.
+it says    Done. Breakfast 9:00, swim 11:00, lunch 1:00.
+the plan   breakfast 9:00, swim 11:00, lunch 1:00
+notes      15 on the disk
+the letter holds lunch at 12:00: no
+the old file holds it: yes   and 'Move it an hour later.': yes   the same, byte for byte
+
+the window is closed and the chat opened again: 'Move it an hour later.' on screen: no   old file still there: yes
+codex delete: Deleted session (exit 0); files left: 0
+the list of lines you typed (history.jsonl) still holds 'Move it an hour later.': yes
+
+=== B. do not take it back: say what you meant
+the plan   breakfast 8:00, swim 10:00, lunch 12:00
+you type   Write a packing list for the lake: towel, hat, water.
+it says    Done. The packing list is in bag.txt.
+the plan   breakfast 8:00, swim 10:00, lunch 12:00
+notes      3 on the disk
+you type   Move it an hour later.
+it says    Done. Breakfast 9:00, swim 11:00, lunch 1:00.
+the plan   breakfast 9:00, swim 11:00, lunch 1:00
+notes      7 on the disk
+
+you type   I meant only lunch. Put the others back.
+it says    Done. Breakfast 8:00, swim 10:00, lunch 1:00.
+the plan   breakfast 8:00, swim 10:00, lunch 1:00
+notes      11 on the disk
+the letter holds 'Move it an hour later.': yes   lunch at 12:00: yes   the record: 1 file
+moves of lunch, in the plan, read after every step: 12:00 to 1:00
+
+then, in the same chat, the limit: a file removed by a command, never read
+friends.txt holds 5 names
+you type   Delete friends.txt.
+it says    Done. friends.txt is gone.
+the plan   breakfast 8:00, swim 10:00, lunch 1:00
+notes      14 on the disk
+friends.txt is there: no
+you type   Sorry. Put friends.txt back.
+it says    I never read friends.txt, so I can't write it again.
+the plan   breakfast 8:00, swim 10:00, lunch 1:00
+notes      16 on the disk
+friends.txt is there: no   the record: 1 file
+           what the items of the delete hold:
+             UserMessage: Delete friends.txt.
+             CommandExecution: rm friends.txt -> 
+             AgentMessage: Done. friends.txt is gone.
+the record holds 'rm friends.txt': yes   names it holds: 0 of 5

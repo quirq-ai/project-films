@@ -29,7 +29,7 @@
     {"id": "what-the-parser-hears", "name": "What the parser hears", "essays": ["what-the-parser-hears"], "finished": true},
     {"id": "toml-files", "name": "TOML", "essays": ["toml-files"]},
     {"id": "claude-code-mods", "name": "Claude Code mods", "essays": ["claude-code-mods"], "finished": true},
-    {"id": "codex-session", "name": "A Codex session", "essays": ["codex-session"]},
+    {"id": "codex-session", "name": "A Codex session", "essays": ["codex-session"], "finished": true},
     {"id": "claude-code-session", "name": "A Claude Code session", "essays": ["claude-code-session"], "finished": true},
     {"id": "turborepo-vs-nx", "name": "Turborepo or Nx", "essays": ["turborepo-vs-nx"]},
     {"id": "where-the-json-lives", "name": "Where the JSON lives", "essays": ["where-the-json-lives"], "finished": true},
