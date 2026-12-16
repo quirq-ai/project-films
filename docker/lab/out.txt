@@ -1,0 +1,175 @@
+== 0. What ran, and when
+15 Dec 2026, 22:35 UTC
+docker 28.0.1; engine 28.0.4 (linux/arm64); containerd 1.7.26; runc 1.2.5; docker-init 0.19.0; 
+Docker Desktop, Linux 6.10.14-linuxkit; live restore false; ["name=seccomp,profile=unconfined","name=cgroupns"]
+alpine: alpine@sha256:be2656061b536c1883c4034790e21d0a09c5aaaf51968b89368a3c0371ea2c9a
+this Mac was 58% idle, and stayed shared with other work
+
+== 1. How long, without the watching
+docker run -it alpine sh, from Enter to the prompt, 20 times, in ms: median 108, fastest 89, slowest 130
+
+== 2. docker run -it alpine sh, from Enter to exit
+run number 4, 98 ms from Enter to the prompt
+container 0beb89ee8392: clocks matched to 0.11 ms; the eye looked 147136 times, and 0 short-lived ids were gone before it could
+
+--- ms since Enter (api: docker to dockerd; linux: what the eye saw)
+    7.9  api    asks  1  HEAD /_ping
+    8.7  api    answer  1  HEAD /_ping  200 OK
+    9.0  api    asks  1  POST /v1.48/containers/create
+   34.0  api    answer  1  POST /v1.48/containers/create  201 Created
+   34.9  api    asks  2  POST /v1.48/containers/0beb89ee8392.../attach?stderr=1&stdin=1&stdout=1&stream=1
+   35.7  api    answer  2  POST /v1.48/containers/0beb89ee8392.../attach?stderr=1&stdin=1&stdout=1&stream=1  101 UPGRADED
+   35.7  api    asks  1  POST /v1.48/containers/0beb89ee8392.../wait?condition=next-exit
+   36.3  api    answer  1  POST /v1.48/containers/0beb89ee8392.../wait?condition=next-exit  200 OK
+   36.5  api    asks  3  POST /v1.48/containers/0beb89ee8392.../start
+   42.6  linux  92912  born  child of 286  containerd  /usr/bin/containerd --config /etc/containerd/containerd.toml
+   42.7  linux  92912  is  containerd-shim
+   42.7  linux  92912  is  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -address /run/containerd/containerd.sock -publish-binary /usr/bin/containerd -id 0beb89ee8392... start
+   44.6  linux  92918  born  child of 92912  containerd-shim
+   44.6  linux  92918  ends  containerd-shim
+   44.6  linux  92919  born  child of 92912  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -address /run/containerd/containerd.sock -publish-binary /usr/bin/containerd -id 0beb89ee8392..
+   44.7  linux  92919  is  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -id 0beb89ee8392... -address /run/containerd/containerd.sock
+   47.5  linux  92912  ends  containerd-shim
+   48.0  linux  92929  born  child of 92919  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -id 0beb89ee8392... -address /run/containerd/containerd.sock
+   48.1  linux  92929  ends  containerd-shim
+   48.1  linux  92930  born  child of 92919  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -id 0beb89ee8392... -address /run/containerd/containerd.sock
+   48.2  linux  92930  is  runc
+   48.2  linux  92930  is  runc  runc --root /var/run/docker/runtime-runc/moby --log .../0beb89ee8392.../log.json --log-format json create --bundle .../0beb89ee8392... --pid-file .../0beb89ee8392.../init.pi
+   54.0  linux  92939  born  child of 92930  runc
+   54.1  linux  92939  ends  runc
+   54.1  linux  92940  born  child of 92930  runc  runc --root /var/run/docker/runtime-runc/moby --log .../0beb89ee8392.../log.json --log-format json create --bundle .../0beb89ee8392... --pid-file .../0beb8
+   54.1  linux  92940  is  7
+   54.2  linux  92940  is  7  runc init
+   69.4  linux  92940  is  runc:[0:PARENT]  runc init
+   69.4  linux  92940  runc:[0:PARENT]  |  cable:  the machine's
+   69.4  linux  92940  runc:[0:PARENT]  |  files:  the machine's
+   69.4  linux  92940  runc:[0:PARENT]  |  filter:  0
+   69.4  linux  92940  runc:[0:PARENT]  |  held:  no
+   69.4  linux  92940  runc:[0:PARENT]  |  number inside:  92940
+   69.4  linux  92940  runc:[0:PARENT]  |  parent:  92930
+   69.4  linux  92940  runc:[0:PARENT]  |  powers:  41 (000001ffffffffff)
+   69.4  linux  92940  runc:[0:PARENT]  |  private:  nothing
+   69.6  linux  92941  born  child of 92930  runc:[1:CHILD]  runc init
+   69.7  linux  92941  runc:[1:CHILD]  |  cable:  the machine's
+   69.7  linux  92941  runc:[1:CHILD]  |  files:  the machine's
+   69.7  linux  92941  runc:[1:CHILD]  |  filter:  0
+   69.7  linux  92941  runc:[1:CHILD]  |  held:  no
+   69.7  linux  92941  runc:[1:CHILD]  |  number inside:  92941
+   69.7  linux  92941  runc:[1:CHILD]  |  parent:  92930
+   69.7  linux  92941  runc:[1:CHILD]  |  powers:  41 (000001ffffffffff)
+   69.7  linux  92941  runc:[1:CHILD]  |  private:  nothing
+   70.0  linux  92942  born  child of 92930  runc:[1:CHILD]  runc init
+   70.1  linux  92941  runc:[1:CHILD]  |  cable:  none
+   70.1  linux  92941  runc:[1:CHILD]  |  private:  cgroup ipc mnt net uts
+   70.2  linux  92942  is  runc:[2:INIT]  runc init
+   70.2  linux  92942  runc:[2:INIT]  |  cable:  none
+   70.2  linux  92942  runc:[2:INIT]  |  files:  the machine's
+   70.2  linux  92942  runc:[2:INIT]  |  filter:  0
+   70.2  linux  92942  runc:[2:INIT]  |  held:  no
+   70.2  linux  92942  runc:[2:INIT]  |  number inside:  1
+   70.2  linux  92942  runc:[2:INIT]  |  parent:  92930
+   70.2  linux  92942  runc:[2:INIT]  |  powers:  41 (000001ffffffffff)
+   70.2  linux  92942  runc:[2:INIT]  |  private:  cgroup ipc mnt net pid uts
+   70.3  linux  92941  ends  runc:[1:CHILD]
+   70.4  linux  92940  ends  runc:[0:PARENT]
+   75.6  linux  92942  runc:[2:INIT]  |  files:  Alpine's
+   77.0  linux  92942  runc:[2:INIT]  |  powers:  14 (00000000a80425fb)
+   77.1  linux  92942  runc:[2:INIT]  |  held:  at the gate (wait_for_partner)
+   77.8  linux  92942  runc:[2:INIT]  |  parent:  92919
+   77.9  linux  92930  ends  runc
+   79.9  linux  92942  runc:[2:INIT]  |  cable:  vethfa07218
+   83.9  linux  92942  runc:[2:INIT]  |  cable:  eth0
+   95.0  linux  92949  born  child of 92919  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -id 0beb89ee8392... -address /run/containerd/containerd.sock
+   95.1  linux  92949  is  runc
+   95.1  linux  92949  is  runc  runc --root /var/run/docker/runtime-runc/moby --log .../0beb89ee8392.../log.json --log-format json start 0beb89ee8392...
+   96.9  linux  92942  runc:[2:INIT]  |  held:  no
+   97.4  linux  92949  ends  runc
+   97.5  linux  92942  is  sh  sh
+   98.3  api    first bytes from the container  2
+   98.4  api    the prompt is on the screen
+  100.3  api    answer  3  POST /v1.48/containers/0beb89ee8392.../start  204 No Content
+  100.4  api    asks  3  POST /v1.48/containers/0beb89ee8392.../resize?h=24&w=80
+  102.0  api    answer  3  POST /v1.48/containers/0beb89ee8392.../resize?h=24&w=80  200 OK
+
+--- what docker asked for in create
+{"Image": "alpine", "Cmd": ["sh"], "Tty": true, "OpenStdin": true}
+
+--- the terminal
+$ docker run -it alpine sh
+/ # hostname
+0beb89ee8392
+/ # ps
+PID   USER     TIME  COMMAND
+    1 root      0:00 sh
+    8 root      0:00 ps
+/ # ls /
+bin    etc    lib    mnt    proc   run    srv    tmp    var
+dev    home   media  opt    root   sbin   sys    usr
+/ # uptime
+ 22:35:59 up 4 days, 17:10,  0 users,  load average: 2.44, 1.15, 0.95
+/ # uname -r
+6.10.14-linuxkit
+/ # exit 7
+$ echo $?
+7
+$
+
+--- outside, at the same moment
+parent  92942  92919  sh  sh
+parent  92919  1  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -id 0beb89ee8392... -address /run/containerd/containerd.sock
+parent  1  0  init  /init
+beside  286  275  containerd
+beside  354  275  dockerd
+view  cable  eth0
+view  files  Alpine's
+view  filter  0
+view  held  no
+view  number_inside  1
+view  parent  92919
+view  powers  14 (00000000a80425fb)
+view  private  cgroup ipc mnt net pid uts
+crowd  233 processes on the machine, 184 of them kernel threads
+machine  powers of process 1: 41 (000001ffffffffff); up 4.7 days
+docker inspect  status running, pid 92942
+
+--- the list runc was given (config.json, 4083 bytes)
+program ['sh'], hostname 0beb89ee8392, files .../0beb89ee8392...
+private: mount, network, uts, pid, ipc, cgroup
+capabilities 14, mounts 10, hidden paths 12, read-only paths 5, seccomp filter none (this engine runs unconfined), memory limit none
+
+--- ms since exit 7
+    0.0  api    typed  exit 7
+   22.9  linux  92942  ends  sh
+   24.2  linux  92960  born  child of 92919  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -id 0beb89ee8392... -address /run/containerd/containerd.sock
+   24.3  linux  92960  is  runc
+   24.3  linux  92960  is  runc  runc --root /var/run/docker/runtime-runc/moby --log .../0beb89ee8392.../log.json --log-format json delete 0beb89ee8392...
+   26.3  linux  92960  ends  runc
+   26.6  linux  92965  born  child of 286  containerd  /usr/bin/containerd --config /etc/containerd/containerd.toml
+   26.7  linux  92965  is  containerd-shim
+   26.7  linux  92965  is  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -address /run/containerd/containerd.sock -publish-binary /usr/bin/containerd -id 0beb89ee8392... -bundle .../0beb
+   26.9  linux  92919  ends  containerd-shim
+   29.1  linux  92971  born  child of 92965  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -address /run/containerd/containerd.sock -publish-binary /usr/bin/containerd -id 0beb89ee8392..
+   29.1  linux  92971  ends  containerd-shim
+   29.1  linux  92972  born  child of 92965  containerd-shim  /usr/bin/containerd-shim-runc-v2 -namespace moby -address /run/containerd/containerd.sock -publish-binary /usr/bin/containerd -id 0beb89ee8392..
+   29.2  linux  92972  is  runc
+   29.2  linux  92972  is  runc  runc --root /var/run/docker/runtime-runc/moby --log .../0beb89ee8392.../log.json --log-format json delete --force 0beb89ee8392...
+   30.5  linux  92972  ends  runc
+   31.0  linux  92965  ends  containerd-shim
+   80.4  api    the wait is answered  1  {"StatusCode":7}
+   81.5  api    your own prompt is back
+docker inspect  status exited, pid 0, exit code 7
+
+== 3. Created is not running
+docker create: id bcbf602e7c04, status created, pid 0, started at 0001-01-01T00:00:00Z
+
+== 4. Three systems, one Linux
+Alpine Linux v3.24 | Linux 6.10.14-linuxkit | on for 113 hours | started as 42aac65e
+Debian GNU/Linux 12 (bookworm) | Linux 6.10.14-linuxkit | on for 113 hours | started as 42aac65e
+Ubuntu 24.04.4 LTS | Linux 6.10.14-linuxkit | on for 113 hours | started as 42aac65e
+kernel files inside the alpine image: 0, out of 85 files
+
+== 5. A private clock with no offset, which newer engines give by default, still tells the machine's age
+shared clock: 407452.08 s
+private clock: 407452.08 s
+
+== left behind: 0 containers
