@@ -1,0 +1,3 @@
+title: Claude Code mods: a small program between the asking and the doing
+description: You tell Claude never to overwrite the team's work, but a sentence is not a lock. This film follows one forced push through one small mod, a program of yours that Claude Code calls just before it acts, and shows the three things it can do: watch, change or stop. The same overwrite written eight ways, run with real Git, shows what such a mod misses and what to keep beside it.
+tags: claude code, claude code mods, claude code plugins, ai coding agents, git push force, hooks, developer tools, software engineering
