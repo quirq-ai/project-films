@@ -1,0 +1,126 @@
+# lab/run.sh on 16 December 2026. The words, the cat and the title are final. The film file, its log
+# and its master are those of this film's first full cut, and the screen says so.
+
+This is Zip 3.0 (July 5th 2008), by Info-ZIP, with modifications by Apple Inc.
+UnZip 6.00 of 20 April 2009, by Info-ZIP, with modifications by Apple Inc.
+Apple gzip 457.100.3
+Independent JPEG Group's CJPEG, version 9e  16-Jan-2022
+xz (XZ Utils) 5.4.6
+*** Zstandard CLI (64-bit) v1.5.6, by Yann Collet ***
+brotli 1.0.9
+bzip2, a block-sorting file compressor.  Version 1.0.8, 13-Jul-2019.
+ffmpeg version 9.0.2
+x264 0.165.3222 b35605a
+
+=== 1. the words: every word of this film, and when it is said
+words.json  23231 bytes, 475 words
+[
+{"word": "Which", "start": 0.6, "end": 1.0},
+{"word": "compression", "start": 1.0, "end": 1.48},
+{"word": "is", "start": 1.48, "end": 1.8},
+{"word": "best?", "start": 1.8, "end": 2.36},
+zip -9                                     4507 bytes  5.15 times smaller
+gzip -9                                    4355 bytes  5.33 times smaller
+cmp: the same, all 23231 bytes
+words.json: 23231 letters. 1688 notes that point back stand for 22030 of them (94.8%); 1201 are written out
+bzip2 -9 -c                                3440 bytes  6.75 times smaller
+zstd -19 -q -c                             3911 bytes  5.94 times smaller
+xz -9e -c                                  3772 bytes  6.16 times smaller
+brotli -q 11 -c                            3514 bytes  6.61 times smaller
+
+=== 2. the cat: 451 x 300 dots, three numbers each
+as dots               405900 bytes
+zip -9                318400 bytes  1.27 times smaller, 21.6% off
+as it came, a PNG     240512 bytes  1.69 times smaller, nothing lost
+cjpeg -quality 85      27852 bytes  14.6 times smaller
+dots that changed    94.8% of 135300, by 2.4 of 255 on average, 42 at most
+
+=== 3. the same setting on the words, laid out as a grey picture 152 letters wide
+as a picture 152 x 153, cjpeg -quality 85: 12088 bytes, 1.92 times smaller
+letters that came back wrong: 21496 of 23231, 92.5%, by 4.6 of 255 on average
+  wrote: {"word": "Which", "start": 0.6, "end": 1.0},
+  read:  { suod~9""Yfgea*-~%s|[ry#8$/+8+~~gz\#; 6*.y.
+  wrote: {"word": "compression", "start": 1.0, "end": 1.48},
+  read:  { wk|_%: 'biltyWzprjp&(% sw\nx~<$9&5(~"jli~=!1726~#
+  wrote: {"word": "is", "start": 1.48, "end": 1.8},
+  read:  {$tqqa"7~$c~~1~"uqdur$7"'870,"~drc~A~/+7~(
+a letter is a number: 97 is a, 98 is b, 99 is c
+--- and at other settings
+quality  50: words   6800 bytes, 97.6% wrong; cat  13791 bytes, 98.3% of dots changed
+quality  75: words   9810 bytes, 95.6% wrong; cat  20707 bytes, 96.6% of dots changed
+quality  85: words  12088 bytes, 92.5% wrong; cat  27852 bytes, 94.8% of dots changed
+quality  95: words  18149 bytes, 78.9% wrong; cat  50243 bytes, 89.8% of dots changed
+quality 100: words  29038 bytes, 9.6% wrong; cat  98560 bytes, 60.2% of dots changed
+
+=== 4. the film: what-each-file-wants
+6150 pictures x 1920 x 1080 dots x 3 = 38257920000 bytes
+the file we made                       41074694 bytes  931.42 times smaller
+made again here with its own log: the same file
+its pictures without the sound: 35950076 bytes, VMAF 94.342997
+
+=== 5. zip on the film's pictures, as dots
+24 pictures as drawn, spread over the film: zip (deflate, level 6) 3.67 times smaller, 2.1 to 9.8 for one picture
+--- 30 in a row at 8 places, out of the master: zip, and two programs that look further back
+240 pictures, 1492992000 bytes
+zip (deflate, level 6)     342361209 bytes  4.36 times smaller
+xz -6                      201573464 bytes  7.41 times smaller
+zstd -19 --long=27         190111908 bytes  7.85 times smaller
+from one picture to the next, 67% of dots change at all, 1.32% by more than 8 of 255 (half of the steps: under 0.20%)
+
+=== 6. whole pictures, and pictures kept as changes
+6150 pictures: 28 whole, 6122 kept as changes
+a whole one takes 124549 bytes on average, one kept as changes 5291 (the middle one 3694)
+whole ones are at most 250 pictures apart, 8.3 seconds
+to show the middle one, number 3075: 3075 before it, or 79 since the last whole one
+every picture whole                   281675449 bytes  135.82 times smaller
+only the first whole                   32768995 bytes  1167.50 times smaller
+ours                                   35950076 bytes  1064.20 times smaller
+the whole pictures make ours 9.7% bigger
+
+=== 7. the same pictures in a newer format (AV1, 2018; ours is H.264, 2003)
+AV1, crf 32                            15680647 bytes  2439.82 times smaller
+VMAF 96.613281
+43.6% of the size of our pictures; 50.7% of our file with the same sound
+AV1, crf 38                            10828608 bytes  3533.04 times smaller
+VMAF 96.412372
+30.1% of the size of our pictures; 38.8% of our file with the same sound
+
+=== 8. the log: one line for each picture
+film.log  826946 bytes, 6150 lines
+out=  0 st=  0 frame=     0 q= 30.0 f_size=  48495 s_size=        0KiB time= 0.010 br= 11638.8kbits/s avg_br=     0.0kbits/s type= I
+out=  0 st=  0 frame=  3075 q= 30.0 f_size=    959 s_size=    18996KiB time= 102.433 br=   230.2kbits/s avg_br=  1519.2kbits/s type= B
+gzip -9, in one piece             115622 bytes  7.15 times smaller
+gzip -9, 1000 lines at a time       116917 bytes  7.07 times smaller, 1.1% bigger than one piece
+gzip -9,  100 lines at a time       124621 bytes  6.64 times smaller, 7.8% bigger than one piece
+gzip -9,   10 lines at a time       197681 bytes  4.18 times smaller, 71.0% bigger than one piece
+gzip -9,    1 lines at a time       753761 bytes  1.10 times smaller, 551.9% bigger than one piece
+to read line 3075: unpack 411956 bytes, or 10258 from the start of its hundred (62 pieces)
+a photo's setting on the log, cjpeg -quality 85: 92.9% of its letters come back wrong, 2.0 times smaller
+
+=== 9. every file has what it wants: zip the folder
+  adding: folder/ (stored 0%)
+  adding: folder/film.mp4 (deflated 0%)
+  adding: folder/title.txt (stored 0%)
+  adding: folder/film.log.gz (deflated 2%)
+  adding: folder/words.zip (stored 0%)
+  adding: folder/cat.jpg (deflated 1%)
+Archive:  folder.zip
+ Length   Method    Size  Cmpr    Date    Time   CRC-32   Name
+--------  ------  ------- ---- ---------- ----- --------  ----
+       0  Stored        0   0% 12-16-2026 12:00 00000000  folder/
+41074694  Defl:N 40911668   0% 12-16-2026 12:00 f5f31462  folder/film.mp4
+      20  Stored       20   0% 12-16-2026 12:00 5729adcd  folder/title.txt
+  124621  Defl:N   122235   2% 12-16-2026 12:00 a4fa6f50  folder/film.log.gz
+    4507  Stored     4507   0% 12-16-2026 12:00 085e5560  folder/words.zip
+   27852  Defl:N    27711   1% 12-16-2026 12:00 abfa87d0  folder/cat.jpg
+--------          -------  ---                            -------
+41231694         41066141   0%                            6 files
+folder 41231694 bytes, folder.zip 41067103 bytes: 0.40% smaller
+folder/title.txt is 20 bytes and takes 180 in folder.zip: 74 in front of it, 20, and 86 in the list at the end
+--- the title alone
+title.txt 20 bytes, title.zip 188 bytes (with zip -X, which leaves out what it can: 136)
+
+=== 10. the finished film, compressed again with the same settings
+first copy  41074694 bytes, VMAF 94.342997
+second copy 42840145 bytes, VMAF 92.993118
+the second is 4.3% bigger; the master is 401477692 bytes, 9.8 times the size of the film

@@ -1,0 +1,23 @@
+# lab/others.sh on 16 December 2026: five finished films of the batch, and a second copy of each
+# made with the same settings. The score is VMAF's, against the film's master.
+
+=== what-compression-keeps
+6370 pictures, 39.63 GB as dots; the file 41667654 bytes, 951 times smaller; the master 9.4 times the file
+29 whole pictures of 100870 bytes on average, never more than 250 apart (8.3 s); one kept as changes 5264
+compressed again: 44390179 bytes, 6.5% bigger; VMAF 94.52, then 93.13
+=== git
+6311 pictures, 39.26 GB as dots; the file 39078546 bytes, 1005 times smaller; the master 9.1 times the file
+28 whole pictures of 77159 bytes on average, never more than 250 apart (8.3 s); one kept as changes 5027
+compressed again: 41319364 bytes, 5.7% bigger; VMAF 94.64, then 93.41
+=== harbor
+6613 pictures, 41.14 GB as dots; the file 41126954 bytes, 1000 times smaller; the master 9.1 times the file
+30 whole pictures of 118552 bytes on average, never more than 250 apart (8.3 s); one kept as changes 4860
+compressed again: 43503129 bytes, 5.8% bigger; VMAF 93.77, then 92.27
+=== blink
+6348 pictures, 39.49 GB as dots; the file 50234109 bytes, 786 times smaller; the master 8.3 times the file
+27 whole pictures of 118796 bytes on average, never more than 250 apart (8.3 s); one kept as changes 6592
+compressed again: 52006672 bytes, 3.5% bigger; VMAF 94.37, then 92.85
+=== pubsub
+6541 pictures, 40.69 GB as dots; the file 53948287 bytes, 754 times smaller; the master 8.1 times the file
+32 whole pictures of 89657 bytes on average, never more than 250 apart (8.3 s); one kept as changes 7000
+compressed again: 55393574 bytes, 2.7% bigger; VMAF 94.41, then 92.98

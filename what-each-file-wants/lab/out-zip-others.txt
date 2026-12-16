@@ -1,0 +1,7 @@
+# lab/zip-others.sh on 16 December 2026: zip on the pictures of five finished films of the batch
+
+what-compression-keeps: 24 pictures as drawn, spread over the film: zip (deflate, level 6) 4.22 times smaller, 3.1 to 9.7 for one picture
+git: 24 pictures as drawn, spread over the film: zip (deflate, level 6) 4.75 times smaller, 3.4 to 11.3 for one picture
+harbor: 24 pictures as drawn, spread over the film: zip (deflate, level 6) 4.35 times smaller, 3.6 to 9.2 for one picture
+blink: 24 pictures as drawn, spread over the film: zip (deflate, level 6) 4.09 times smaller, 3.4 to 7.5 for one picture
+pubsub: 24 pictures as drawn, spread over the film: zip (deflate, level 6) 3.55 times smaller, 2.5 to 8.9 for one picture

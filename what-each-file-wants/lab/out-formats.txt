@@ -1,0 +1,12 @@
+# Newer formats at other settings, 16 December 2026. The stand-in's pictures without the sound
+# (what-compression-keeps, 6,370 pictures), each made from its master and scored against it:
+#   ffmpeg -i master.mp4 -an -c:v libsvtav1 -preset 5 -crf N -pix_fmt yuv420p -svtav1-params lp=4
+#   ffmpeg -i master.mp4 -an -c:v libx265 -preset medium -crf N -pix_fmt yuv420p
+# The score is VMAF's, every fifth picture (lab/run.sh has the line).
+
+ours, H.264 (lab/out.txt, step 4)     36373336 bytes   VMAF 94.52
+AV1, crf 32                          14135790 bytes   VMAF 96.69   39% of ours
+AV1, crf 38                           9683417 bytes   VMAF 96.48   27%
+AV1, crf 44                           6757482 bytes   VMAF 96.19   19%
+HEVC, crf 24                         17152534 bytes   VMAF 96.14   47%
+HEVC, crf 27                         11539314 bytes   VMAF 95.50   32%
