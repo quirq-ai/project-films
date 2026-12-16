@@ -77,7 +77,7 @@ ${VERSIONS.map((v, i) => `<div class="vs" id="s13-v${i}" style="left:${(vx(i) - 
     k.rise($("#s13-one"), w("Nobody") + 0.15, { y: 14, dur: 0.45 });
     k.draw([$("#s13-fan0")], w("asked") + 0.1, 0.4, 0);
     k.draw($$(".fan"), w("for") - 0.05, 0.4, 0.1);
-    k.rise($("#s13-six"), w("for") + 0.1, { y: 14, dur: 0.45 });
+    k.rise($("#s13-six"), S + 0.3, { y: 14, dur: 0.4 }); // with the boxes it counts, so it can be read
     out($("#s13-a"), w("But"));
     // three orders, one total
     const b0 = w("But") + 0.22, r0 = w("because") + 0.05, r1 = w("any");

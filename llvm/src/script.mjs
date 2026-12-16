@@ -8,7 +8,10 @@ export const VOICE = { id: "af_bella", name: "Bella", speed: 0.85 };
 // How the voice should say words it otherwise slurs. The captions keep the written word; only
 // the text sent to the voice changes. Each spelling is proved by the hearing check
 // (node scripts/stt-check.mjs).
-export const SAY = [["Decimals", "Decimuls"]]; // said plainly, the middle of the word was swallowed
+export const SAY = [
+  ["Decimals", "Decimuls"], // said plainly, the middle of the word was swallowed
+  ["has to read", "has to reed"], // left alone, it was said "has to red"
+];
 
 // Differences the hearing check may report that are right as spoken:
 // [written word, word the transcript wrote].

@@ -54,7 +54,7 @@ for (const seg of segs) {
       let b = cur.length;
       for (let j = cur.length - 1; j >= 4; j--) if (/^(that|which|who|what|how|why|where|if|when|while|until|because|than|as|from|with|and|or|but|on|in|into|at|for|of|to|by)$/i.test(cur[j].text)) { b = j; break; }
       // ... and never leave an "a", "the" or "is" behind at the end of a caption
-      while (b > 4 && /^(a|an|the|its|your|our|my|their|this|these|every|each|no|one|two|three|is|are|was|were|can|has|had|not|of|to|in|on|into|at|for|from|with|by|and|or|but|that|as|than)$/i.test(cur[b - 1].text)) b--;
+      while (b > 4 && /^(a|an|the|all|its|your|our|my|their|this|these|every|each|no|one|two|three|is|are|was|were|can|has|had|not|of|to|in|on|into|at|for|from|with|by|and|or|but|that|as|than)$/i.test(cur[b - 1].text) && !(/^(one|two|three)$/i.test(cur[b - 1].text) && /^(if|when|while|until|because|from|and|or|but)$/i.test(cur[b]?.text ?? ""))) b--; // a number may end one: "add one | if it's odd"
       const rest = cur.splice(b);
       flush();
       cur = rest;

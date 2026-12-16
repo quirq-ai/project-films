@@ -90,7 +90,7 @@ ${SUMS.slice(0, -1).map((_, i) => `<div class="nb" id="s14-n${i}" style="left:${
     k.rise($("#s14-bxs"), S + 0.3, { y: 18, dur: 0.5 });
     k.draw([$("#s14-no0"), $("#s14-no1")], w("no") - 0.12, 0.28, 0.28);
     k.rise($("#s14-c0"), S + 0.55, { y: 8, dur: 0.35 });
-    k.fade($("#s14-c1"), w("say") - 0.05, 0.25);
+    k.fade($("#s14-c1"), w("also") - 0.2, 0.25); // early enough to be read before the boxes go
     tl.fromTo($("#s14-bxs"), { filter: "opacity(1)" }, { filter: "opacity(0.45)", duration: 0.3, ease: "none" }, w("no"));
     // rounded at every sum
     const a0 = w("Decimals"), r0 = a0 + 0.62;

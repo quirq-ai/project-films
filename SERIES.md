@@ -233,7 +233,9 @@ with the differences below.
 ### Stage 1: the treatment. Stop after it.
 
 Write `BRIEF.md`, `FACTS.md` and `src/script.mjs`, record the voice, and make the hearing check
-clean. No plates and no scenes yet. The script has to pass these tests:
+clean. Then run `node scripts/sounds.mjs <id>` (from project-films) and read what it lists: the hearing
+check cannot tell "reed" from "red" or the noun "uses" from the verb, and the voice gets some wrong.
+It says how to put one right. No plates and no scenes yet. The script has to pass these tests:
 
 1. **The question.** The film opens on one question a viewer could already have, in plain
    words. It is never "what is X, part by part".

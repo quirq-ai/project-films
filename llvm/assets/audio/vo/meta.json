@@ -1756,10 +1756,10 @@
   },
   "04": {
     "text": "First, the compiler has to read. A file is only a row of characters, so it gets cut into words and signs: forty-one of them.",
-    "said": "First, the compiler has to read. A file is only a row of characters, so it gets cut into words and signs: forty-one of them.",
+    "said": "First, the compiler has to reed. A file is only a row of characters, so it gets cut into words and signs: forty-one of them.",
     "voice": "af_bella@0.85",
     "file": "assets/audio/vo/04.mp3",
-    "duration": 9.328,
+    "duration": 9.347,
     "words": [
       {
         "text": "First,",
@@ -1779,16 +1779,16 @@
       {
         "text": "has",
         "start": 1.36,
-        "end": 1.52
+        "end": 1.6
       },
       {
         "text": "to",
-        "start": 1.52,
-        "end": 1.68
+        "start": 1.6,
+        "end": 1.84
       },
       {
         "text": "read.",
-        "start": 1.68,
+        "start": 1.84,
         "end": 2.56
       },
       {
@@ -1799,11 +1799,11 @@
       {
         "text": "file",
         "start": 2.88,
-        "end": 3.44
+        "end": 3.36
       },
       {
         "text": "is",
-        "start": 3.44,
+        "start": 3.36,
         "end": 3.6
       },
       {
@@ -1829,11 +1829,11 @@
       {
         "text": "characters,",
         "start": 4.48,
-        "end": 5.36
+        "end": 5.28
       },
       {
         "text": "so",
-        "start": 5.36,
+        "start": 5.28,
         "end": 5.52
       },
       {
@@ -1844,11 +1844,11 @@
       {
         "text": "gets",
         "start": 5.68,
-        "end": 6
+        "end": 5.92
       },
       {
         "text": "cut",
-        "start": 6,
+        "start": 5.92,
         "end": 6.32
       },
       {
@@ -1864,11 +1864,11 @@
       {
         "text": "and",
         "start": 7.04,
-        "end": 7.28
+        "end": 7.36
       },
       {
         "text": "signs:",
-        "start": 7.28,
+        "start": 7.36,
         "end": 8.16
       },
       {
@@ -1879,11 +1879,11 @@
       {
         "text": "of",
         "start": 8.8,
-        "end": 8.88
+        "end": 8.96
       },
       {
         "text": "them.",
-        "start": 8.88,
+        "start": 8.96,
         "end": 9.2
       }
     ],

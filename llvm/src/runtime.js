@@ -90,7 +90,9 @@
       if (!(total > 0)) return null;
       let mx = 0;
       for (const sd of subs) mx = Math.max(mx, this.len(sd));
-      return { end: Math.max(0, 100 - (100 * mx) / total) };
+      // rounded down: GSAP rounds px values to whole numbers, and 93.75 rounded up to 94 would
+      // leave every one of sixteen lines 4% short of its end
+      return { end: Math.floor(Math.max(0, 100 - (100 * mx) / total)) };
     },
     /** Draw els on from `at`, element i starting at at + i * each. */
     drawOn(els, at, dur, each, ease) {
@@ -279,7 +281,7 @@
         let b = cur.length;
         for (let j = cur.length - 1; j >= 4; j--) if (/^(that|which|who|what|how|why|where|if|when|while|until|because|than|as|from|with|and|or|but|on|in|into|at|for|of|to|by)$/i.test(cur[j].text)) { b = j; break; }
         // ... and never leave an "a", "the" or "is" behind at the end of a caption
-        while (b > 4 && /^(a|an|the|its|your|our|my|their|this|these|every|each|no|one|two|three|is|are|was|were|can|has|had|not|of|to|in|on|into|at|for|from|with|by|and|or|but|that|as|than)$/i.test(cur[b - 1].text)) b--;
+        while (b > 4 && /^(a|an|the|all|its|your|our|my|their|this|these|every|each|no|one|two|three|is|are|was|were|can|has|had|not|of|to|in|on|into|at|for|from|with|by|and|or|but|that|as|than)$/i.test(cur[b - 1].text) && !(/^(one|two|three)$/i.test(cur[b - 1].text) && /^(if|when|while|until|because|from|and|or|but)$/i.test(cur[b]?.text ?? ""))) b--; // a number may end one: "add one | if it's odd"
         const rest = cur.splice(b);
         flush();
         cur = rest;
