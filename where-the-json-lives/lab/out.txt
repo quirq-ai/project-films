@@ -1,0 +1,164 @@
+
+== 0 · the tools
+macOS 15.4.1, Apple M4 Max, internal SSD; other work was running beside it
+sqlite3 3.43.2 (macOS's own), Python 3.13.0 with SQLite 3.47.0 for the timings
+times are the median of 15 runs, with the fastest and the slowest beside it
+
+== 1 · the office: 20,000 made-up things, a file for each
+20,000 files, 2,754,609 bytes of text, about 138 each
+$ ls items | wc -l | tr -d ' '
+20000
+$ cat items/1042.json
+{
+  "tag": 1042,
+  "what": "umbrella",
+  "colour": "blue",
+  "found": "tram 4",
+  "day": "2026-01-19",
+  "shelf": 3,
+  "handle": "wooden"
+}
+$ cat items/1043.json
+{
+  "tag": 1043,
+  "what": "trombone",
+  "colour": "brass",
+  "found": "platform 2",
+  "day": "2026-01-19",
+  "shelf": 9,
+  "case": "one latch broken"
+}
+
+== 2 · two questions for the folder
+tag 1042, from its file                             10.4 millionths of a second   (9.7 to 14.6)   umbrella
+a blue umbrella, opening every file            324,318.4 millionths of a second   (305,460.2 to 372,263.6)   opened 20,000, found 8
+  the same, only opening and reading           315,285.4 millionths of a second   (257,676.8 to 524,793.3)   opened 20,000
+
+== 3 · move in
+$ sqlite3 office.db "CREATE TABLE items (tag INTEGER PRIMARY KEY, body TEXT NOT NULL)"
+$ sqlite3 office.db "INSERT INTO items SELECT data->>'tag', CAST(data AS TEXT) FROM fsdir('items') WHERE data IS NOT NULL"
+$ sqlite3 office.db "SELECT count(*) FROM items"
+20000
+$ sqlite3 office.db "SELECT body FROM items WHERE tag = 1042"
+{
+  "tag": 1042,
+  "what": "umbrella",
+  "colour": "blue",
+  "found": "tram 4",
+  "day": "2026-01-19",
+  "shelf": 3,
+  "handle": "wooden"
+}
+
+the folder takes 80000 KB on the disk, the database 3324 KB
+
+== 4 · the same two questions, for the database
+$ sqlite3 office.db "EXPLAIN QUERY PLAN SELECT tag FROM items WHERE body->>'what' = 'umbrella' AND body->>'colour' = 'blue'"
+QUERY PLAN
+`--SCAN items
+steps from one record to the next: 19999, so it read all 20,000
+tag 1042, from the database                          4.3 millionths of a second   (4.2 to 4.4)   umbrella
+a blue umbrella, from the database               8,195.8 millionths of a second   (7,472.8 to 8,424.3)   found 8
+a new colour, without the list to keep               1.6 millionths of a second   (1.5 to 1.8)   2,000 changes, then undone
+
+== 5 · tell it what you will ask
+$ sqlite3 office.db "CREATE INDEX asked ON items (body->>'what', body->>'colour')"
+the list adds 385024 bytes to 3403776
+$ sqlite3 office.db "EXPLAIN QUERY PLAN SELECT tag FROM items WHERE body->>'what' = 'umbrella' AND body->>'colour' = 'blue'"
+QUERY PLAN
+`--SEARCH items USING INDEX asked (<expr>=? AND <expr>=?)
+steps from one record to the next: 0; it looked the answer up
+$ sqlite3 office.db "SELECT tag FROM items WHERE body->>'what' = 'umbrella' AND body->>'colour' = 'blue'" | paste -sd' ' -
+349 1042 1158 9304 9444 16064 16570 17031
+tag 1042, from the database                          4.4 millionths of a second   (3.9 to 4.5)   umbrella
+a blue umbrella, from the database                   4.7 millionths of a second   (4.6 to 4.9)   found 8
+a wooden handle, from the database               8,142.6 millionths of a second   (7,738.1 to 8,872.6)   found 845
+a new colour, with the list to keep                  3.1 millionths of a second   (2.9 to 3.5)   2,000 changes, then undone
+a question it was not told about:
+$ sqlite3 office.db "EXPLAIN QUERY PLAN SELECT tag FROM items WHERE body->>'handle' = 'wooden'"
+QUERY PLAN
+`--SCAN items
+the list itself, around the blue umbrellas (thing, colour, tag):
+umbrella  black  19995
+umbrella  black  19999
+umbrella  blue  349
+umbrella  blue  1042
+umbrella  blue  1158
+umbrella  blue  9304
+umbrella  blue  9444
+umbrella  blue  16064
+umbrella  blue  16570
+umbrella  blue  17031
+umbrella  clear  167
+umbrella  clear  373
+the same two plans from a newer SQLite:
+Node 24.21.0 with SQLite 3.53.4
+  SEARCH items USING COVERING INDEX asked (<expr>=? AND <expr>=?)
+  SCAN items
+
+== 6 · move out: 20,000 files again, compared with the ones that went in
+$ sqlite3 office.db "SELECT count(writefile('back/' || tag || '.json', body)) FROM items"
+20000
+$ diff -r items back && echo 'no difference'
+no difference
+compared: 20000 files, 2754609 bytes
+
+== 7 · the owner takes it home while another program checks the shelves (we forced the order)
+$ desk=$(cat desk/1042.json); shelves=$(cat desk/1042.json)
+$ jq '.claimed = "2026-12-16"' <<< "$desk" > desk/1042.json
+$ cat desk/1042.json
+{
+  "tag": 1042,
+  "what": "umbrella",
+  "colour": "blue",
+  "found": "tram 4",
+  "day": "2026-01-19",
+  "shelf": 3,
+  "handle": "wooden",
+  "claimed": "2026-12-16"
+}
+$ jq '.seen = "2026-12-16"' <<< "$shelves" > desk/1042.json
+$ cat desk/1042.json
+{
+  "tag": 1042,
+  "what": "umbrella",
+  "colour": "blue",
+  "found": "tram 4",
+  "day": "2026-01-19",
+  "shelf": 3,
+  "handle": "wooden",
+  "seen": "2026-12-16"
+}
+has claimed: false; errors: none
+the same two changes, told to the database:
+$ sqlite3 office.db "UPDATE items SET body = json_set(body, '$.claimed', '2026-12-16') WHERE tag = 1042"
+$ sqlite3 office.db "UPDATE items SET body = json_set(body, '$.seen', '2026-12-16') WHERE tag = 1042"
+$ sqlite3 office.db "SELECT body FROM items WHERE tag = 1042"
+{"tag":1042,"what":"umbrella","colour":"blue","found":"tram 4","day":"2026-01-19","shelf":3,"handle":"wooden","claimed":"2026-12-16","seen":"2026-12-16"}
+
+== 8 · two programs, one record, 1,000 notes each, flat out; twenty runs of each
+a file, each saves its own copy         kept 1,000 to 1,159 of 2,000, median 1,008
+a file, emptied and written again       no longer JSON in 20 runs of 20
+a file, with a lock both take           kept 2,000 to 2,000 of 2,000, median 2,000
+database, each hands back its own copy  kept 866 to 1,552 of 2,000, median 1,000
+database, told only what to change      kept 2,000 to 2,000 of 2,000, median 2,000
+  the same, with no waiting allowed     kept 303 to 599 of 2,000, median 413; every other one was refused out loud: "database is locked"
+one file for all, two different things  kept 1,006 to 1,020 of 2,000, median 1,013
+
+== 9 · waiting for the disk
+database, not waiting                             21.0 millionths of a second   (20.0 to 33.4)
+database, waiting on every change              4,183.8 millionths of a second   (4,099.3 to 4,589.0)
+database, a hundred changes, one wait          4,499.5 millionths of a second   (4,099.5 to 4,895.7)
+file, not waiting                                128.8 millionths of a second   (122.4 to 141.6)
+file, waiting on every change                  5,084.8 millionths of a second   (4,654.2 to 6,299.2)
+waiting makes a change in the database 199 times slower; a hundred together cost 1.08 of one wait
+a record of 123 letters, one digit changed: the database writes 4,120 bytes
+a record of 1,000,123 letters, one digit changed: the database writes 1,017,640 bytes
+
+== 10 · the file the database keeps
+$ file office.db
+office.db: SQLite 3.x database, last written using SQLite version 3043002, unused bytes 12, file counter 5, database pages 925, cookie 0x2, schema 4, UTF-8, version-valid-for 5
+$ head -c 15 office.db; echo
+SQLite format 3
+$ grep -a -c '"tag": 1043,' office.db
+1

@@ -1,0 +1,32 @@
+== the server
+PostgreSQL 15.3
+20000 records
+
+== a blue umbrella, before it is told what will be asked
+Seq Scan on items (actual rows=8 loops=1)
+  Filter: (((body ->> 'what'::text) = 'umbrella'::text) AND ((body ->> 'colour'::text) = 'blue'::text))
+  Rows Removed by Filter: 19992
+Execution Time: 5.665 ms
+
+== and after: create index asked on items ((body->>'what'), (body->>'colour'))
+Bitmap Heap Scan on items (actual rows=8 loops=1)
+  Recheck Cond: (((body ->> 'what'::text) = 'umbrella'::text) AND ((body ->> 'colour'::text) = 'blue'::text))
+  Heap Blocks: exact=8
+  ->  Bitmap Index Scan on asked (actual rows=8 loops=1)
+        Index Cond: (((body ->> 'what'::text) = 'umbrella'::text) AND ((body ->> 'colour'::text) = 'blue'::text))
+Execution Time: 0.090 ms
+
+== or a list of every fact, for questions nobody planned: create index every_fact on items using gin (body)
+Bitmap Heap Scan on items (actual rows=845 loops=1)
+  Recheck Cond: (body @> '{"handle": "wooden"}'::jsonb)
+  Heap Blocks: exact=380
+  ->  Bitmap Index Scan on every_fact (actual rows=845 loops=1)
+        Index Cond: (body @> '{"handle": "wooden"}'::jsonb)
+Execution Time: 1.392 ms
+items: 3632 kB
+every_fact: 1736 kB
+asked: 160 kB
+
+== two programs, one record, 1,000 changes each
+each writes back what it worked out · kept, of 2,000, in five runs: 1004 1006 1004 1007 1008
+told only what to change · kept, of 2,000, in five runs: 2000 2000 2000 2000 2000
