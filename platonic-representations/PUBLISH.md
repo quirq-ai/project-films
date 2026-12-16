@@ -1,0 +1,3 @@
+title: Platonic representations: do different AIs see the same world?
+description: Show a violin to an AI that only looks at pictures, and give the word to one that only reads: do they end up with the same picture of the world? This film runs the test on one Mac, follows the Platonic representation hypothesis into Plato's cave, and then to the researchers who let the crowd grow from a thousand things to fifteen million. The two share a rough outline, and not by luck, but the closer you look, the less they agree.
+tags: platonic representation hypothesis, platonic representations, representation learning, vision and language models, embeddings, neural networks, ai research, how ai works

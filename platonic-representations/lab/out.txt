@@ -1,0 +1,56 @@
+macOS 15.4.1 (24E263), Swift version 6.1.2
+things: 1024, from watch to bearded person
+see_2019: 1024 rows of 2048 numbers
+see_2023: 1024 rows of 768 numbers
+drawn 18 ways: 3 sizes, 3 angles, 2 backgrounds
+read_sentence: 1024 rows of 512 numbers
+read_word: 1024 rows of 300 numbers
+names with no word the word model knows: 27
+read_context: 1024 rows of 512 numbers
+things: 1024   by luck alone: 10 / 1023 = 0.0098
+
+=== 1. the violin
+sees  row: 2048 numbers, starting 0.099 0.418 0.074 0.673 0.187 0.799
+reads row: 512 numbers, starting -0.664 0.120 -0.731 0.990 -0.757 0.424
+sees : guitar 0.817, womans boots 0.747, trumpet 0.743, saxophone 0.741, pushpin 0.741, electric plug 0.736, mans shoe 0.729, ski and ski boot 0.724, lipstick 0.723, bow and arrow 0.716    (eleventh: lacrosse stick and ball 0.714)
+reads: saxophone 0.703, trumpet 0.701, musical keyboard 0.629, microphone 0.623, postal horn 0.550, necktie 0.539, guitar 0.537, syringe 0.530, gemini 0.515, libra 0.512    (eleventh: tomato 0.493)
+on both lists: guitar, trumpet, saxophone = 3 of 10
+
+=== 2. all of them
+score: 0.1604
+things that share 0, 1, 2 ... 10 neighbours: 372 264 157 82 48 31 35 20 14 1 0
+things that share 3 or more: 22.6%
+names shuffled, 1,000 times: mean 0.0098, highest 0.0132
+
+=== 3. strict: names that share a word can't match
+score: 0.0570   names shuffled, 200 times: mean 0.0103, highest 0.0131   true / shuffled = 5.6
+the violin's lists change: no
+
+=== 4. other models that ship with macOS: score, strict score, strict shuffled (20 times), times luck
+see_2019  read_sentence  0.1604  0.0570  0.0101   5.6   violin: guitar, trumpet, saxophone
+see_2019  read_word      0.1967  0.0944  0.0102   9.2   violin: guitar, trumpet, saxophone, bow and arrow
+see_2019  read_context   0.1321  0.0403  0.0102   4.0   violin: guitar
+see_2023  read_sentence  0.1922  0.0735  0.0106   6.9   violin: guitar, trumpet, saxophone
+see_2023  read_word      0.2318  0.1276  0.0102  12.5   violin: guitar, musical score, trumpet, saxophone, multiple musical notes, bow and arrow
+see_2023  read_context   0.1470  0.0484  0.0100   4.8   violin: guitar, musical score
+
+=== 5. the same things drawn 18 ways
+score: 0.1526 to 0.1604
+how often each of the violin's ten is picked: guitar 18, womans boots 13, trumpet 18, saxophone 15, pushpin 17, electric plug 5, mans shoe 10, ski and ski boot 4, lipstick 7, bow and arrow 2
+picked in at least 12 of the 18: guitar 18, trumpet 18, pushpin 17, scooter 16, saxophone 15, womans boots 13
+shared with the reader's list, each way: 3 3 2 2 3 3 3 3 2 3 3 3 3 4 3 3 3 3
+
+=== 6. the ruler: the same two models every time
+size of the crowd, ten nearest, mean of 20 draws:
+     64  0.2807   luck 0.1587
+    128  0.2136   luck 0.0787
+    256  0.1781   luck 0.0392
+    512  0.1664   luck 0.0196
+   1024  0.1604   luck 0.0098
+length of the list, all 1,024 things:
+      1  0.1289   luck 0.0010
+      5  0.1541   luck 0.0049
+     10  0.1604   luck 0.0098
+     20  0.1635   luck 0.0196
+     50  0.1789   luck 0.0489
+    100  0.2278   luck 0.0978
