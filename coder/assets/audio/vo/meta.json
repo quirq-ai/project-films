@@ -1,0 +1,2527 @@
+{
+  "10": {
+    "text": "But nobody can reach into the new workspace: it opens no door. So it gets a copy of this same program from the server, starts it, and calls home.",
+    "said": "But nobody can reach into the new workspace: it opens no door. So it gets a copy of this same program from the server, starts it, and calls home.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 10.431,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "nobody",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "can",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "reach",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "into",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "the",
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "text": "new",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "workspace:",
+        "start": 1.76,
+        "end": 2.88
+      },
+      {
+        "text": "it",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "opens",
+        "start": 3.12,
+        "end": 3.68
+      },
+      {
+        "text": "no",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "door.",
+        "start": 4,
+        "end": 4.72
+      },
+      {
+        "text": "So",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "it",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "gets",
+        "start": 5.12,
+        "end": 5.44
+      },
+      {
+        "text": "a",
+        "start": 5.44,
+        "end": 5.52
+      },
+      {
+        "text": "copy",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "of",
+        "start": 5.92,
+        "end": 6.08
+      },
+      {
+        "text": "this",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "same",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "program",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "from",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "the",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "server,",
+        "start": 7.52,
+        "end": 8.16
+      },
+      {
+        "text": "starts",
+        "start": 8.24,
+        "end": 8.72
+      },
+      {
+        "text": "it,",
+        "start": 8.72,
+        "end": 9.04
+      },
+      {
+        "text": "and",
+        "start": 9.04,
+        "end": 9.28
+      },
+      {
+        "text": "calls",
+        "start": 9.28,
+        "end": 9.84
+      },
+      {
+        "text": "home.",
+        "start": 9.84,
+        "end": 10.24
+      }
+    ],
+    "heard": "But nobody can reach into the new workspace. It opens no door. So it gets a copy of this same program from the server starts it, and calls home."
+  },
+  "11": {
+    "text": "Now you open a terminal in the workspace, with the same program on your laptop. The server checks that you're allowed, introduces the two ends, and steps aside. What you type goes straight across when it can, and is never a row.",
+    "said": "Now you open a terminal in the workspace, with the same program on your laptop. The server checks that you're allowed, introduces the two ends, and steps aside. What you type goes straight across when it can, and is never a row.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 15.723,
+    "words": [
+      {
+        "text": "Now",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "you",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "open",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "terminal",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "in",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "the",
+        "start": 1.68,
+        "end": 1.76
+      },
+      {
+        "text": "workspace,",
+        "start": 1.76,
+        "end": 2.56
+      },
+      {
+        "text": "with",
+        "start": 2.72,
+        "end": 2.96
+      },
+      {
+        "text": "the",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "same",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "program",
+        "start": 3.52,
+        "end": 3.84
+      },
+      {
+        "text": "on",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "your",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "laptop.",
+        "start": 4.32,
+        "end": 5.44
+      },
+      {
+        "text": "The",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "server",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "checks",
+        "start": 6.24,
+        "end": 6.72
+      },
+      {
+        "text": "that",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "you're",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "allowed,",
+        "start": 7.2,
+        "end": 8
+      },
+      {
+        "text": "introduces",
+        "start": 8,
+        "end": 8.72
+      },
+      {
+        "text": "the",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "two",
+        "start": 8.96,
+        "end": 9.28
+      },
+      {
+        "text": "ends,",
+        "start": 9.28,
+        "end": 9.68
+      },
+      {
+        "text": "and",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "steps",
+        "start": 9.92,
+        "end": 10.48
+      },
+      {
+        "text": "aside.",
+        "start": 10.48,
+        "end": 11.36
+      },
+      {
+        "text": "What",
+        "start": 11.36,
+        "end": 11.68
+      },
+      {
+        "text": "you",
+        "start": 11.68,
+        "end": 11.84
+      },
+      {
+        "text": "type",
+        "start": 11.84,
+        "end": 12.32
+      },
+      {
+        "text": "goes",
+        "start": 12.32,
+        "end": 12.64
+      },
+      {
+        "text": "straight",
+        "start": 12.64,
+        "end": 12.96
+      },
+      {
+        "text": "across",
+        "start": 12.96,
+        "end": 13.28
+      },
+      {
+        "text": "when",
+        "start": 13.28,
+        "end": 13.52
+      },
+      {
+        "text": "it",
+        "start": 13.52,
+        "end": 13.84
+      },
+      {
+        "text": "can,",
+        "start": 13.84,
+        "end": 14.24
+      },
+      {
+        "text": "and",
+        "start": 14.24,
+        "end": 14.48
+      },
+      {
+        "text": "is",
+        "start": 14.48,
+        "end": 14.64
+      },
+      {
+        "text": "never",
+        "start": 14.64,
+        "end": 14.96
+      },
+      {
+        "text": "a",
+        "start": 14.96,
+        "end": 15.12
+      },
+      {
+        "text": "row.",
+        "start": 15.12,
+        "end": 15.68
+      }
+    ],
+    "heard": "Now you open a terminal in the workspace with the same program on your laptop. The server checks that you're allowed, introduces the two ends, and steps aside. What you type goes straight across when it can, and is never a row."
+  },
+  "13": {
+    "text": "At half past five you go home. Who turns the computer off? Nothing in the workspace is counting. Its stop time is one more cell in the database. It said five o'clock this morning, and it kept moving ahead while you stayed connected.",
+    "said": "At half past five you go home. Who turns the computer off? Nothing in the workspace is counting. Its stop time is one more cell in the database. It said five o'clock this morning, and it kept moving ahead while you stayed connected.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 16.249,
+    "words": [
+      {
+        "text": "At",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "half",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "past",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "five",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "you",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "go",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "home.",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "Who",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "turns",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "the",
+        "start": 3.28,
+        "end": 3.36
+      },
+      {
+        "text": "computer",
+        "start": 3.36,
+        "end": 4
+      },
+      {
+        "text": "off?",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "Nothing",
+        "start": 4.56,
+        "end": 5.12
+      },
+      {
+        "text": "in",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "workspace",
+        "start": 5.44,
+        "end": 6.16
+      },
+      {
+        "text": "is",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "counting.",
+        "start": 6.32,
+        "end": 7.28
+      },
+      {
+        "text": "Its",
+        "start": 7.28,
+        "end": 7.68
+      },
+      {
+        "text": "stop",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "time",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "is",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "one",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "more",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "cell",
+        "start": 9.12,
+        "end": 9.52
+      },
+      {
+        "text": "in",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "the",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "database.",
+        "start": 9.84,
+        "end": 10.88
+      },
+      {
+        "text": "It",
+        "start": 10.88,
+        "end": 11.12
+      },
+      {
+        "text": "said",
+        "start": 11.12,
+        "end": 11.44
+      },
+      {
+        "text": "five",
+        "start": 11.44,
+        "end": 12
+      },
+      {
+        "text": "o'clock",
+        "start": 12,
+        "end": 12.56
+      },
+      {
+        "text": "this",
+        "start": 12.56,
+        "end": 12.8
+      },
+      {
+        "text": "morning,",
+        "start": 12.8,
+        "end": 13.28
+      },
+      {
+        "text": "and",
+        "start": 13.28,
+        "end": 13.52
+      },
+      {
+        "text": "it",
+        "start": 13.52,
+        "end": 13.68
+      },
+      {
+        "text": "kept",
+        "start": 13.68,
+        "end": 13.92
+      },
+      {
+        "text": "moving",
+        "start": 13.92,
+        "end": 14.32
+      },
+      {
+        "text": "ahead",
+        "start": 14.32,
+        "end": 14.72
+      },
+      {
+        "text": "while",
+        "start": 14.72,
+        "end": 14.96
+      },
+      {
+        "text": "you",
+        "start": 14.96,
+        "end": 15.12
+      },
+      {
+        "text": "stayed",
+        "start": 15.12,
+        "end": 15.52
+      },
+      {
+        "text": "connected.",
+        "start": 15.52,
+        "end": 16.16
+      }
+    ],
+    "heard": "At half past five you go home. Who turns the computer off? Nothing in the workspace is counting. Its stop time is one more cell in the database. It said five o'clock this morning, and it kept moving ahead while you stayed connected."
+  },
+  "14": {
+    "text": "So once a minute, the server asks the database: whose time is up? More than five hundred times that day, it isn't yours. At six twenty-eight, it is.",
+    "said": "So once a minute, the server asks the database: whose time is up? More than five hundred times that day, it isn't yours. At six twenty-eight, it is.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 10.304,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "once",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "a",
+        "start": 0.56,
+        "end": 0.64
+      },
+      {
+        "text": "minute,",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "the",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "server",
+        "start": 1.12,
+        "end": 1.6
+      },
+      {
+        "text": "asks",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "database:",
+        "start": 2.16,
+        "end": 3.12
+      },
+      {
+        "text": "whose",
+        "start": 3.12,
+        "end": 3.44
+      },
+      {
+        "text": "time",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "is",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "up?",
+        "start": 4.16,
+        "end": 4.64
+      },
+      {
+        "text": "More",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "than",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "five",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "hundred",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "times",
+        "start": 5.92,
+        "end": 6.24
+      },
+      {
+        "text": "that",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "day,",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "it",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "isn't",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "yours.",
+        "start": 7.44,
+        "end": 8.32
+      },
+      {
+        "text": "At",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "six",
+        "start": 8.56,
+        "end": 8.77
+      },
+      {
+        "text": "twenty-eight,",
+        "start": 8.77,
+        "end": 9.68
+      },
+      {
+        "text": "it",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "is.",
+        "start": 9.84,
+        "end": 10.16
+      }
+    ],
+    "heard": "So once a minute the server asks the database, whose time is up? More than five hundred times that day it isn't yours. At 628 it is."
+  },
+  "15": {
+    "text": "But nothing is turned off yet. The server writes two more rows: a second build that says stop, and a job. A worker picks it up, just like this morning. The container goes, and the disk with your files stays.",
+    "said": "But nothing is turned off yet. The server writes two more rows: a second build that says stop, and a job. A worker picks it up, just like this morning. The container goes, and the disk with your files stays.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 14.592,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "nothing",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "turned",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "off",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "yet.",
+        "start": 1.36,
+        "end": 2
+      },
+      {
+        "text": "The",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "server",
+        "start": 2.24,
+        "end": 2.72
+      },
+      {
+        "text": "writes",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "two",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "more",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "rows:",
+        "start": 3.68,
+        "end": 4.48
+      },
+      {
+        "text": "a",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "second",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "build",
+        "start": 4.96,
+        "end": 5.36
+      },
+      {
+        "text": "that",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "says",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "stop,",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "and",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "a",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "job.",
+        "start": 6.96,
+        "end": 7.76
+      },
+      {
+        "text": "A",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "worker",
+        "start": 8,
+        "end": 8.48
+      },
+      {
+        "text": "picks",
+        "start": 8.48,
+        "end": 8.8
+      },
+      {
+        "text": "it",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "up,",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "just",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "like",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "this",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "morning.",
+        "start": 10,
+        "end": 10.8
+      },
+      {
+        "text": "The",
+        "start": 10.8,
+        "end": 11.04
+      },
+      {
+        "text": "container",
+        "start": 11.04,
+        "end": 11.76
+      },
+      {
+        "text": "goes,",
+        "start": 11.76,
+        "end": 12.08
+      },
+      {
+        "text": "and",
+        "start": 12.16,
+        "end": 12.4
+      },
+      {
+        "text": "the",
+        "start": 12.4,
+        "end": 12.64
+      },
+      {
+        "text": "disk",
+        "start": 12.64,
+        "end": 12.96
+      },
+      {
+        "text": "with",
+        "start": 12.96,
+        "end": 13.2
+      },
+      {
+        "text": "your",
+        "start": 13.2,
+        "end": 13.36
+      },
+      {
+        "text": "files",
+        "start": 13.36,
+        "end": 13.92
+      },
+      {
+        "text": "stays.",
+        "start": 13.92,
+        "end": 14.48
+      }
+    ],
+    "heard": "But nothing is turned off yet. The server writes two more rows, a second build that says stop and a job. A worker picks it up just like this morning. The container goes and the disk with your files stays."
+  },
+  "16": {
+    "text": "But the rows are all the server knows. Say the database breaks at lunch, and last night's copy goes back in. Your workspace isn't in that copy. It keeps running, and nobody comes to turn it off.",
+    "said": "But the rows are all the server knows. Say the database breaks at lunch, and last night's copy goes back in. Your workspace isn't in that copy. It keeps running, and nobody comes to turn it off.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 13.432,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "rows",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "are",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "all",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "server",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "knows.",
+        "start": 2,
+        "end": 2.72
+      },
+      {
+        "text": "Say",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "the",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "database",
+        "start": 3.28,
+        "end": 3.92
+      },
+      {
+        "text": "breaks",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "at",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "lunch,",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "last",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "night's",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "copy",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "goes",
+        "start": 6.4,
+        "end": 6.8
+      },
+      {
+        "text": "back",
+        "start": 6.8,
+        "end": 7.12
+      },
+      {
+        "text": "in.",
+        "start": 7.12,
+        "end": 7.68
+      },
+      {
+        "text": "Your",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "workspace",
+        "start": 8.08,
+        "end": 8.8
+      },
+      {
+        "text": "isn't",
+        "start": 8.8,
+        "end": 9.12
+      },
+      {
+        "text": "in",
+        "start": 9.12,
+        "end": 9.28
+      },
+      {
+        "text": "that",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "copy.",
+        "start": 9.52,
+        "end": 10.32
+      },
+      {
+        "text": "It",
+        "start": 10.32,
+        "end": 10.56
+      },
+      {
+        "text": "keeps",
+        "start": 10.56,
+        "end": 10.96
+      },
+      {
+        "text": "running,",
+        "start": 10.96,
+        "end": 11.36
+      },
+      {
+        "text": "and",
+        "start": 11.44,
+        "end": 11.68
+      },
+      {
+        "text": "nobody",
+        "start": 11.68,
+        "end": 12.08
+      },
+      {
+        "text": "comes",
+        "start": 12.08,
+        "end": 12.4
+      },
+      {
+        "text": "to",
+        "start": 12.4,
+        "end": 12.56
+      },
+      {
+        "text": "turn",
+        "start": 12.56,
+        "end": 12.8
+      },
+      {
+        "text": "it",
+        "start": 12.8,
+        "end": 12.96
+      },
+      {
+        "text": "off.",
+        "start": 12.96,
+        "end": 13.28
+      }
+    ],
+    "heard": "But the rows are all the server knows. Say the database breaks at lunch and last night's copy goes back in. Your workspace isn't in that copy. It keeps running and nobody comes to turn it off."
+  },
+  "17": {
+    "text": "So what happens after you press Create workspace? One program, one database, and every start and every stop is a row that somebody picks up.",
+    "said": "So what happens after you press Create workspace? One program, one database, and every start and every stop is a row that somebody picks up.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 9.95,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "what",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "happens",
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "text": "after",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "you",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "press",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "Create",
+        "start": 1.6,
+        "end": 2.08
+      },
+      {
+        "text": "workspace?",
+        "start": 2.08,
+        "end": 3.36
+      },
+      {
+        "text": "One",
+        "start": 3.36,
+        "end": 3.84
+      },
+      {
+        "text": "program,",
+        "start": 3.84,
+        "end": 4.56
+      },
+      {
+        "text": "one",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "database,",
+        "start": 4.88,
+        "end": 5.76
+      },
+      {
+        "text": "and",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "every",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "start",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "and",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "every",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "stop",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "is",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "a",
+        "start": 8.08,
+        "end": 8.16
+      },
+      {
+        "text": "row",
+        "start": 8.16,
+        "end": 8.56
+      },
+      {
+        "text": "that",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "somebody",
+        "start": 8.72,
+        "end": 9.2
+      },
+      {
+        "text": "picks",
+        "start": 9.2,
+        "end": 9.6
+      },
+      {
+        "text": "up.",
+        "start": 9.6,
+        "end": 9.84
+      }
+    ],
+    "heard": "So what happens after you press create workspace? One program, one database, and every start and every stop is a row that somebody picks up."
+  },
+  "01": {
+    "text": "You press Create workspace, and a little later a computer is ready for your code. What happened in between?",
+    "said": "You press Create workspace, and a little later a computer is ready for your code. What happened in between?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.153,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "press",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "Create",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "workspace,",
+        "start": 1.04,
+        "end": 2
+      },
+      {
+        "text": "and",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "a",
+        "start": 2.24,
+        "end": 2.32
+      },
+      {
+        "text": "little",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "later",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "a",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "computer",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "is",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "ready",
+        "start": 3.84,
+        "end": 4.16
+      },
+      {
+        "text": "for",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "your",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "code.",
+        "start": 4.64,
+        "end": 5.44
+      },
+      {
+        "text": "What",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "happened",
+        "start": 5.76,
+        "end": 6.24
+      },
+      {
+        "text": "in",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "between?",
+        "start": 6.4,
+        "end": 7.04
+      }
+    ],
+    "heard": "You press create workspace, and a little later a computer is ready for your code. What happened in between?"
+  },
+  "02": {
+    "text": "The button belongs to Coder, open source software that teams run on their own servers: one program, one database. Let's follow one workspace, my-ws, for a day.",
+    "said": "The button belongs to Coder, open source software that teams run on their own servers: one program, one database. Let's follow one workspace, my W S, for a day.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 12.917,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "button",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "belongs",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "to",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "Coder,",
+        "start": 1.12,
+        "end": 2
+      },
+      {
+        "text": "open",
+        "start": 2,
+        "end": 2.4
+      },
+      {
+        "text": "source",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "software",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "that",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "teams",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "run",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "on",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "their",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "own",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "servers:",
+        "start": 5.12,
+        "end": 6.16
+      },
+      {
+        "text": "one",
+        "start": 6.16,
+        "end": 6.64
+      },
+      {
+        "text": "program,",
+        "start": 6.64,
+        "end": 7.36
+      },
+      {
+        "text": "one",
+        "start": 7.36,
+        "end": 7.68
+      },
+      {
+        "text": "database.",
+        "start": 7.68,
+        "end": 8.96
+      },
+      {
+        "text": "Let's",
+        "start": 8.96,
+        "end": 9.36
+      },
+      {
+        "text": "follow",
+        "start": 9.36,
+        "end": 9.84
+      },
+      {
+        "text": "one",
+        "start": 9.84,
+        "end": 10
+      },
+      {
+        "text": "workspace,",
+        "start": 10,
+        "end": 11.04
+      },
+      {
+        "text": "my-ws,",
+        "start": 11.04,
+        "end": 12.16
+      },
+      {
+        "text": "for",
+        "start": 12.16,
+        "end": 12.32
+      },
+      {
+        "text": "a",
+        "start": 12.32,
+        "end": 12.4
+      },
+      {
+        "text": "day.",
+        "start": 12.4,
+        "end": 12.8
+      }
+    ],
+    "heard": "The button belongs to coder, open source software that teams run on their own servers. One program, one database. Let's follow one workspace, my WS for a day."
+  },
+  "04": {
+    "text": "Just before nine, your click arrives, and nothing is built. The program writes three rows in the database: a workspace, its first build, and a job for somebody to do. Then it answers: created.",
+    "said": "Just before nine, your click arrives, and nothing is built. The program writes three rows in the database: a workspace, its first build, and a job for somebody to do. Then it answers: created.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 14.243,
+    "words": [
+      {
+        "text": "Just",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "before",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "nine,",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "text": "your",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "click",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "arrives,",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "and",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "nothing",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "is",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "built.",
+        "start": 3.12,
+        "end": 3.92
+      },
+      {
+        "text": "The",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "program",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "writes",
+        "start": 4.72,
+        "end": 5.2
+      },
+      {
+        "text": "three",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "rows",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "in",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "database:",
+        "start": 6.32,
+        "end": 7.36
+      },
+      {
+        "text": "a",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "workspace,",
+        "start": 7.52,
+        "end": 8.32
+      },
+      {
+        "text": "its",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "first",
+        "start": 8.64,
+        "end": 8.88
+      },
+      {
+        "text": "build,",
+        "start": 8.88,
+        "end": 9.44
+      },
+      {
+        "text": "and",
+        "start": 9.44,
+        "end": 9.6
+      },
+      {
+        "text": "a",
+        "start": 9.6,
+        "end": 9.76
+      },
+      {
+        "text": "job",
+        "start": 9.76,
+        "end": 10.16
+      },
+      {
+        "text": "for",
+        "start": 10.16,
+        "end": 10.4
+      },
+      {
+        "text": "somebody",
+        "start": 10.4,
+        "end": 10.96
+      },
+      {
+        "text": "to",
+        "start": 10.96,
+        "end": 11.28
+      },
+      {
+        "text": "do.",
+        "start": 11.28,
+        "end": 11.84
+      },
+      {
+        "text": "Then",
+        "start": 11.84,
+        "end": 12.24
+      },
+      {
+        "text": "it",
+        "start": 12.24,
+        "end": 12.48
+      },
+      {
+        "text": "answers:",
+        "start": 12.48,
+        "end": 13.44
+      },
+      {
+        "text": "created.",
+        "start": 13.44,
+        "end": 14.08
+      }
+    ],
+    "heard": "Just before nine, your click arrives and nothing is built. The program writes three rows in the database, a workspace, its first build, and a job for somebody to do. Then it answers, created."
+  },
+  "05": {
+    "text": "But a row can't build anything, so three workers wait inside the same program. A bell wakes them when a job is written. If the bell fails, nothing is lost: they look every thirty seconds.",
+    "said": "But a row can't build anything, so three workers wait inside the same program. A bell wakes them when a job is written. If the bell fails, nothing is lost: they look every thirty seconds.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 13.834,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "row",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "can't",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "build",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "anything,",
+        "start": 1.44,
+        "end": 2.24
+      },
+      {
+        "text": "so",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "three",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "workers",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "wait",
+        "start": 3.44,
+        "end": 3.84
+      },
+      {
+        "text": "inside",
+        "start": 3.84,
+        "end": 4.24
+      },
+      {
+        "text": "the",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "same",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "program.",
+        "start": 4.8,
+        "end": 5.76
+      },
+      {
+        "text": "A",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "bell",
+        "start": 6,
+        "end": 6.4
+      },
+      {
+        "text": "wakes",
+        "start": 6.4,
+        "end": 6.88
+      },
+      {
+        "text": "them",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "when",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "a",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "job",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "is",
+        "start": 7.76,
+        "end": 8
+      },
+      {
+        "text": "written.",
+        "start": 8,
+        "end": 8.8
+      },
+      {
+        "text": "If",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "the",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "bell",
+        "start": 9.2,
+        "end": 9.68
+      },
+      {
+        "text": "fails,",
+        "start": 9.68,
+        "end": 10.4
+      },
+      {
+        "text": "nothing",
+        "start": 10.4,
+        "end": 10.88
+      },
+      {
+        "text": "is",
+        "start": 10.88,
+        "end": 11.12
+      },
+      {
+        "text": "lost:",
+        "start": 11.12,
+        "end": 11.84
+      },
+      {
+        "text": "they",
+        "start": 11.84,
+        "end": 12.08
+      },
+      {
+        "text": "look",
+        "start": 12.08,
+        "end": 12.4
+      },
+      {
+        "text": "every",
+        "start": 12.4,
+        "end": 12.72
+      },
+      {
+        "text": "thirty",
+        "start": 12.72,
+        "end": 13.12
+      },
+      {
+        "text": "seconds.",
+        "start": 13.12,
+        "end": 13.68
+      }
+    ],
+    "heard": "But a row can't build anything, so three workers wait inside the same program. A bell wakes them when a job is written if the bell fails, nothing is lost. They look every thirty seconds."
+  },
+  "06": {
+    "text": "One of them asks the database for the oldest job nobody has started. It gets yours, and in the same moment its name goes on the row.",
+    "said": "One of them asks the database for the oldest job nobody has started. It gets yours, and in the same moment its name goes on the row.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 9.6,
+    "words": [
+      {
+        "text": "One",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "of",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "them",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "asks",
+        "start": 0.56,
+        "end": 1.04
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.12
+      },
+      {
+        "text": "database",
+        "start": 1.12,
+        "end": 1.68
+      },
+      {
+        "text": "for",
+        "start": 1.84,
+        "end": 2
+      },
+      {
+        "text": "the",
+        "start": 2,
+        "end": 2.16
+      },
+      {
+        "text": "oldest",
+        "start": 2.16,
+        "end": 2.72
+      },
+      {
+        "text": "job",
+        "start": 2.72,
+        "end": 3.2
+      },
+      {
+        "text": "nobody",
+        "start": 3.2,
+        "end": 3.76
+      },
+      {
+        "text": "has",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "started.",
+        "start": 4,
+        "end": 4.96
+      },
+      {
+        "text": "It",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "gets",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "yours,",
+        "start": 5.68,
+        "end": 6.4
+      },
+      {
+        "text": "and",
+        "start": 6.4,
+        "end": 6.64
+      },
+      {
+        "text": "in",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "the",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "same",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "moment",
+        "start": 7.28,
+        "end": 7.52
+      },
+      {
+        "text": "its",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "name",
+        "start": 8.08,
+        "end": 8.4
+      },
+      {
+        "text": "goes",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "on",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "the",
+        "start": 8.88,
+        "end": 8.96
+      },
+      {
+        "text": "row.",
+        "start": 8.96,
+        "end": 9.44
+      }
+    ],
+    "heard": "One of them asks the database for the oldest job nobody has started. It gets yours, and in the same moment its name goes on the row."
+  },
+  "07": {
+    "text": "Big teams run many workers, and several ask at once. So each one skips a row that somebody already holds. We tried twelve workers and three hundred jobs: none was taken twice. Without that rule, each job went to about five of them.",
+    "said": "Big teams run many workers, and several ask at once. So each one skips a row that somebody already holds. We tried twelve workers and three hundred jobs: none was taken twice. Without that rule, each job went to about five of them.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 17.268,
+    "words": [
+      {
+        "text": "Big",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "teams",
+        "start": 0.4,
+        "end": 0.96
+      },
+      {
+        "text": "run",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "many",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "workers,",
+        "start": 1.6,
+        "end": 2.24
+      },
+      {
+        "text": "and",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "several",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "ask",
+        "start": 2.96,
+        "end": 3.44
+      },
+      {
+        "text": "at",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "once.",
+        "start": 3.68,
+        "end": 4.4
+      },
+      {
+        "text": "So",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "each",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "one",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "skips",
+        "start": 5.2,
+        "end": 5.68
+      },
+      {
+        "text": "a",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "row",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "that",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "somebody",
+        "start": 6.4,
+        "end": 6.8
+      },
+      {
+        "text": "already",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "text": "holds.",
+        "start": 7.28,
+        "end": 8.16
+      },
+      {
+        "text": "We",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "tried",
+        "start": 8.32,
+        "end": 8.72
+      },
+      {
+        "text": "twelve",
+        "start": 8.72,
+        "end": 9.28
+      },
+      {
+        "text": "workers",
+        "start": 9.28,
+        "end": 9.76
+      },
+      {
+        "text": "and",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "three",
+        "start": 10,
+        "end": 10.32
+      },
+      {
+        "text": "hundred",
+        "start": 10.32,
+        "end": 10.8
+      },
+      {
+        "text": "jobs:",
+        "start": 10.8,
+        "end": 11.6
+      },
+      {
+        "text": "none",
+        "start": 11.6,
+        "end": 12
+      },
+      {
+        "text": "was",
+        "start": 12,
+        "end": 12.24
+      },
+      {
+        "text": "taken",
+        "start": 12.24,
+        "end": 12.88
+      },
+      {
+        "text": "twice.",
+        "start": 12.88,
+        "end": 13.68
+      },
+      {
+        "text": "Without",
+        "start": 13.68,
+        "end": 14.16
+      },
+      {
+        "text": "that",
+        "start": 14.16,
+        "end": 14.4
+      },
+      {
+        "text": "rule,",
+        "start": 14.4,
+        "end": 15.04
+      },
+      {
+        "text": "each",
+        "start": 15.04,
+        "end": 15.36
+      },
+      {
+        "text": "job",
+        "start": 15.36,
+        "end": 15.68
+      },
+      {
+        "text": "went",
+        "start": 15.68,
+        "end": 16
+      },
+      {
+        "text": "to",
+        "start": 16,
+        "end": 16.16
+      },
+      {
+        "text": "about",
+        "start": 16.16,
+        "end": 16.4
+      },
+      {
+        "text": "five",
+        "start": 16.4,
+        "end": 16.72
+      },
+      {
+        "text": "of",
+        "start": 16.72,
+        "end": 16.88
+      },
+      {
+        "text": "them.",
+        "start": 16.88,
+        "end": 17.12
+      }
+    ],
+    "heard": "Big teams run many workers, and several ask at once. So each one skips a row that somebody already holds. We tried twelve workers and three hundred jobs none was taken twice. Without that rule, each job went to about five of them."
+  },
+  "09": {
+    "text": "Now the building starts. Your worker opens the template, a text file that says what to make. A tool called Terraform makes it: a container, which is your new computer, and a disk for your files. The result goes back into the database, with a time to stop.",
+    "said": "Now the building starts. Your worker opens the template, a text file that says what to make. A tool called Terraform makes it: a container, which is your new computer, and a disk for your files. The result goes back into the database, with a time to stop.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 18.526,
+    "words": [
+      {
+        "text": "Now",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "the",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "building",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "text": "starts.",
+        "start": 1.12,
+        "end": 1.92
+      },
+      {
+        "text": "Your",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "worker",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "text": "opens",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "template,",
+        "start": 3.36,
+        "end": 4.16
+      },
+      {
+        "text": "a",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "text",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "file",
+        "start": 4.72,
+        "end": 5.12
+      },
+      {
+        "text": "that",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "says",
+        "start": 5.28,
+        "end": 5.6
+      },
+      {
+        "text": "what",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "to",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "make.",
+        "start": 6.16,
+        "end": 6.8
+      },
+      {
+        "text": "A",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "tool",
+        "start": 7.04,
+        "end": 7.44
+      },
+      {
+        "text": "called",
+        "start": 7.44,
+        "end": 7.84
+      },
+      {
+        "text": "Terraform",
+        "start": 7.84,
+        "end": 8.64
+      },
+      {
+        "text": "makes",
+        "start": 8.88,
+        "end": 9.2
+      },
+      {
+        "text": "it:",
+        "start": 9.2,
+        "end": 9.6
+      },
+      {
+        "text": "a",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "text": "container,",
+        "start": 9.84,
+        "end": 10.64
+      },
+      {
+        "text": "which",
+        "start": 10.64,
+        "end": 10.88
+      },
+      {
+        "text": "is",
+        "start": 10.88,
+        "end": 11.12
+      },
+      {
+        "text": "your",
+        "start": 11.12,
+        "end": 11.28
+      },
+      {
+        "text": "new",
+        "start": 11.28,
+        "end": 11.6
+      },
+      {
+        "text": "computer,",
+        "start": 11.6,
+        "end": 12.16
+      },
+      {
+        "text": "and",
+        "start": 12.16,
+        "end": 12.32
+      },
+      {
+        "text": "a",
+        "start": 12.32,
+        "end": 12.48
+      },
+      {
+        "text": "disk",
+        "start": 12.48,
+        "end": 12.8
+      },
+      {
+        "text": "for",
+        "start": 12.96,
+        "end": 13.12
+      },
+      {
+        "text": "your",
+        "start": 13.12,
+        "end": 13.36
+      },
+      {
+        "text": "files.",
+        "start": 13.36,
+        "end": 14.48
+      },
+      {
+        "text": "The",
+        "start": 14.48,
+        "end": 14.8
+      },
+      {
+        "text": "result",
+        "start": 14.8,
+        "end": 15.12
+      },
+      {
+        "text": "goes",
+        "start": 15.36,
+        "end": 15.68
+      },
+      {
+        "text": "back",
+        "start": 15.68,
+        "end": 15.92
+      },
+      {
+        "text": "into",
+        "start": 15.92,
+        "end": 16.16
+      },
+      {
+        "text": "the",
+        "start": 16.16,
+        "end": 16.32
+      },
+      {
+        "text": "database,",
+        "start": 16.32,
+        "end": 16.96
+      },
+      {
+        "text": "with",
+        "start": 17.04,
+        "end": 17.28
+      },
+      {
+        "text": "a",
+        "start": 17.28,
+        "end": 17.44
+      },
+      {
+        "text": "time",
+        "start": 17.44,
+        "end": 17.76
+      },
+      {
+        "text": "to",
+        "start": 17.76,
+        "end": 18
+      },
+      {
+        "text": "stop.",
+        "start": 18,
+        "end": 18.4
+      }
+    ],
+    "heard": "Now the building starts. Your worker opens the template, a text file that says what to make. A tool called Terraform makes it, a container, which is your new computer, and a disk for your files. The result goes back into the database with a time to stop."
+  }
+}

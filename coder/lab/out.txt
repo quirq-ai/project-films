@@ -1,0 +1,111 @@
+coder v2.40.2, postgres 15.3
+Coder's tables: 127
+
+=== 1. Create workspace: what is written
+ build 
+-------
+ 
+(1 row)
+
+one transaction, 5.5 ms
+      table       | new rows 
+------------------+----------
+ provisioner_jobs |        1
+ workspace_builds |        1
+ workspaces       |        1
+(3 rows)
+
+
+=== 2. the worker's question
+ name  | job_status 
+-------+------------
+ my-ws | pending
+(1 row)
+
+   asks   | gets 
+----------+------
+ worker 1 |    1
+(1 row)
+
+   asks   | gets 
+----------+------
+ worker 2 |    0
+(1 row)
+
+ name  | job_status | worker 
+-------+------------+--------
+ my-ws | running    | 1
+(1 row)
+
+
+=== 3. 300 jobs, 12 asking at once (as several servers would), five runs each
+Coder's query:
+  run 1: 300 jobs taken, 0 times one was taken again; each worker got 22 to 29
+  run 2: 300 jobs taken, 0 times one was taken again; each worker got 23 to 26
+  run 3: 300 jobs taken, 0 times one was taken again; each worker got 24 to 26
+  run 4: 300 jobs taken, 0 times one was taken again; each worker got 23 to 26
+  run 5: 300 jobs taken, 0 times one was taken again; each worker got 23 to 26
+the same query without FOR UPDATE SKIP LOCKED (ours):
+  run 1: 149 jobs taken, 571 times one was taken again; each worker got 60 to 60
+  run 2: 150 jobs taken, 570 times one was taken again; each worker got 60 to 60
+  run 3: 148 jobs taken, 572 times one was taken again; each worker got 60 to 60
+  run 4: 147 jobs taken, 573 times one was taken again; each worker got 60 to 60
+  run 5: 142 jobs taken, 578 times one was taken again; each worker got 60 to 60
+
+=== 4. one worker still holds the first row: does the next one wait?
+worker 2 got job 2 after 4.0 ms, while job 1 was still held
+
+=== 5. the worker's answer comes back: lines, then a finished job and a stop time
+ name  | build | transition | job_status | stop at  
+-------+-------+------------+------------+----------
+ my-ws |     1 | start      | succeeded  | 17:00:00
+(1 row)
+
+
+=== 6. connected from 09:00 to 17:30: one report every 30 seconds
+ times the stop time moved | first at | last at  | stop time now 
+---------------------------+----------+----------+---------------
+                        25 | 16:03:30 | 17:27:30 | 18:27:30
+(1 row)
+
+  report  | stop time 
+----------+-----------
+ 16:03:30 | 17:03:30
+ 16:07:00 | 17:07:00
+ 16:10:30 | 17:10:30
+ 16:14:00 | 17:14:00
+(4 rows)
+
+
+=== 7. once a minute: who is late?
+ looks | found at | found 
+-------+----------+-------
+   568 | 18:28    | my-ws
+(1 row)
+
+
+=== 8. the stop is another build: what is written, and who takes it
+      table       | new rows 
+------------------+----------
+ provisioner_jobs |        1
+ workspace_builds |        1
+(2 rows)
+
+   asks   | gets 
+----------+------
+ worker 3 |    1
+(1 row)
+
+ name  | build | transition |  reason   | worker | job_status | written  | finished 
+-------+-------+------------+-----------+--------+------------+----------+----------
+ my-ws |     1 | start      | initiator | 1      | succeeded  | 08:59:40 | 09:00:00
+ my-ws |     2 | stop       | autostop  | 3      | succeeded  | 18:28:00 | 18:28:09
+(2 rows)
+
+
+=== 9. the same evening, on last night's backup
+ rows for my-ws | late at 18:28 | late in the next 7 days 
+----------------+---------------+-------------------------
+              0 |             0 |                       0
+(1 row)
+

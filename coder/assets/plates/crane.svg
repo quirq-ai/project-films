@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="crane" aria-label="The building: your worker, the crane called Terraform, a container and its disk">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-ground" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M670,532H1652"/>
+</g>
+<g class="K K-groundd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M685,534L676,544M699,534L690,544M713,534L704,544M727,534L718,544M741,534L732,544M755,534L746,544M769,534L760,544M783,534L774,544M797,534L788,544M811,534L802,544M825,534L816,544M839,534L830,544M853,534L844,544M867,534L858,544M881,534L872,544M895,534L886,544M909,534L900,544M923,534L914,544M937,534L928,544M951,534L942,544M965,534L956,544M979,534L970,544M993,534L984,544M1007,534L998,544M1021,534L1012,544M1035,534L1026,544M1049,534L1040,544M1063,534L1054,544M1077,534L1068,544M1091,534L1082,544M1105,534L1096,544M1119,534L1110,544M1133,534L1124,544M1147,534L1138,544M1161,534L1152,544M1175,534L1166,544M1189,534L1180,544M1203,534L1194,544M1217,534L1208,544M1231,534L1222,544M1245,534L1236,544M1259,534L1250,544M1273,534L1264,544M1287,534L1278,544M1301,534L1292,544M1343,534L1334,544M1357,534L1348,544M1371,534L1362,544M1385,534L1376,544M1399,534L1390,544M1413,534L1404,544M1427,534L1418,544M1441,534L1432,544M1455,534L1446,544M1469,534L1460,544M1483,534L1474,544M1497,534L1488,544M1511,534L1502,544M1525,534L1516,544M1539,534L1530,544M1553,534L1544,544M1567,534L1558,544M1581,534L1572,544M1595,534L1586,544M1609,534L1600,544M1623,534L1614,544M1637,534L1628,544"/>
+</g>
+<g class="K K-mast" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M882,512V162"/>
+<path d="M924,512V162"/>
+<rect x="852" y="512" width="102" height="20" rx="2" fill="var(--bg, #f7f5f0)"/>
+<path d="M876,162H930L926,150H880L876,162"/>
+</g>
+<g class="K K-mastd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M882,162L924,205.8M924,162L882,205.8M882,205.8H924M882,205.8L924,249.5M924,205.8L882,249.5M882,249.5H924M882,249.5L924,293.3M924,249.5L882,293.3M882,293.3H924M882,293.3L924,337M924,293.3L882,337M882,337H924M882,337L924,380.8M924,337L882,380.8M882,380.8H924M882,380.8L924,424.5M924,380.8L882,424.5M882,424.5H924M882,424.5L924,468.3M924,424.5L882,468.3M882,468.3H924M882,468.3L924,512M924,468.3L882,512M882,512H924"/>
+<path d="M853,525.6L865.6,513M860.3,531L878.3,513M873.1,531L891.1,513M885.8,531L903.8,513M898.5,531L916.5,513M911.2,531L929.2,513M924,531L942,513M936.7,531L953,514.7M949.4,531L953,527.4"/>
+</g>
+<g class="K K-jib" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M924,150H1636L1614,124H924"/>
+<path d="M882,150H702V124H882"/>
+<path d="M882,150L903,90L924,150"/>
+<rect x="698" y="120" width="46" height="44" rx="2" fill="var(--bg, #f7f5f0)"/>
+</g>
+<g class="K K-jibd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M924,150L950,124M950,124L976,150M976,150L1002,124M1002,124L1028,150M1028,150L1054,124M1054,124L1080,150M1080,150L1106,124M1106,124L1132,150M1132,150L1158,124M1158,124L1184,150M1184,150L1210,124M1210,124L1236,150M1236,150L1262,124M1262,124L1288,150M1288,150L1314,124M1314,124L1340,150M1340,150L1366,124M1366,124L1392,150M1392,150L1418,124M1418,124L1444,150M1444,150L1470,124M1470,124L1496,150M1496,150L1522,124M1522,124L1548,150M1548,150L1574,124M1574,124L1600,150M1600,150L1626,124M744,124L770,150M770,150L796,124M796,124L822,150M822,150L848,124M848,124L874,150"/>
+<path d="M903,90L1260,124M903,90L722,124"/>
+<path d="M699,132.3L710.3,121M699,143.6L721.6,121M699,154.9L732.9,121M702.2,163L743,122.2M713.6,163L743,133.6M724.9,163L743,144.9M736.2,163L743,156.2"/>
+</g>
+<g class="K K-sign" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="964" y="74" width="262" height="46" rx="3" fill="var(--surface, #fffefb)"/>
+<path d="M986,120V124M1204,120V124"/>
+</g>
+<g class="K K-signt" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text x="1095" y="106" text-anchor="middle" font-size="27" letter-spacing="5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">TERRAFORM</text>
+</g>
+<g class="K K-cabfill" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+<path d="M782,162L878,162L878,260L768,260Z" stroke="none" fill="currentColor" class="tint"/>
+</g>
+<g class="K K-cab" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M782,162H878V260H768L782,162"/>
+<path d="M762,260H878"/>
+<path d="M798,150V162M864,150V162"/>
+</g>
+<g class="K K-crew" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M795.7,260C795.7,236.5 806.5,226.7 822.2,222.8L839.8,222.8C855.5,226.7 866.3,236.5 866.3,260Z" fill="var(--bg, #f7f5f0)"/>
+<circle cx="831" cy="206.1" r="14.7" fill="var(--bg, #f7f5f0)"/>
+<path d="M815.3,204.1C814.3,188.5 823.2,184.5 831,184.5C839.8,184.5 847.7,189.4 846.7,204.1Z" fill="var(--bg, #f7f5f0)"/>
+<path d="M813.4,204.1H851.6"/>
+</g>
+<g class="K K-crewd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M818.3,224.7L820.2,259M843.7,224.7L841.8,259M819.2,241.4H842.8"/>
+<path d="M795.7,259Q801.6,249.2 814.3,250.2M866.3,259Q860.4,249.2 847.7,250.2"/>
+</g>
+<g class="K K-sheet" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="776" y="226" width="34" height="26" rx="1.5" fill="var(--surface, #fffefb)"/>
+<path d="M782,234H802M782,240H796M782,246H800"/>
+</g>
+<g class="K K-zoom" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M776,226L632,106"/>
+<path d="M776,252L632,518"/>
+</g>
+<g class="K K-trol" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1320" y="146" width="48" height="13" rx="2" fill="var(--bg, #f7f5f0)"/>
+<circle cx="1330" cy="145" r="3.6"/>
+<circle cx="1358" cy="145" r="3.6"/>
+</g>
+<g class="K K-rope" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1344,159V277"/>
+</g>
+<g class="K K-hook" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1335" y="277" width="18" height="14" rx="2" fill="var(--bg, #f7f5f0)"/>
+<path d="M1344,291V295A7,7 0 1 1 1337,302"/>
+</g>
+<g class="K K-plot" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1132,532L1132,519.9M1132,509.2L1132,497.2M1132,486.4L1132,474.4M1132,463.7L1132,451.6M1132,440.9L1132,428.8M1132,418.1L1132,406M1132,395.3L1132,383.3M1132,372.5L1132,360.5M1132,349.8L1132,339M1132,339L1144.1,339M1154.8,339L1166.8,339M1177.6,339L1189.6,339M1200.3,339L1212.4,339M1223.1,339L1235.2,339M1245.9,339L1258,339M1268.7,339L1280.7,339M1291.5,339L1303.5,339M1314.2,339L1326.3,339M1337,339L1349.1,339M1359.8,339L1371.9,339M1382.6,339L1394.6,339M1405.4,339L1417.4,339M1428.1,339L1440.2,339M1450.9,339L1463,339M1473.7,339L1485.8,339M1493.8,339L1493.8,351.1M1493.8,361.8L1493.8,373.9M1493.8,384.6L1493.8,396.7M1493.8,407.4L1493.8,419.4M1493.8,430.2L1493.8,442.2M1493.8,452.9L1493.8,465M1493.8,475.7L1493.8,487.8M1493.8,498.5L1493.8,510.6M1493.8,521.3L1493.8,532"/>
+<path d="M1132,339L1142.5,333.1M1151.8,327.8L1162.3,321.9M1171.7,316.7L1182.1,310.6M1191.5,305.4L1193.6,304.2M1193.6,304.2L1205.7,304.2M1216.4,304.2L1228.5,304.2M1239.2,304.2L1251.3,304.2M1262,304.2L1274,304.2M1284.8,304.2L1296.8,304.2M1307.5,304.2L1319.6,304.2M1330.3,304.2L1342.4,304.2M1353.1,304.2L1365.2,304.2M1375.9,304.2L1387.9,304.2M1398.7,304.2L1410.7,304.2M1421.4,304.2L1433.5,304.2M1444.2,304.2L1456.3,304.2M1467,304.2L1479.1,304.2M1489.8,304.2L1501.8,304.2M1512.6,304.2L1524.6,304.2M1535.3,304.2L1547.4,304.2M1493.8,339L1504.3,333.1M1513.6,327.8L1524.1,321.9M1533.5,316.7L1543.9,310.6M1553.3,305.4L1555.4,304.2M1555.4,304.2L1555.4,316.3M1555.4,327L1555.4,339M1555.4,349.8L1555.4,361.8M1555.4,372.5L1555.4,384.6M1555.4,395.3L1555.4,407.4M1555.4,418.1L1555.4,430.2M1555.4,440.9L1555.4,452.9M1555.4,463.7L1555.4,475.7M1555.4,486.4L1555.4,497.2"/>
+</g>
+<g class="K K-pegs" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1121.3,540V502.5L1115.9,494.5M1121.3,502.5L1126.6,494.5"/>
+<path d="M1504.5,540V502.5L1499.2,494.5M1504.5,502.5L1509.9,494.5"/>
+<path d="M1121.3,515.9Q1312.9,528 1504.5,515.9"/>
+</g>
+<g class="K K-box" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1132,532V339L1193.6,304.2H1555.4V497.2L1493.8,532Z" fill="var(--bg, #f7f5f0)"/>
+<path d="M1132,339H1493.8V532"/>
+<path d="M1493.8,339L1555.4,304.2"/>
+</g>
+<g class="K K-boxd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1152.1,351.1V519.9M1172.2,351.1V519.9M1192.3,351.1V519.9M1212.4,351.1V519.9M1232.5,351.1V364.5M1232.5,479.7V519.9M1252.6,351.1V364.5M1252.6,479.7V519.9M1272.7,351.1V364.5M1272.7,479.7V519.9M1292.8,351.1V364.5M1292.8,479.7V519.9M1312.9,351.1V364.5M1312.9,479.7V519.9M1333,351.1V364.5M1333,479.7V519.9M1353.1,351.1V364.5M1353.1,479.7V519.9M1373.2,351.1V364.5M1373.2,479.7V519.9M1393.3,351.1V364.5M1393.3,479.7V519.9M1413.4,351.1V519.9M1433.5,351.1V519.9M1453.6,351.1V519.9M1473.7,351.1V519.9"/>
+<path d="M1504.1,345.3V514.2M1514.3,339.4V508.3M1524.6,333.7V502.5M1534.9,327.9V496.8M1545.1,322V490.9"/>
+<path d="M1172.2,339L1233.8,304.2M1212.4,339L1274,304.2M1252.6,339L1314.2,304.2M1292.8,339L1354.4,304.2M1333,339L1394.6,304.2M1373.2,339L1434.8,304.2M1413.4,339L1475,304.2M1453.6,339L1515.2,304.2"/>
+<path d="M1132,519.9H1493.8L1555.4,485.1M1132,351.1H1493.8L1555.4,316.3"/>
+<rect x="1132" y="519.9" width="13.4" height="12.1"/>
+<rect x="1480.4" y="519.9" width="13.4" height="12.1"/>
+<rect x="1132" y="339" width="13.4" height="12.1"/>
+<rect x="1480.4" y="339" width="13.4" height="12.1"/>
+</g>
+<g class="K K-win" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1236.5" y="376.6" width="152.8" height="91.1" rx="6.7" fill="var(--surface, #fffefb)"/>
+<rect x="1243.2" y="383.3" width="139.4" height="77.7" rx="4"/>
+</g>
+<g class="K K-eye" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1327.6,321.6V310.9H1359.8V321.6"/>
+<circle cx="1343.7" cy="302.9" r="7.4"/>
+</g>
+<g class="K K-winfill" stroke-width="0" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1243.2" y="383.3" width="139.36" height="77.72" rx="4" stroke="none" fill="currentColor" class="tint"/>
+</g>
+<g class="K K-prompt" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text x="1259.3" y="434.2" text-anchor="start" font-size="40" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">&gt;_</text>
+</g>
+<g class="K K-cable" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1307,534V580M1321,534V580"/>
+</g>
+<g class="K K-disk" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1230,596V692A84,17 0 0 0 1398,692V596" fill="var(--bg, #f7f5f0)"/>
+<ellipse cx="1314" cy="596" rx="84" ry="17" fill="var(--bg, #f7f5f0)"/>
+</g>
+<g class="K K-diskd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1230,628A84,17 0 0 0 1398,628M1230,660A84,17 0 0 0 1398,660"/>
+<ellipse cx="1314" cy="596" rx="26.88" ry="5.44"/>
+<ellipse cx="1314" cy="596" rx="60.48" ry="12.24"/>
+</g>
+<g class="K K-tbl" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="-42" y="574" width="672" height="134" rx="5" fill="var(--surface, #fffefb)"/>
+<path d="M-42,616H630"/>
+<text x="-22" y="602" text-anchor="start" font-size="21" letter-spacing="0.4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">workspace_builds</text>
+</g>
+<g class="K K-cols" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text x="-22" y="637" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">build_number</text>
+<text x="158" y="637" text-anchor="start" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">transition</text>
+<text x="608" y="637" text-anchor="end" font-size="16" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">deadline</text>
+</g>
+<g class="K K-row" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="-37" y="651" width="662" height="52" rx="5" fill="var(--surface, #fffefb)"/>
+<text x="-22" y="686" text-anchor="start" font-size="25" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="158" y="686" text-anchor="start" font-size="25" letter-spacing="0" font-weight="500" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">start</text>
+</g>
+<g class="K K-stop" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<text x="608" y="686" text-anchor="end" font-size="25" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">17:00:00</text>
+</g>
+<g class="K K-back" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M822,264V678H634M647,670L634,678L647,686"/>
+</g>
+</svg>
