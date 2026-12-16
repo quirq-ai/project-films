@@ -7,7 +7,7 @@ All 38 films done and checked on 10 Dec 2026: 60 min 56 s in all; every web copy
 
 To watch them all: `node scripts/watch.mjs`, then open http://127.0.0.1:8739 (plays every film in order, keeps your place, takes notes per film).
 
-Published as qtube (named quirq tube until 10 Dec): https://tube.quirq.dev, 84 films since release 15 on 16 Dec (rosin, kurukshetra and writings came in release 5, the qtube film in release 7, the 19 quirq-ai repo films in release 8, six films of the local quirq folder batch with Innernet's and qq's in release 10 at 19:48 UTC, XO Coder templates in release 12 at 19:53 UTC, and the first 14 films on the writings in release 15 at 02:06 UTC on 16 Dec). After re-cutting a film, restage and redeploy qtube (the steps are in its own README).
+Published as qtube (named quirq tube until 10 Dec): https://tube.quirq.dev, 112 films since release 17 on 16 Dec (rosin, kurukshetra and writings came in release 5, the qtube film in release 7, the 19 quirq-ai repo films in release 8, six films of the local quirq folder batch with Innernet's and qq's in release 10 at 19:48 UTC, XO Coder templates in release 12 at 19:53 UTC, the first 14 films on the writings in release 15 at 02:06 UTC on 16 Dec, and the other 28, with new cuts of llvm, hardest-problems and fabric, in release 17 at 08:47 UTC). After re-cutting a film, restage and redeploy qtube (the steps are in its own README).
 
 | Film | State | Length | Notes |
 | --- | --- | --- | --- |
