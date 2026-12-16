@@ -1,0 +1,125 @@
+# The pass runs of `clang -O2 -c sum.c`, in order (run.sh step 5, -mllvm -print-changed).
+# run  pass  steps in sum afterwards ("." when the run found nothing to change)
+  1  Annotation2Metadata  .
+  2  ForceFunctionAttrs  .
+  3  InferFunctionAttrs  .
+  4  CoroEarly  .
+  5  EntryExitInstrumenter  .
+  6  LowerExpectIntrinsic  .
+  7  SimplifyCFG  31
+  8  SROA  12
+  9  EarlyCSE  .
+ 10  OpenMPOpt  .
+ 11  IPSCCP  .
+ 12  CalledValuePropagation  .
+ 13  GlobalOpt  12
+ 14  Promote  .
+ 15  InstCombine  12
+ 16  SimplifyCFG  .
+ 17  AlwaysInliner  .
+ 18  RequireAnalysis  .
+ 19  InvalidateAnalysis  .
+ 20  RequireAnalysis  .
+ 21  Inliner  .
+ 22  PostOrderFunctionAttrs  12
+ 23  OpenMPOptCGSCC  .
+ 24  SROA  .
+ 25  EarlyCSE  .
+ 26  SpeculativeExecution  .
+ 27  JumpThreading  .
+ 28  CorrelatedValuePropagation  .
+ 29  SimplifyCFG  .
+ 30  InstCombine  .
+ 31  AggressiveInstCombine  .
+ 32  LibCallsShrinkWrap  .
+ 33  TailCallElim  .
+ 34  SimplifyCFG  .
+ 35  Reassociate  12
+ 36  ConstraintElimination  .
+ 37  LoopSimplify  .
+ 38  LCSSA  13
+ 39  LoopInstSimplify  .
+ 40  LoopSimplifyCFG  .
+ 41  LICM  .
+ 42  LoopRotate  16
+ 43  LICM  .
+ 44  SimpleLoopUnswitch  .
+ 45  SimplifyCFG  13
+ 46  InstCombine  13
+ 47  LoopSimplify  15
+ 48  LCSSA  16
+ 49  LoopIdiomRecognize  .
+ 50  IndVarSimplify  16
+ 51  LoopIdiomVectorize  .
+ 52  LoopDeletion  .
+ 53  LoopFullUnroll  .
+ 54  SROA  .
+ 55  VectorCombine  .
+ 56  MergedLoadStoreMotion  .
+ 57  GVN  15
+ 58  SCCP  .
+ 59  ConstraintElimination  .
+ 60  BDCE  .
+ 61  InstCombine  15
+ 62  JumpThreading  14
+ 63  CorrelatedValuePropagation  .
+ 64  ADCE  .
+ 65  MemCpyOpt  .
+ 66  DSE  .
+ 67  MoveAutoInit  .
+ 68  LoopSimplify  15
+ 69  LCSSA  16
+ 70  LICM  .
+ 71  CoroElide  .
+ 72  SimplifyCFG  14
+ 73  InstCombine  .
+ 74  PostOrderFunctionAttrs  14
+ 75  RequireAnalysis  .
+ 76  CoroSplit  .
+ 77  InvalidateAnalysis  .
+ 78  DeadArgumentElimination  .
+ 79  CoroCleanup  .
+ 80  GlobalOpt  .
+ 81  GlobalDCE  .
+ 82  EliminateAvailableExternally  .
+ 83  ReversePostOrderFunctionAttrs  .
+ 84  RecomputeGlobalsAA  .
+ 85  Float2Int  .
+ 86  LowerConstantIntrinsics  .
+ 87  LowerMatrixIntrinsics  .
+ 88  EarlyCSE  .
+ 89  LoopSimplify  15
+ 90  LCSSA  16
+ 91  LoopRotate  .
+ 92  LoopDeletion  .
+ 93  LoopDistribute  .
+ 94  InjectTLIMappings  .
+ 95  LoopVectorize  57
+ 96  InferAlignment  .
+ 97  LoopLoadElimination  58
+ 98  InstCombine  49
+ 99  SimplifyCFG  43
+100  SLPVectorizer  .
+101  VectorCombine  .
+102  InstCombine  .
+103  LoopUnroll  52
+104  WarnMissedTransformations  .
+105  SROA  .
+106  InferAlignment  .
+107  InstCombine  47
+108  LoopSimplify  .
+109  LCSSA  52
+110  LICM  .
+111  LICM  .
+112  AlignmentFromAssumptions  .
+113  LoopSink  .
+114  InstSimplify  47
+115  DivRemPairs  .
+116  TailCallElim  47
+117  SimplifyCFG  46
+118  HotColdSplitting  .
+119  GlobalDCE  .
+120  ConstantMerge  .
+121  CGProfile  .
+122  RelLookupTableConverter  .
+123  AnnotationRemarks  .

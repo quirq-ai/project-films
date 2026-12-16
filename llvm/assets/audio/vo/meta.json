@@ -1,0 +1,2552 @@
+{
+  "10": {
+    "text": "So more than a hundred passes go over it, each looking for one thing to fix. Most find nothing. One sees that only the numbers have to come from memory, and twelve steps are left.",
+    "said": "So more than a hundred passes go over it, each looking for one thing to fix. Most find nothing. One sees that only the numbers have to come from memory, and twelve steps are left.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 12.479,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "more",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "than",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "a",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "hundred",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "passes",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "go",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "over",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "it,",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "each",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "looking",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "for",
+        "start": 3.6,
+        "end": 3.76
+      },
+      {
+        "text": "one",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "thing",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "to",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "fix.",
+        "start": 4.56,
+        "end": 5.36
+      },
+      {
+        "text": "Most",
+        "start": 5.36,
+        "end": 5.76
+      },
+      {
+        "text": "find",
+        "start": 5.76,
+        "end": 6.32
+      },
+      {
+        "text": "nothing.",
+        "start": 6.32,
+        "end": 7.2
+      },
+      {
+        "text": "One",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "sees",
+        "start": 7.6,
+        "end": 8
+      },
+      {
+        "text": "that",
+        "start": 8,
+        "end": 8.24
+      },
+      {
+        "text": "only",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "the",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "numbers",
+        "start": 8.72,
+        "end": 9.2
+      },
+      {
+        "text": "have",
+        "start": 9.2,
+        "end": 9.36
+      },
+      {
+        "text": "to",
+        "start": 9.36,
+        "end": 9.52
+      },
+      {
+        "text": "come",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "from",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "memory,",
+        "start": 10,
+        "end": 10.56
+      },
+      {
+        "text": "and",
+        "start": 10.56,
+        "end": 10.8
+      },
+      {
+        "text": "twelve",
+        "start": 10.8,
+        "end": 11.28
+      },
+      {
+        "text": "steps",
+        "start": 11.28,
+        "end": 11.76
+      },
+      {
+        "text": "are",
+        "start": 11.76,
+        "end": 11.92
+      },
+      {
+        "text": "left.",
+        "start": 11.92,
+        "end": 12.32
+      }
+    ],
+    "heard": "So more than a hundred passes go over it, each looking for one thing to fix. Most find nothing. One sees that only the numbers have to come from memory, and twelve steps are left."
+  },
+  "11": {
+    "text": "That's more than twice as fast, but now it's stuck. Each sum waits for the one before, so it adds one number per tick of the chip's clock.",
+    "said": "That's more than twice as fast, but now it's stuck. Each sum waits for the one before, so it adds one number per tick of the chip's clock.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 9.124,
+    "words": [
+      {
+        "text": "That's",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "more",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "than",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "twice",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "as",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "fast,",
+        "start": 1.36,
+        "end": 1.92
+      },
+      {
+        "text": "but",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "now",
+        "start": 2.16,
+        "end": 2.4
+      },
+      {
+        "text": "it's",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "stuck.",
+        "start": 2.8,
+        "end": 3.68
+      },
+      {
+        "text": "Each",
+        "start": 3.68,
+        "end": 4.16
+      },
+      {
+        "text": "sum",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "waits",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "for",
+        "start": 4.88,
+        "end": 5.04
+      },
+      {
+        "text": "the",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "text": "one",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "before,",
+        "start": 5.52,
+        "end": 6.08
+      },
+      {
+        "text": "so",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "it",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "adds",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "one",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "number",
+        "start": 7.04,
+        "end": 7.36
+      },
+      {
+        "text": "per",
+        "start": 7.36,
+        "end": 7.52
+      },
+      {
+        "text": "tick",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "of",
+        "start": 7.84,
+        "end": 8
+      },
+      {
+        "text": "the",
+        "start": 8,
+        "end": 8.08
+      },
+      {
+        "text": "chip's",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "text": "clock.",
+        "start": 8.56,
+        "end": 8.96
+      }
+    ],
+    "heard": "That's more than twice as fast, but now it's stuck. Each sum waits for the one before, so it adds one number per tick of the chip's clock."
+  },
+  "12": {
+    "text": "So another pass, later on, does something strange: it makes the list longer. Now sixteen totals grow side by side, and are joined at the end. Forty-six steps, and six times faster.",
+    "said": "So another pass, later on, does something strange: it makes the list longer. Now sixteen totals grow side by side, and are joined at the end. Forty-six steps, and six times faster.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 13.715,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "another",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "pass,",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "later",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "on,",
+        "start": 1.44,
+        "end": 1.6
+      },
+      {
+        "text": "does",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "something",
+        "start": 2,
+        "end": 2.48
+      },
+      {
+        "text": "strange:",
+        "start": 2.48,
+        "end": 3.36
+      },
+      {
+        "text": "it",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "makes",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "the",
+        "start": 3.84,
+        "end": 4.08
+      },
+      {
+        "text": "list",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "longer.",
+        "start": 4.4,
+        "end": 5.36
+      },
+      {
+        "text": "Now",
+        "start": 5.36,
+        "end": 5.68
+      },
+      {
+        "text": "sixteen",
+        "start": 5.68,
+        "end": 6.32
+      },
+      {
+        "text": "totals",
+        "start": 6.32,
+        "end": 6.88
+      },
+      {
+        "text": "grow",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "side",
+        "start": 7.2,
+        "end": 7.6
+      },
+      {
+        "text": "by",
+        "start": 7.6,
+        "end": 7.84
+      },
+      {
+        "text": "side,",
+        "start": 7.84,
+        "end": 8.24
+      },
+      {
+        "text": "and",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "are",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "joined",
+        "start": 8.8,
+        "end": 9.28
+      },
+      {
+        "text": "at",
+        "start": 9.28,
+        "end": 9.52
+      },
+      {
+        "text": "the",
+        "start": 9.52,
+        "end": 9.84
+      },
+      {
+        "text": "end.",
+        "start": 9.84,
+        "end": 10.48
+      },
+      {
+        "text": "Forty-six",
+        "start": 10.48,
+        "end": 11.36
+      },
+      {
+        "text": "steps,",
+        "start": 11.36,
+        "end": 11.84
+      },
+      {
+        "text": "and",
+        "start": 11.84,
+        "end": 12.16
+      },
+      {
+        "text": "six",
+        "start": 12.16,
+        "end": 12.56
+      },
+      {
+        "text": "times",
+        "start": 12.56,
+        "end": 12.88
+      },
+      {
+        "text": "faster.",
+        "start": 12.88,
+        "end": 13.44
+      }
+    ],
+    "heard": "So another pass later on does something strange. It makes the list longer. Now sixteen totals grow side by side and are joined at the end. Forty six steps and six times faster."
+  },
+  "13": {
+    "text": "Nobody asked for sixteen totals. But it's allowed, because whole numbers add up the same in any order. That's the one rule: a pass may change anything except the answer.",
+    "said": "Nobody asked for sixteen totals. But it's allowed, because whole numbers add up the same in any order. That's the one rule: a pass may change anything except the answer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 12.309,
+    "words": [
+      {
+        "text": "Nobody",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "asked",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "for",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "sixteen",
+        "start": 1.28,
+        "end": 1.92
+      },
+      {
+        "text": "totals.",
+        "start": 1.92,
+        "end": 2.8
+      },
+      {
+        "text": "But",
+        "start": 2.8,
+        "end": 2.96
+      },
+      {
+        "text": "it's",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "allowed,",
+        "start": 3.28,
+        "end": 3.92
+      },
+      {
+        "text": "because",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "whole",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "numbers",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "add",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "up",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "the",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "same",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "in",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "any",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "order.",
+        "start": 6.88,
+        "end": 7.76
+      },
+      {
+        "text": "That's",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "text": "the",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "one",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "rule:",
+        "start": 8.56,
+        "end": 9.12
+      },
+      {
+        "text": "a",
+        "start": 9.36,
+        "end": 9.6
+      },
+      {
+        "text": "pass",
+        "start": 9.6,
+        "end": 9.92
+      },
+      {
+        "text": "may",
+        "start": 10.08,
+        "end": 10.32
+      },
+      {
+        "text": "change",
+        "start": 10.32,
+        "end": 10.64
+      },
+      {
+        "text": "anything",
+        "start": 10.64,
+        "end": 11.04
+      },
+      {
+        "text": "except",
+        "start": 11.04,
+        "end": 11.52
+      },
+      {
+        "text": "the",
+        "start": 11.52,
+        "end": 11.68
+      },
+      {
+        "text": "answer.",
+        "start": 11.68,
+        "end": 12.16
+      }
+    ],
+    "heard": "Nobody asked for sixteen totals, but it's allowed because whole numbers add up the same in any order. That's the one rule a pass may change anything except the answer."
+  },
+  "14": {
+    "text": "That rule can also say no. Decimals are rounded at every sum, so another order can change the answer. They go back to waiting in line, and take more than twelve times as long.",
+    "said": "That rule can also say no. Decimuls are rounded at every sum, so another order can change the answer. They go back to waiting in line, and take more than twelve times as long.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 12.621,
+    "words": [
+      {
+        "text": "That",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "rule",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "can",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "also",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "say",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "no.",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "Decimals",
+        "start": 2.32,
+        "end": 3.2
+      },
+      {
+        "text": "are",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "rounded",
+        "start": 3.36,
+        "end": 3.92
+      },
+      {
+        "text": "at",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "every",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "sum,",
+        "start": 4.48,
+        "end": 5.04
+      },
+      {
+        "text": "so",
+        "start": 5.04,
+        "end": 5.28
+      },
+      {
+        "text": "another",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "order",
+        "start": 5.68,
+        "end": 6.08
+      },
+      {
+        "text": "can",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "change",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "the",
+        "start": 6.64,
+        "end": 6.88
+      },
+      {
+        "text": "answer.",
+        "start": 6.88,
+        "end": 7.76
+      },
+      {
+        "text": "They",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "go",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "back",
+        "start": 8.32,
+        "end": 8.48
+      },
+      {
+        "text": "to",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "waiting",
+        "start": 8.72,
+        "end": 9.2
+      },
+      {
+        "text": "in",
+        "start": 9.2,
+        "end": 9.44
+      },
+      {
+        "text": "line,",
+        "start": 9.44,
+        "end": 9.76
+      },
+      {
+        "text": "and",
+        "start": 9.92,
+        "end": 10.16
+      },
+      {
+        "text": "take",
+        "start": 10.16,
+        "end": 10.48
+      },
+      {
+        "text": "more",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "than",
+        "start": 10.72,
+        "end": 10.88
+      },
+      {
+        "text": "twelve",
+        "start": 10.88,
+        "end": 11.36
+      },
+      {
+        "text": "times",
+        "start": 11.36,
+        "end": 11.76
+      },
+      {
+        "text": "as",
+        "start": 11.76,
+        "end": 12
+      },
+      {
+        "text": "long.",
+        "start": 12,
+        "end": 12.4
+      }
+    ],
+    "heard": "That rule can also say no. Decimals are rounded at every sum, so another order can change the answer. They go back to waiting in line and take more than twelve times as long."
+  },
+  "16": {
+    "text": "The finished list still has to fit this chip. Each step is swapped for instructions the chip really has. An Intel chip would get different ones.",
+    "said": "The finished list still has to fit this chip. Each step is swapped for instructions the chip really has. An Intel chip would get different ones.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 9.691,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "finished",
+        "start": 0.24,
+        "end": 0.8
+      },
+      {
+        "text": "list",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "still",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "has",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "to",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "fit",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "this",
+        "start": 2.24,
+        "end": 2.56
+      },
+      {
+        "text": "chip.",
+        "start": 2.56,
+        "end": 3.2
+      },
+      {
+        "text": "Each",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "step",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "is",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "swapped",
+        "start": 4.16,
+        "end": 4.8
+      },
+      {
+        "text": "for",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "instructions",
+        "start": 4.96,
+        "end": 5.68
+      },
+      {
+        "text": "the",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "chip",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "really",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "has.",
+        "start": 6.64,
+        "end": 7.44
+      },
+      {
+        "text": "An",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "Intel",
+        "start": 7.68,
+        "end": 8.08
+      },
+      {
+        "text": "chip",
+        "start": 8.24,
+        "end": 8.56
+      },
+      {
+        "text": "would",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "get",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "different",
+        "start": 8.88,
+        "end": 9.2
+      },
+      {
+        "text": "ones.",
+        "start": 9.2,
+        "end": 9.44
+      }
+    ],
+    "heard": "The finished list still has to fit this chip. Each step is swapped for instructions the chip really has. An intel chip would get different ones."
+  },
+  "17": {
+    "text": "The list had forty named values. A chip has no names, only a few dozen places to keep things. So the values take turns, and fourteen places are enough.",
+    "said": "The list had forty named values. A chip has no names, only a few dozen places to keep things. So the values take turns, and fourteen places are enough.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/17.mp3",
+    "duration": 11.507,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "list",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "had",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "forty",
+        "start": 0.72,
+        "end": 1.2
+      },
+      {
+        "text": "named",
+        "start": 1.2,
+        "end": 1.68
+      },
+      {
+        "text": "values.",
+        "start": 1.68,
+        "end": 2.64
+      },
+      {
+        "text": "A",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "chip",
+        "start": 2.88,
+        "end": 3.36
+      },
+      {
+        "text": "has",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "no",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "names,",
+        "start": 3.84,
+        "end": 4.64
+      },
+      {
+        "text": "only",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "a",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "few",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "dozen",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "places",
+        "start": 5.84,
+        "end": 6.32
+      },
+      {
+        "text": "to",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "keep",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "things.",
+        "start": 6.88,
+        "end": 7.6
+      },
+      {
+        "text": "So",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "text": "the",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "values",
+        "start": 8.08,
+        "end": 8.64
+      },
+      {
+        "text": "take",
+        "start": 8.64,
+        "end": 8.96
+      },
+      {
+        "text": "turns,",
+        "start": 8.96,
+        "end": 9.52
+      },
+      {
+        "text": "and",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "fourteen",
+        "start": 9.76,
+        "end": 10.32
+      },
+      {
+        "text": "places",
+        "start": 10.32,
+        "end": 10.8
+      },
+      {
+        "text": "are",
+        "start": 10.8,
+        "end": 10.96
+      },
+      {
+        "text": "enough.",
+        "start": 10.96,
+        "end": 11.36
+      }
+    ],
+    "heard": "The list had forty named values. A chip has no names, only a few dozen places to keep things. So the values take turns, and fourteen places are enough."
+  },
+  "18": {
+    "text": "Last, each instruction becomes a number, four bytes long. Forty-one of them make a hundred and sixty-four bytes, and here are the four from the start.",
+    "said": "Last, each instruction becomes a number, four bytes long. Forty-one of them make a hundred and sixty-four bytes, and here are the four from the start.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 10.296,
+    "words": [
+      {
+        "text": "Last,",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "text": "each",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "instruction",
+        "start": 1.2,
+        "end": 1.84
+      },
+      {
+        "text": "becomes",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "a",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "number,",
+        "start": 2.4,
+        "end": 2.88
+      },
+      {
+        "text": "four",
+        "start": 3.04,
+        "end": 3.44
+      },
+      {
+        "text": "bytes",
+        "start": 3.44,
+        "end": 4
+      },
+      {
+        "text": "long.",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "text": "Forty-one",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "text": "of",
+        "start": 5.52,
+        "end": 5.6
+      },
+      {
+        "text": "them",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "make",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "a",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "hundred",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "and",
+        "start": 6.64,
+        "end": 6.72
+      },
+      {
+        "text": "sixty-four",
+        "start": 6.8,
+        "end": 7.52
+      },
+      {
+        "text": "bytes,",
+        "start": 7.52,
+        "end": 8.24
+      },
+      {
+        "text": "and",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "here",
+        "start": 8.48,
+        "end": 8.72
+      },
+      {
+        "text": "are",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "the",
+        "start": 8.88,
+        "end": 9.04
+      },
+      {
+        "text": "four",
+        "start": 9.04,
+        "end": 9.36
+      },
+      {
+        "text": "from",
+        "start": 9.36,
+        "end": 9.52
+      },
+      {
+        "text": "the",
+        "start": 9.52,
+        "end": 9.68
+      },
+      {
+        "text": "start.",
+        "start": 9.68,
+        "end": 10.16
+      }
+    ],
+    "heard": "Last, each instruction becomes a number, four bytes long. Forty-one of them make a hundred and sixty-four bytes, and here are the four from the start."
+  },
+  "19": {
+    "text": "So how can a chip run code it can't read? It doesn't. Your lines were rewritten, again and again, each time closer to the chip, never changing the answer, until only bytes were left.",
+    "said": "So how can a chip run code it can't read? It doesn't. Your lines were rewritten, again and again, each time closer to the chip, never changing the answer, until only bytes were left.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/19.mp3",
+    "duration": 12.86,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "how",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "can",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "a",
+        "start": 0.56,
+        "end": 0.64
+      },
+      {
+        "text": "chip",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "run",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "code",
+        "start": 1.2,
+        "end": 1.52
+      },
+      {
+        "text": "it",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "can't",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "read?",
+        "start": 2.08,
+        "end": 2.72
+      },
+      {
+        "text": "It",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "doesn't.",
+        "start": 3.04,
+        "end": 4
+      },
+      {
+        "text": "Your",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "lines",
+        "start": 4.32,
+        "end": 4.88
+      },
+      {
+        "text": "were",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "rewritten,",
+        "start": 5.12,
+        "end": 5.84
+      },
+      {
+        "text": "again",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "and",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "again,",
+        "start": 6.56,
+        "end": 7.28
+      },
+      {
+        "text": "each",
+        "start": 7.28,
+        "end": 7.6
+      },
+      {
+        "text": "time",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "text": "closer",
+        "start": 7.92,
+        "end": 8.4
+      },
+      {
+        "text": "to",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "the",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "chip,",
+        "start": 8.72,
+        "end": 9.28
+      },
+      {
+        "text": "never",
+        "start": 9.28,
+        "end": 9.6
+      },
+      {
+        "text": "changing",
+        "start": 9.6,
+        "end": 10.16
+      },
+      {
+        "text": "the",
+        "start": 10.16,
+        "end": 10.4
+      },
+      {
+        "text": "answer,",
+        "start": 10.4,
+        "end": 11.04
+      },
+      {
+        "text": "until",
+        "start": 11.04,
+        "end": 11.44
+      },
+      {
+        "text": "only",
+        "start": 11.44,
+        "end": 11.68
+      },
+      {
+        "text": "bytes",
+        "start": 11.68,
+        "end": 12.16
+      },
+      {
+        "text": "were",
+        "start": 12.16,
+        "end": 12.32
+      },
+      {
+        "text": "left.",
+        "start": 12.32,
+        "end": 12.72
+      }
+    ],
+    "heard": "So how can a chip run code it can't read? It doesn't. Your lines were rewritten again and again, each time closer to the chip, never changing the answer, until only bytes were left."
+  },
+  "01": {
+    "text": "These six lines of code add up a thousand numbers. But the chip that does the adding can't read a single line. So how can it run them?",
+    "said": "These six lines of code add up a thousand numbers. But the chip that does the adding can't read a single line. So how can it run them?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 9.362,
+    "words": [
+      {
+        "text": "These",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "six",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "lines",
+        "start": 0.64,
+        "end": 1.12
+      },
+      {
+        "text": "of",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "code",
+        "start": 1.28,
+        "end": 1.84
+      },
+      {
+        "text": "add",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "up",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "a",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "thousand",
+        "start": 2.48,
+        "end": 2.96
+      },
+      {
+        "text": "numbers.",
+        "start": 3.04,
+        "end": 3.92
+      },
+      {
+        "text": "But",
+        "start": 3.92,
+        "end": 4.16
+      },
+      {
+        "text": "the",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "chip",
+        "start": 4.4,
+        "end": 4.8
+      },
+      {
+        "text": "that",
+        "start": 4.8,
+        "end": 4.96
+      },
+      {
+        "text": "does",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "the",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "adding",
+        "start": 5.36,
+        "end": 5.84
+      },
+      {
+        "text": "can't",
+        "start": 5.84,
+        "end": 6.24
+      },
+      {
+        "text": "read",
+        "start": 6.24,
+        "end": 6.56
+      },
+      {
+        "text": "a",
+        "start": 6.56,
+        "end": 6.72
+      },
+      {
+        "text": "single",
+        "start": 6.72,
+        "end": 7.28
+      },
+      {
+        "text": "line.",
+        "start": 7.28,
+        "end": 7.92
+      },
+      {
+        "text": "So",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "how",
+        "start": 8.16,
+        "end": 8.4
+      },
+      {
+        "text": "can",
+        "start": 8.4,
+        "end": 8.56
+      },
+      {
+        "text": "it",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "run",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "them?",
+        "start": 8.96,
+        "end": 9.2
+      }
+    ],
+    "heard": "These six lines of code add up a thousand numbers, but the chip that does the adding can't read a single line. So how can it run them?"
+  },
+  "02": {
+    "text": "A chip reads only bytes. These four mean: add two numbers. So a program called a compiler turns your lines into bytes, one rewrite at a time.",
+    "said": "A chip reads only bytes. These four mean: add two numbers. So a program called a compiler turns your lines into bytes, one rewrite at a time.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 10.522,
+    "words": [
+      {
+        "text": "A",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "chip",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "reads",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "only",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "bytes.",
+        "start": 1.2,
+        "end": 2.08
+      },
+      {
+        "text": "These",
+        "start": 2.08,
+        "end": 2.4
+      },
+      {
+        "text": "four",
+        "start": 2.4,
+        "end": 2.8
+      },
+      {
+        "text": "mean:",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "add",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "two",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "numbers.",
+        "start": 4.08,
+        "end": 4.96
+      },
+      {
+        "text": "So",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "a",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "program",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "called",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "a",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "compiler",
+        "start": 6.24,
+        "end": 7.04
+      },
+      {
+        "text": "turns",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "your",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "lines",
+        "start": 7.44,
+        "end": 7.92
+      },
+      {
+        "text": "into",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "bytes,",
+        "start": 8.16,
+        "end": 8.72
+      },
+      {
+        "text": "one",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "rewrite",
+        "start": 9.04,
+        "end": 9.76
+      },
+      {
+        "text": "at",
+        "start": 9.76,
+        "end": 9.92
+      },
+      {
+        "text": "a",
+        "start": 9.92,
+        "end": 10
+      },
+      {
+        "text": "time.",
+        "start": 10,
+        "end": 10.32
+      }
+    ],
+    "heard": "A chip reads only bytes. These four mean add two numbers. So a program called a compiler turns your lines into bytes, one rewrite at a time."
+  },
+  "04": {
+    "text": "First, the compiler has to read. A file is only a row of characters, so it gets cut into words and signs: forty-one of them.",
+    "said": "First, the compiler has to read. A file is only a row of characters, so it gets cut into words and signs: forty-one of them.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 9.328,
+    "words": [
+      {
+        "text": "First,",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "the",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "compiler",
+        "start": 0.72,
+        "end": 1.36
+      },
+      {
+        "text": "has",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "to",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "read.",
+        "start": 1.68,
+        "end": 2.56
+      },
+      {
+        "text": "A",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "file",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "is",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "only",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "a",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "row",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "of",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "characters,",
+        "start": 4.48,
+        "end": 5.36
+      },
+      {
+        "text": "so",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "it",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "gets",
+        "start": 5.68,
+        "end": 6
+      },
+      {
+        "text": "cut",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "into",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "words",
+        "start": 6.56,
+        "end": 7.04
+      },
+      {
+        "text": "and",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "signs:",
+        "start": 7.28,
+        "end": 8.16
+      },
+      {
+        "text": "forty-one",
+        "start": 8.16,
+        "end": 8.8
+      },
+      {
+        "text": "of",
+        "start": 8.8,
+        "end": 8.88
+      },
+      {
+        "text": "them.",
+        "start": 8.88,
+        "end": 9.2
+      }
+    ],
+    "heard": "First, the compiler has to read. A file is only a row of characters, so it gets cut into words and signs, forty one of them."
+  },
+  "05": {
+    "text": "But a row of words doesn't say what belongs where. So they go into a tree. Now the adding hangs under the loop: that's the part to repeat.",
+    "said": "But a row of words doesn't say what belongs where. So they go into a tree. Now the adding hangs under the loop: that's the part to repeat.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 9.463,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "row",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "of",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "words",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "doesn't",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "say",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "what",
+        "start": 1.76,
+        "end": 2.08
+      },
+      {
+        "text": "belongs",
+        "start": 2.08,
+        "end": 2.64
+      },
+      {
+        "text": "where.",
+        "start": 2.64,
+        "end": 3.36
+      },
+      {
+        "text": "So",
+        "start": 3.36,
+        "end": 3.6
+      },
+      {
+        "text": "they",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "go",
+        "start": 3.84,
+        "end": 4
+      },
+      {
+        "text": "into",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "a",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "tree.",
+        "start": 4.48,
+        "end": 5.28
+      },
+      {
+        "text": "Now",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "the",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "adding",
+        "start": 5.92,
+        "end": 6.48
+      },
+      {
+        "text": "hangs",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "under",
+        "start": 6.88,
+        "end": 7.12
+      },
+      {
+        "text": "the",
+        "start": 7.12,
+        "end": 7.28
+      },
+      {
+        "text": "loop:",
+        "start": 7.28,
+        "end": 7.92
+      },
+      {
+        "text": "that's",
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "text": "the",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "part",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "to",
+        "start": 8.64,
+        "end": 8.8
+      },
+      {
+        "text": "repeat.",
+        "start": 8.8,
+        "end": 9.44
+      }
+    ],
+    "heard": "But a row of words doesn't say what belongs where, so they go into a tree. Now the adding hangs under the loop. That's the part to repeat."
+  },
+  "06": {
+    "text": "But a chip can't follow a tree. It does one small thing, then the next, and sometimes jumps back. So the tree becomes a list: thirty-three small steps.",
+    "said": "But a chip can't follow a tree. It does one small thing, then the next, and sometimes jumps back. So the tree becomes a list: thirty-three small steps.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 10.651,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "a",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "chip",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "can't",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "follow",
+        "start": 1.04,
+        "end": 1.44
+      },
+      {
+        "text": "a",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "tree.",
+        "start": 1.68,
+        "end": 2.32
+      },
+      {
+        "text": "It",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "does",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "one",
+        "start": 2.88,
+        "end": 3.12
+      },
+      {
+        "text": "small",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "thing,",
+        "start": 3.52,
+        "end": 4
+      },
+      {
+        "text": "then",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "next,",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "and",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "sometimes",
+        "start": 5.12,
+        "end": 5.76
+      },
+      {
+        "text": "jumps",
+        "start": 5.76,
+        "end": 6.48
+      },
+      {
+        "text": "back.",
+        "start": 6.48,
+        "end": 7.04
+      },
+      {
+        "text": "So",
+        "start": 7.04,
+        "end": 7.28
+      },
+      {
+        "text": "the",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "tree",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "becomes",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "text": "a",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "list:",
+        "start": 8.32,
+        "end": 8.88
+      },
+      {
+        "text": "thirty-three",
+        "start": 8.88,
+        "end": 9.68
+      },
+      {
+        "text": "small",
+        "start": 9.68,
+        "end": 10
+      },
+      {
+        "text": "steps.",
+        "start": 10,
+        "end": 10.56
+      }
+    ],
+    "heard": "But a chip can't follow a tree. It does one small thing, then the next, and sometimes jumps back. So the tree becomes a list, thirty three small steps."
+  },
+  "07": {
+    "text": "No real chip knows these steps, and that's on purpose. Languages like Swift and Rust become the same kind of list, so the tools that improve it are built only once. The list and its tools are called LLVM.",
+    "said": "No real chip knows these steps, and that's on purpose. Languages like Swift and Rust become the same kind of list, so the tools that improve it are built only once. The list and its tools are called LLVM.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 15.075,
+    "words": [
+      {
+        "text": "No",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "real",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "chip",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "knows",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "these",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "steps,",
+        "start": 1.6,
+        "end": 2.24
+      },
+      {
+        "text": "and",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "that's",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "on",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "purpose.",
+        "start": 3.04,
+        "end": 4
+      },
+      {
+        "text": "Languages",
+        "start": 4,
+        "end": 4.8
+      },
+      {
+        "text": "like",
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "text": "Swift",
+        "start": 5.04,
+        "end": 5.6
+      },
+      {
+        "text": "and",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "Rust",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "become",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "the",
+        "start": 6.8,
+        "end": 6.96
+      },
+      {
+        "text": "same",
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "text": "kind",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "of",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "list,",
+        "start": 7.6,
+        "end": 8.24
+      },
+      {
+        "text": "so",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "the",
+        "start": 8.48,
+        "end": 8.64
+      },
+      {
+        "text": "tools",
+        "start": 8.64,
+        "end": 8.96
+      },
+      {
+        "text": "that",
+        "start": 8.96,
+        "end": 9.2
+      },
+      {
+        "text": "improve",
+        "start": 9.2,
+        "end": 9.68
+      },
+      {
+        "text": "it",
+        "start": 9.68,
+        "end": 9.92
+      },
+      {
+        "text": "are",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "built",
+        "start": 10.08,
+        "end": 10.56
+      },
+      {
+        "text": "only",
+        "start": 10.56,
+        "end": 10.88
+      },
+      {
+        "text": "once.",
+        "start": 10.88,
+        "end": 11.76
+      },
+      {
+        "text": "The",
+        "start": 11.76,
+        "end": 12
+      },
+      {
+        "text": "list",
+        "start": 12,
+        "end": 12.24
+      },
+      {
+        "text": "and",
+        "start": 12.4,
+        "end": 12.64
+      },
+      {
+        "text": "its",
+        "start": 12.64,
+        "end": 12.88
+      },
+      {
+        "text": "tools",
+        "start": 12.88,
+        "end": 13.28
+      },
+      {
+        "text": "are",
+        "start": 13.28,
+        "end": 13.44
+      },
+      {
+        "text": "called",
+        "start": 13.44,
+        "end": 13.84
+      },
+      {
+        "text": "LLVM.",
+        "start": 13.84,
+        "end": 14.96
+      }
+    ],
+    "heard": "No real chip knows these steps, and that's on purpose. Languages like Swift and Rust become the same kind of list, so the tools that improve it are built only once. The list and its tools are called LLVM."
+  },
+  "09": {
+    "text": "The list needs improving, because the first version is careless. For every number, it goes to memory nine times, and only one of those trips is for the number.",
+    "said": "The list needs improving, because the first version is careless. For every number, it goes to memory nine times, and only one of those trips is for the number.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 10.857,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "list",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "needs",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "improving,",
+        "start": 0.96,
+        "end": 1.68
+      },
+      {
+        "text": "because",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "the",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "first",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "version",
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "text": "is",
+        "start": 3.2,
+        "end": 3.44
+      },
+      {
+        "text": "careless.",
+        "start": 3.44,
+        "end": 4.56
+      },
+      {
+        "text": "For",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "every",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "number,",
+        "start": 5.2,
+        "end": 5.84
+      },
+      {
+        "text": "it",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "goes",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "to",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "memory",
+        "start": 6.56,
+        "end": 7.12
+      },
+      {
+        "text": "nine",
+        "start": 7.12,
+        "end": 7.6
+      },
+      {
+        "text": "times,",
+        "start": 7.6,
+        "end": 8.32
+      },
+      {
+        "text": "and",
+        "start": 8.32,
+        "end": 8.56
+      },
+      {
+        "text": "only",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "one",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "of",
+        "start": 9.04,
+        "end": 9.12
+      },
+      {
+        "text": "those",
+        "start": 9.12,
+        "end": 9.36
+      },
+      {
+        "text": "trips",
+        "start": 9.36,
+        "end": 9.92
+      },
+      {
+        "text": "is",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "for",
+        "start": 10.08,
+        "end": 10.24
+      },
+      {
+        "text": "the",
+        "start": 10.24,
+        "end": 10.32
+      },
+      {
+        "text": "number.",
+        "start": 10.32,
+        "end": 10.72
+      }
+    ],
+    "heard": "The list needs improving because the first version is careless. For every number, it goes to memory nine times, and only one of those trips is for the number."
+  }
+}

@@ -1,0 +1,3 @@
+title: How LLVM works: from six lines of C to the bytes a chip runs
+description: A chip can't read a single line of your code, so how can it run it? This film follows one small C function through a real compiler: cut into words, hung in a tree, written as a list of 33 steps, improved by more than a hundred passes, and fitted to the chip as 164 bytes. On the way it shows what LLVM is, why a longer list can be six times faster, and the one rule every rewrite must keep: never change the answer.
+tags: llvm, how compilers work, compilers, clang, llvm ir, compiler optimization, c programming, software engineering

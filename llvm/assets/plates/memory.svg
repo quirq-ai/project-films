@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="memory" aria-label="The cabinet the list keeps walking to">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1300,848L1300,862"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1040" y="212" width="520" height="632" rx="4"/>
+<path d="M1040,212L1064,194L1584,194L1584,826L1560,844"/>
+<line x1="1560" y1="212" x2="1584" y2="194"/>
+<rect x="1056" y="226" width="488" height="88" rx="3"/>
+<rect x="1072" y="246" width="58" height="48" rx="4"/>
+<path d="M1482,278Q1482,260 1504,260Q1526,260 1526,278Z"/>
+<rect x="1056" y="322" width="488" height="88" rx="3"/>
+<rect x="1072" y="342" width="58" height="48" rx="4"/>
+<path d="M1482,374Q1482,356 1504,356Q1526,356 1526,374Z"/>
+<rect x="1056" y="418" width="488" height="88" rx="3"/>
+<rect x="1072" y="438" width="58" height="48" rx="4"/>
+<path d="M1482,470Q1482,452 1504,452Q1526,452 1526,470Z"/>
+<rect x="1056" y="514" width="488" height="88" rx="3"/>
+<rect x="1072" y="534" width="58" height="48" rx="4"/>
+<path d="M1482,566Q1482,548 1504,548Q1526,548 1526,566Z"/>
+<rect x="1056" y="618" width="488" height="212" rx="3"/>
+<rect x="1060" y="690" width="56" height="72"/>
+<rect x="1116" y="690" width="56" height="72"/>
+<rect x="1172" y="690" width="56" height="72"/>
+<rect x="1228" y="690" width="56" height="72"/>
+<rect x="1284" y="690" width="56" height="72"/>
+<rect x="1340" y="690" width="56" height="72"/>
+<rect x="1440" y="690" width="100" height="72"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1562,218.8L1564.2,216M1562,231.8L1574.3,216M1562,244.8L1582,219.2M1562,257.8L1582,232.2M1562,270.8L1582,245.2M1562,283.8L1582,258.2M1562,296.8L1582,271.2M1562,309.8L1582,284.2M1562,322.8L1582,297.2M1562,335.7L1582,310.2M1562,348.7L1582,323.1M1562,361.7L1582,336.1M1562,374.7L1582,349.1M1562,387.7L1582,362.1M1562,400.7L1582,375.1M1562,413.7L1582,388.1M1562,426.7L1582,401.1M1562,439.7L1582,414.1M1562,452.7L1582,427.1M1562,465.7L1582,440.1M1562,478.7L1582,453.1M1562,491.7L1582,466.1M1562,504.7L1582,479.1M1562,517.7L1582,492.1M1562,530.7L1582,505.1M1562,543.7L1582,518.1M1562,556.7L1582,531.1M1562,569.6L1582,544M1562,582.6L1582,557M1562,595.6L1582,570M1562,608.6L1582,583M1562,621.6L1582,596M1562,634.6L1582,609M1562,647.6L1582,622M1562,660.6L1582,635M1562,673.6L1582,648M1562,686.6L1582,661M1562,699.6L1582,674M1562,712.6L1582,687M1562,725.6L1582,700M1562,738.6L1582,713M1562,751.6L1582,726M1562,764.6L1582,739M1562,777.6L1582,752M1562,790.5L1582,764.9M1562,803.5L1582,777.9M1562,816.5L1582,790.9M1562,829.5L1582,803.9M1571.8,830L1582,816.9M1581.9,830L1582,829.9"/>
+<line x1="1046" y1="207.5" x2="1566" y2="207.5"/>
+<line x1="1052" y1="203" x2="1572" y2="203"/>
+<line x1="1058" y1="198.5" x2="1578" y2="198.5"/>
+<rect x="1062" y="232" width="476" height="76" rx="2"/>
+<circle cx="1078" cy="270" r="2.2"/>
+<circle cx="1124" cy="270" r="2.2"/>
+<path d="M1520.6,279L1522,280.2M1512.8,279L1521.1,286M1505,279L1513.4,286M1497.2,279L1505.6,286M1489.5,279L1497.8,286M1486,282.6L1490,286"/>
+<path d="M1064,309.1L1064.1,309M1072.5,313L1075.8,309M1084.2,313L1087.6,309M1096,313L1099.3,309M1107.7,313L1111.1,309M1119.5,313L1122.8,309M1131.2,313L1134.6,309M1143,313L1146.3,309M1154.7,313L1158.1,309M1166.5,313L1169.8,309M1178.2,313L1181.6,309M1190,313L1193.3,309M1201.7,313L1205.1,309M1213.5,313L1216.8,309M1225.2,313L1228.6,309M1237,313L1240.3,309M1248.7,313L1252.1,309M1260.5,313L1263.8,309M1272.2,313L1275.6,309M1284,313L1287.3,309M1295.7,313L1299.1,309M1307.4,313L1310.8,309M1319.2,313L1322.6,309M1330.9,313L1334.3,309M1342.7,313L1346.1,309M1354.4,313L1357.8,309M1366.2,313L1369.5,309M1377.9,313L1381.3,309M1389.7,313L1393,309M1401.4,313L1404.8,309M1413.2,313L1416.5,309M1424.9,313L1428.3,309M1436.7,313L1440,309M1448.4,313L1451.8,309M1460.2,313L1463.5,309M1471.9,313L1475.3,309M1483.7,313L1487,309M1495.4,313L1498.8,309M1507.2,313L1510.5,309M1518.9,313L1522.3,309M1530.7,313L1534,309"/>
+<rect x="1062" y="328" width="476" height="76" rx="2"/>
+<circle cx="1078" cy="366" r="2.2"/>
+<circle cx="1124" cy="366" r="2.2"/>
+<path d="M1520.6,375L1522,376.2M1512.8,375L1521.1,382M1505,375L1513.4,382M1497.2,375L1505.6,382M1489.5,375L1497.8,382M1486,378.6L1490,382"/>
+<path d="M1064,405.1L1064.1,405M1072.5,409L1075.8,405M1084.2,409L1087.6,405M1096,409L1099.3,405M1107.7,409L1111.1,405M1119.5,409L1122.8,405M1131.2,409L1134.6,405M1143,409L1146.3,405M1154.7,409L1158.1,405M1166.5,409L1169.8,405M1178.2,409L1181.6,405M1190,409L1193.3,405M1201.7,409L1205.1,405M1213.5,409L1216.8,405M1225.2,409L1228.6,405M1237,409L1240.3,405M1248.7,409L1252.1,405M1260.5,409L1263.8,405M1272.2,409L1275.6,405M1284,409L1287.3,405M1295.7,409L1299.1,405M1307.4,409L1310.8,405M1319.2,409L1322.6,405M1330.9,409L1334.3,405M1342.7,409L1346.1,405M1354.4,409L1357.8,405M1366.2,409L1369.5,405M1377.9,409L1381.3,405M1389.7,409L1393,405M1401.4,409L1404.8,405M1413.2,409L1416.5,405M1424.9,409L1428.3,405M1436.7,409L1440,405M1448.4,409L1451.8,405M1460.2,409L1463.5,405M1471.9,409L1475.3,405M1483.7,409L1487,405M1495.4,409L1498.8,405M1507.2,409L1510.5,405M1518.9,409L1522.3,405M1530.7,409L1534,405"/>
+<rect x="1062" y="424" width="476" height="76" rx="2"/>
+<circle cx="1078" cy="462" r="2.2"/>
+<circle cx="1124" cy="462" r="2.2"/>
+<path d="M1520.6,471L1522,472.2M1512.8,471L1521.1,478M1505,471L1513.4,478M1497.2,471L1505.6,478M1489.5,471L1497.8,478M1486,474.6L1490,478"/>
+<path d="M1064,501.1L1064.1,501M1072.5,505L1075.8,501M1084.2,505L1087.6,501M1096,505L1099.3,501M1107.7,505L1111.1,501M1119.5,505L1122.8,501M1131.2,505L1134.6,501M1143,505L1146.3,501M1154.7,505L1158.1,501M1166.5,505L1169.8,501M1178.2,505L1181.6,501M1190,505L1193.3,501M1201.7,505L1205.1,501M1213.5,505L1216.8,501M1225.2,505L1228.6,501M1237,505L1240.3,501M1248.7,505L1252.1,501M1260.5,505L1263.8,501M1272.2,505L1275.6,501M1284,505L1287.3,501M1295.7,505L1299.1,501M1307.4,505L1310.8,501M1319.2,505L1322.6,501M1330.9,505L1334.3,501M1342.7,505L1346.1,501M1354.4,505L1357.8,501M1366.2,505L1369.5,501M1377.9,505L1381.3,501M1389.7,505L1393,501M1401.4,505L1404.8,501M1413.2,505L1416.5,501M1424.9,505L1428.3,501M1436.7,505L1440,501M1448.4,505L1451.8,501M1460.2,505L1463.5,501M1471.9,505L1475.3,501M1483.7,505L1487,501M1495.4,505L1498.8,501M1507.2,505L1510.5,501M1518.9,505L1522.3,501M1530.7,505L1534,501"/>
+<rect x="1062" y="520" width="476" height="76" rx="2"/>
+<circle cx="1078" cy="558" r="2.2"/>
+<circle cx="1124" cy="558" r="2.2"/>
+<path d="M1520.6,567L1522,568.2M1512.8,567L1521.1,574M1505,567L1513.4,574M1497.2,567L1505.6,574M1489.5,567L1497.8,574M1486,570.6L1490,574"/>
+<path d="M1064,597.1L1064.1,597M1072.5,601L1075.8,597M1084.2,601L1087.6,597M1096,601L1099.3,597M1107.7,601L1111.1,597M1119.5,601L1122.8,597M1131.2,601L1134.6,597M1143,601L1146.3,597M1154.7,601L1158.1,597M1166.5,601L1169.8,597M1178.2,601L1181.6,597M1190,601L1193.3,597M1201.7,601L1205.1,597M1213.5,601L1216.8,597M1225.2,601L1228.6,597M1237,601L1240.3,597M1248.7,601L1252.1,597M1260.5,601L1263.8,597M1272.2,601L1275.6,597M1284,601L1287.3,597M1295.7,601L1299.1,597M1307.4,601L1310.8,597M1319.2,601L1322.6,597M1330.9,601L1334.3,597M1342.7,601L1346.1,597M1354.4,601L1357.8,597M1366.2,601L1369.5,597M1377.9,601L1381.3,597M1389.7,601L1393,597M1401.4,601L1404.8,597M1413.2,601L1416.5,597M1424.9,601L1428.3,597M1436.7,601L1440,597M1448.4,601L1451.8,597M1460.2,601L1463.5,597M1471.9,601L1475.3,597M1483.7,601L1487,597M1495.4,601L1498.8,597M1507.2,601L1510.5,597M1518.9,601L1522.3,597M1530.7,601L1534,597"/>
+<rect x="1062" y="624" width="476" height="200" rx="2"/>
+<line x1="1396" y1="690" x2="1440" y2="690"/>
+<line x1="1396" y1="762" x2="1440" y2="762"/>
+<path d="M1060,767.9L1064.9,763M1071.2,768L1076.2,763M1082.5,768L1087.5,763M1093.8,768L1098.8,763M1105.1,768L1110.1,763M1116.5,768L1121.5,763M1127.8,768L1132.8,763M1139.1,768L1144.1,763M1150.4,768L1155.4,763M1161.7,768L1166.7,763M1173,768L1178,763M1184.3,768L1189.3,763M1195.7,768L1200.7,763M1207,768L1212,763M1218.3,768L1223.3,763M1229.6,768L1234.6,763M1240.9,768L1245.9,763M1252.2,768L1257.2,763M1263.5,768L1268.5,763M1274.9,768L1279.9,763M1286.2,768L1291.2,763M1297.5,768L1302.5,763M1308.8,768L1313.8,763M1320.1,768L1325.1,763M1331.4,768L1336.4,763M1342.7,768L1347.7,763M1354.1,768L1359.1,763M1365.4,768L1370.4,763M1376.7,768L1381.7,763M1388,768L1393,763M1399.3,768L1404.3,763M1410.6,768L1415.6,763M1421.9,768L1426.9,763M1433.2,768L1438.2,763M1444.6,768L1449.6,763M1455.9,768L1460.9,763M1467.2,768L1472.2,763M1478.5,768L1483.5,763M1489.8,768L1494.8,763M1501.1,768L1506.1,763M1512.4,768L1517.4,763M1523.8,768L1528.8,763M1535.1,768L1540,763.1"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="1101" y="280" text-anchor="middle" font-size="30" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">a</text>
+<text x="1148" y="279" text-anchor="start" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">where the numbers start</text>
+<text x="1101" y="376" text-anchor="middle" font-size="30" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">n</text>
+<text x="1148" y="375" text-anchor="start" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">how many there are</text>
+<text x="1101" y="472" text-anchor="middle" font-size="30" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">s</text>
+<text x="1148" y="471" text-anchor="start" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the total so far</text>
+<text x="1101" y="568" text-anchor="middle" font-size="30" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">i</text>
+<text x="1148" y="567" text-anchor="start" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">which one is next</text>
+<text x="1088" y="740" text-anchor="middle" font-size="42" class="display" font-family="Instrument Serif, serif" fill="currentColor">1</text>
+<text x="1088" y="788" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+<text x="1144" y="740" text-anchor="middle" font-size="42" class="display" font-family="Instrument Serif, serif" fill="currentColor">2</text>
+<text x="1144" y="788" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+<text x="1200" y="740" text-anchor="middle" font-size="42" class="display" font-family="Instrument Serif, serif" fill="currentColor">3</text>
+<text x="1200" y="788" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">2</text>
+<text x="1256" y="740" text-anchor="middle" font-size="42" class="display" font-family="Instrument Serif, serif" fill="currentColor">4</text>
+<text x="1256" y="788" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">3</text>
+<text x="1312" y="740" text-anchor="middle" font-size="42" class="display" font-family="Instrument Serif, serif" fill="currentColor">5</text>
+<text x="1312" y="788" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">4</text>
+<text x="1368" y="740" text-anchor="middle" font-size="42" class="display" font-family="Instrument Serif, serif" fill="currentColor">6</text>
+<text x="1368" y="788" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">5</text>
+<text x="1418" y="740" text-anchor="middle" font-size="42" class="display" font-family="Instrument Serif, serif" fill="currentColor">…</text>
+<text x="1490" y="740" text-anchor="middle" font-size="42" class="display" font-family="Instrument Serif, serif" fill="currentColor">1,000</text>
+<text x="1490" y="788" text-anchor="middle" font-size="18" letter-spacing="0" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">999</text>
+<text x="1074" y="654" text-anchor="start" font-size="27" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the numbers</text>
+</g>
+<g class="K K-fifth" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1284" y="690" width="56" height="72"/>
+<text x="1312" y="740" text-anchor="middle" font-size="42" class="display" font-family="Instrument Serif, serif" fill="currentColor">5</text>
+</g>
+</svg>

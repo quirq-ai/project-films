@@ -1,0 +1,517 @@
+Apple clang version 17.0.0 (clang-1700.0.13.5)
+Target: arm64-apple-darwin24.4.0
+chip: Apple M4 Max, macOS 15.4.1
+
+=== 1. the file
+int sum(int *a, int n) {
+  int s = 0;
+  for (int i = 0; i < n; i++)
+    s += a[i];
+  return s;
+}
+## characters: 97, lines: 6
+
+=== 2. the words
+'int' 'sum' '(' 'int' '*' 'a' ',' 'int' 'n' ')' '{' 'int' 's' '=' '0' ';' 'for' '(' 'int' 'i' '=' '0' ';' 'i' '<' 'n' ';' 'i' '++' ')' 's' '+=' 'a' '[' 'i' ']' ';' 'return' 's' ';' '}' ''
+## words and signs: 41
+## by kind: 7 keywords, 12 names, 2 numbers, 20 signs
+
+=== 3. the tree
+`-FunctionDecl sum 'int (int *, int)'
+  |-ParmVarDecl used a 'int *'
+  |-ParmVarDecl used n 'int'
+  `-CompoundStmt 
+    |-DeclStmt 
+    | `-VarDecl used s 'int' cinit
+    |   `-IntegerLiteral 'int' 0
+    |-ForStmt 
+    | |-DeclStmt 
+    | | `-VarDecl used i 'int' cinit
+    | |   `-IntegerLiteral 'int' 0
+    | |-BinaryOperator 'int' '<'
+    | | |-ImplicitCastExpr 'int' <LValueToRValue>
+    | | | `-DeclRefExpr 'int' lvalue Var 'i' 'int'
+    | | `-ImplicitCastExpr 'int' <LValueToRValue>
+    | |   `-DeclRefExpr 'int' lvalue ParmVar 'n' 'int'
+    | |-UnaryOperator 'int' postfix '++'
+    | | `-DeclRefExpr 'int' lvalue Var 'i' 'int'
+    | `-CompoundAssignOperator 'int' '+=' ComputeLHSTy='int' ComputeResultTy='int'
+    |   |-DeclRefExpr 'int' lvalue Var 's' 'int'
+    |   `-ImplicitCastExpr 'int' <LValueToRValue>
+    |     `-ArraySubscriptExpr 'int' lvalue
+    |       |-ImplicitCastExpr 'int *' <LValueToRValue>
+    |       | `-DeclRefExpr 'int *' lvalue ParmVar 'a' 'int *'
+    |       `-ImplicitCastExpr 'int' <LValueToRValue>
+    |         `-DeclRefExpr 'int' lvalue Var 'i' 'int'
+    `-ReturnStmt 
+      `-ImplicitCastExpr 'int' <LValueToRValue>
+        `-DeclRefExpr 'int' lvalue Var 's' 'int'
+## nodes: 29 (5 declarations, 24 statements and expressions)
+
+=== 4. the first list of steps (what clang writes before any pass runs)
+define i32 @sum(ptr noundef %a, i32 noundef %n) #0 {
+entry:
+  %a.addr = alloca ptr, align 8
+  %n.addr = alloca i32, align 4
+  %s = alloca i32, align 4
+  %i = alloca i32, align 4
+  store ptr %a, ptr %a.addr, align 8, !tbaa !6
+  store i32 %n, ptr %n.addr, align 4, !tbaa !10
+  call void @llvm.lifetime.start.p0(i64 4, ptr %s) #2
+  store i32 0, ptr %s, align 4, !tbaa !10
+  call void @llvm.lifetime.start.p0(i64 4, ptr %i) #2
+  store i32 0, ptr %i, align 4, !tbaa !10
+  br label %for.cond
+
+for.cond:                                         ; preds = %for.inc, %entry
+  %0 = load i32, ptr %i, align 4, !tbaa !10
+  %1 = load i32, ptr %n.addr, align 4, !tbaa !10
+  %cmp = icmp slt i32 %0, %1
+  br i1 %cmp, label %for.body, label %for.cond.cleanup
+
+for.cond.cleanup:                                 ; preds = %for.cond
+  call void @llvm.lifetime.end.p0(i64 4, ptr %i) #2
+  br label %for.end
+
+for.body:                                         ; preds = %for.cond
+  %2 = load ptr, ptr %a.addr, align 8, !tbaa !6
+  %3 = load i32, ptr %i, align 4, !tbaa !10
+  %idxprom = sext i32 %3 to i64
+  %arrayidx = getelementptr inbounds i32, ptr %2, i64 %idxprom
+  %4 = load i32, ptr %arrayidx, align 4, !tbaa !10
+  %5 = load i32, ptr %s, align 4, !tbaa !10
+  %add = add nsw i32 %5, %4
+  store i32 %add, ptr %s, align 4, !tbaa !10
+  br label %for.inc
+
+for.inc:                                          ; preds = %for.body
+  %6 = load i32, ptr %i, align 4, !tbaa !10
+  %inc = add nsw i32 %6, 1
+  store i32 %inc, ptr %i, align 4, !tbaa !10
+  br label %for.cond, !llvm.loop !12
+
+for.end:                                          ; preds = %for.cond.cleanup
+  %7 = load i32, ptr %s, align 4, !tbaa !10
+  call void @llvm.lifetime.end.p0(i64 4, ptr %s) #2
+  ret i32 %7
+}
+## steps: 33 in 6 blocks, with 19 named values (17 results and the two inputs)
+## one trip round the loop: 17 steps, 9 of them go to memory:
+   %0 = load i32, ptr %i, align 4 
+   %1 = load i32, ptr %n.addr, align 4 
+   %2 = load ptr, ptr %a.addr, align 8 
+   %3 = load i32, ptr %i, align 4 
+   %4 = load i32, ptr %arrayidx, align 4    <- the number itself
+   %5 = load i32, ptr %s, align 4 
+   store i32 %add, ptr %s, align 4 
+   %6 = load i32, ptr %i, align 4 
+   store i32 %inc, ptr %i, align 4 
+
+=== 5. the passes
+## pass runs: 123 (the log also names 2 containers), changed sum: 32, found nothing to change: 91
+## different passes among them: 78
+## the log does not change the result: both objects are identical
+
+=== 6. every version between two passes, compiled and run on the numbers 1 to 1,000
+## versions of sum: 33
+ 0  (the first list)             33 steps  answer 500500
+ 1  SimplifyCFG                  31 steps  answer 500500
+ 2  SROA                         12 steps  answer 500500
+ 3  GlobalOpt                    12 steps  answer 500500
+ 4  InstCombine                  12 steps  answer 500500
+ 5  PostOrderFunctionAttrs       12 steps  answer 500500
+ 6  Reassociate                  12 steps  answer 500500
+ 7  LCSSA                        13 steps  answer 500500
+ 8  LoopRotate                   16 steps  answer 500500
+ 9  SimplifyCFG                  13 steps  answer 500500
+10  InstCombine                  13 steps  answer 500500
+11  LoopSimplify                 15 steps  answer 500500
+12  LCSSA                        16 steps  answer 500500
+13  IndVarSimplify               16 steps  answer 500500
+14  GVN                          15 steps  answer 500500
+15  InstCombine                  15 steps  answer 500500
+16  JumpThreading                14 steps  answer 500500
+17  LoopSimplify                 15 steps  answer 500500
+18  LCSSA                        16 steps  answer 500500
+19  SimplifyCFG                  14 steps  answer 500500
+20  PostOrderFunctionAttrs       14 steps  answer 500500
+21  LoopSimplify                 15 steps  answer 500500
+22  LCSSA                        16 steps  answer 500500
+23  LoopVectorize                57 steps  answer 500500
+24  LoopLoadElimination          58 steps  answer 500500
+25  InstCombine                  49 steps  answer 500500
+26  SimplifyCFG                  43 steps  answer 500500
+27  LoopUnroll                   52 steps  answer 500500
+28  InstCombine                  47 steps  answer 500500
+29  LCSSA                        52 steps  answer 500500
+30  InstSimplify                 47 steps  answer 500500
+31  TailCallElim                 47 steps  answer 500500
+32  SimplifyCFG                  46 steps  answer 500500
+## 33 versions, 33 of them answer 500500
+
+=== 7. the twelve steps (after the pass SROA)
+define i32 @sum_02(ptr noundef %a, i32 noundef %n) #0 {
+entry:
+  br label %for.cond
+
+for.cond:                                         ; preds = %for.body, %entry
+  %s.0 = phi i32 [ 0, %entry ], [ %add, %for.body ]
+  %i.0 = phi i32 [ 0, %entry ], [ %inc, %for.body ]
+  %cmp = icmp slt i32 %i.0, %n
+  br i1 %cmp, label %for.body, label %for.cond.cleanup
+
+for.cond.cleanup:                                 ; preds = %for.cond
+  ret i32 %s.0
+
+for.body:                                         ; preds = %for.cond
+  %idxprom = sext i32 %i.0 to i64
+  %arrayidx = getelementptr inbounds i32, ptr %a, i64 %idxprom
+  %0 = load i32, ptr %arrayidx, align 4, !tbaa !6
+  %add = add nsw i32 %s.0, %0
+  %inc = add nsw i32 %i.0, 1
+  br label %for.cond, !llvm.loop !10
+}
+## steps: 12 in 4 blocks, with 10 named values (8 results and the two inputs)
+
+=== 8. the finished list (after the last pass)
+define i32 @sum(ptr nocapture noundef readonly %a, i32 noundef %n) local_unnamed_addr #0 {
+entry:
+  %cmp4 = icmp sgt i32 %n, 0
+  br i1 %cmp4, label %for.body.preheader, label %for.cond.cleanup
+
+for.body.preheader:                               ; preds = %entry
+  %wide.trip.count = zext nneg i32 %n to i64
+  %min.iters.check = icmp ult i32 %n, 16
+  br i1 %min.iters.check, label %for.body.preheader16, label %vector.ph
+
+for.body.preheader16:                             ; preds = %middle.block, %for.body.preheader
+  %indvars.iv.ph = phi i64 [ 0, %for.body.preheader ], [ %n.vec, %middle.block ]
+  %s.05.ph = phi i32 [ 0, %for.body.preheader ], [ %9, %middle.block ]
+  br label %for.body
+
+vector.ph:                                        ; preds = %for.body.preheader
+  %n.vec = and i64 %wide.trip.count, 2147483632
+  br label %vector.body
+
+vector.body:                                      ; preds = %vector.body, %vector.ph
+  %index = phi i64 [ 0, %vector.ph ], [ %index.next, %vector.body ]
+  %vec.phi = phi <4 x i32> [ zeroinitializer, %vector.ph ], [ %4, %vector.body ]
+  %vec.phi8 = phi <4 x i32> [ zeroinitializer, %vector.ph ], [ %5, %vector.body ]
+  %vec.phi9 = phi <4 x i32> [ zeroinitializer, %vector.ph ], [ %6, %vector.body ]
+  %vec.phi10 = phi <4 x i32> [ zeroinitializer, %vector.ph ], [ %7, %vector.body ]
+  %0 = getelementptr inbounds i32, ptr %a, i64 %index
+  %1 = getelementptr inbounds i8, ptr %0, i64 16
+  %2 = getelementptr inbounds i8, ptr %0, i64 32
+  %3 = getelementptr inbounds i8, ptr %0, i64 48
+  %wide.load = load <4 x i32>, ptr %0, align 4, !tbaa !6
+  %wide.load11 = load <4 x i32>, ptr %1, align 4, !tbaa !6
+  %wide.load12 = load <4 x i32>, ptr %2, align 4, !tbaa !6
+  %wide.load13 = load <4 x i32>, ptr %3, align 4, !tbaa !6
+  %4 = add <4 x i32> %wide.load, %vec.phi
+  %5 = add <4 x i32> %wide.load11, %vec.phi8
+  %6 = add <4 x i32> %wide.load12, %vec.phi9
+  %7 = add <4 x i32> %wide.load13, %vec.phi10
+  %index.next = add nuw i64 %index, 16
+  %8 = icmp eq i64 %index.next, %n.vec
+  br i1 %8, label %middle.block, label %vector.body, !llvm.loop !10
+
+middle.block:                                     ; preds = %vector.body
+  %bin.rdx = add <4 x i32> %5, %4
+  %bin.rdx14 = add <4 x i32> %6, %bin.rdx
+  %bin.rdx15 = add <4 x i32> %7, %bin.rdx14
+  %9 = tail call i32 @llvm.vector.reduce.add.v4i32(<4 x i32> %bin.rdx15)
+  %cmp.n = icmp eq i64 %n.vec, %wide.trip.count
+  br i1 %cmp.n, label %for.cond.cleanup, label %for.body.preheader16
+
+for.cond.cleanup:                                 ; preds = %for.body, %middle.block, %entry
+  %s.0.lcssa = phi i32 [ 0, %entry ], [ %9, %middle.block ], [ %add, %for.body ]
+  ret i32 %s.0.lcssa
+
+for.body:                                         ; preds = %for.body.preheader16, %for.body
+  %indvars.iv = phi i64 [ %indvars.iv.next, %for.body ], [ %indvars.iv.ph, %for.body.preheader16 ]
+  %s.05 = phi i32 [ %add, %for.body ], [ %s.05.ph, %for.body.preheader16 ]
+  %arrayidx = getelementptr inbounds i32, ptr %a, i64 %indvars.iv
+  %10 = load i32, ptr %arrayidx, align 4, !tbaa !6
+  %add = add nsw i32 %10, %s.05
+  %indvars.iv.next = add nuw nsw i64 %indvars.iv, 1
+  %exitcond.not = icmp eq i64 %indvars.iv.next, %wide.trip.count
+  br i1 %exitcond.not, label %for.cond.cleanup, label %for.body, !llvm.loop !14
+}
+## steps: 46 in 8 blocks, with 40 named values (38 results and the two inputs)
+sum.c:3:3: remark: vectorized loop (vectorization width: 4, interleaved count: 4) [-Rpass=loop-vectorize]
+
+=== 9. this chip's instructions
+## names for values right after this chip's instructions are picked: 60 (%0 to %59)
+## places used in the end: 14: x0 x1 x8 x9 x10 x11 | v0 v1 v2 v3 v4 v5 v6 v7
+0000000000000000 <ltmp0>:
+       0:      	cmp	w1, #0x1
+       4:      	b.lt	0x20 <ltmp0+0x20>
+       8:      	mov	w9, w1
+       c:      	cmp	w1, #0xf
+      10:      	b.hi	0x2c <ltmp0+0x2c>
+      14:      	mov	x10, #0x0               ; =0
+      18:      	mov	w8, #0x0                ; =0
+      1c:      	b	0x84 <ltmp0+0x84>
+      20:      	mov	w8, #0x0                ; =0
+      24:      	mov	x0, x8
+      28:      	ret
+      2c:      	and	x10, x9, #0x7ffffff0
+      30:      	add	x8, x0, #0x20
+      34:      	movi.2d	v0, #0000000000000000
+      38:      	mov	x11, x10
+      3c:      	movi.2d	v1, #0000000000000000
+      40:      	movi.2d	v2, #0000000000000000
+      44:      	movi.2d	v3, #0000000000000000
+      48:      	ldp	q4, q5, [x8, #-0x20]
+      4c:      	ldp	q6, q7, [x8], #0x40
+      50:      	add.4s	v0, v4, v0
+      54:      	add.4s	v1, v5, v1
+      58:      	add.4s	v2, v6, v2
+      5c:      	add.4s	v3, v7, v3
+      60:      	subs	x11, x11, #0x10
+      64:      	b.ne	0x48 <ltmp0+0x48>
+      68:      	add.4s	v0, v1, v0
+      6c:      	add.4s	v0, v2, v0
+      70:      	add.4s	v0, v3, v0
+      74:      	addv.4s	s0, v0
+      78:      	fmov	w8, s0
+      7c:      	cmp	x10, x9
+      80:      	b.eq	0x9c <ltmp0+0x9c>
+      84:      	add	x11, x0, x10, lsl #2
+      88:      	sub	x9, x9, x10
+      8c:      	ldr	w10, [x11], #0x4
+      90:      	add	w8, w10, w8
+      94:      	subs	x9, x9, #0x1
+      98:      	b.ne	0x8c <ltmp0+0x8c>
+      9c:      	mov	x0, x8
+      a0:      	ret
+## instructions: 41, bytes: 164
+--- the bytes, as they lie in the file
+3f 04 00 71 eb 00 00 54 e9 03 01 2a 3f 3c 00 71
+e8 00 00 54 0a 00 80 d2 08 00 80 52 1a 00 00 14
+08 00 80 52 e0 03 08 aa c0 03 5f d6 2a 69 7c 92
+08 80 00 91 00 e4 00 6f eb 03 0a aa 01 e4 00 6f
+02 e4 00 6f 03 e4 00 6f 04 15 7f ad 06 1d c2 ac
+80 84 a0 4e a1 84 a1 4e c2 84 a2 4e e3 84 a3 4e
+6b 41 00 f1 21 ff ff 54 20 84 a0 4e 40 84 a0 4e
+60 84 a0 4e 00 b8 b1 4e 08 00 26 1e 5f 01 09 eb
+e0 00 00 54 0b 08 0a 8b 29 01 0a cb 6a 45 40 b8
+48 01 08 0b 29 05 00 f1 a1 ff ff 54 e0 03 08 aa
+c0 03 5f d6
+--- names left in the file
+0000000000000000 T _sum
+0000000000000000 t ltmp0
+00000000000000a8 s ltmp1
+--- no rewrites (-O0): 25 instructions, 100 bytes
+0000000000000000 <ltmp0>:
+       0:      	sub	sp, sp, #0x20
+       4:      	str	x0, [sp, #0x18]
+       8:      	str	w1, [sp, #0x14]
+       c:      	str	wzr, [sp, #0x10]
+      10:      	str	wzr, [sp, #0xc]
+      14:      	b	0x18 <ltmp0+0x18>
+      18:      	ldr	w8, [sp, #0xc]
+      1c:      	ldr	w9, [sp, #0x14]
+      20:      	subs	w8, w8, w9
+      24:      	b.ge	0x58 <ltmp0+0x58>
+      28:      	b	0x2c <ltmp0+0x2c>
+      2c:      	ldr	x8, [sp, #0x18]
+      30:      	ldrsw	x9, [sp, #0xc]
+      34:      	ldr	w9, [x8, x9, lsl #2]
+      38:      	ldr	w8, [sp, #0x10]
+      3c:      	add	w8, w8, w9
+      40:      	str	w8, [sp, #0x10]
+      44:      	b	0x48 <ltmp0+0x48>
+      48:      	ldr	w8, [sp, #0xc]
+      4c:      	add	w8, w8, #0x1
+      50:      	str	w8, [sp, #0xc]
+      54:      	b	0x18 <ltmp0+0x18>
+      58:      	ldr	w0, [sp, #0x10]
+      5c:      	add	sp, sp, #0x20
+      60:      	ret
+--- the 12-step version: 11 instructions, 44 bytes
+0000000000000000 <ltmp0>:
+       0:      	mov	x9, #0x0                ; =0
+       4:      	mov	w8, #0x0                ; =0
+       8:      	cmp	w9, w1
+       c:      	b.ge	0x24 <ltmp0+0x24>
+      10:      	ldr	w10, [x0, x9, lsl #2]
+      14:      	add	w8, w8, w10
+      18:      	add	x9, x9, #0x1
+      1c:      	cmp	w9, w1
+      20:      	b.lt	0x10 <ltmp0+0x10>
+      24:      	mov	x0, x8
+      28:      	ret
+
+=== 10. the same file for an Intel or AMD chip
+0000000000000000 <_sum>:
+       0: 55                           	pushq	%rbp
+       1: 48 89 e5                     	movq	%rsp, %rbp
+       4: 85 f6                        	testl	%esi, %esi
+       6: 7e 0d                        	jle	0x15 <_sum+0x15>
+       8: 89 f1                        	movl	%esi, %ecx
+       a: 83 fe 07                     	cmpl	$0x7, %esi
+       d: 77 0a                        	ja	0x19 <_sum+0x19>
+       f: 31 d2                        	xorl	%edx, %edx
+      11: 31 c0                        	xorl	%eax, %eax
+      13: eb 6b                        	jmp	0x80 <_sum+0x80>
+      15: 31 c0                        	xorl	%eax, %eax
+      17: 5d                           	popq	%rbp
+      18: c3                           	retq
+      19: 89 ca                        	movl	%ecx, %edx
+      1b: 81 e2 f8 ff ff 7f            	andl	$0x7ffffff8, %edx       ## imm = 0x7FFFFFF8
+      21: 89 c8                        	movl	%ecx, %eax
+      23: c1 e8 03                     	shrl	$0x3, %eax
+      26: 25 ff ff ff 0f               	andl	$0xfffffff, %eax        ## imm = 0xFFFFFFF
+      2b: 48 c1 e0 05                  	shlq	$0x5, %rax
+      2f: 66 0f ef c0                  	pxor	%xmm0, %xmm0
+      33: 31 f6                        	xorl	%esi, %esi
+      35: 66 0f ef c9                  	pxor	%xmm1, %xmm1
+      39: 0f 1f 80 00 00 00 00         	nopl	(%rax)
+      40: f3 0f 6f 14 37               	movdqu	(%rdi,%rsi), %xmm2
+      45: 66 0f fe c2                  	paddd	%xmm2, %xmm0
+      49: f3 0f 6f 54 37 10            	movdqu	0x10(%rdi,%rsi), %xmm2
+      4f: 66 0f fe ca                  	paddd	%xmm2, %xmm1
+      53: 48 83 c6 20                  	addq	$0x20, %rsi
+      57: 48 39 f0                     	cmpq	%rsi, %rax
+      5a: 75 e4                        	jne	0x40 <_sum+0x40>
+      5c: 66 0f fe c8                  	paddd	%xmm0, %xmm1
+      60: 66 0f 70 c1 ee               	pshufd	$0xee, %xmm1, %xmm0     ## xmm0 = xmm1[2,3,2,3]
+      65: 66 0f fe c1                  	paddd	%xmm1, %xmm0
+      69: 66 0f 70 c8 55               	pshufd	$0x55, %xmm0, %xmm1     ## xmm1 = xmm0[1,1,1,1]
+      6e: 66 0f fe c8                  	paddd	%xmm0, %xmm1
+      72: 66 0f 7e c8                  	movd	%xmm1, %eax
+      76: 39 ca                        	cmpl	%ecx, %edx
+      78: 74 11                        	je	0x8b <_sum+0x8b>
+      7a: 66 0f 1f 44 00 00            	nopw	(%rax,%rax)
+      80: 03 04 97                     	addl	(%rdi,%rdx,4), %eax
+      83: 48 ff c2                     	incq	%rdx
+      86: 48 39 d1                     	cmpq	%rdx, %rcx
+      89: 75 f5                        	jne	0x80 <_sum+0x80>
+      8b: 5d                           	popq	%rbp
+      8c: c3                           	retq
+## bytes: 141
+sum.c:3:3: remark: vectorized loop (vectorization width: 4, interleaved count: 2) [-Rpass=loop-vectorize]
+
+=== 11. the same loop with decimals
+float sum(float *a, int n) {
+  float s = 0;
+  for (int i = 0; i < n; i++)
+    s += a[i];
+  return s;
+}
+0000000000000000 <ltmp0>:
+       0:      	cmp	w1, #0x1
+       4:      	b.lt	0x20 <ltmp0+0x20>
+       8:      	mov	w8, w1
+       c:      	cmp	w1, #0xf
+      10:      	b.hi	0x28 <ltmp0+0x28>
+      14:      	mov	x9, #0x0                ; =0
+      18:      	movi	d0, #0000000000000000
+      1c:      	b	0xc0 <ltmp0+0xc0>
+      20:      	movi	d0, #0000000000000000
+      24:      	ret
+      28:      	and	x9, x8, #0x7ffffff0
+      2c:      	add	x10, x0, #0x20
+      30:      	movi	d0, #0000000000000000
+      34:      	mov	x11, x9
+      38:      	ldp	q1, q2, [x10, #-0x20]
+      3c:      	mov	s3, v1[3]
+      40:      	mov	s4, v1[2]
+      44:      	mov	s5, v1[1]
+      48:      	mov	s6, v2[3]
+      4c:      	mov	s7, v2[2]
+      50:      	mov	s16, v2[1]
+      54:      	ldp	q17, q18, [x10], #0x40
+      58:      	mov	s19, v17[3]
+      5c:      	mov	s20, v17[2]
+      60:      	mov	s21, v17[1]
+      64:      	mov	s22, v18[3]
+      68:      	mov	s23, v18[2]
+      6c:      	mov	s24, v18[1]
+      70:      	fadd	s0, s0, s1
+      74:      	fadd	s0, s0, s5
+      78:      	fadd	s0, s0, s4
+      7c:      	fadd	s0, s0, s3
+      80:      	fadd	s0, s0, s2
+      84:      	fadd	s0, s0, s16
+      88:      	fadd	s0, s0, s7
+      8c:      	fadd	s0, s0, s6
+      90:      	fadd	s0, s0, s17
+      94:      	fadd	s0, s0, s21
+      98:      	fadd	s0, s0, s20
+      9c:      	fadd	s0, s0, s19
+      a0:      	fadd	s0, s0, s18
+      a4:      	fadd	s0, s0, s24
+      a8:      	fadd	s0, s0, s23
+      ac:      	fadd	s0, s0, s22
+      b0:      	subs	x11, x11, #0x10
+      b4:      	b.ne	0x38 <ltmp0+0x38>
+      b8:      	cmp	x9, x8
+      bc:      	b.eq	0xd8 <ltmp0+0xd8>
+      c0:      	add	x10, x0, x9, lsl #2
+      c4:      	sub	x8, x8, x9
+      c8:      	ldr	s1, [x10], #0x4
+      cc:      	fadd	s0, s0, s1
+      d0:      	subs	x8, x8, #0x1
+      d4:      	b.ne	0xc8 <ltmp0+0xc8>
+      d8:      	ret
+## single adds in a row in the main loop: 16
+
+=== 12. times, on this Mac, for 1,000 numbers
+one tick (an add that waits for the add before it): 0.246 ns
+whole numbers 1 to 1,000
+  no rewrites (clang -O0)              589.4 ns   0.42 numbers a tick
+  the 12-step version                  254.9 ns   0.97 numbers a tick   2.3 times faster than no rewrites
+  all rewrites (clang -O2)              41.9 ns   5.87 numbers a tick   6.1 times faster than 12 steps, 14.1 than no rewrites
+decimals 1/1 to 1/1,000 (float)
+  no rewrites (clang -O0)              639.2 ns
+  all rewrites (clang -O2)             531.4 ns  12.7 times slower than whole numbers
+  and told that order does not matter   53.8 ns
+the same numbers, first to last and last to first
+  whole numbers  500500  500500
+  decimals       7.4854784  7.4854717
+
+=== 13. other languages write the same kind of list
+Apple Swift version 6.1.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
+--- Swift's loop:
+vector.body:                                      ; preds = %vector.body, %vector.ph
+  %index = phi i64 [ 0, %vector.ph ], [ %index.next, %vector.body ]
+  %vec.phi = phi <4 x i32> [ zeroinitializer, %vector.ph ], [ %8, %vector.body ]
+  %vec.phi1 = phi <4 x i32> [ zeroinitializer, %vector.ph ], [ %9, %vector.body ]
+  %6 = getelementptr inbounds %Ts5Int32V, ptr %5, i64 %index
+  %7 = getelementptr inbounds i8, ptr %6, i64 16
+  %wide.load = load <4 x i32>, ptr %6, align 4
+  %wide.load2 = load <4 x i32>, ptr %7, align 4
+  %8 = add <4 x i32> %wide.load, %vec.phi
+  %9 = add <4 x i32> %wide.load2, %vec.phi1
+  %index.next = add nuw i64 %index, 8
+  %10 = icmp eq i64 %index.next, %n.vec
+  br i1 %10, label %middle.block, label %vector.body, !llvm.loop !18
+
+release: 1.98.1
+LLVM version: 22.1.8
+--- Rust's loop:
+vector.body:                                      ; preds = %vector.body, %vector.ph
+  %index = phi i64 [ 0, %vector.ph ], [ %index.next, %vector.body ]
+  %vec.phi = phi <4 x i32> [ zeroinitializer, %vector.ph ], [ %7, %vector.body ]
+  %vec.phi6 = phi <4 x i32> [ zeroinitializer, %vector.ph ], [ %8, %vector.body ]
+  %vec.phi7 = phi <4 x i32> [ zeroinitializer, %vector.ph ], [ %9, %vector.body ]
+  %vec.phi8 = phi <4 x i32> [ zeroinitializer, %vector.ph ], [ %10, %vector.body ]
+  %3 = shl i64 %index, 2
+  %next.gep = getelementptr i8, ptr %a.0, i64 %3
+  %4 = getelementptr i8, ptr %next.gep, i64 16
+  %5 = getelementptr i8, ptr %next.gep, i64 32
+  %6 = getelementptr i8, ptr %next.gep, i64 48
+  %wide.load = load <4 x i32>, ptr %next.gep, align 4
+  %wide.load9 = load <4 x i32>, ptr %4, align 4
+  %wide.load10 = load <4 x i32>, ptr %5, align 4
+  %wide.load11 = load <4 x i32>, ptr %6, align 4
+  %7 = add <4 x i32> %wide.load, %vec.phi
+  %8 = add <4 x i32> %wide.load9, %vec.phi6
+  %9 = add <4 x i32> %wide.load10, %vec.phi7
+  %10 = add <4 x i32> %wide.load11, %vec.phi8
+  %index.next = add nuw i64 %index, 16
+  %11 = icmp eq i64 %index.next, %n.vec
+  br i1 %11, label %middle.block, label %vector.body, !llvm.loop !4
+
