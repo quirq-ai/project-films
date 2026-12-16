@@ -6,7 +6,7 @@
     {"id": "harnesses", "name": "The harness", "essays": ["harnesses"], "finished": true},
     {"id": "html", "name": "HTML", "essays": ["html"], "finished": true},
     {"id": "perplexity-space", "name": "Perplexity SPACE", "essays": ["perplexity-space"], "finished": true},
-    {"id": "pierre", "name": "Pierre", "essays": ["pierre"]},
+    {"id": "pierre", "name": "Pierre", "essays": ["pierre"], "finished": true},
     {"id": "coder", "name": "Coder", "essays": ["coder"], "finished": true},
     {"id": "fabric", "name": "Hyperledger Fabric", "essays": ["fabric"], "finished": true},
     {"id": "platonic-representations", "name": "Platonic representations", "essays": ["platonic-representations"], "finished": true},

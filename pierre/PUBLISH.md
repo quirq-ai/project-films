@@ -1,0 +1,3 @@
+title: Pierre's diffs: how to open a 711 MB change in a browser tab
+description: Everything that changed in Linux in three and a half years is 711 megabytes of text, and you can open it in one browser tab. This film shows how DiffsHub, built by The Pierre Computer Company, does it: it counts where every line would be, and draws only the part you can see. The numbers come from opening that change on the live site, where in our runs 76,872 files showed their first lines as fast as two files did.
+tags: pierre, diffshub, code diff, virtualization, web performance, browser rendering, linux kernel, frontend engineering

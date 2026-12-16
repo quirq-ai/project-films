@@ -1,0 +1,2 @@
+// The browser tab, small enough to stand on the road: 96 by 72, its foot at y 72, centred on x 48.
+export const SMALL = `<svg viewBox="0 0 96 72" width="96" height="72"><path class="b" d="M7 17H89Q95 17 95 23V66Q95 72 89 72H7Q1 72 1 66V23Q1 17 7 17Z"/><path class="b" d="M7 17L10.500 6Q12 1 17 1H41Q46 1 47.500 6L51 17"/><path d="M13 30h34M13 40h22M13 50h40M13 60h28M58 30h22M58 40h26M64 60h16" stroke-width="2"/></svg>`;

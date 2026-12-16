@@ -1,0 +1,121 @@
+Every number in the film that was measured here, as the programs in this folder printed it.
+2026-12-16. MacBook Pro, Apple M4 Max, 48 GB, macOS 15.4. Google Chrome for Testing 153.0.8010.12,
+headless, window 1600 x 1000, a new empty profile, signed out. The Mac was busy with other work
+(load 25 to 60), so the times are upper ends; the counts do not depend on it.
+"Elements" are the HTML elements on the page, shadow roots included: the film calls them pieces.
+"Heap" is the memory of the page's JavaScript, garbage not yet collected included.
+
+== 1. the Linux v6.0 to v7.0 change, opened on diffshub.com (node lab/live.mjs, first run)
+linux: https://diffshub.com/torvalds/linux/compare/v6.0...v7.0
+2026-12-16, 1600 x 1000, HeadlessChrome/153.0.8010.12, signed out, empty profile
+[2.19 s] page loaded
+[2.19 s] nothing counted yet | drawn: 0 files, 0 code lines, 0 list rows, 92 elements in all | heap 1 MB
+[3.35 s] nothing counted yet | drawn: 0 files, 0 code lines, 0 list rows, 108 elements in all | heap 8 MB
+[3.63 s] patch response 200 from diffshub.com/api/diff
+          content-type text/plain; charset=utf-8; encoding br; length undefined; last-modified undefined
+[3.83 s] FIRST DIFF ON SCREEN | files 42 | +3,273 -240 | Lines 11,671 | drawn: 1 files, 102 code lines, 39 list rows, 1645 elements in all | heap 20 MB | height 122167 px, box 122167 px
+[4.47 s] files 42 | +3,273 -240 | Lines 11,671 | drawn: 1 files, 102 code lines, 39 list rows, 1645 elements in all | heap 73 MB | height 2093262 px, box 2093262 px | streaming
+[5.48 s] files 2,042 | +107,728 -31,790 | Lines 286,784 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 51 MB | height 4320655 px, box 4320655 px | streaming
+[6.50 s] files 4,042 | +209,498 -55,418 | Lines 464,125 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 86 MB | height 6467584 px, box 6467584 px | streaming
+[7.50 s] files 5,042 | +271,702 -74,710 | Lines 579,884 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 82 MB | height 9464132 px, box 9464132 px | streaming
+[8.52 s] files 7,042 | +378,647 -112,550 | Lines 769,750 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 93 MB | height 11678521 px, box 11678521 px | streaming
+[9.54 s] files 8,042 | +451,784 -126,886 | Lines 927,349 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 144 MB | height 15398002 px, box 12000000 px | streaming
+[10.55 s] files 10,042 | +632,328 -184,020 | Lines 1,418,150 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 135 MB | height 19647612 px, box 12000000 px | streaming
+[18.67 s] files 22,042 | +1,839,875 -662,425 | Lines 4,679,283 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 252 MB | height 60156975 px, box 12000000 px | streaming
+[26.90 s] files 31,712 | +4,300,497 -1,194,498 | Lines 11,059,010 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 593 MB | height 135579399 px, box 12000000 px | streaming
+[34.91 s] files 43,712 | +6,121,452 -1,915,612 | Lines 18,107,048 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 1127 MB | height 195882680 px, box 12000000 px | streaming
+[43.11 s] files 54,712 | +8,057,670 -2,865,139 | Lines 26,291,242 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 1307 MB | height 269106577 px, box 12000000 px | streaming
+[51.30 s] files 65,712 | +9,628,565 -3,708,371 | Lines 32,523,007 | drawn: 1 files, 102 code lines, 39 list rows, 1646 elements in all | heap 1317 MB | height 334813787 px, box 12000000 px | streaming
+[59.19 s] patch fully received: 710870899 bytes (124712774 on the wire)
+[59.48 s] files 76,872 | +11,457,617 -4,333,921 | Lines 36,966,778 | drawn: 1 files, 102 code lines, 39 list rows, 1645 elements in all | heap 1845 MB | height 391316711 px, box 12000000 px
+[60.75 s] FINISHED | files 76,872 | +11,457,617 -4,333,921 | Lines 36,966,778 | drawn: 1 files, 102 code lines, 39 list rows, 1645 elements in all | heap 1846 MB | height 391316711 px, box 12000000 px
+most ever drawn while it loaded: 1 files, 102 code lines, 39 list rows, 1646 elements; heap at most 1846 MB
+counted list saved: 76872 files, rows to lay out 18447465, "Lines" 36966778
+top: logical 0, physical 0, offset 0, sum 0 | items 0 to 0 of 76872 | drawn 1 files, 102 code lines, 39 list rows, 1645 elements
+just before the slide back: logical 10999756, physical 10999756, offset 0, sum 10999756 | items 6622 to 6623 of 76872 | drawn 2 files, 116 code lines, 39 list rows, 1783 elements
+one wheel step of 400 later: logical 11000156, physical 2000000, offset 9000156, sum 11000156 | items 6622 to 6623 of 76872 | drawn 2 files, 116 code lines, 39 list rows, 1783 elements
+10%: logical 39131627, physical 2000000, offset 37131627, sum 39131627 | items 16335 to 16335 of 76872 | drawn 1 files, 101 code lines, 39 list rows, 1598 elements
+25%: logical 97829134, physical 2000000, offset 95829134, sum 97829134 | items 29722 to 29722 of 76872 | drawn 1 files, 69 code lines, 39 list rows, 1617 elements
+50%: logical 195658312, physical 2000000, offset 193658312, sum 195658312 | items 43809 to 43809 of 76872 | drawn 1 files, 69 code lines, 39 list rows, 1585 elements
+75%: logical 293487489, physical 2000000, offset 291487489, sum 293487489 | items 58352 to 58353 of 76872 | drawn 2 files, 179 code lines, 39 list rows, 2484 elements
+99%: logical 387403500, physical 8086789, offset 379316711, sum 387403500 | items 75494 to 75497 of 76872 | drawn 4 files, 76 code lines, 39 list rows, 1781 elements
+100%: logical 391315760, physical 11999050, offset 379316711, sum 391315761 | items 76871 to 76871 of 76872 | drawn 1 files, 81 code lines, 39 list rows, 1741 elements
+most ever drawn, scrolling included: 4 files, 179 code lines, 39 list rows, 2484 elements; heap at most 1846 MB
+
+== 2. the same again, then moved through (second run, --tour)
+[3.76 s] FIRST DIFF ON SCREEN | files 42 | +3,273 -240 | Lines 11,671 | drawn: 1 files, 102 code lines, 39 list rows, 1645 elements in all | heap 30 MB | height 116189 px, box 116189 px
+[59.52 s] patch fully received: 710870899 bytes (124702798 on the wire)
+[61.19 s] FINISHED | files 76,872 | +11,457,617 -4,333,921 | Lines 36,966,778 | drawn: 1 files, 102 code lines, 39 list rows, 1645 elements in all | heap 1919 MB | height 391316711 px, box 12000000 px
+most ever drawn while it loaded: 1 files, 102 code lines, 39 list rows, 1646 elements; heap at most 1919 MB
+counted list saved: 76872 files, rows to lay out 18447465, "Lines" 36966778
+
+the whole change, end to end: what is drawn at 3,000 places spread over it
+most files drawn at once 14, most code lines 237, most elements in the code view 2997 (mean 835); places with nothing drawn: 0; where: {"files":24000758,"lines":146352450,"elements":77872025}
+most crowded screen: logical 1414696, physical 1414696, offset 0, sum 1414696 | items 655 to 676 of 76872 | drawn 22 files, 52 code lines, 39 list rows, 4062 elements
+most crowded window: logical 70908619, physical 2000000, offset 68908619, sum 70908619 | items 24674 to 24675 of 76872 | drawn 2 files, 114 code lines, 39 list rows, 2166 elements
+middle of the longest file: logical 114176798, physical 2000000, offset 112176798, sum 114176798 | items 31040 to 31040 of 76872 | drawn 1 files, 69 code lines, 39 list rows, 1397 elements
+
+the slide back
+before: logical 10999756, physical 10000000, offset 999756, sum 10999756 | items 6622 to 6623 of 76872 | drawn 2 files, 116 code lines, 39 list rows, 1783 elements
+after one wheel step of 400: logical 11000156, physical 10000400, offset 999756, sum 11000156 | items 6622 to 6623 of 76872 | drawn 2 files, 116 code lines, 39 list rows, 1783 elements
+
+the list of files
+folders open: {"height":1982688,"rows":82612,"scroll":1982688,"client":690,"drawn":39,"top":0}
+row found where the count says it is: {"x":73.59375,"y":223,"path":"drivers/"}
+after closing drivers: {"height":1172736,"rows":48864,"scroll":1172736,"client":690,"drawn":39,"top":626688}
+after opening it again: {"height":1982688,"rows":82612,"scroll":1982688,"client":690,"drawn":39,"top":626688}
+picked ice_common.c from the list: logical 195581611.5, physical 5967548, offset 189614063.5, sum 195581611.5 | items 43808 to 43809 of 76872 | drawn 2 files, 147 code lines, 39 list rows, 2413 elements
+
+finding a word that is in the change but not on the screen
+back at the top: logical 0, physical 0, offset 0, sum 0 | items 0 to 0 of 76872 | drawn 1 files, 102 code lines, 39 list rows, 1777 elements
+the browser's own find, on the screen: true; lower down: false
+the page's own find: "1/4" after 0.5 s
+where the page's find went: logical 195657985.5, physical 2000000, offset 193657985.5, sum 195657985.5 | items 43809 to 43809 of 76872 | drawn 1 files, 69 code lines, 39 list rows, 1781 elements
+most ever drawn, scrolling included: 22 files, 179 code lines, 39 list rows, 4062 elements; heap at most 1919 MB
+
+(The slide back shows in the first run: 10,999,756 to 2,000,000 with 9,000,156 carried. In the
+second the page had already been moved by a jump, so that step did not reach the end.)
+
+== 3. the first lines on screen: two files against 76,872 (node lab/first.mjs 5)
+2026-12-16, diffshub.com, signed out, empty cache, 1600 x 1000, HeadlessChrome/153.0.8010.12, load 28
+2 files (pierre #1188)               first code on screen: median 3.67 s of 5 runs (3.29, 3.47, 3.67, 3.73, 3.73); files counted by then 2; elements on the page 1428
+76,872 files (Linux v6.0 to v7.0)    first code on screen: median 3.71 s of 5 runs (3.67, 3.69, 3.71, 3.74, 3.83); files counted by then 42; elements on the page 1645
+
+== 4. every line put on a plain page, one element a line (node lab/draw.mjs)
+all: every line on the page. skipped: the same, with CSS content-visibility: auto on each thousand.
+counted: places worked out, only the visible lines drawn. Memory is the whole page process.
+local page, 1600 x 1000, Google Chrome for Testing 153.0.8010.12, Apple M4 Max, 48 GB
+load average at the start: 60, 42, 46; median of 3 (least to most)
+    10000 lines, all          10007 elements | 44 ms to the screen (44 to 44) | page process 106 MB (106 to 106) | scroll height 200000
+    10000 lines, skipped      10017 elements | 23 ms to the screen (23 to 24) | page process 90 MB (90 to 90) | scroll height 200000
+    10000 lines, counted         78 elements | 16 ms to the screen (16 to 18) | page process 82 MB (82 to 83) | scroll height 200000
+   100000 lines, all         100007 elements | 439 ms to the screen (432 to 444) | page process 330 MB (329 to 331) | scroll height 2000000
+   100000 lines, skipped     100107 elements | 59 ms to the screen (48 to 59) | page process 157 MB (156 to 157) | scroll height 2000000
+   100000 lines, counted         78 elements | 15 ms to the screen (13 to 17) | page process 106 MB (106 to 106) | scroll height 2000000
+  1000000 lines, all        1000007 elements | 4605 ms to the screen (4562 to 4631) | page process 2640 MB (2611 to 2642) | scroll height 20000000
+  1000000 lines, skipped    1001007 elements | 431 ms to the screen (425 to 438) | page process 728 MB (718 to 729) | scroll height 20000000
+  1000000 lines, counted         78 elements | 14 ms to the screen (9 to 15) | page process 279 MB (279 to 281) | scroll height 12000000
+
+== 5. the tallest element Chrome makes (node lab/cap.mjs)
+Chrome (HeadlessChrome/153.0.8010.12): asked for 391,316,711 px, got 33,554,428 px; the furthest it scrolls is 33,553,528 px
+
+== 6. the counting, done again from the list of files (node lab/count.mjs)
+1. Heights from line counts alone
+   the rule gives the page's own height for 76,872 of 76,872 files (left over: {"0":35056,"20":127,"40":41671,"60":18})
+   the first file, .clang-format: 503 lines x 20 = 10,060; 30 gaps = 1432; header and foot = 52; in all 11,544 px (the page says 11,544)
+   lines to lay out, side by side: 18,447,465
+
+2. Places from running totals
+   76,872 additions took 1.9 ms; 76,872 of 76,872 places equal the page's own
+   the end of the last file: 391,316,711 px, which is 103.5 km at 96 px an inch, or 411,479 screens of 951 px
+
+3. What is halfway down?
+   195,658,355 px down is file 43,810 of 76,872: drivers/net/ethernet/intel/ice/ice_common.c, found in 17 looks
+   files looked at: 38,436, 57,654, 48,045, 43,240, 45,642, 44,441, 43,840, 43,540, 43,690, 43,765, 43,802, 43,821, 43,811, 43,806, 43,808, 43,809, 43,810
+   the most looks in 200,001 tries spread over the whole change: 17
+
+4. The list of files, with its folders open
+   76,872 files in 5,956 folders; rows with everything open: 82,612 (folders with one folder inside share a row)
+   close drivers: row 26,118; 82,612 rows become 48,864 (33,748 gone); counts that changed: 2; rows below it that moved: 22,746
+   close drivers/net: row 45,442; 82,612 rows become 76,947 (5,665 gone); counts that changed: 3; rows below it that moved: 31,505
+   close drivers/net/ethernet/intel: row 46,677; 82,612 rows become 82,216 (396 gone); counts that changed: 5; rows below it that moved: 35,539
