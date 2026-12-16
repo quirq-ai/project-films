@@ -1,0 +1,145 @@
+$ node lab/run.mjs
+2026-12-16, macOS 15.4.1, Chrome 159.0.8154.59 · Firefox 92.0 · WebKit 20621, Safari 18.4
+local server, scratch homes, no outside network
+
+1. THE FILE: kettle.html, 312 bytes, 11 lines
+   1  <!DOCTYPE html>
+   2  <html lang="en">
+   3  <title>Trail Kettle</title>
+   4  <h1>Trail Kettle 1.2 L</h2>
+   5  <p><b>Boils in <i>four</b> minutes.</i></p>
+   6  <p>Price: €64</p>
+   7  <form action="/notify">
+   8  <label>Email <input type="emial" name="email"></label>
+   9  <button>Notify me</button>
+  10  </form>
+  11  <p hidden="false">Sold out until Friday.</p>
+
+2. OPENED AS text/html
+  Chrome 159.0.8154.59             opens, 15 boxes, encoding windows-1252
+  Firefox 92.0                     opens, 15 boxes, encoding windows-1252
+  WebKit 20621, Safari 18.4        opens, 15 boxes, encoding windows-1252
+  the same tree in all three: yes
+  boxes the file opens itself: 12
+    html lang="en"
+      head
+        title
+          "Trail Kettle"
+      body
+        h1
+          "Trail Kettle 1.2 L"
+        p
+          b
+            "Boils in"
+            i
+              "four"
+          i
+            "minutes."
+        p
+          "Price: â‚¬64"
+        form action="/notify"
+          label
+            "Email"
+            input type="emial" name="email"
+          button
+            "Notify me"
+        p hidden="false"
+          "Sold out until Friday."
+  what the page shows:
+    Trail Kettle 1.2 L
+    Boils in four minutes.
+    Price: â‚¬64
+    Email  Notify me
+  the same file opened from the disk instead of a server: encoding and price
+  Chrome 159.0.8154.59             UTF-8, Price: €64
+  Firefox 92.0                     UTF-8, Price: €64
+  WebKit 20621, Safari 18.4        windows-1252, Price: â‚¬64
+
+3. THE SAME BYTES, MARKED STRICT (application/xhtml+xml)
+  Chrome 159.0.8154.59             This page contains the following errors:error on line 4 at column 28: Opening and ending tag mismatch: h1 line 4 and h2 | Below is a rendering of the page up to the first error.
+  Firefox 92.0                     XML Parsing Error: mismatched tag. Expected: </h1>. | Location: http://127.0.0.1/strict.html | Line Number 4, Column 25:<h1>Trail Kettle 1.2 L</h2> | ------------------------^
+  WebKit 20621, Safari 18.4        This page contains the following errors:error on line 4 at column 28: Opening and ending tag mismatch: h1 line 4 and h2 | Below is a rendering of the page up to the first error.
+
+4. BROKEN AGAIN, AT RANDOM: 10,000 copies, 10 random hits each (a character lost, doubled, swapped or changed)
+  Chrome 159.0.8154.59             opened 10,000, refused 0, blank 1,425, late 0
+  Firefox 92.0                     opened 10,000, refused 0, blank 1,425, late 0
+  WebKit 20621, Safari 18.4        opened 10,000, refused 0, blank 1,425, late 0
+  different pages among the copies: 10,000
+  copies where all three browsers built the same page: 10,000 of 10,000
+  the blank copies are the same ones in all three: yes
+  of the blank ones, the title was never closed in 1,392
+  first 200 copies opened as a whole page and in a frame, same result in Chrome: 200 of 200
+
+5. WHERE THEY STILL DIFFER: 4,000 pages of random tags, nearly every element there is
+  all three the same: 3,623 of 4,000
+  with the drop-down (select) left out: 3,957 of 4,000; Chrome and WebKit alone 4,000 of 4,000
+  pages that differ without it, and have a <search> or a <dialog>: 37 of 43
+
+6. THE GAPS, FILLED
+  settings the browser holds for the heading; style sheets on the page
+  Chrome 159.0.8154.59             480, text 32px; 0
+  Firefox 92.0                     352, text 32px; 0
+  WebKit 20621, Safari 18.4        395, text 32px; 0
+  type="emial": what the box is, and whether it accepts "hello"
+  Chrome 159.0.8154.59             text, accepts it
+  Firefox 92.0                     text, accepts it
+  WebKit 20621, Safari 18.4        text, accepts it
+  type="email", spelled right
+  Chrome 159.0.8154.59             email, refuses it: Please include an '@' in the email address. 'hello' is missing an '@'.
+  Firefox 92.0                     email, refuses it: Please enter an email address.
+  WebKit 20621, Safari 18.4        email, refuses it: Enter an email address
+  pressed in Chrome after typing hello: emial sends ["GET /notify?email=hello"], email sends []
+  hidden="false": how the line is displayed
+  Chrome 159.0.8154.59             none
+  Firefox 92.0                     none
+  WebKit 20621, Safari 18.4        none
+  a button that does not say what it does
+  Chrome 159.0.8154.59             submit
+  Firefox 92.0                     submit
+  WebKit 20621, Safari 18.4        submit
+
+7. WHO NOTICES
+  marked in Firefox's source view:
+    </h2>   End tag “h2” seen, but there were open elements.
+    </b>   End tag “b” violates nesting rules.
+  in Firefox's console:
+    The character encoding of the HTML document was not declared. The document will render with garbled text in some browser configurations if the document contains characters from outside the US-ASCII range. The character encoding of the page must be declared in the document or in the transfer protocol.
+  in Chrome's console, log and Issues panel:
+    issue: FormInputAssignedAutocompleteValueToIdOrNameAttributeError
+  put one mistake right, and does the picture in Chrome change by even one pixel?
+    heading    no
+    crossing   no
+    encoding   yes
+    email      no
+    hidden     yes
+    heading and crossing together: no
+
+8. A SCRIPT IN THE PAGE, WITH ONE BRACKET LEFT OUT
+  Chrome 159.0.8154.59             page opens with 16 boxes; the script ran: no; with the bracket: yes
+  Firefox 92.0                     page opens with 16 boxes; the script ran: no; with the bracket: yes
+  WebKit 20621, Safari 18.4        page opens with 16 boxes; the script ran: no; with the bracket: yes
+  Chrome's console: Unexpected token ';'
+  a page that a script builds, one bracket left out: what it shows
+  Chrome 159.0.8154.59             ""; with the bracket: "Trail Kettle 1.2 L"
+  Firefox 92.0                     ""; with the bracket: "Trail Kettle 1.2 L"
+  WebKit 20621, Safari 18.4        ""; with the bracket: "Trail Kettle 1.2 L"
+
+9. AN EMPTY FILE, 0 BYTES
+  Chrome 159.0.8154.59             opens, 3 boxes: html, head, body
+  Firefox 92.0                     opens, 3 boxes: html, head, body
+  WebKit 20621, Safari 18.4        opens, 3 boxes: html, head, body
+
+10. AN OLD CHECKER THAT COMES WITH macOS (not used in the film: it also complains about the page put right)
+  $ tidy -e -q kettle.html      (HTML Tidy for Mac OS X released on 31 October 2006 - Apple Inc. build 3026)
+  line 4 column 1 - Warning: missing </h1> before </h2>
+  line 4 column 26 - Warning: discarding unexpected </h2>
+  line 5 column 22 - Warning: replacing unexpected b by </b>
+  line 5 column 6 - Warning: replacing unexpected i by </i>
+  line 6 column 15 - Warning: replacing invalid character code 130
+  line 8 column 17 - Warning: <input> attribute "type" has invalid value "emial"
+  line 11 column 1 - Warning: <p> proprietary attribute "hidden"
+  the same command on the page with all five put right
+  line 7 column 15 - Warning: replacing invalid character code 130
+  line 3 column 1 - Warning: <meta> proprietary attribute "charset"
+  line 3 column 1 - Warning: <meta> lacks "content" attribute
+  line 9 column 17 - Warning: <input> attribute "type" has invalid value "email"
