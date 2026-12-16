@@ -90,7 +90,9 @@
       if (!(total > 0)) return null;
       let mx = 0;
       for (const sd of subs) mx = Math.max(mx, this.len(sd));
-      return { end: Math.max(0, 100 - (100 * mx) / total) };
+      // rounded down: GSAP rounds px values to whole numbers, and 93.75 rounded up to 94 would
+      // leave every one of sixteen lines 4% short of its end
+      return { end: Math.floor(Math.max(0, 100 - (100 * mx) / total)) };
     },
     /** Draw els on from `at`, element i starting at at + i * each. */
     drawOn(els, at, dur, each, ease) {

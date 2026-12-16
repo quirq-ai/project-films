@@ -691,10 +691,10 @@
   },
   "15": {
     "text": "People needed that if so often that it became one word. Call a task NP-hard, and you say: no fast method, unless P equals NP. Nearly ten thousand papers use that word.",
-    "said": "People needed that if so often that it became one word. Call a task N-P hard, and you say: no fast method, unless P equals N-P. Nearly ten thousand papers use that word.",
+    "said": "People needed that if so often that it became one word. Call a task N-P hard, and you say: no fast method, unless P equals N-P. Nearly ten thousand papers yooze that word.",
     "voice": "af_bella@0.85",
     "file": "assets/audio/vo/15.mp3",
-    "duration": 13.63,
+    "duration": 13.629,
     "words": [
       {
         "text": "People",
@@ -804,16 +804,16 @@
       {
         "text": "unless",
         "start": 8.24,
-        "end": 8.72
+        "end": 8.8
       },
       {
         "text": "P",
-        "start": 8.72,
-        "end": 8.96
+        "start": 8.8,
+        "end": 9.12
       },
       {
         "text": "equals",
-        "start": 9.12,
+        "start": 9.2,
         "end": 9.6
       },
       {
@@ -824,12 +824,12 @@
       {
         "text": "Nearly",
         "start": 10.64,
-        "end": 11.12
+        "end": 11.2
       },
       {
         "text": "ten",
-        "start": 11.12,
-        "end": 11.36
+        "start": 11.2,
+        "end": 11.52
       },
       {
         "text": "thousand",
@@ -839,11 +839,11 @@
       {
         "text": "papers",
         "start": 12,
-        "end": 12.48
+        "end": 12.56
       },
       {
         "text": "use",
-        "start": 12.48,
+        "start": 12.56,
         "end": 12.8
       },
       {
@@ -857,7 +857,7 @@
         "end": 13.28
       }
     ],
-    "heard": "People needed that if so often that it became one word. Call a task NP hard, and you say, No fast method unless P equals NP. Nearly ten thousand papers use that word."
+    "heard": "People needed that if so often that it became one word. Call a task NP hard, and you say, No fast method unless P equals NP. Nearly ten thousand papers use that word, and"
   },
   "16": {
     "text": "Counting has a limit. It sees what waits for an answer, not what a proof teaches. The Riemann proof is checked, but people are still learning why it's true.",

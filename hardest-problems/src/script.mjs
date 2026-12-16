@@ -16,6 +16,7 @@ export const SAY = [
   ["1967", "nineteen sixty-seven"],
   ["2026", "twenty twenty-six"],
   ["167", "a hundred and sixty-seven"],
+  ["papers use", "papers yooze"], // left alone, it was said like the noun
 ];
 
 // Differences the hearing check may report that are right as spoken:
@@ -31,6 +32,7 @@ export const ACCEPT = [
   ["1859", "18 59"],
   ["167", "a hundred and 67"],
   ["two", "too"], // homophones
+  ["", "and"], // added by the transcriber after the last word of 15, where the take is silent
 ];
 
 /** The text the voice is given for a line. */
