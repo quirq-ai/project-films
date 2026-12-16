@@ -1,0 +1,46 @@
+== 0. What ran, and when
+16 Dec 2026, 00:38 UTC
+QEMU emulator version 8.0.2, with Apple's hypervisor; a stand-in, not SPACE and not Firecracker
+disk: alpine@sha256:be2656061b536c1883c4034790e21d0a09c5aaaf51968b89368a3c0371ea2c9a, Alpine 3.24.3
+this Mac was 62% idle, and stayed shared with other work
+
+== 1. From asking to ready, 20 times, in ms
+median 245, fastest 227, slowest 285
+
+== 2. One computer, made for one piece of code
+total=0
+while read n
+do
+  total=$((total + n))
+  echo "total $total"
+done
+
+ready 252 ms after it was asked for; on this Mac it is program 35609
+inside: Linux 6.10.14-linuxkit, on for 0.15 s, 1 processor, 222 MB of memory
+inside, the files of this Mac:  ls /Users  ->  ls: /Users: No such file or directory
+inside, the files of its own user:  ls -A /root | wc -l  ->  0
+inside, a way out:  wget http://1.1.1.1  ->  wget: can't connect to remote host (1.1.1.1): Network unreachable
+send 12  ->  total 12
+send 20  ->  total 32
+send  8  ->  total 40
+the total is on its disk in:  grep -rl 40 /root | wc -l  ->  0 files
+
+== 3. Asleep
+its own clock said 00:38:31 UTC, and it had been on for 0.183 s
+its memory was written to a file in 219 ms; program 35609 is gone
+left behind: a.memory, 61,996,637 bytes (62.0 MB)
+left behind: a.qcow2 (what changed on its disk), 393,216 bytes (0.4 MB)
+
+16 Dec 2026, 01:08 UTC: virtual computers of this lab running just before the wake: 0
+
+== 4. Awake in a new one
+asleep for 30.1 minutes; on this Mac it is now program 7051
+send  2  ->  total 42   (126 ms after the new one was asked for)
+its own clock says 00:38:31 UTC; this Mac says 01:08:37 UTC
+by its own count it has been on for 0.191 s, before the sleep it was 0.183 s: the whole sleep took 0.008 s
+
+== 5. The same code in a fresh computer, not a woken one
+send  2  ->  total 2
+
+== 6. From asking for the sleeping one to its answer, 20 times, in ms
+median 155, fastest 108, slowest 231; it said total 42 all 20 times

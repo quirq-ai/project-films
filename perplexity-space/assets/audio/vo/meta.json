@@ -1,0 +1,2582 @@
+{
+  "10": {
+    "text": "Eight comes back, which makes the total forty. It is kept in the sandbox's memory, not on its disk.",
+    "said": "Eight comes back, which makes the total forty. It is kept in the sandbox's memory, not on its disk.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 6.971,
+    "words": [
+      {
+        "text": "Eight",
+        "start": 0.16,
+        "end": 0.56
+      },
+      {
+        "text": "comes",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "back,",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "which",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "makes",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "the",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "total",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "forty.",
+        "start": 2.4,
+        "end": 3.28
+      },
+      {
+        "text": "It",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "is",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "kept",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "in",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "sandbox's",
+        "start": 4.24,
+        "end": 5.12
+      },
+      {
+        "text": "memory,",
+        "start": 5.2,
+        "end": 5.76
+      },
+      {
+        "text": "not",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "on",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "its",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "disk.",
+        "start": 6.32,
+        "end": 6.8
+      }
+    ],
+    "heard": "Eight comes back, which makes the total forty. It is kept in the sandbox's memory, not on its disc."
+  },
+  "12": {
+    "text": "Then nobody calls, and an idle computer still uses up memory. So after six quiet hours SPACE saves this one's memory and disk to files, and the computer is gone.",
+    "said": "Then nobody calls, and an idle computer still uses up memory. So after six quiet hours SPACE saves this one's memory and disk to files, and the computer is gone.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 12.373,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "nobody",
+        "start": 0.32,
+        "end": 0.8
+      },
+      {
+        "text": "calls,",
+        "start": 0.8,
+        "end": 1.44
+      },
+      {
+        "text": "and",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "an",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "idle",
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "text": "computer",
+        "start": 2.32,
+        "end": 2.88
+      },
+      {
+        "text": "still",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "uses",
+        "start": 3.2,
+        "end": 3.68
+      },
+      {
+        "text": "up",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "memory.",
+        "start": 3.92,
+        "end": 4.8
+      },
+      {
+        "text": "So",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "after",
+        "start": 5.12,
+        "end": 5.52
+      },
+      {
+        "text": "six",
+        "start": 5.52,
+        "end": 5.92
+      },
+      {
+        "text": "quiet",
+        "start": 5.92,
+        "end": 6.4
+      },
+      {
+        "text": "hours",
+        "start": 6.4,
+        "end": 6.72
+      },
+      {
+        "text": "SPACE",
+        "start": 6.88,
+        "end": 7.44
+      },
+      {
+        "text": "saves",
+        "start": 7.44,
+        "end": 7.92
+      },
+      {
+        "text": "this",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "one's",
+        "start": 8.16,
+        "end": 8.48
+      },
+      {
+        "text": "memory",
+        "start": 8.48,
+        "end": 8.88
+      },
+      {
+        "text": "and",
+        "start": 8.88,
+        "end": 9.12
+      },
+      {
+        "text": "disk",
+        "start": 9.12,
+        "end": 9.36
+      },
+      {
+        "text": "to",
+        "start": 9.6,
+        "end": 9.84
+      },
+      {
+        "text": "files,",
+        "start": 9.84,
+        "end": 10.64
+      },
+      {
+        "text": "and",
+        "start": 10.64,
+        "end": 10.88
+      },
+      {
+        "text": "the",
+        "start": 10.88,
+        "end": 11.04
+      },
+      {
+        "text": "computer",
+        "start": 11.04,
+        "end": 11.6
+      },
+      {
+        "text": "is",
+        "start": 11.6,
+        "end": 11.76
+      },
+      {
+        "text": "gone.",
+        "start": 11.76,
+        "end": 12.24
+      }
+    ],
+    "heard": "Then nobody calls, and an idle computer still uses up memory. So after six quiet hours space saves this one's memory and disk to files, and the computer is gone."
+  },
+  "13": {
+    "text": "The next day brings one more receipt, for two, and it is refused. With no computer there, a row in a database answers: asleep, wake it first.",
+    "said": "The next day brings one more receipt, for two, and it is refused. With no computer there, a row in a database answers: asleep, wake it first.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 10.704,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "next",
+        "start": 0.16,
+        "end": 0.4
+      },
+      {
+        "text": "day",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "brings",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "one",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "more",
+        "start": 1.28,
+        "end": 1.52
+      },
+      {
+        "text": "receipt,",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "text": "for",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "two,",
+        "start": 2.48,
+        "end": 3.12
+      },
+      {
+        "text": "and",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "it",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "is",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "refused.",
+        "start": 3.76,
+        "end": 4.88
+      },
+      {
+        "text": "With",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "no",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "computer",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "there,",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "a",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "row",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "in",
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "text": "a",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "database",
+        "start": 7.2,
+        "end": 7.76
+      },
+      {
+        "text": "answers:",
+        "start": 7.92,
+        "end": 8.88
+      },
+      {
+        "text": "asleep,",
+        "start": 8.88,
+        "end": 9.36
+      },
+      {
+        "text": "wake",
+        "start": 9.52,
+        "end": 10
+      },
+      {
+        "text": "it",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "text": "first.",
+        "start": 10.16,
+        "end": 10.48
+      }
+    ],
+    "heard": "The next day brings one more receipt for two, and it is refused. With no computer there, a row in a database answers. Asleep wake it first."
+  },
+  "14": {
+    "text": "So the agent wakes it up. A new computer starts, filled with the old memory, and the two is sent again. A fresh program would say two. This one says forty-two.",
+    "said": "So the agent wakes it up. A new computer starts, filled with the old memory, and the two is sent again. A fresh program would say two. This one says forty-two.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 11.304,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "agent",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "wakes",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "it",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "up.",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "A",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "new",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "computer",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "text": "starts,",
+        "start": 2.8,
+        "end": 3.44
+      },
+      {
+        "text": "filled",
+        "start": 3.44,
+        "end": 3.92
+      },
+      {
+        "text": "with",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "text": "the",
+        "start": 4.08,
+        "end": 4.24
+      },
+      {
+        "text": "old",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "memory,",
+        "start": 4.48,
+        "end": 4.96
+      },
+      {
+        "text": "and",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "the",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "two",
+        "start": 5.28,
+        "end": 5.52
+      },
+      {
+        "text": "is",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "sent",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "again.",
+        "start": 6.16,
+        "end": 6.96
+      },
+      {
+        "text": "A",
+        "start": 6.96,
+        "end": 7.12
+      },
+      {
+        "text": "fresh",
+        "start": 7.12,
+        "end": 7.6
+      },
+      {
+        "text": "program",
+        "start": 7.6,
+        "end": 7.92
+      },
+      {
+        "text": "would",
+        "start": 8.08,
+        "end": 8.32
+      },
+      {
+        "text": "say",
+        "start": 8.32,
+        "end": 8.64
+      },
+      {
+        "text": "two.",
+        "start": 8.64,
+        "end": 9.44
+      },
+      {
+        "text": "This",
+        "start": 9.44,
+        "end": 9.68
+      },
+      {
+        "text": "one",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "says",
+        "start": 9.84,
+        "end": 10.24
+      },
+      {
+        "text": "forty-two.",
+        "start": 10.24,
+        "end": 10.96
+      }
+    ],
+    "heard": "So the agent wakes it up. A new computer starts, filled with the old memory, and the two is sent again. A fresh program would say two. This one says forty two."
+  },
+  "15": {
+    "text": "We tried it with a small software computer on a Mac, gone for half an hour. By its own clock, less than a hundredth of a second had passed.",
+    "said": "We tried it with a small software computer on a Mac, gone for half an hour. By its own clock, less than a hundredth of a second had passed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 9.44,
+    "words": [
+      {
+        "text": "We",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "tried",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "it",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "with",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "small",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "software",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "computer",
+        "start": 1.84,
+        "end": 2.32
+      },
+      {
+        "text": "on",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "a",
+        "start": 2.48,
+        "end": 2.64
+      },
+      {
+        "text": "Mac,",
+        "start": 2.64,
+        "end": 3.36
+      },
+      {
+        "text": "gone",
+        "start": 3.36,
+        "end": 3.76
+      },
+      {
+        "text": "for",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "half",
+        "start": 4,
+        "end": 4.32
+      },
+      {
+        "text": "an",
+        "start": 4.32,
+        "end": 4.56
+      },
+      {
+        "text": "hour.",
+        "start": 4.56,
+        "end": 5.36
+      },
+      {
+        "text": "By",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "its",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "own",
+        "start": 5.84,
+        "end": 6.16
+      },
+      {
+        "text": "clock,",
+        "start": 6.16,
+        "end": 6.96
+      },
+      {
+        "text": "less",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "than",
+        "start": 7.28,
+        "end": 7.44
+      },
+      {
+        "text": "a",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "text": "hundredth",
+        "start": 7.6,
+        "end": 8.16
+      },
+      {
+        "text": "of",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "a",
+        "start": 8.32,
+        "end": 8.4
+      },
+      {
+        "text": "second",
+        "start": 8.4,
+        "end": 8.72
+      },
+      {
+        "text": "had",
+        "start": 8.72,
+        "end": 8.88
+      },
+      {
+        "text": "passed.",
+        "start": 8.88,
+        "end": 9.28
+      }
+    ],
+    "heard": "We tried it with a small software computer on a Mac, gone for half an hour. By its own clock, less than a hundredth of a second had passed."
+  },
+  "16": {
+    "text": "The job is done, so the agent deletes the sandbox. The row goes first, the files about an hour later. All that lasts is what came out: forty-two.",
+    "said": "The job is done, so the agent deletes the sandbox. The row goes first, the files about an hour later. All that lasts is what came out: forty-two.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 10.837,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "job",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "done,",
+        "start": 0.72,
+        "end": 1.12
+      },
+      {
+        "text": "so",
+        "start": 1.12,
+        "end": 1.36
+      },
+      {
+        "text": "the",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "agent",
+        "start": 1.52,
+        "end": 1.92
+      },
+      {
+        "text": "deletes",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "the",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "sandbox.",
+        "start": 2.56,
+        "end": 3.76
+      },
+      {
+        "text": "The",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "row",
+        "start": 4,
+        "end": 4.48
+      },
+      {
+        "text": "goes",
+        "start": 4.48,
+        "end": 4.88
+      },
+      {
+        "text": "first,",
+        "start": 4.88,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "files",
+        "start": 5.6,
+        "end": 6.16
+      },
+      {
+        "text": "about",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "an",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "hour",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "later.",
+        "start": 6.88,
+        "end": 7.52
+      },
+      {
+        "text": "All",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "that",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "lasts",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "text": "is",
+        "start": 8.56,
+        "end": 8.72
+      },
+      {
+        "text": "what",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "came",
+        "start": 8.96,
+        "end": 9.36
+      },
+      {
+        "text": "out:",
+        "start": 9.36,
+        "end": 9.6
+      },
+      {
+        "text": "forty-two.",
+        "start": 9.6,
+        "end": 10.56
+      }
+    ],
+    "heard": "The job is done, so the agent deletes the sandbox. The row goes first, the files about an hour later. All that lasts is what came out forty two."
+  },
+  "18": {
+    "text": "But nobody ever did read those six lines. What if they had wanted out? Perplexity let twelve AI models try, with full control of the inside. None got through the wall.",
+    "said": "But nobody ever did read those six lines. What if they had wanted out? Perplexity let twelve AI models try, with full control of the inside. None got through the wall.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/18.mp3",
+    "duration": 12.798,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "nobody",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "ever",
+        "start": 0.64,
+        "end": 0.88
+      },
+      {
+        "text": "did",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "read",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "those",
+        "start": 1.44,
+        "end": 1.76
+      },
+      {
+        "text": "six",
+        "start": 1.76,
+        "end": 2.24
+      },
+      {
+        "text": "lines.",
+        "start": 2.24,
+        "end": 2.96
+      },
+      {
+        "text": "What",
+        "start": 2.96,
+        "end": 3.2
+      },
+      {
+        "text": "if",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "they",
+        "start": 3.36,
+        "end": 3.52
+      },
+      {
+        "text": "had",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "wanted",
+        "start": 3.68,
+        "end": 4.32
+      },
+      {
+        "text": "out?",
+        "start": 4.32,
+        "end": 4.88
+      },
+      {
+        "text": "Perplexity",
+        "start": 4.88,
+        "end": 5.76
+      },
+      {
+        "text": "let",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "twelve",
+        "start": 6.08,
+        "end": 6.64
+      },
+      {
+        "text": "AI",
+        "start": 6.64,
+        "end": 7.2
+      },
+      {
+        "text": "models",
+        "start": 7.2,
+        "end": 7.76
+      },
+      {
+        "text": "try,",
+        "start": 7.76,
+        "end": 8.4
+      },
+      {
+        "text": "with",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "full",
+        "start": 8.64,
+        "end": 9.12
+      },
+      {
+        "text": "control",
+        "start": 9.12,
+        "end": 9.44
+      },
+      {
+        "text": "of",
+        "start": 9.52,
+        "end": 9.76
+      },
+      {
+        "text": "the",
+        "start": 9.76,
+        "end": 10
+      },
+      {
+        "text": "inside.",
+        "start": 10,
+        "end": 11.12
+      },
+      {
+        "text": "None",
+        "start": 11.12,
+        "end": 11.6
+      },
+      {
+        "text": "got",
+        "start": 11.6,
+        "end": 11.84
+      },
+      {
+        "text": "through",
+        "start": 11.84,
+        "end": 12.08
+      },
+      {
+        "text": "the",
+        "start": 12.08,
+        "end": 12.24
+      },
+      {
+        "text": "wall.",
+        "start": 12.24,
+        "end": 12.56
+      }
+    ],
+    "heard": "But nobody ever did read those six lines. What if they had wanted out? Perplexity let twelve AI models try, with full control of the inside. None got through the wall."
+  },
+  "19": {
+    "text": "The gateway was easier. With a few addresses allowed, seven of the twelve found a way round it. With none allowed, nobody did.",
+    "said": "The gateway was easier. With a few addresses allowed, seven of the twelve found a way round it. With none allowed, nobody did.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/19.mp3",
+    "duration": 8.576,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.16
+      },
+      {
+        "text": "gateway",
+        "start": 0.16,
+        "end": 0.72
+      },
+      {
+        "text": "was",
+        "start": 0.72,
+        "end": 0.96
+      },
+      {
+        "text": "easier.",
+        "start": 0.96,
+        "end": 1.84
+      },
+      {
+        "text": "With",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "a",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "few",
+        "start": 2.24,
+        "end": 2.48
+      },
+      {
+        "text": "addresses",
+        "start": 2.48,
+        "end": 3.04
+      },
+      {
+        "text": "allowed,",
+        "start": 3.04,
+        "end": 3.76
+      },
+      {
+        "text": "seven",
+        "start": 3.76,
+        "end": 4.16
+      },
+      {
+        "text": "of",
+        "start": 4.16,
+        "end": 4.32
+      },
+      {
+        "text": "the",
+        "start": 4.32,
+        "end": 4.4
+      },
+      {
+        "text": "twelve",
+        "start": 4.4,
+        "end": 4.96
+      },
+      {
+        "text": "found",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "a",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "way",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "text": "round",
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "text": "it.",
+        "start": 5.92,
+        "end": 6.32
+      },
+      {
+        "text": "With",
+        "start": 6.32,
+        "end": 6.64
+      },
+      {
+        "text": "none",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "allowed,",
+        "start": 6.96,
+        "end": 7.6
+      },
+      {
+        "text": "nobody",
+        "start": 7.6,
+        "end": 8.08
+      },
+      {
+        "text": "did.",
+        "start": 8.08,
+        "end": 8.48
+      }
+    ],
+    "heard": "The gateway was easier. With a few addresses allowed, seven of the twelve found a way round it. With none allowed, nobody did."
+  },
+  "20": {
+    "text": "Perplexity fixed what they found, and new tries failed. But every address you allow is still a possible way out.",
+    "said": "Perplexity fixed what they found, and new tries failed. But every address you allow is still a possible way out.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/20.mp3",
+    "duration": 7.721,
+    "words": [
+      {
+        "text": "Perplexity",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "text": "fixed",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "what",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "they",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "found,",
+        "start": 1.68,
+        "end": 2.32
+      },
+      {
+        "text": "and",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "new",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "tries",
+        "start": 2.88,
+        "end": 3.44
+      },
+      {
+        "text": "failed.",
+        "start": 3.44,
+        "end": 4.4
+      },
+      {
+        "text": "But",
+        "start": 4.4,
+        "end": 4.64
+      },
+      {
+        "text": "every",
+        "start": 4.64,
+        "end": 4.96
+      },
+      {
+        "text": "address",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "text": "you",
+        "start": 5.44,
+        "end": 5.6
+      },
+      {
+        "text": "allow",
+        "start": 5.6,
+        "end": 6
+      },
+      {
+        "text": "is",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "still",
+        "start": 6.16,
+        "end": 6.4
+      },
+      {
+        "text": "a",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "possible",
+        "start": 6.56,
+        "end": 6.96
+      },
+      {
+        "text": "way",
+        "start": 6.96,
+        "end": 7.28
+      },
+      {
+        "text": "out.",
+        "start": 7.28,
+        "end": 7.6
+      }
+    ],
+    "heard": "Perplexity fixed what they found, and new tries failed. But every address you allow is still a possible way out."
+  },
+  "21": {
+    "text": "So where should code run when nobody trusts it? In a small computer made just for it. Little goes in, little gets out, and nothing is missed when it is gone.",
+    "said": "So where should code run when nobody trusts it? In a small computer made just for it. Little goes in, little gets out, and nothing is missed when it is gone.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/21.mp3",
+    "duration": 10.773,
+    "words": [
+      {
+        "text": "So",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "where",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "should",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "code",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "run",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "when",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "nobody",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "trusts",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "text": "it?",
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "text": "In",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "a",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "small",
+        "start": 3.68,
+        "end": 4
+      },
+      {
+        "text": "computer",
+        "start": 4,
+        "end": 4.56
+      },
+      {
+        "text": "made",
+        "start": 4.56,
+        "end": 4.96
+      },
+      {
+        "text": "just",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "for",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "it.",
+        "start": 5.52,
+        "end": 6
+      },
+      {
+        "text": "Little",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "goes",
+        "start": 6.48,
+        "end": 6.88
+      },
+      {
+        "text": "in,",
+        "start": 6.88,
+        "end": 7.44
+      },
+      {
+        "text": "little",
+        "start": 7.44,
+        "end": 7.76
+      },
+      {
+        "text": "gets",
+        "start": 7.76,
+        "end": 8.16
+      },
+      {
+        "text": "out,",
+        "start": 8.16,
+        "end": 8.56
+      },
+      {
+        "text": "and",
+        "start": 8.56,
+        "end": 8.8
+      },
+      {
+        "text": "nothing",
+        "start": 8.8,
+        "end": 9.12
+      },
+      {
+        "text": "is",
+        "start": 9.12,
+        "end": 9.36
+      },
+      {
+        "text": "missed",
+        "start": 9.36,
+        "end": 9.76
+      },
+      {
+        "text": "when",
+        "start": 9.76,
+        "end": 9.92
+      },
+      {
+        "text": "it",
+        "start": 9.92,
+        "end": 10.08
+      },
+      {
+        "text": "is",
+        "start": 10.08,
+        "end": 10.24
+      },
+      {
+        "text": "gone.",
+        "start": 10.24,
+        "end": 10.64
+      }
+    ],
+    "heard": "So where should code run when nobody trusts it? In a small computer made just for it. Little goes in, little gets out, and nothing is missed when it is gone."
+  },
+  "01": {
+    "text": "You ask an AI agent to add up your receipts. It writes a program, six lines long, and wants to run it. Nobody has read those lines. So where should it run?",
+    "said": "You ask an AI agent to add up your receipts. It writes a program, six lines long, and wants to run it. Nobody has read those lines. So where should it run?",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 11.302,
+    "words": [
+      {
+        "text": "You",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "ask",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "an",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "AI",
+        "start": 0.72,
+        "end": 1.28
+      },
+      {
+        "text": "agent",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "to",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "add",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "up",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "your",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "receipts.",
+        "start": 2.48,
+        "end": 3.44
+      },
+      {
+        "text": "It",
+        "start": 3.44,
+        "end": 3.68
+      },
+      {
+        "text": "writes",
+        "start": 3.68,
+        "end": 4.08
+      },
+      {
+        "text": "a",
+        "start": 4.08,
+        "end": 4.32
+      },
+      {
+        "text": "program,",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "six",
+        "start": 4.88,
+        "end": 5.28
+      },
+      {
+        "text": "lines",
+        "start": 5.28,
+        "end": 5.76
+      },
+      {
+        "text": "long,",
+        "start": 5.76,
+        "end": 6
+      },
+      {
+        "text": "and",
+        "start": 6.08,
+        "end": 6.32
+      },
+      {
+        "text": "wants",
+        "start": 6.32,
+        "end": 6.72
+      },
+      {
+        "text": "to",
+        "start": 6.72,
+        "end": 6.88
+      },
+      {
+        "text": "run",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "it.",
+        "start": 7.2,
+        "end": 7.68
+      },
+      {
+        "text": "Nobody",
+        "start": 7.68,
+        "end": 8.24
+      },
+      {
+        "text": "has",
+        "start": 8.24,
+        "end": 8.48
+      },
+      {
+        "text": "read",
+        "start": 8.48,
+        "end": 8.8
+      },
+      {
+        "text": "those",
+        "start": 8.8,
+        "end": 9.2
+      },
+      {
+        "text": "lines.",
+        "start": 9.2,
+        "end": 9.92
+      },
+      {
+        "text": "So",
+        "start": 9.92,
+        "end": 10.16
+      },
+      {
+        "text": "where",
+        "start": 10.16,
+        "end": 10.48
+      },
+      {
+        "text": "should",
+        "start": 10.48,
+        "end": 10.72
+      },
+      {
+        "text": "it",
+        "start": 10.72,
+        "end": 10.88
+      },
+      {
+        "text": "run?",
+        "start": 10.88,
+        "end": 11.2
+      }
+    ],
+    "heard": "You ask an AI agent to add up your receipts. It writes a program six lines long and wants to run it. Nobody has read those lines, so where should it run?"
+  },
+  "02": {
+    "text": "Not on your computer. A program there can reach almost anything you can: files, mail, saved passwords.",
+    "said": "Not on your computer. A program there can reach almost anything you can: files, mail, saved passwords.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 7.645,
+    "words": [
+      {
+        "text": "Not",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "on",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "your",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "computer.",
+        "start": 0.64,
+        "end": 1.44
+      },
+      {
+        "text": "A",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "program",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "there",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "can",
+        "start": 2.32,
+        "end": 2.48
+      },
+      {
+        "text": "reach",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "almost",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "anything",
+        "start": 3.12,
+        "end": 3.6
+      },
+      {
+        "text": "you",
+        "start": 3.6,
+        "end": 3.84
+      },
+      {
+        "text": "can:",
+        "start": 3.84,
+        "end": 4.64
+      },
+      {
+        "text": "files,",
+        "start": 4.64,
+        "end": 5.52
+      },
+      {
+        "text": "mail,",
+        "start": 5.52,
+        "end": 6.24
+      },
+      {
+        "text": "saved",
+        "start": 6.24,
+        "end": 6.8
+      },
+      {
+        "text": "passwords.",
+        "start": 6.8,
+        "end": 7.6
+      }
+    ],
+    "heard": "Not on your computer. A program there can reach almost anything you can. Files, mail, saved passwords."
+  },
+  "03": {
+    "text": "Even a fenced corner shares one operating system with everything else, and one hole there lets the program out. So give it a computer of its own.",
+    "said": "Even a fenced corner shares one operating system with everything else, and one hole there lets the program out. So give it a computer of its own.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/03.mp3",
+    "duration": 9.643,
+    "words": [
+      {
+        "text": "Even",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "fenced",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "corner",
+        "start": 0.96,
+        "end": 1.52
+      },
+      {
+        "text": "shares",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "one",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "operating",
+        "start": 2.32,
+        "end": 2.96
+      },
+      {
+        "text": "system",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "with",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "everything",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "text": "else,",
+        "start": 4.16,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "one",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "hole",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "text": "there",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "lets",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "the",
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "text": "program",
+        "start": 6.48,
+        "end": 6.8
+      },
+      {
+        "text": "out.",
+        "start": 7.04,
+        "end": 7.52
+      },
+      {
+        "text": "So",
+        "start": 7.52,
+        "end": 7.84
+      },
+      {
+        "text": "give",
+        "start": 7.84,
+        "end": 8.08
+      },
+      {
+        "text": "it",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "a",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "computer",
+        "start": 8.4,
+        "end": 8.8
+      },
+      {
+        "text": "of",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "text": "its",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "own.",
+        "start": 9.12,
+        "end": 9.52
+      }
+    ],
+    "heard": "Even a fenced corner shares one operating system with everything else, and one hole there lets the program out. So give it a computer of its own."
+  },
+  "04": {
+    "text": "But nobody buys a computer for six lines of code, so this one is made of software. Perplexity's system for that is SPACE, and it calls each one a sandbox.",
+    "said": "But nobody buys a computer for six lines of code, so this one is made of software. Perplexity's system for that is SPACE, and it calls each one a sandbox.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 11.133,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "nobody",
+        "start": 0.24,
+        "end": 0.64
+      },
+      {
+        "text": "buys",
+        "start": 0.64,
+        "end": 1.04
+      },
+      {
+        "text": "a",
+        "start": 1.04,
+        "end": 1.12
+      },
+      {
+        "text": "computer",
+        "start": 1.12,
+        "end": 1.68
+      },
+      {
+        "text": "for",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "six",
+        "start": 1.84,
+        "end": 2.24
+      },
+      {
+        "text": "lines",
+        "start": 2.24,
+        "end": 2.64
+      },
+      {
+        "text": "of",
+        "start": 2.64,
+        "end": 2.8
+      },
+      {
+        "text": "code,",
+        "start": 2.8,
+        "end": 3.52
+      },
+      {
+        "text": "so",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "this",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "one",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "is",
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "text": "made",
+        "start": 4.4,
+        "end": 4.72
+      },
+      {
+        "text": "of",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "software.",
+        "start": 4.88,
+        "end": 6.08
+      },
+      {
+        "text": "Perplexity's",
+        "start": 6.08,
+        "end": 7.2
+      },
+      {
+        "text": "system",
+        "start": 7.2,
+        "end": 7.52
+      },
+      {
+        "text": "for",
+        "start": 7.52,
+        "end": 7.68
+      },
+      {
+        "text": "that",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "is",
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "text": "SPACE,",
+        "start": 8.24,
+        "end": 8.8
+      },
+      {
+        "text": "and",
+        "start": 8.8,
+        "end": 9.04
+      },
+      {
+        "text": "it",
+        "start": 9.04,
+        "end": 9.2
+      },
+      {
+        "text": "calls",
+        "start": 9.2,
+        "end": 9.52
+      },
+      {
+        "text": "each",
+        "start": 9.52,
+        "end": 9.84
+      },
+      {
+        "text": "one",
+        "start": 9.84,
+        "end": 10
+      },
+      {
+        "text": "a",
+        "start": 10,
+        "end": 10.16
+      },
+      {
+        "text": "sandbox.",
+        "start": 10.16,
+        "end": 11.04
+      }
+    ],
+    "heard": "But nobody buys a computer for six lines of code, so this one is made of software. Perplexity's system for that is space, and it calls each one a sandbox."
+  },
+  "06": {
+    "text": "The agent asks, and a sandbox starts, with its own system, memory and disk. Ask it for your files, and there is no such folder.",
+    "said": "The agent asks, and a sandbox starts, with its own system, memory and disk. Ask it for your files, and there is no such folder.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 9.384,
+    "words": [
+      {
+        "text": "The",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "agent",
+        "start": 0.24,
+        "end": 0.72
+      },
+      {
+        "text": "asks,",
+        "start": 0.72,
+        "end": 1.36
+      },
+      {
+        "text": "and",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "a",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "sandbox",
+        "start": 1.76,
+        "end": 2.48
+      },
+      {
+        "text": "starts,",
+        "start": 2.48,
+        "end": 2.88
+      },
+      {
+        "text": "with",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "its",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "own",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "system,",
+        "start": 3.6,
+        "end": 4.24
+      },
+      {
+        "text": "memory",
+        "start": 4.24,
+        "end": 4.64
+      },
+      {
+        "text": "and",
+        "start": 4.8,
+        "end": 5.12
+      },
+      {
+        "text": "disk.",
+        "start": 5.12,
+        "end": 6
+      },
+      {
+        "text": "Ask",
+        "start": 6,
+        "end": 6.48
+      },
+      {
+        "text": "it",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "for",
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "text": "your",
+        "start": 6.8,
+        "end": 7.04
+      },
+      {
+        "text": "files,",
+        "start": 7.04,
+        "end": 7.68
+      },
+      {
+        "text": "and",
+        "start": 7.68,
+        "end": 7.92
+      },
+      {
+        "text": "there",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "is",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "no",
+        "start": 8.24,
+        "end": 8.4
+      },
+      {
+        "text": "such",
+        "start": 8.4,
+        "end": 8.64
+      },
+      {
+        "text": "folder.",
+        "start": 8.64,
+        "end": 9.36
+      }
+    ],
+    "heard": "The agent asks, and a sandbox starts with its own system, memory and disk. Ask it for your files, and there is no such folder."
+  },
+  "07": {
+    "text": "All it knows of yours is what the agent sends: two receipts, for twelve and twenty. But the third receipt is out on the web.",
+    "said": "All it knows of yours is what the agent sends: two receipts, for twelve and twenty. But the third receipt is out on the web.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 8.765,
+    "words": [
+      {
+        "text": "All",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "it",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "knows",
+        "start": 0.4,
+        "end": 0.64
+      },
+      {
+        "text": "of",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "yours",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "text": "is",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "what",
+        "start": 1.36,
+        "end": 1.6
+      },
+      {
+        "text": "the",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "agent",
+        "start": 1.76,
+        "end": 2.32
+      },
+      {
+        "text": "sends:",
+        "start": 2.32,
+        "end": 3.12
+      },
+      {
+        "text": "two",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "receipts,",
+        "start": 3.52,
+        "end": 4.16
+      },
+      {
+        "text": "for",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "twelve",
+        "start": 4.48,
+        "end": 5.12
+      },
+      {
+        "text": "and",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "twenty.",
+        "start": 5.28,
+        "end": 6.24
+      },
+      {
+        "text": "But",
+        "start": 6.24,
+        "end": 6.48
+      },
+      {
+        "text": "the",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "third",
+        "start": 6.64,
+        "end": 6.96
+      },
+      {
+        "text": "receipt",
+        "start": 6.96,
+        "end": 7.52
+      },
+      {
+        "text": "is",
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "text": "out",
+        "start": 7.76,
+        "end": 7.92
+      },
+      {
+        "text": "on",
+        "start": 7.92,
+        "end": 8.08
+      },
+      {
+        "text": "the",
+        "start": 8.08,
+        "end": 8.24
+      },
+      {
+        "text": "web.",
+        "start": 8.24,
+        "end": 8.64
+      }
+    ],
+    "heard": "All it knows of yours is what the agent sends, two receipts for twelve and twenty. But the third receipt is out on the web."
+  },
+  "08": {
+    "text": "And nothing leaves a sandbox by itself. Every message stops at a gateway, outside its wall. The gateway makes the call only if the address is allowed.",
+    "said": "And nothing leaves a sandbox by itself. Every message stops at a gateway, outside its wall. The gateway makes the call only if the address is allowed.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 10.655,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "text": "nothing",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "leaves",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "a",
+        "start": 0.88,
+        "end": 0.96
+      },
+      {
+        "text": "sandbox",
+        "start": 0.96,
+        "end": 1.84
+      },
+      {
+        "text": "by",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "itself.",
+        "start": 2.08,
+        "end": 2.96
+      },
+      {
+        "text": "Every",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "message",
+        "start": 3.36,
+        "end": 3.92
+      },
+      {
+        "text": "stops",
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "text": "at",
+        "start": 4.32,
+        "end": 4.48
+      },
+      {
+        "text": "a",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "gateway,",
+        "start": 4.64,
+        "end": 5.44
+      },
+      {
+        "text": "outside",
+        "start": 5.44,
+        "end": 6
+      },
+      {
+        "text": "its",
+        "start": 6,
+        "end": 6.32
+      },
+      {
+        "text": "wall.",
+        "start": 6.32,
+        "end": 7.04
+      },
+      {
+        "text": "The",
+        "start": 7.04,
+        "end": 7.2
+      },
+      {
+        "text": "gateway",
+        "start": 7.2,
+        "end": 7.92
+      },
+      {
+        "text": "makes",
+        "start": 7.92,
+        "end": 8.16
+      },
+      {
+        "text": "the",
+        "start": 8.16,
+        "end": 8.32
+      },
+      {
+        "text": "call",
+        "start": 8.32,
+        "end": 8.72
+      },
+      {
+        "text": "only",
+        "start": 8.72,
+        "end": 8.96
+      },
+      {
+        "text": "if",
+        "start": 8.96,
+        "end": 9.12
+      },
+      {
+        "text": "the",
+        "start": 9.12,
+        "end": 9.28
+      },
+      {
+        "text": "address",
+        "start": 9.28,
+        "end": 9.68
+      },
+      {
+        "text": "is",
+        "start": 9.68,
+        "end": 9.84
+      },
+      {
+        "text": "allowed.",
+        "start": 9.84,
+        "end": 10.48
+      }
+    ],
+    "heard": "And nothing leaves a sandbox by itself. Every message stops at a gateway, outside its wall. The gateway makes the call only if the address is allowed."
+  },
+  "09": {
+    "text": "But the website wants your password, and this program could steal it. So the gateway can add it on the way out, and the program never sees it.",
+    "said": "But the website wants your password, and this program could steal it. So the gateway can add it on the way out, and the program never sees it.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/09.mp3",
+    "duration": 9.139,
+    "words": [
+      {
+        "text": "But",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "the",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "website",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "wants",
+        "start": 0.88,
+        "end": 1.2
+      },
+      {
+        "text": "your",
+        "start": 1.2,
+        "end": 1.44
+      },
+      {
+        "text": "password,",
+        "start": 1.44,
+        "end": 2.32
+      },
+      {
+        "text": "and",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "this",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "program",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "could",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "steal",
+        "start": 3.52,
+        "end": 4.08
+      },
+      {
+        "text": "it.",
+        "start": 4.08,
+        "end": 4.56
+      },
+      {
+        "text": "So",
+        "start": 4.56,
+        "end": 4.88
+      },
+      {
+        "text": "the",
+        "start": 4.88,
+        "end": 4.96
+      },
+      {
+        "text": "gateway",
+        "start": 4.96,
+        "end": 5.6
+      },
+      {
+        "text": "can",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "add",
+        "start": 5.84,
+        "end": 6.08
+      },
+      {
+        "text": "it",
+        "start": 6.08,
+        "end": 6.24
+      },
+      {
+        "text": "on",
+        "start": 6.24,
+        "end": 6.4
+      },
+      {
+        "text": "the",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "text": "way",
+        "start": 6.56,
+        "end": 6.88
+      },
+      {
+        "text": "out,",
+        "start": 6.88,
+        "end": 7.2
+      },
+      {
+        "text": "and",
+        "start": 7.2,
+        "end": 7.44
+      },
+      {
+        "text": "the",
+        "start": 7.44,
+        "end": 7.68
+      },
+      {
+        "text": "program",
+        "start": 7.68,
+        "end": 8
+      },
+      {
+        "text": "never",
+        "start": 8.08,
+        "end": 8.4
+      },
+      {
+        "text": "sees",
+        "start": 8.4,
+        "end": 8.8
+      },
+      {
+        "text": "it.",
+        "start": 8.8,
+        "end": 9.04
+      }
+    ],
+    "heard": "But the website wants your password, and this program could steal it. So the gateway can add it on the way out, and the program never sees it."
+  }
+}

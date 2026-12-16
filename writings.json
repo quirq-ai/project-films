@@ -5,7 +5,7 @@
     {"id": "jepa", "name": "JEPA", "essays": ["jepa"], "finished": true},
     {"id": "harnesses", "name": "The harness", "essays": ["harnesses"], "finished": true},
     {"id": "html", "name": "HTML", "essays": ["html"], "finished": true},
-    {"id": "perplexity-space", "name": "Perplexity SPACE", "essays": ["perplexity-space"]},
+    {"id": "perplexity-space", "name": "Perplexity SPACE", "essays": ["perplexity-space"], "finished": true},
     {"id": "pierre", "name": "Pierre", "essays": ["pierre"]},
     {"id": "coder", "name": "Coder", "essays": ["coder"], "finished": true},
     {"id": "fabric", "name": "Hyperledger Fabric", "essays": ["fabric"], "finished": true},

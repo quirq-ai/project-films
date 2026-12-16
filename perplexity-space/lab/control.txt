@@ -1,0 +1,4 @@
+gone for   1 s, 8 times: the inside clock moved 2.7 to 8.4 ms
+gone for  10 s, 8 times: the inside clock moved 3.7 to 8.6 ms
+gone for  60 s, 3 times: the inside clock moved 4.3 to 6.2 ms
+gone for 200 s, 1 times: the inside clock moved 4.4 to 4.4 ms
