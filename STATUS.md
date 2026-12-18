@@ -7,7 +7,7 @@ All 38 films done and checked on 10 Dec 2026: 60 min 56 s in all; every web copy
 
 To watch them all: `node scripts/watch.mjs`, then open http://127.0.0.1:8739 (plays every film in order, keeps your place, takes notes per film).
 
-Published as qtube (named quirq tube until 10 Dec): https://tube.quirq.dev, 113 films since release 20 on 16 Dec at 19:17 UTC, which added a one-off film made apart from this series (rosin, kurukshetra and writings came in release 5, the qtube film in release 7, the 19 quirq-ai repo films in release 8, six films of the local quirq folder batch with Innernet's and qq's in release 10 at 19:48 UTC, XO Coder templates in release 12 at 19:53 UTC, the first 14 films on the writings in release 15 at 02:06 UTC on 16 Dec, and the other 28, with new cuts of llvm, hardest-problems and fabric, in release 17 at 08:47 UTC). New voices for six films (flow-lab, quantum-lab, ui, fabric-chat-node, kurukshetra, wiki) went live on 16 Dec at 20:23 UTC. After re-cutting a film, restage and redeploy qtube (the steps are in its own README).
+Published as qtube (named quirq tube until 10 Dec): https://tube.quirq.dev, 115 films since release 22 on 18 Dec at 10:11 UTC, which added Minutes and Rooms (rosin, kurukshetra and writings came in release 5, the qtube film in release 7, the 19 quirq-ai repo films in release 8, six films of the local quirq folder batch with Innernet's and qq's in release 10 at 19:48 UTC, XO Coder templates in release 12 at 19:53 UTC, the first 14 films on the writings in release 15 at 02:06 UTC on 16 Dec, the other 28, with new cuts of llvm, hardest-problems and fabric, in release 17 at 08:47 UTC, and a one-off film made apart from this series in release 20 at 19:17 UTC). New voices for six films (flow-lab, quantum-lab, ui, fabric-chat-node, kurukshetra, wiki) went live on 16 Dec at 20:23 UTC. After re-cutting a film, restage and redeploy qtube (the steps are in its own README).
 
 | Film | State | Length | Notes |
 | --- | --- | --- | --- |
@@ -151,7 +151,8 @@ script before anything is drawn, then checks each film.
 ## Minutes and Rooms (asked 18 Dec 2026)
 
 One film each on the two newest apps. Both are LOCAL RUNs on this Mac with made-up people and
-no sign-in, and no other running copy of either app was opened. Neither is on qtube yet.
+no sign-in, and no other running copy of either app was opened. Both are on qtube since release 22
+on 18 Dec 2026 at 10:11 UTC, Rooms without a source link.
 
 | Film | State | Length | Notes |
 | --- | --- | --- | --- |
