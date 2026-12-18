@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="tracks" aria-label="Two sides, two tracks: microphone left, the tab's sound right">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M240,200L240,226M240,232L240,236M240,242L240,268M240,274L240,278M240,284L240,310M240,316L240,320M240,326L240,352M240,358L240,362M240,368L240,394M240,400L240,404M240,410L240,436M240,442L240,446M240,452L240,478M240,484L240,488M240,494L240,520M240,526L240,530M240,536L240,562M240,568L240,572M240,578L240,604M240,610L240,614M240,620L240,646M240,652L240,656M240,662L240,688M240,694L240,698M240,704L240,730M240,736L240,740M240,746L240,772M240,778L240,782M240,788L240,814"/>
+<path d="M740,200L740,226M740,232L740,236M740,242L740,268M740,274L740,278M740,284L740,310M740,316L740,320M740,326L740,352M740,358L740,362M740,368L740,394M740,400L740,404M740,410L740,436M740,442L740,446M740,452L740,478M740,484L740,488M740,494L740,520M740,526L740,530M740,536L740,562M740,568L740,572M740,578L740,604M740,610L740,614M740,620L740,646M740,652L740,656M740,662L740,688M740,694L740,698M740,704L740,730M740,736L740,740M740,746L740,772M740,778L740,782M740,788L740,814"/>
+<path d="M1260,200L1260,226M1260,232L1260,236M1260,242L1260,268M1260,274L1260,278M1260,284L1260,310M1260,316L1260,320M1260,326L1260,352M1260,358L1260,362M1260,368L1260,394M1260,400L1260,404M1260,410L1260,436M1260,442L1260,446M1260,452L1260,478M1260,484L1260,488M1260,494L1260,520M1260,526L1260,530M1260,536L1260,562M1260,568L1260,572M1260,578L1260,604M1260,610L1260,614M1260,620L1260,646M1260,652L1260,656M1260,662L1260,688M1260,694L1260,698M1260,704L1260,730M1260,736L1260,740M1260,746L1260,772M1260,778L1260,782M1260,788L1260,814"/>
+<path d="M110,510L136,510M142,510L146,510M152,510L178,510M184,510L188,510M194,510L220,510M226,510L230,510M236,510L262,510M268,510L272,510M278,510L304,510M310,510L314,510M320,510L346,510M352,510L356,510M362,510L388,510M394,510L398,510M404,510L430,510M436,510L440,510M446,510L472,510M478,510L482,510M488,510L514,510M520,510L524,510M530,510L556,510M562,510L566,510M572,510L598,510M604,510L608,510M614,510L640,510M646,510L650,510M656,510L682,510M688,510L692,510M698,510L724,510M730,510L734,510M740,510L766,510M772,510L776,510M782,510L808,510M814,510L818,510M824,510L850,510M856,510L860,510M866,510L892,510M898,510L902,510M908,510L934,510M940,510L944,510M950,510L976,510M982,510L986,510M992,510L1018,510M1024,510L1028,510M1034,510L1060,510M1066,510L1070,510M1076,510L1102,510M1108,510L1112,510M1118,510L1144,510M1150,510L1154,510M1160,510L1186,510M1192,510L1196,510M1202,510L1228,510M1234,510L1238,510M1244,510L1270,510M1276,510L1280,510M1286,510L1312,510M1318,510L1322,510M1328,510L1354,510M1360,510L1364,510M1370,510L1396,510M1402,510L1406,510M1412,510L1438,510M1444,510L1448,510M1454,510L1480,510M1486,510L1490,510M1496,510L1500,510"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="600" y="390" width="280" height="240" rx="16"/>
+<circle cx="600" cy="460" r="8"/>
+<circle cx="880" cy="460" r="8"/>
+<circle cx="600" cy="560" r="8"/>
+<circle cx="880" cy="560" r="8"/>
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="624" y1="510" x2="856" y2="510"/>
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+<text x="740" y="368" text-anchor="middle" font-size="24" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">ChannelMergerNode</text>
+</g>
+<g class="K K-mic" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="222" y="236" width="36" height="84" rx="18"/>
+<path d="M206,286Q206,344 240,344Q274,344 274,286"/>
+<line x1="240" y1="344" x2="240" y2="372"/>
+<line x1="214" y1="372" x2="266" y2="372"/>
+<line x1="232" y1="258" x2="248" y2="258"/>
+<line x1="232" y1="274" x2="248" y2="274"/>
+<line x1="232" y1="290" x2="248" y2="290"/>
+<path d="M300,300C440,300 470,460 586,460M573.8,464.5L586,460L573.8,455.5"/>
+<text x="240" y="424" text-anchor="middle" font-size="22" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">YOUR MICROPHONE</text>
+<text x="240" y="462" text-anchor="middle" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Maya</text>
+<text x="624" y="467" text-anchor="start" font-size="20" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">0</text>
+</g>
+<g class="K K-tab" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="130" y="586" width="220" height="136" rx="10"/>
+<line x1="130" y1="614" x2="350" y2="614"/>
+<rect x="142" y="592" width="74" height="16" rx="4"/>
+<path d="M204,652L220,652L240,636L240,696L220,680L204,680Z"/>
+<path d="M256,650A20 20 0 0 1 256,682"/>
+<path d="M266,640A32 32 0 0 1 266,692"/>
+<path d="M360,654C470,654 480,560 586,560M573.8,564.5L586,560L573.8,555.5"/>
+<text x="240" y="764" text-anchor="middle" font-size="22" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THE TAB'S SOUND</text>
+<text x="240" y="802" text-anchor="middle" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Theo</text>
+<text x="624" y="567" text-anchor="start" font-size="20" letter-spacing="0" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">1</text>
+</g>
+<g class="K K-left" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M894,460L1124,460M1111.8,464.5L1124,460L1111.8,455.5"/>
+<text x="1008" y="442" text-anchor="middle" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">LEFT · YOU</text>
+</g>
+<g class="K K-right" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M894,560L1124,560M1111.8,564.5L1124,560L1111.8,555.5"/>
+<text x="1012" y="596" text-anchor="middle" font-size="18" letter-spacing="1.5" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RIGHT · OTHER SIDE</text>
+</g>
+<g class="K K-file" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1140,360L1332,360L1380,408L1380,660L1140,660ZM1332,360L1332,408L1380,408"/>
+<line x1="1166" y1="510" x2="1354" y2="510"/>
+<path d="M1172,500L1172,459.2M1184,500L1184,464.5M1196,500L1196,490.6M1208,500L1208,466.3M1220,500L1220,458.6M1232,500L1232,476.2M1244,500L1244,489.9M1256,500L1256,487.1M1268,500L1268,487.9M1280,500L1280,491.9M1292,500L1292,488.1M1304,500L1304,487M1316,500L1316,489.7M1328,500L1328,489.9M1340,500L1340,459"/>
+<path d="M1172,520L1172,532.2M1184,520L1184,532.9M1196,520L1196,529.9M1208,520L1208,530.5M1220,520L1220,533M1232,520L1232,531.7M1244,520L1244,530.6M1256,520L1256,556.1M1268,520L1268,560.4M1280,520L1280,540.2M1292,520L1292,545.3M1304,520L1304,561.7M1316,520L1316,552.6M1328,520L1328,531.1M1340,520L1340,556.5"/>
+<text x="1260" y="704" text-anchor="middle" font-size="26" letter-spacing="0.5" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">tracks.webm</text>
+<text x="1260" y="744" text-anchor="middle" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">one file, two sides</text>
+</g>
+<g class="K K-quote" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text x="800" y="816" text-anchor="middle" font-size="28" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">“left is your microphone, right is the computer”</text>
+<text x="1186" y="816" text-anchor="start" font-size="16" letter-spacing="3" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">RECORDER.JS</text>
+</g>
+</svg>

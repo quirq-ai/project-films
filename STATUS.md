@@ -7,7 +7,7 @@ All 38 films done and checked on 10 Dec 2026: 60 min 56 s in all; every web copy
 
 To watch them all: `node scripts/watch.mjs`, then open http://127.0.0.1:8739 (plays every film in order, keeps your place, takes notes per film).
 
-Published as qtube (named quirq tube until 10 Dec): https://tube.quirq.dev, 112 films since release 17 on 16 Dec (rosin, kurukshetra and writings came in release 5, the qtube film in release 7, the 19 quirq-ai repo films in release 8, six films of the local quirq folder batch with Innernet's and qq's in release 10 at 19:48 UTC, XO Coder templates in release 12 at 19:53 UTC, the first 14 films on the writings in release 15 at 02:06 UTC on 16 Dec, and the other 28, with new cuts of llvm, hardest-problems and fabric, in release 17 at 08:47 UTC). After re-cutting a film, restage and redeploy qtube (the steps are in its own README).
+Published as qtube (named quirq tube until 10 Dec): https://tube.quirq.dev, 113 films since release 20 on 16 Dec at 19:17 UTC, which added a one-off film made apart from this series (rosin, kurukshetra and writings came in release 5, the qtube film in release 7, the 19 quirq-ai repo films in release 8, six films of the local quirq folder batch with Innernet's and qq's in release 10 at 19:48 UTC, XO Coder templates in release 12 at 19:53 UTC, the first 14 films on the writings in release 15 at 02:06 UTC on 16 Dec, and the other 28, with new cuts of llvm, hardest-problems and fabric, in release 17 at 08:47 UTC). New voices for six films (flow-lab, quantum-lab, ui, fabric-chat-node, kurukshetra, wiki) went live on 16 Dec at 20:23 UTC. After re-cutting a film, restage and redeploy qtube (the steps are in its own README).
 
 | Film | State | Length | Notes |
 | --- | --- | --- | --- |
@@ -147,3 +147,12 @@ script before anything is drawn, then checks each film.
 | toml-files | done, checked | 3:20.2 | Why a setting did nothing: one value, 40, followed from the text of a settings file to the tree TOML makes of it, and to the programs that must come and ask for it by name; ten real programs, all silent about a misspelled heading, and the word banana to find out if anyone is asking |
 | game-timers | done, checked | 2:54.6 | What is running while you are gone? Nothing: two small game servers built, switched off and their clock moved on by eight hours; the one that counts still has eight hours to go, the one with a single number on your row is ready on the dot; and who the wait is for, with a test on 90,189 players |
 | page-registries | done, checked | 3:15.4 | How does a page know what to draw? Two shrine gates by one shore in Japan, on OpenStreetMap: one is drawn as a gate, the famous one as just another building; the map never saw a gate, it looked up two labels in a table with two columns, and a few people decide what that table holds |
+
+## Minutes and Rooms (asked 18 Dec 2026)
+
+One film each on the two newest apps. Both are LOCAL RUNs on this Mac with made-up people and
+no sign-in, and no other running copy of either app was opened. Neither is on qtube yet.
+
+| Film | State | Length | Notes |
+| --- | --- | --- | --- |
+| minutes | done, checked | 1:56.7 | 16 frames, two chapters (Record, Transcribe); one made-up call between Maya and Theo, recorded as a real Call in a LOCAL RUN of 06be6ec with a scratch home and data folder; the program stopped on purpose mid-call, and the pieces the page held arrive when it is back; Whisper's Light model fetched once (486,212,372 bytes) and the 28 s call written out in 6 s on 8 threads, measured here; the README's speed and compression figures left out; web copy -16.4 LUFS, true peak -1.4 dB |

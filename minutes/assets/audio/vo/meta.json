@@ -1,0 +1,1347 @@
+{
+  "10": {
+    "text": "Next, the words. Minutes fetches Whisper, a speech model, once, and runs it on her computer.",
+    "said": "Next, the words. Minutes fetches Whisper, a speech model, once, and runs it on her computer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/10.mp3",
+    "duration": 6.341,
+    "words": [
+      {
+        "text": "Next,",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.64,
+        "end": 0.8
+      },
+      {
+        "text": "words.",
+        "start": 0.8,
+        "end": 1.52
+      },
+      {
+        "text": "Minutes",
+        "start": 1.52,
+        "end": 2.16
+      },
+      {
+        "text": "fetches",
+        "start": 2.16,
+        "end": 2.64
+      },
+      {
+        "text": "Whisper,",
+        "start": 2.64,
+        "end": 3.28
+      },
+      {
+        "text": "a",
+        "start": 3.28,
+        "end": 3.44
+      },
+      {
+        "text": "speech",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "model,",
+        "start": 3.92,
+        "end": 4.24
+      },
+      {
+        "text": "once,",
+        "start": 4.32,
+        "end": 4.72
+      },
+      {
+        "text": "and",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "runs",
+        "start": 4.88,
+        "end": 5.2
+      },
+      {
+        "text": "it",
+        "start": 5.2,
+        "end": 5.36
+      },
+      {
+        "text": "on",
+        "start": 5.36,
+        "end": 5.52
+      },
+      {
+        "text": "her",
+        "start": 5.52,
+        "end": 5.68
+      },
+      {
+        "text": "computer.",
+        "start": 5.68,
+        "end": 6.08
+      }
+    ],
+    "heard": "Next the words. Minutes fetches Whisper, a speech model once, and runs it on her computer."
+  },
+  "11": {
+    "text": "Its light version wrote out the twenty-eight-second call in six seconds.",
+    "said": "Its light version wrote out the twenty-eight-second call in six seconds.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/11.mp3",
+    "duration": 4.306,
+    "words": [
+      {
+        "text": "Its",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "light",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "version",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "wrote",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "out",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "the",
+        "start": 1.92,
+        "end": 2
+      },
+      {
+        "text": "twenty-eight-second",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "call",
+        "start": 2.88,
+        "end": 3.2
+      },
+      {
+        "text": "in",
+        "start": 3.2,
+        "end": 3.36
+      },
+      {
+        "text": "six",
+        "start": 3.36,
+        "end": 3.68
+      },
+      {
+        "text": "seconds.",
+        "start": 3.68,
+        "end": 4.16
+      }
+    ],
+    "heard": "Its light version wrote out the twenty eight second call in six seconds."
+  },
+  "12": {
+    "text": "Every line knows who spoke. You means her microphone; Other side means the call.",
+    "said": "Every line knows who spoke. You means her microphone; Other side means the call.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/12.mp3",
+    "duration": 5.401,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "line",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "knows",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "who",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "spoke.",
+        "start": 1.28,
+        "end": 2
+      },
+      {
+        "text": "You",
+        "start": 2,
+        "end": 2.32
+      },
+      {
+        "text": "means",
+        "start": 2.32,
+        "end": 2.72
+      },
+      {
+        "text": "her",
+        "start": 2.72,
+        "end": 2.88
+      },
+      {
+        "text": "microphone;",
+        "start": 2.88,
+        "end": 3.68
+      },
+      {
+        "text": "Other",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "side",
+        "start": 4.08,
+        "end": 4.48
+      },
+      {
+        "text": "means",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "the",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "call.",
+        "start": 4.88,
+        "end": 5.28
+      }
+    ],
+    "heard": "Every line knows who spoke. You means her microphone, other side means the call."
+  },
+  "13": {
+    "text": "Each track is transcribed on its own, so nothing is guessed. But two people on the far end share one label.",
+    "said": "Each track is transcribed on its own, so nothing is guessed. But two people on the far end share one label.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/13.mp3",
+    "duration": 7.251,
+    "words": [
+      {
+        "text": "Each",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "track",
+        "start": 0.32,
+        "end": 0.72
+      },
+      {
+        "text": "is",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "transcribed",
+        "start": 0.88,
+        "end": 1.6
+      },
+      {
+        "text": "on",
+        "start": 1.6,
+        "end": 1.76
+      },
+      {
+        "text": "its",
+        "start": 1.76,
+        "end": 2
+      },
+      {
+        "text": "own,",
+        "start": 2,
+        "end": 2.56
+      },
+      {
+        "text": "so",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "nothing",
+        "start": 2.8,
+        "end": 3.12
+      },
+      {
+        "text": "is",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "guessed.",
+        "start": 3.36,
+        "end": 4.32
+      },
+      {
+        "text": "But",
+        "start": 4.32,
+        "end": 4.64
+      },
+      {
+        "text": "two",
+        "start": 4.64,
+        "end": 4.88
+      },
+      {
+        "text": "people",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "on",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "the",
+        "start": 5.28,
+        "end": 5.44
+      },
+      {
+        "text": "far",
+        "start": 5.44,
+        "end": 5.76
+      },
+      {
+        "text": "end",
+        "start": 5.76,
+        "end": 6.08
+      },
+      {
+        "text": "share",
+        "start": 6.08,
+        "end": 6.48
+      },
+      {
+        "text": "one",
+        "start": 6.48,
+        "end": 6.64
+      },
+      {
+        "text": "label.",
+        "start": 6.64,
+        "end": 7.04
+      }
+    ],
+    "heard": "Each track is transcribed on its own, so nothing is guessed. But two people on the far end share one label."
+  },
+  "14": {
+    "text": "Click a line's time to hear it again, or search for a word that was only ever spoken.",
+    "said": "Click a line's time to hear it again, or search for a word that was only ever spoken.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/14.mp3",
+    "duration": 5.563,
+    "words": [
+      {
+        "text": "Click",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "a",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "line's",
+        "start": 0.48,
+        "end": 0.96
+      },
+      {
+        "text": "time",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "to",
+        "start": 1.28,
+        "end": 1.44
+      },
+      {
+        "text": "hear",
+        "start": 1.44,
+        "end": 1.68
+      },
+      {
+        "text": "it",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "again,",
+        "start": 1.84,
+        "end": 2.48
+      },
+      {
+        "text": "or",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "search",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "for",
+        "start": 3.12,
+        "end": 3.28
+      },
+      {
+        "text": "a",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "word",
+        "start": 3.52,
+        "end": 3.76
+      },
+      {
+        "text": "that",
+        "start": 3.76,
+        "end": 4
+      },
+      {
+        "text": "was",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "only",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "ever",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "spoken.",
+        "start": 4.8,
+        "end": 5.44
+      }
+    ],
+    "heard": "Click a line's time to hear it again, or search for a word that was only ever spoken."
+  },
+  "15": {
+    "text": "And it is all ordinary files in one folder: the sound, both tracks, and the transcript as plain text.",
+    "said": "And it is all ordinary files in one folder: the sound, both tracks, and the transcript as plain text.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/15.mp3",
+    "duration": 7.765,
+    "words": [
+      {
+        "text": "And",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "it",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "is",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "all",
+        "start": 0.48,
+        "end": 0.72
+      },
+      {
+        "text": "ordinary",
+        "start": 0.72,
+        "end": 1.36
+      },
+      {
+        "text": "files",
+        "start": 1.36,
+        "end": 1.84
+      },
+      {
+        "text": "in",
+        "start": 1.84,
+        "end": 2.08
+      },
+      {
+        "text": "one",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "folder:",
+        "start": 2.32,
+        "end": 3.2
+      },
+      {
+        "text": "the",
+        "start": 3.2,
+        "end": 3.52
+      },
+      {
+        "text": "sound,",
+        "start": 3.52,
+        "end": 4.32
+      },
+      {
+        "text": "both",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "text": "tracks,",
+        "start": 4.8,
+        "end": 5.44
+      },
+      {
+        "text": "and",
+        "start": 5.44,
+        "end": 5.68
+      },
+      {
+        "text": "the",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "transcript",
+        "start": 5.84,
+        "end": 6.48
+      },
+      {
+        "text": "as",
+        "start": 6.48,
+        "end": 6.72
+      },
+      {
+        "text": "plain",
+        "start": 6.72,
+        "end": 7.2
+      },
+      {
+        "text": "text.",
+        "start": 7.2,
+        "end": 7.6
+      }
+    ],
+    "heard": "And it is all ordinary files in one folder. The sound, both tracks, and the transcript as plain text."
+  },
+  "16": {
+    "text": "Minutes. Two sides, saved every second, and written down on your own computer.",
+    "said": "Minutes. Two sides, saved every second, and written down on your own computer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/16.mp3",
+    "duration": 5.539,
+    "words": [
+      {
+        "text": "Minutes.",
+        "start": 0,
+        "end": 0.8
+      },
+      {
+        "text": "Two",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "sides,",
+        "start": 1.52,
+        "end": 2
+      },
+      {
+        "text": "saved",
+        "start": 2.16,
+        "end": 2.72
+      },
+      {
+        "text": "every",
+        "start": 2.72,
+        "end": 3.04
+      },
+      {
+        "text": "second,",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "and",
+        "start": 3.44,
+        "end": 3.6
+      },
+      {
+        "text": "written",
+        "start": 3.6,
+        "end": 4
+      },
+      {
+        "text": "down",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "on",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "your",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "own",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "computer.",
+        "start": 4.72,
+        "end": 5.52
+      }
+    ],
+    "heard": "Minutes two sides saved every second and written down on your own computer."
+  },
+  "01": {
+    "text": "Maya is calling Theo about Saturday's garden cleanup. Both of them are made up, and so is the call.",
+    "said": "Maia is calling Theo about Saturday's garden cleanup. Both of them are made up, and so is the call.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/01.mp3",
+    "duration": 7.061,
+    "words": [
+      {
+        "text": "Maya",
+        "start": 0,
+        "end": 0.56
+      },
+      {
+        "text": "is",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "calling",
+        "start": 0.72,
+        "end": 1.04
+      },
+      {
+        "text": "Theo",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "about",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "Saturday's",
+        "start": 1.92,
+        "end": 2.72
+      },
+      {
+        "text": "garden",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "text": "cleanup.",
+        "start": 3.12,
+        "end": 4.08
+      },
+      {
+        "text": "Both",
+        "start": 4.08,
+        "end": 4.4
+      },
+      {
+        "text": "of",
+        "start": 4.4,
+        "end": 4.56
+      },
+      {
+        "text": "them",
+        "start": 4.56,
+        "end": 4.72
+      },
+      {
+        "text": "are",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "made",
+        "start": 4.88,
+        "end": 5.28
+      },
+      {
+        "text": "up,",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "and",
+        "start": 5.68,
+        "end": 5.92
+      },
+      {
+        "text": "so",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "is",
+        "start": 6.16,
+        "end": 6.32
+      },
+      {
+        "text": "the",
+        "start": 6.32,
+        "end": 6.56
+      },
+      {
+        "text": "call.",
+        "start": 6.56,
+        "end": 6.96
+      }
+    ],
+    "heard": "Maya is calling Theo about Saturday's garden cleanup. Both of them are made up, and so is the call."
+  },
+  "02": {
+    "text": "Minutes records it in her browser and writes down who said what, all on her own computer.",
+    "said": "Minutes recoards it in her browser and writes down who said what, all on her own computer.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/02.mp3",
+    "duration": 5.824,
+    "words": [
+      {
+        "text": "Minutes",
+        "start": 0,
+        "end": 0.64
+      },
+      {
+        "text": "records",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "it",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "in",
+        "start": 1.12,
+        "end": 1.2
+      },
+      {
+        "text": "her",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "browser",
+        "start": 1.36,
+        "end": 2
+      },
+      {
+        "text": "and",
+        "start": 2.08,
+        "end": 2.32
+      },
+      {
+        "text": "writes",
+        "start": 2.32,
+        "end": 2.8
+      },
+      {
+        "text": "down",
+        "start": 2.8,
+        "end": 3.04
+      },
+      {
+        "text": "who",
+        "start": 3.04,
+        "end": 3.28
+      },
+      {
+        "text": "said",
+        "start": 3.28,
+        "end": 3.6
+      },
+      {
+        "text": "what,",
+        "start": 3.6,
+        "end": 4.24
+      },
+      {
+        "text": "all",
+        "start": 4.24,
+        "end": 4.48
+      },
+      {
+        "text": "on",
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "text": "her",
+        "start": 4.72,
+        "end": 4.88
+      },
+      {
+        "text": "own",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "computer.",
+        "start": 5.12,
+        "end": 5.6
+      }
+    ],
+    "heard": "Minutes records it in her browser and writes down who said what, all on her own computer."
+  },
+  "04": {
+    "text": "First, the recording. She presses Call, then picks the tab her call is in, with its sound.",
+    "said": "First, the recording. She presses Call, then picks the tab her call is in, with its sound.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/04.mp3",
+    "duration": 5.936,
+    "words": [
+      {
+        "text": "First,",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "the",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "recording.",
+        "start": 0.72,
+        "end": 1.68
+      },
+      {
+        "text": "She",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "text": "presses",
+        "start": 1.92,
+        "end": 2.4
+      },
+      {
+        "text": "Call,",
+        "start": 2.4,
+        "end": 2.96
+      },
+      {
+        "text": "then",
+        "start": 2.96,
+        "end": 3.28
+      },
+      {
+        "text": "picks",
+        "start": 3.28,
+        "end": 3.52
+      },
+      {
+        "text": "the",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "tab",
+        "start": 3.68,
+        "end": 3.84
+      },
+      {
+        "text": "her",
+        "start": 4,
+        "end": 4.16
+      },
+      {
+        "text": "call",
+        "start": 4.16,
+        "end": 4.48
+      },
+      {
+        "text": "is",
+        "start": 4.48,
+        "end": 4.64
+      },
+      {
+        "text": "in,",
+        "start": 4.64,
+        "end": 4.8
+      },
+      {
+        "text": "with",
+        "start": 4.88,
+        "end": 5.12
+      },
+      {
+        "text": "its",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "text": "sound.",
+        "start": 5.36,
+        "end": 5.84
+      }
+    ],
+    "heard": "First the recording. She presses call, then picks the tab her call is in with its sound."
+  },
+  "05": {
+    "text": "Her microphone goes on the left channel, the tab's sound on the right: two sides, two tracks.",
+    "said": "Her microphone goes on the left channel, the tab's sound on the right: two sides, two tracks.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/05.mp3",
+    "duration": 6.528,
+    "words": [
+      {
+        "text": "Her",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "microphone",
+        "start": 0.32,
+        "end": 0.88
+      },
+      {
+        "text": "goes",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "on",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.36
+      },
+      {
+        "text": "left",
+        "start": 1.36,
+        "end": 1.76
+      },
+      {
+        "text": "channel,",
+        "start": 1.76,
+        "end": 2.4
+      },
+      {
+        "text": "the",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "tab's",
+        "start": 2.64,
+        "end": 3.12
+      },
+      {
+        "text": "sound",
+        "start": 3.12,
+        "end": 3.52
+      },
+      {
+        "text": "on",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "the",
+        "start": 3.68,
+        "end": 3.92
+      },
+      {
+        "text": "right:",
+        "start": 3.92,
+        "end": 4.56
+      },
+      {
+        "text": "two",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "sides,",
+        "start": 4.96,
+        "end": 5.6
+      },
+      {
+        "text": "two",
+        "start": 5.6,
+        "end": 5.84
+      },
+      {
+        "text": "tracks.",
+        "start": 5.84,
+        "end": 6.32
+      }
+    ],
+    "heard": "Her microphone goes on the left channel, the tabs sound on the right, two sides, two tracks."
+  },
+  "06": {
+    "text": "Every second, the page hands a new piece to a small program on her computer, which writes it to disk.",
+    "said": "Every second, the page hands a new piece to a small program on her computer, which writes it to disk.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/06.mp3",
+    "duration": 6.773,
+    "words": [
+      {
+        "text": "Every",
+        "start": 0,
+        "end": 0.4
+      },
+      {
+        "text": "second,",
+        "start": 0.4,
+        "end": 1.04
+      },
+      {
+        "text": "the",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "page",
+        "start": 1.28,
+        "end": 1.76
+      },
+      {
+        "text": "hands",
+        "start": 1.76,
+        "end": 2.16
+      },
+      {
+        "text": "a",
+        "start": 2.16,
+        "end": 2.32
+      },
+      {
+        "text": "new",
+        "start": 2.32,
+        "end": 2.56
+      },
+      {
+        "text": "piece",
+        "start": 2.56,
+        "end": 2.88
+      },
+      {
+        "text": "to",
+        "start": 2.88,
+        "end": 3.04
+      },
+      {
+        "text": "a",
+        "start": 3.04,
+        "end": 3.2
+      },
+      {
+        "text": "small",
+        "start": 3.2,
+        "end": 3.6
+      },
+      {
+        "text": "program",
+        "start": 3.6,
+        "end": 3.92
+      },
+      {
+        "text": "on",
+        "start": 4,
+        "end": 4.24
+      },
+      {
+        "text": "her",
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "text": "computer,",
+        "start": 4.4,
+        "end": 5.2
+      },
+      {
+        "text": "which",
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "text": "writes",
+        "start": 5.44,
+        "end": 5.84
+      },
+      {
+        "text": "it",
+        "start": 5.84,
+        "end": 6
+      },
+      {
+        "text": "to",
+        "start": 6,
+        "end": 6.16
+      },
+      {
+        "text": "disk.",
+        "start": 6.16,
+        "end": 6.64
+      }
+    ],
+    "heard": "Every second, the page hands a new piece to a small program on her computer, which writes it to disk."
+  },
+  "07": {
+    "text": "Then we stopped that program, in the middle of the call. The page said so, and held on to every piece.",
+    "said": "Then we stopped that program, in the middle of the call. The page said so, and held on to every piece.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/07.mp3",
+    "duration": 6.827,
+    "words": [
+      {
+        "text": "Then",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "we",
+        "start": 0.24,
+        "end": 0.4
+      },
+      {
+        "text": "stopped",
+        "start": 0.4,
+        "end": 0.88
+      },
+      {
+        "text": "that",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "program,",
+        "start": 1.12,
+        "end": 1.44
+      },
+      {
+        "text": "in",
+        "start": 1.68,
+        "end": 1.84
+      },
+      {
+        "text": "the",
+        "start": 1.84,
+        "end": 1.92
+      },
+      {
+        "text": "middle",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "of",
+        "start": 2.24,
+        "end": 2.4
+      },
+      {
+        "text": "the",
+        "start": 2.4,
+        "end": 2.64
+      },
+      {
+        "text": "call.",
+        "start": 2.64,
+        "end": 3.44
+      },
+      {
+        "text": "The",
+        "start": 3.44,
+        "end": 3.76
+      },
+      {
+        "text": "page",
+        "start": 3.76,
+        "end": 4.24
+      },
+      {
+        "text": "said",
+        "start": 4.24,
+        "end": 4.56
+      },
+      {
+        "text": "so,",
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "text": "and",
+        "start": 4.96,
+        "end": 5.2
+      },
+      {
+        "text": "held",
+        "start": 5.2,
+        "end": 5.52
+      },
+      {
+        "text": "on",
+        "start": 5.52,
+        "end": 5.76
+      },
+      {
+        "text": "to",
+        "start": 5.76,
+        "end": 5.92
+      },
+      {
+        "text": "every",
+        "start": 5.92,
+        "end": 6.16
+      },
+      {
+        "text": "piece.",
+        "start": 6.16,
+        "end": 6.56
+      }
+    ],
+    "heard": "Then we stopped that program in the middle of the call. The page said so and held on to every piece."
+  },
+  "08": {
+    "text": "When it came back, the page sent them all. Theo's answer, spoken while it was down, is there.",
+    "said": "When it came back, the page sent them all. Theo's answer, spoken while it was down, is there.",
+    "voice": "af_bella@0.85",
+    "file": "assets/audio/vo/08.mp3",
+    "duration": 6.366,
+    "words": [
+      {
+        "text": "When",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "text": "it",
+        "start": 0.24,
+        "end": 0.32
+      },
+      {
+        "text": "came",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "back,",
+        "start": 0.56,
+        "end": 0.96
+      },
+      {
+        "text": "the",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "page",
+        "start": 1.2,
+        "end": 1.6
+      },
+      {
+        "text": "sent",
+        "start": 1.6,
+        "end": 1.92
+      },
+      {
+        "text": "them",
+        "start": 1.92,
+        "end": 2.16
+      },
+      {
+        "text": "all.",
+        "start": 2.16,
+        "end": 2.8
+      },
+      {
+        "text": "Theo's",
+        "start": 2.8,
+        "end": 3.68
+      },
+      {
+        "text": "answer,",
+        "start": 3.68,
+        "end": 4.24
+      },
+      {
+        "text": "spoken",
+        "start": 4.24,
+        "end": 4.72
+      },
+      {
+        "text": "while",
+        "start": 4.72,
+        "end": 4.96
+      },
+      {
+        "text": "it",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "was",
+        "start": 5.12,
+        "end": 5.28
+      },
+      {
+        "text": "down,",
+        "start": 5.28,
+        "end": 5.68
+      },
+      {
+        "text": "is",
+        "start": 5.68,
+        "end": 5.84
+      },
+      {
+        "text": "there.",
+        "start": 5.84,
+        "end": 6.24
+      }
+    ],
+    "heard": "When it came back, the page sent them all. Theo's answer, spoken while it was down, is there."
+  }
+}

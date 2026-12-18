@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke="currentColor" data-plate="call" aria-label="One made-up call: Maya and Theo">
+<g class="L-con" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M360,230L360,256M360,262L360,266M360,272L360,298M360,304L360,308M360,314L360,340M360,346L360,350M360,356L360,382M360,388L360,392M360,398L360,424M360,430L360,434M360,440L360,466M360,472L360,476M360,482L360,508M360,514L360,518M360,524L360,550M360,556L360,560M360,566L360,592M360,598L360,602M360,608L360,634M360,640L360,644M360,650L360,676M360,682L360,686M360,692L360,700"/>
+<path d="M1240,230L1240,256M1240,262L1240,266M1240,272L1240,298M1240,304L1240,308M1240,314L1240,340M1240,346L1240,350M1240,356L1240,382M1240,388L1240,392M1240,398L1240,424M1240,430L1240,434M1240,440L1240,466M1240,472L1240,476M1240,482L1240,508M1240,514L1240,518M1240,524L1240,550M1240,556L1240,560M1240,566L1240,592M1240,598L1240,602M1240,608L1240,634M1240,640L1240,644M1240,650L1240,676M1240,682L1240,686M1240,692L1240,700"/>
+<path d="M120,586L146,586M152,586L156,586M162,586L188,586M194,586L198,586M204,586L230,586M236,586L240,586M246,586L272,586M278,586L282,586M288,586L314,586M320,586L324,586M330,586L356,586M362,586L366,586M372,586L398,586M404,586L408,586M414,586L440,586M446,586L450,586M456,586L482,586M488,586L492,586M498,586L524,586M530,586L534,586M540,586L566,586M572,586L576,586M582,586L608,586M614,586L618,586M624,586L650,586M656,586L660,586M666,586L692,586M698,586L702,586M708,586L734,586M740,586L744,586M750,586L776,586M782,586L786,586M792,586L818,586M824,586L828,586M834,586L860,586M866,586L870,586M876,586L902,586M908,586L912,586M918,586L944,586M950,586L954,586M960,586L986,586M992,586L996,586M1002,586L1028,586M1034,586L1038,586M1044,586L1070,586M1076,586L1080,586M1086,586L1112,586M1118,586L1122,586M1128,586L1154,586M1160,586L1164,586M1170,586L1196,586M1202,586L1206,586M1212,586L1238,586M1244,586L1248,586M1254,586L1280,586M1286,586L1290,586M1296,586L1322,586M1328,586L1332,586M1338,586L1364,586M1370,586L1374,586M1380,586L1406,586M1412,586L1416,586M1422,586L1448,586M1454,586L1458,586M1464,586L1480,586"/>
+<path d="M160,120L160,131.4M200,120L200,126M240,120L240,126M280,120L280,126M320,120L320,131.4M360,120L360,126M400,120L400,126M440,120L440,126M480,120L480,131.4M520,120L520,126M560,120L560,126M600,120L600,126M640,120L640,131.4M680,120L680,126M720,120L720,126M760,120L760,126M800,120L800,131.4M840,120L840,126M880,120L880,126M920,120L920,126M960,120L960,131.4M1000,120L1000,126M1040,120L1040,126M1080,120L1080,126M1120,120L1120,131.4M1160,120L1160,126M1200,120L1200,126M1240,120L1240,126M1280,120L1280,131.4M1320,120L1320,126M1360,120L1360,126M1400,120L1400,126M1440,120L1440,131.4"/>
+<path d="M26,40L54,40M40,26L40,54"/><circle cx="40" cy="40" r="5.9"/>
+<path d="M1546,40L1574,40M1560,26L1560,54"/><circle cx="1560" cy="40" r="5.9"/>
+<path d="M26,960L54,960M40,946L40,974"/><circle cx="40" cy="960" r="5.9"/>
+<path d="M1546,960L1574,960M1560,946L1560,974"/><circle cx="1560" cy="960" r="5.9"/>
+</g>
+<g class="L-main" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-det" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-acc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+</g>
+<g class="L-lbl" stroke="none">
+
+</g>
+<g class="K K-maya" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="170" y="330" width="380" height="250" rx="14"/>
+<rect x="190" y="350" width="340" height="212" rx="6"/>
+<path d="M138,580L582,580L610,614L110,614Z"/>
+<line x1="300" y1="597" x2="420" y2="597"/>
+<line x1="190" y1="380" x2="530" y2="380"/>
+<rect x="210" y="358" width="92" height="16" rx="5"/>
+<circle cx="500" cy="366" r="4"/>
+<circle cx="484" cy="366" r="4"/>
+<path d="M220,410L347.4,410M220,432L368.5,432M220,454L304.2,454"/>
+<line x1="390" y1="485.1" x2="390" y2="532.2"/>
+<line x1="404" y1="499.5" x2="404" y2="527.2"/>
+<line x1="418" y1="487.8" x2="418" y2="531.3"/>
+<line x1="432" y1="493.7" x2="432" y2="529.2"/>
+<line x1="446" y1="492" x2="446" y2="529.8"/>
+<line x1="460" y1="489.1" x2="460" y2="530.8"/>
+<line x1="474" y1="497.4" x2="474" y2="527.9"/>
+<line x1="488" y1="485.8" x2="488" y2="532"/>
+<line x1="502" y1="503.6" x2="502" y2="525.7"/>
+<rect x="602" y="470" width="36" height="74" rx="18"/>
+<path d="M588,512Q588,566 620,566Q652,566 652,512"/>
+<line x1="620" y1="566" x2="620" y2="596"/>
+<line x1="596" y1="596" x2="644" y2="596"/>
+<line x1="612" y1="492" x2="628" y2="492"/>
+<line x1="612" y1="506" x2="628" y2="506"/>
+<line x1="612" y1="520" x2="628" y2="520"/>
+<text x="360" y="676" text-anchor="middle" font-size="30" letter-spacing="6" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">MAYA</text>
+<text x="360" y="716" text-anchor="middle" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">records the call</text>
+</g>
+<g class="K K-theo" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1050" y="330" width="380" height="250" rx="14"/>
+<rect x="1070" y="350" width="340" height="212" rx="6"/>
+<path d="M1018,580L1462,580L1490,614L990,614Z"/>
+<line x1="1180" y1="597" x2="1300" y2="597"/>
+<line x1="1070" y1="380" x2="1410" y2="380"/>
+<rect x="1090" y="358" width="92" height="16" rx="5"/>
+<circle cx="1380" cy="366" r="4"/>
+<circle cx="1364" cy="366" r="4"/>
+<path d="M1100,410L1238.4,410M1100,432L1230.9,432M1100,454L1168.1,454"/>
+<line x1="1270" y1="504.6" x2="1270" y2="535.4"/>
+<line x1="1284" y1="505.9" x2="1284" y2="534.1"/>
+<line x1="1298" y1="506.9" x2="1298" y2="533.1"/>
+<line x1="1312" y1="503.9" x2="1312" y2="536.1"/>
+<line x1="1326" y1="509.8" x2="1326" y2="530.2"/>
+<line x1="1340" y1="502.5" x2="1340" y2="537.5"/>
+<line x1="1354" y1="513" x2="1354" y2="527"/>
+<line x1="1368" y1="502" x2="1368" y2="538"/>
+<line x1="1382" y1="513.6" x2="1382" y2="526.4"/>
+<text x="1240" y="676" text-anchor="middle" font-size="30" letter-spacing="6" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">THEO</text>
+<text x="1240" y="716" text-anchor="middle" font-size="30" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">the other side</text>
+</g>
+<g class="K K-call" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M590,300Q800,170 1010,300"/>
+<path d="M560,296A34 34 0 0 1 560,364"/>
+<path d="M560,280A50 50 0 0 1 560,380"/>
+<path d="M560,264A66 66 0 0 1 560,396"/>
+<path d="M1040,296A34 34 0 0 0 1040,364"/>
+<path d="M1040,280A50 50 0 0 0 1040,380"/>
+<path d="M1040,264A66 66 0 0 0 1040,396"/>
+<text x="800" y="196" text-anchor="middle" font-size="34" class="serif-i" font-family="Newsreader, serif" font-style="italic" fill="currentColor">Saturday's garden cleanup</text>
+</g>
+<g class="K K-ex" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="560" y="760" width="480" height="64" rx="8"/>
+<text x="800" y="802" text-anchor="middle" font-size="24" letter-spacing="4" font-weight="600" class="mono" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">EXAMPLE · A MADE-UP CALL</text>
+</g>
+</svg>

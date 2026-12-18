@@ -1899,6 +1899,17 @@
       "target": 195,
       "note": "A writings topic film (SERIES.md, the writings batch).",
       "portfolio": null
+    },
+    {
+      "id": "minutes",
+      "name": "Minutes",
+      "cat": "Products",
+      "status": "Built",
+      "repo": "quirq-ai/minutes",
+      "readme": "Records your calls, screens and voice notes, and writes down what was said. Runs on your own computer, with local Whisper transcripts. Windows, Mac or a server.",
+      "target": 120,
+      "note": "Made 16 Dec 2026. No public live URL. Film a LOCAL RUN on this Mac with a scratch HOME and plainly made-up speech; never open, capture or name any other running copy, which may hold real recordings. Downloads approved for this film only (18 Dec 2026): Minutes' Python packages from PyPI, and Whisper's Light model (Whisper small, about 0.5 GB) from Hugging Face. Pick Light under Options before the first transcript: Best (1.6 GB) is not approved. Use the Python already installed here.",
+      "portfolio": null
     }
   ]
 }
